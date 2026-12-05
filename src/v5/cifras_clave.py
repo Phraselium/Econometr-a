@@ -20,6 +20,8 @@ COLS = ["id", "indicador", "valor", "min", "max", "unidad", "periodo", "cobertur
 SENTIDO_MIN_MAX = {
     # V18 (fase 6): toda cifra V18 es C4 y declara tipo_rango (output/v18/f6/hechos.json); los intervalos pasan a «rango» en main()
     "V18-": "min y max según el tipo_rango y la nota de la cifra V18 (intervalo, rango entre estudios o ninguno)",
+    # V19 (ampliación a posteriori, 2026-12-05): como V17, min y max según el tipo_rango y la nota de cada cifra
+    "V19-": "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)",
     # V17 (a posteriori): min y max de cada cifra V17 se definen en su nota (rango, referencia histórica o extremos entre estudios)
     "V17-": "min y max según la nota de la cifra V17 (rango, referencia histórica como la media o 2007, o extremos entre estudios)",
     # V16 (fase 7): cifras de la 2.0 cuyo min/max no es un rango del valor
@@ -109,13 +111,14 @@ def v4_adaptadores() -> list[dict]:
 
 def V7_HECHOS() -> list[Path]:   # v7.1 (W2): hechos de V7 (R4, R4b, R5, R6) y de V7.1 (S1, S3); V8 (F6, ids «V8-»); nunca los _smoke
     v17 = [RAIZ / "output" / "v17" / "f5" / "hechos.json",   # V17 (fase 5): solo el fichero consolidado por src/v17/f5_hechos.py
-           RAIZ / "output" / "v18" / "f6" / "hechos.json"]   # V18 (fase 6): solo el fichero consolidado por src/v18/f6_hechos.py
+           RAIZ / "output" / "v18" / "f6" / "hechos.json",   # V18 (fase 6): solo el fichero consolidado por src/v18/f6_hechos.py
+           RAIZ / "output" / "v19" / "hechos.json"]   # V19 (ampliación a posteriori): src/v19/umbral_concentracion.py
     return [p for v in ("v7", "v7_1", "v7_2", "v8", "v9", "v10", "v12", "v15", "v16") for p in sorted((RAIZ / "output" / v).glob("*/hechos.json")) if "_smoke" not in p.parent.name] + [p for p in v17 if p.exists()]   # V10: atlas (ids «V10-ATL-»); V9: F5 (ids «V9-»); V12: hechos (ids «V12-»); V15/V16 (fase 7 de V16, K22): ids «V15-»/«V16-»
 
 
 TIPO_RANGO: dict[str, str] = {}   # V17: id -> tipo de rango declarado en su hechos.json
 CLASIFICACION_V18: dict[str, str] = {}   # V18 (K2): id -> clasificacion_v18 (columna propia, al lado de la capa; vacía fuera de V18)
-CON_TIPO_RANGO = ("V17-", "V18-")   # cifras cuyo min/max se escribe como rango solo si su tipo_rango es «rango»
+CON_TIPO_RANGO = ("V17-", "V18-", "V19-")   # cifras cuyo min/max se escribe como rango solo si su tipo_rango es «rango»
 
 
 def tipo_rango(r) -> str:

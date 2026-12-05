@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2218.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 30; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2248.
 
 ## Versión v4
 
@@ -2234,6 +2234,41 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V18-F3-R1` | Elasticidad de las viviendas libres iniciadas respecto del valor tasado real (CCAA no selladas) | 0,469 elasticidad (-0,778 a 1,72) | C4 | 1997-2004 | [hechos.json](../output/v18/f6/hechos.json) |
 | `V18-F3-R1-v1` | Elasticidad de las viviendas libres iniciadas respecto del valor tasado real (CCAA no selladas) | 1,03 elasticidad (0,369 a 1,7) | C4 | 1997-2004 | [hechos.json](../output/v18/f6/hechos.json) |
 | `V18-F3-R1-v2` | Elasticidad de las viviendas libres iniciadas respecto del valor tasado real (CCAA no selladas) | 0,609 elasticidad (-0,559 a 1,78) | C4 | 1997-2004 | [hechos.json](../output/v18/f6/hechos.json) |
+
+## Versión v19
+
+| id | enunciado | cifra | capa | periodo | origen |
+|---|---|---|---|---|---|
+| `V19-P1-ANIO-FLUJO-BAJO-ACTUAL` | Primer año en que los hogares nuevos proyectados más la reposición quedan por debajo de la producción actual (España) | 2.040 año natural | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-BRECHA-2041-RITMO-ACTUAL` | Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual (0 = cerrada antes) | 2.111.645 viviendas (1.922.287 a 2.365.724) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-BRECHA-2041-X1-5` | Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1.5 veces lo actual (0 = cerrada antes) | 1.483.892 viviendas (1.294.533 a 1.737.970) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-BRECHA-2041-X2` | Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual (0 = cerrada antes) | 856.138 viviendas (666.780 a 1.110.216) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-BRECHA-2041-X2-5` | Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2.5 veces lo actual (0 = cerrada antes) | 228.384 viviendas (39.026 a 482.463) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-BRECHA-2041-X3` | Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 3 veces lo actual (0 = cerrada antes) | 0 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-CIERRE-X2-5-VACIAS` | Año de cierre produciendo 2.5 veces lo actual si además se movilizan las vacías en zonas con presión (v5.1, central) | 2.036 año natural | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-CIERRE-X3` | Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual | 2.038 año natural (2.037 a 2.040) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-CIERRE-X3-VACIAS` | Año de cierre produciendo 3 veces lo actual si además se movilizan las vacías en zonas con presión (v5.1, central) | 2.032 año natural | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-HOGARES-2026-2030` | Hogares nuevos proyectados por el INE, 2026-2030 | 1.024.156 hogares | C4 | 2026-2030 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-HOGARES-2036-2040` | Hogares nuevos proyectados por el INE, 2036-2040 | 463.511 hogares | C4 | 2036-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-MUN-Q-SOBRE-COSTE` | Municipios de más de 25.000 habitantes (provincias no selladas) con valor tasado 2025 por encima del coste de reposición sin suel… | 100 municipios (74 a 137) | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROD-CIERRE-2031` | Producción anual constante que cerraría la brecha central a 1 de enero de 2031 | 427.571 viviendas/año | C4 | 2026-2030 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROD-CIERRE-2036` | Producción anual constante que cerraría la brecha central a 1 de enero de 2036 | 286.894 viviendas/año | C4 | 2026-2035 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROD-CIERRE-2041` | Producción anual constante que cerraría la brecha central a 1 de enero de 2041 | 224.477 viviendas/año | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROV-FLUJO-NO-CUBIERTO` | Provincias no selladas cuya producción 2021-2025 no cubre ni los hogares nuevos de 2026-2030 más la reposición | 37 provincias | C4 | 2026-2030 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROV-Q-BAJO-COSTE` | Provincias no selladas con valor tasado 2025 por debajo del coste de reposición sin suelo (coste central) | 32 provincias (22 a 34) | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROV-Q-SOBRE-GG` | Provincias no selladas con valor tasado 2025 por encima de 1,25 veces el coste de reposición sin suelo (coste central) | 5 provincias (4 a 7) | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROV-SIN-CIERRE-ACTUAL` | Provincias no selladas con atraso que no lo cierran antes de 2041 al ritmo de producción actual | 37 provincias | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-PROV-SIN-CIERRE-X2` | Provincias no selladas que no cierran el atraso antes de 2041 produciendo el doble | 22 provincias | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-Q-NACIONAL` | Valor tasado nacional 2025 sobre el coste de reposición sin suelo | 1,17 cociente (0,978 a 1,46) | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-BETA-2002-2007` | La misma pendiente en 2002-2007 | 0,449 pp de crecimiento anual por l… (-0,06 a 0,957) | C4 | 2002-2007 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-BETA-2014-2025` | Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial, 2014-2025 (positiva = las grandes crecen m… | 0,394 pp de crecimiento anual por l… (0,212 a 0,575) | C4 | 2014-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-CUOTA-HOGARES-TOP5-DEFICIT` | Cuota de los hogares nuevos proyectados en las cinco provincias no selladas con más déficit | 52,13 % | C4 | 2026-2030 (min = 2036-2040; max = obser… | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-CUOTA-TOP5-CREC-2002-2007` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2002-2007 | 30,37 % | C4 | 2002-2007 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-CUOTA-TOP5-CREC-2014-2019` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2014-2019 | 32,42 % | C4 | 2014-2019 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-CUOTA-TOP5-CREC-2019-2025` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2019-2025 | 35,88 % | C4 | 2019-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-CUOTA-TOP5-EMPLEO` | Cuota del empleo nacional de las cinco provincias no selladas con más empleo | 29,97 % | C4 | 2025 (min = 2014; max = 2007) | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-DISIMILITUD-EMPLEO-VIVIENDA` | Índice de disimilitud entre el reparto provincial del empleo nuevo y el de la vivienda nueva, 2021-2025 | 15,67 % | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P2-DISIMILITUD-HOGARES-VIVIENDA` | Índice de disimilitud entre el reparto provincial de los hogares nuevos y el de la vivienda nueva, 2021-2025 | 15,01 % | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
 
 ## Versión v2
 

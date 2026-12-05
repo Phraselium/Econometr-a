@@ -3,7 +3,8 @@
 # La subida del precio de la vivienda en España: qué sabemos, con qué confianza y qué falta (documento final)
 
 Borja Romero, economista (firma individual, independiente). Documento final del proyecto, preparado para la publicación 2.0: reúne
-lo que permiten decir las versiones internas V15 a V18 sobre lo publicado en las anteriores, sin análisis nuevo. Toda cifra procede
+lo que permiten decir las versiones internas V15 a V18 sobre lo publicado en las anteriores, sin análisis nuevo, y una ampliación
+a posteriori (V19, parte IV bis y anexo F) sobre cuándo deja de ser construir la solución y la concentración territorial. Toda cifra procede
 de output/v5/cifras_clave.csv con su id, su capa y, en las cifras V18, su clasificación. Lo que es juicio experto va rotulado como tal.
 Generado por src/documento_final/documento_final.py (`make documento_final`); no se edita a mano.
 
@@ -36,7 +37,9 @@ Nota sobre los topes (frase de limitación obligatoria de E2-R1, K9):
 - *Con magnitudes de la literatura* (juicio experto con magnitudes de la literatura, no estimación propia; supone que las magnitudes relativas entre provincias de la inmigración valen para el agregado nacional), en el valor central la fila «no explicado» es la mayor en los cinco periodos: 62,1 pp de 69,0 en 1995-2007 y 10,2 pp de 14,9 en 2022T3-2026T2. Sus rangos, de la propagación de rangos de estudios sin error típico (5,6 a 15,0 en el último periodo), no lo garantizan en 2014-2019 ni en 2022-2026. La fila de tipos de 2022T3-2026T2 recoge la bajada posterior, no la subida de 2022-2023.
 - Ningún factor puede designarse como el principal, igual que en V8. Una parte grande de la variación anual es común a todo el territorio: del 60,7 al 81,1 % de la varianza en compra y del 64,2 al 70,8 % en alquiler, según la serie, en 2015-2024 o 2015-2025 (parte III).
 
-**Qué cambia respecto a lo publicado.** Ninguna cifra publicada cambia de valor ni de capa y ningún veredicto de la auditoría de medidas y de discurso público cambia (partes VII y VIII). Se añaden nueve cifras copiadas sin recalcular de la ilustración V18 (la fila «no explicado» de la cuenta con magnitudes de la literatura; ERRATA del 2026-10-23). Lo nuevo es la combinación, rotulada como juicio experto, de la literatura con nuestras réplicas.
+**¿Cuándo deja de ser construir la solución? (parte IV bis, ampliación V19, a posteriori, C4).** En cantidad, cuando la brecha se cierra; desde entonces basta con producir al ritmo de la formación de hogares, que el INE proyecta en 1.024.156 en 2026-2030 y 463.511 en 2036-2040. Al ritmo actual de producción la brecha no se cierra antes de 2041 (quedarían 2.111.645 viviendas); con el triple se cerraría en 2038 (juicio experto, calibración). En precio, construir solo alivia donde el precio supera el coste de producir: con un coste calibrado, eso ocurre en 5 de 41 provincias con holgura y en 100 municipios grandes. El empleo se concentra: las cinco provincias no selladas con más empleo reunieron el 35,9 % del aumento del empleo de 2019-2025, más que su peso, y las grandes crecen más deprisa (asociación; Madrid está sellada y no entra). El INE proyecta que la demanda seguirá igual de concentrada; el desequilibrio territorial no tiene fecha de fin en estos datos.
+
+**Qué cambia respecto a lo publicado.** Ninguna cifra publicada cambia de valor ni de capa y ningún veredicto de la auditoría de medidas y de discurso público cambia (partes VII y VIII). Se añaden nueve cifras copiadas sin recalcular de la ilustración V18 (la fila «no explicado» de la cuenta con magnitudes de la literatura; ERRATA del 2026-10-23) y las cifras nuevas V19 de la parte IV bis (ERRATA del 2026-12-05). Lo nuevo es la combinación, rotulada como juicio experto, de la literatura con nuestras réplicas.
 
 **Qué falta** (parte IX y docs/tareas_autor.md): microdatos de contratos de alquiler con la renta anterior y de perceptores de ayudas, el Catastro completo, compras por nacionalidad y provincia y calendarios fiscales locales; y, para una capa superior, la evaluación sellada diferida, no antes de 2027.
 
@@ -49,6 +52,7 @@ Which factors are associated with the rise in Spanish house prices and rents, by
 - Rent caps (Catalonia, Law 11/2020): three estimates with the same register agree that regulated new-contract rents were lower than in control municipalities while the law was in force; the three use the same data and are not independent evidence. Ours is SUGGESTIVE; the gap shrinks over time and cannot be separated from a COVID-19 shock or a change in contract composition (figures, with the mandatory limitation sentence, in the Spanish summary and Annex B.2).
 - Interest rates, tourism, supply, demand subsidies, transfer tax, non-resident buyers, large landlords, vacant and public housing: magnitudes come only from the literature, or there is none for Spain.
 - Accounting for the rise: with own magnitudes only, the whole change stays unexplained; with literature magnitudes (expert judgement, not an own estimate; it assumes that cross-provincial magnitudes hold for the national aggregate), the unexplained part is the largest in every period at the central value, though its ranges do not guarantee it in 2014-2019 and 2022-2026. No single factor can be designated as the main one.
+- When does building stop being the answer? (Part IV bis, V19 extension, after seeing the data, layer C4.) In quantity terms, once the stock gap is closed; at the current output it does not close before 2041, and at three times the current output it closes in the late 2030s (calibration). In price terms, building only helps where prices exceed production cost, which holds in a minority of provinces and in the expensive large municipalities. Employment growth is concentrated in the largest provinces and the INE projects household demand to stay as concentrated; these data give no end date for the territorial imbalance (association, not an effect; Madrid is sealed and not included).
 
 Nothing published changes its value or layer. JEL codes: R21, R31, R38. Keywords: house prices, rents, Spain, replication, expert judgement.
 
@@ -149,6 +153,49 @@ Análisis a posteriori de V17, capa C4, contable y con supuestos explícitos; no
 **Suelo.** No hay Sistema de Información Urbana por provincia en los datos locales. El potencial que cita el Banco de España para las seis grandes áreas urbanas es de 1.100.000 viviendas (cifra de documento). En el área de Barcelona, el potencial equivale a 0,39 de la necesidad provincial a diez años (rango 0,29 a 0,51): el suelo previsto equivale a menos de la necesidad a diez años (una sola fuente). En el resto de las grandes ciudades no se puede saber con los datos disponibles. Los plazos de licencias y de transporte a coronas no tienen datos oficiales locales.
 
 **Qué aporta V18.** Los factores de oferta no tienen estimación propia: E5 (elasticidad de la oferta con Bartik) y E6 (obra nueva y alquileres cercanos) son NO ESTIMABLES (anexo B). La única magnitud de V18 que enlaza con esta sección es la de E6, que procede de un estudio de la literatura (Mense 2025, VERIFICADA): −0,192 de elasticidad del alquiler respecto a la oferta nueva. Con ella, la ilustración de V17 al cerrar el déficit da −0,50 % del alquiler medio (rango −0,63 a −0,37), que es un orden de magnitud y no una estimación para España. El veredicto de V17 sobre más oferta no cambia.
+
+
+## Parte IV bis. ¿Cuándo deja de ser construir la solución? Concentración del empleo y de la demanda
+
+Ampliación a posteriori (V19, 2026-12-05), capa C4, contable y descriptiva: responde a tres preguntas del autor con los datos del proyecto, la Proyección de Hogares del INE 2026-2041 y la EPA por provincia. No estima efectos ni predice. Las once provincias selladas en v6, entre ellas Madrid, no se leen por debajo del nivel nacional; las cuentas provinciales cubren 41 provincias y los totales nacionales las incluyen a todas. Detalle en output/v19/informe.md; fuentes ordenadas por autoridad en el anexo F.
+
+**1. Criterio de cantidad: la brecha se cierra cuando la producción alcanza a los hogares.** El INE proyecta 1.024.156 hogares nuevos en 2026-2030 y 463.511 en 2036-2040: la formación de hogares se reduce a menos de la mitad en diez años. Con el atraso de v5.1 (déficit de 2021-2025 y emancipación retrasada) y la reposición, la brecha de stock evoluciona así con producción constante (juicio experto, calibración):
+
+| Producción anual | Brecha que quedaría a 1-1-2041 (viviendas) | Rango por atraso inicial |
+|---|---|---|
+| La actual (unas 83.700 al año) | 2.111.645 | 1.922.287 a 2.365.724 |
+| El doble | 856.138 | 666.780 a 1.110.216 |
+| 2,5 veces | 228.384 | 39.026 a 482.463 |
+| El triple | cerrada en 2038 | de 2037 a 2040 |
+
+- Para cerrar la brecha a 1 de enero de 2036 harían falta 286.894 viviendas al año, y a 1 de enero de 2041, 224.477.
+- Si además se movilizan las viviendas vacías en zonas con presión que estima v5.1 (valor central), la brecha se cerraría en 2036 con 2,5 veces la producción actual y en 2032 con el triple.
+- Los hogares nuevos más la reposición no caen por debajo de la producción actual hasta 2040. Hasta entonces, al ritmo actual la brecha crece cada año.
+- Por provincias, 37 de las 41 no cubren con su producción de 2021-2025 ni siquiera los hogares nuevos de 2026-2030 más la reposición; 37 no cierran su atraso antes de 2041 al ritmo actual y 22 tampoco con el doble.
+
+Lectura: construir deja de ser la respuesta, en el sentido de cantidad, el año en que la brecha se cierra. Desde ese momento basta con producir al ritmo de la formación de hogares, que el INE proyecta decreciente, y producir más que eso solo añade viviendas vacías. Con la producción actual ese año no llega antes de 2041; con el triple llegaría a finales de la década de 2030. Es una cuenta, no una predicción: la proyección del INE no reacciona a los precios ni a la vivienda disponible.
+
+**2. Criterio de precio: construir solo alivia donde el precio supera el coste de producir.** Glaeser y Gyourko (2018) consideran que la oferta está restringida cuando el precio supera en más de un 25 % el coste mínimo de producción; donde el precio está por debajo de ese coste no es rentable construir y la dificultad de acceso no procede de la escasez de viviendas. Con un coste de reposición sin suelo calibrado (juicio experto: ejecución de 1.100 a 1.645 €/m², con el techo de la patronal APCE para Cataluña en 2025, más un 15 % de honorarios, licencias y tributos y un 15 % de margen):
+
+- El valor tasado nacional de 2025 equivale a 1,17 veces ese coste (de 0,98 a 1,46 según el coste).
+- En 32 de las 41 provincias (de 22 a 34 según el coste), el valor tasado medio está por debajo del coste; en 5 (de 4 a 7) supera 1,25 veces el coste: Barcelona, Málaga, Bizkaia, Gipuzkoa y Álava con el coste central.
+- Dentro de las provincias, 100 municipios de más de 25.000 habitantes (de 74 a 137 según el coste) tienen un valor tasado por encima del coste.
+
+Lectura: la escasez que el precio puede señalar está en las áreas urbanas y costeras caras, no en la media de cada provincia. En las provincias con déficit cuyo precio medio está cerca del coste (Valencia, Alicante, Sevilla), construir a precio de mercado solo cubre el coste en los municipios caros; en el resto, el precio medio no señala escasez física, y el problema de acceso, donde lo hay, no se resolvería solo construyendo a precio de mercado. El valor tasado mezcla obra nueva y usada, y la obra nueva se tasa más alta, de modo que el cociente infravalora la rentabilidad de la obra nueva.
+
+**3. ¿Se concentra el empleo?** Las cinco provincias no selladas con más empleo (Barcelona, Valencia, Alicante, Sevilla y Málaga) tenían el 29,2 % del empleo nacional en 2007 y el 30,0 % en 2025. Su cuota en el aumento del empleo ha subido en cada expansión: 30,4 % en 2002-2007, 32,4 % en 2014-2019 y 35,9 % en 2019-2025, más que su peso en el empleo.
+
+- En 2014-2025 las provincias con más empleo crecen más deprisa: la pendiente del crecimiento anual sobre el tamaño inicial es positiva, 0,394 puntos (IC95 0,21 a 0,58). Es divergencia, no convergencia, y es una asociación. En 2002-2007 la pendiente fue parecida (0,449), con un intervalo que incluye el cero.
+- El empleo nuevo y la vivienda nueva no se reparten igual: en 2021-2025 habría que reubicar el 15,7 % de la vivienda nueva para que siguiera el reparto provincial del empleo nuevo, y el 15,0 % para que siguiera el de los hogares nuevos.
+- Madrid, el mayor polo de empleo, está sellada: estas cuentas no la incluyen, de modo que infravaloran la concentración. El Banco de España señala que las subidas de precios y de compraventas se concentran en las grandes áreas urbanas y destaca Madrid y Barcelona (Informe Anual 2025, cap. 2, gráfico 2.1).
+
+**4. ¿Cuándo terminaría el desequilibrio?** Con los datos disponibles, no termina por sí solo. Las cinco provincias no selladas con más déficit concentraron el 48,5 % de los hogares nuevos en 2021-2025, y el INE proyecta que seguirán concentrando el 52,1 % en 2026-2030 y el 50,3 % en 2036-2040. La concentración de la demanda no se corrige en la proyección: lo que se reduce es el volumen total de hogares nuevos. De ahí tres lecturas, todas condicionales:
+
+- El desequilibrio de cantidad termina cuando la producción supera a la formación de hogares donde se forman; con el triple de la producción actual, a finales de la década de 2030, y antes si se movilizan vacías.
+- El desequilibrio territorial solo se corregiría si el empleo dejara de concentrarse o si las coronas metropolitanas y el transporte ampliaran el mercado de vivienda de cada polo. La literatura (Hsieh y Moretti, 2019; Ganong y Shoag, 2017) asocia la vivienda cara en los polos con menos migración hacia ellos y con el fin de la convergencia regional; en España, la dispersión de la renta regional dejó de reducirse hacia 1980 (de la Fuente, 2019).
+- No hay en estos datos una fecha de fin del desequilibrio territorial: depende de decisiones sobre suelo, transporte y localización del empleo que el proyecto no puede proyectar.
+
+**Límites.** Todo es capa C4. La proyección del INE prolonga tendencias y no reacciona a precios; el calendario supone producción constante y no traslada viviendas entre provincias; el coste de reposición es una calibración con una sola fuente sectorial; Madrid y otras diez provincias no entran en las cuentas provinciales. Nada de esta parte es una estimación de un efecto.
 
 
 ## Parte V. Determinantes: qué se asocia con la subida y cuánto
@@ -951,3 +998,19 @@ Cada pre-registro es interno: lo fija un commit de la rama de desarrollo y una e
 | prereg-v9-a1b | 4639772 | 2026-10-15T08:35:36Z | 2026-10-17T17:42:09Z | `docs/v9/hipotesis_addendum_a1.md` `58a2cb8fd4aabfba…` | sí |
 | prereg-v15 | 542b4fd | 2026-10-17T09:24:18Z | 2026-10-17T17:42:07Z | `docs/v15/preregistro_v15.md` `936868be91c66738…`<br>`docs/v15/preregistro_v15_adenda.md` `2df7459c3e99b793…`<br>`docs/v15/sellado_v15.json` `89f5b3da2d77fbed…` | sí<br>sí<br>sí |
 | prereg-v16 | a8304ec | 2026-10-17T16:08:21Z | 2026-10-17T17:42:09Z | `docs/v16/preregistro_v16.md` `2bb1e11b5de7fc60…`<br>`docs/v16/preregistro_v16_adenda.md` `b92dd7d2373f9bbb…`<br>`docs/v16/sellado_v16.json` `127785d007898d16…` | sí<br>sí<br>sí |
+
+
+## Anexo F. Fuentes por autoridad y nivel (V19)
+
+Lista completa, con enlaces, estado de verificación y uso de cada fuente, en docs/v19/bibliografia_autoridad.md. Se ordena primero por autoridad (quién firma y qué control tiene) y, dentro de cada bloque, por nivel (internacional, europeo, nacional, regional). La autoridad no sustituye a la evidencia: un documento oficial puede dar una cifra sin un diseño que la respalde, y se indica cuando ocurre. Crossref no fue accesible en la ampliación, de modo que las referencias nuevas figuran como NO VERIFICADAS con la URL comprobada.
+
+| Autoridad | Fuentes principales para la parte IV bis |
+|---|---|
+| A. Estadística oficial | INE, Proyección de Hogares 2026-2041 y EPA por provincia; MIVAU, valor tasado y viviendas terminadas |
+| B. Bancos centrales | Banco de España, Informe Anual 2025, cap. 2 (déficit de unas 750.000 viviendas en 2021-2025; oferta rígida; concentración urbana); Documentos Ocasionales 2432 (2024) y 2027 (2020); intervención del subgobernador (3-7-2026); BCE, Boletín Económico 8/2025 |
+| C. Organismos internacionales y europeos | FMI, Article IV 2025 y documento SIP/2026/055; OCDE, Brick by Brick (2021, 2024) y Economic Survey of Spain 2025; Comisión Europea, Semestre Europeo 2025 (déficit de unas 600.000 viviendas, según la prensa) |
+| D. Instituciones españolas | Defensor del Pueblo (2026); la AIReF no tiene una evaluación de la política de vivienda localizada |
+| E. Literatura revisada por pares | Glaeser y Gyourko (2005, 2018); Saiz (2010); Hsieh y Moretti (2019); Ganong y Shoag (2017); Diamond (2016); Duranton y Puga (2023); Mense (2025) |
+| F. Documentos de trabajo | de la Fuente (2019, Fedea); versiones NBER de los anteriores |
+| G. Centros de análisis | Funcas (2026); CaixaBank Research |
+| H. Fuentes sectoriales (solo calibración) | APCE, costes de construcción 2025 (Cataluña); Sociedad de Tasación, prima de la obra nueva |

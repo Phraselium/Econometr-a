@@ -10,6 +10,7 @@
   "20_demografia.md",
   "21_general_local.md",
   "22_factibilidad.md",
+  "23_construir_concentracion.md",
   "30_determinantes.md",
   "31_contabilidad.md",
   "40_sobrevaloracion.md",
@@ -20,11 +21,12 @@
   "91_anexo_b_replicas.md",
   "92_anexo_c_reproducciones.md",
   "93_anexo_d_erratas.md",
-  "94_anexo_e_preregistros.md"
+  "94_anexo_e_preregistros.md",
+  "95_anexo_f_bibliografia.md"
  ],
- "marcadores": 353,
+ "marcadores": 380,
  "ids_por_capa": {
-  "C4": 338,
+  "C4": 365,
   "C1": 7,
   "C2": 4,
   "C3s": 1

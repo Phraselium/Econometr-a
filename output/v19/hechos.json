@@ -1,0 +1,614 @@
+[
+ {
+  "id": "V19-P1-BRECHA-2041-RITMO-ACTUAL",
+  "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual (0 = cerrada antes)",
+  "valor": 2111645.35,
+  "min": 1922287.15,
+  "max": 2365723.85,
+  "unidad": "viviendas",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); producción constante 83.700 viviendas/año; min-max: atraso mínimo y máximo de v5.1"
+ },
+ {
+  "id": "V19-P1-BRECHA-2041-X1-5",
+  "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1.5 veces lo actual (0 = cerrada antes)",
+  "valor": 1483891.6,
+  "min": 1294533.4,
+  "max": 1737970.1,
+  "unidad": "viviendas",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); producción constante 125.551 viviendas/año; min-max: atraso mínimo y máximo de v5.1"
+ },
+ {
+  "id": "V19-P1-BRECHA-2041-X2",
+  "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual (0 = cerrada antes)",
+  "valor": 856137.85,
+  "min": 666779.65,
+  "max": 1110216.35,
+  "unidad": "viviendas",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); producción constante 167.401 viviendas/año; min-max: atraso mínimo y máximo de v5.1"
+ },
+ {
+  "id": "V19-P1-BRECHA-2041-X2-5",
+  "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2.5 veces lo actual (0 = cerrada antes)",
+  "valor": 228384.1,
+  "min": 39025.9,
+  "max": 482462.6,
+  "unidad": "viviendas",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); producción constante 209.251 viviendas/año; min-max: atraso mínimo y máximo de v5.1"
+ },
+ {
+  "id": "V19-P1-BRECHA-2041-X3",
+  "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 3 veces lo actual (0 = cerrada antes)",
+  "valor": 0.0,
+  "min": 0.0,
+  "max": 0.0,
+  "unidad": "viviendas",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); producción constante 251.102 viviendas/año; min-max: atraso mínimo y máximo de v5.1"
+ },
+ {
+  "id": "V19-P1-CIERRE-X3",
+  "indicador": "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual",
+  "valor": 2038.0,
+  "min": 2037.0,
+  "max": 2040.0,
+  "unidad": "año natural",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); min-max: atraso mínimo y máximo de v5.1"
+ },
+ {
+  "id": "V19-P1-CIERRE-X2-5-VACIAS",
+  "indicador": "Año de cierre produciendo 2.5 veces lo actual si además se movilizan las vacías en zonas con presión (v5.1, central)",
+  "valor": 2036.0,
+  "min": null,
+  "max": null,
+  "unidad": "año natural",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)",
+   "v5.1 T3 (vacías movilizables M)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-CIERRE-X3-VACIAS",
+  "indicador": "Año de cierre produciendo 3 veces lo actual si además se movilizan las vacías en zonas con presión (v5.1, central)",
+  "valor": 2032.0,
+  "min": null,
+  "max": null,
+  "unidad": "año natural",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)",
+   "v5.1 T3 (vacías movilizables M)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-ANIO-FLUJO-BAJO-ACTUAL",
+  "indicador": "Primer año en que los hogares nuevos proyectados más la reposición quedan por debajo de la producción actual (España)",
+  "valor": 2040.0,
+  "min": null,
+  "max": null,
+  "unidad": "año natural",
+  "periodo": "2026-2041",
+  "cobertura": "España",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-HOGARES-2026-2030",
+  "indicador": "Hogares nuevos proyectados por el INE, 2026-2030",
+  "valor": 1024156.0,
+  "min": null,
+  "max": null,
+  "unidad": "hogares",
+  "periodo": "2026-2030",
+  "cobertura": "España",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "OF",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-HOGARES-2036-2040",
+  "indicador": "Hogares nuevos proyectados por el INE, 2036-2040",
+  "valor": 463511.0,
+  "min": null,
+  "max": null,
+  "unidad": "hogares",
+  "periodo": "2036-2040",
+  "cobertura": "España",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "OF",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-PROD-CIERRE-2031",
+  "indicador": "Producción anual constante que cerraría la brecha central a 1 de enero de 2031",
+  "valor": 427570.83,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2026-2030",
+  "cobertura": "España",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-PROD-CIERRE-2036",
+  "indicador": "Producción anual constante que cerraría la brecha central a 1 de enero de 2036",
+  "valor": 286893.85,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2026-2035",
+  "cobertura": "España",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-PROD-CIERRE-2041",
+  "indicador": "Producción anual constante que cerraría la brecha central a 1 de enero de 2041",
+  "valor": 224476.8567,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2026-2040",
+  "cobertura": "España",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-PROV-FLUJO-NO-CUBIERTO",
+  "indicador": "Provincias no selladas cuya producción 2021-2025 no cubre ni los hogares nuevos de 2026-2030 más la reposición",
+  "valor": 37.0,
+  "min": null,
+  "max": null,
+  "unidad": "provincias",
+  "periodo": "2026-2030",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "cota",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-PROV-SIN-CIERRE-ACTUAL",
+  "indicador": "Provincias no selladas con atraso que no lo cierran antes de 2041 al ritmo de producción actual",
+  "valor": 37.0,
+  "min": null,
+  "max": null,
+  "unidad": "provincias",
+  "periodo": "2026-2041",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-PROV-SIN-CIERRE-X2",
+  "indicador": "Provincias no selladas que no cierran el atraso antes de 2041 produciendo el doble",
+  "valor": 22.0,
+  "min": null,
+  "max": null,
+  "unidad": "provincias",
+  "periodo": "2026-2041",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P1-PROV-Q-BAJO-COSTE",
+  "indicador": "Provincias no selladas con valor tasado 2025 por debajo del coste de reposición sin suelo (coste central)",
+  "valor": 32.0,
+  "min": 22.0,
+  "max": 34.0,
+  "unidad": "provincias",
+  "periodo": "2025",
+  "cobertura": "39 provincias no selladas con dato",
+  "fuentes": [
+   "MIVAU valor tasado de la vivienda libre 2025",
+   "APCE (2026), costes de construcción 2025 (Cataluña)",
+   "Glaeser y Gyourko (2018)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); min: coste bajo (1.100 €/m²); max: coste alto (1.645 €/m²)"
+ },
+ {
+  "id": "V19-P1-PROV-Q-SOBRE-GG",
+  "indicador": "Provincias no selladas con valor tasado 2025 por encima de 1,25 veces el coste de reposición sin suelo (coste central)",
+  "valor": 5.0,
+  "min": 4.0,
+  "max": 7.0,
+  "unidad": "provincias",
+  "periodo": "2025",
+  "cobertura": "39 provincias no selladas con dato",
+  "fuentes": [
+   "MIVAU valor tasado de la vivienda libre 2025",
+   "APCE (2026), costes de construcción 2025 (Cataluña)",
+   "Glaeser y Gyourko (2018)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); min: coste alto; max: coste bajo"
+ },
+ {
+  "id": "V19-P1-MUN-Q-SOBRE-COSTE",
+  "indicador": "Municipios de más de 25.000 habitantes (provincias no selladas) con valor tasado 2025 por encima del coste de reposición sin suelo (coste central)",
+  "valor": 100.0,
+  "min": 74.0,
+  "max": 137.0,
+  "unidad": "municipios",
+  "periodo": "2025",
+  "cobertura": "223 municipios de más de 25.000 habitantes con dato en provincias no selladas",
+  "fuentes": [
+   "MIVAU valor tasado, municipios de más de 25.000 habitantes",
+   "APCE (2026), costes de construcción 2025 (Cataluña)",
+   "Glaeser y Gyourko (2018)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); min: coste alto; max: coste bajo"
+ },
+ {
+  "id": "V19-P1-Q-NACIONAL",
+  "indicador": "Valor tasado nacional 2025 sobre el coste de reposición sin suelo",
+  "valor": 1.17,
+  "min": 0.978,
+  "max": 1.4625,
+  "unidad": "cociente",
+  "periodo": "2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU valor tasado de la vivienda libre 2025",
+   "APCE (2026), costes de construcción 2025 (Cataluña)",
+   "Glaeser y Gyourko (2018)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P2-CUOTA-TOP5-CREC-2002-2007",
+  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2002-2007",
+  "valor": 30.3721,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2002-2007",
+  "cobertura": "España; cinco provincias no selladas",
+  "fuentes": [
+   "INE EPA, ocupados por provincia (medias anuales)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 28,9 %"
+ },
+ {
+  "id": "V19-P2-CUOTA-TOP5-CREC-2014-2019",
+  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2014-2019",
+  "valor": 32.4213,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2014-2019",
+  "cobertura": "España; cinco provincias no selladas",
+  "fuentes": [
+   "INE EPA, ocupados por provincia (medias anuales)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 28,8 %"
+ },
+ {
+  "id": "V19-P2-CUOTA-TOP5-CREC-2019-2025",
+  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2019-2025",
+  "valor": 35.8779,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2019-2025",
+  "cobertura": "España; cinco provincias no selladas",
+  "fuentes": [
+   "INE EPA, ocupados por provincia (medias anuales)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 29,2 %"
+ },
+ {
+  "id": "V19-P2-CUOTA-TOP5-EMPLEO",
+  "indicador": "Cuota del empleo nacional de las cinco provincias no selladas con más empleo",
+  "valor": 29.9684,
+  "min": 28.7921,
+  "max": 29.1745,
+  "unidad": "%",
+  "periodo": "2025 (min = 2014; max = 2007)",
+  "cobertura": "España; cinco provincias no selladas",
+  "fuentes": [
+   "INE EPA, ocupados por provincia (medias anuales)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P2-BETA-2014-2025",
+  "indicador": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial, 2014-2025 (positiva = las grandes crecen más)",
+  "valor": 0.3935,
+  "min": 0.2119,
+  "max": 0.5751,
+  "unidad": "pp de crecimiento anual por log",
+  "periodo": "2014-2025",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "INE EPA, ocupados por provincia (medias anuales)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "asociación",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); MCO, errores HC3, IC95"
+ },
+ {
+  "id": "V19-P2-BETA-2002-2007",
+  "indicador": "La misma pendiente en 2002-2007",
+  "valor": 0.4485,
+  "min": -0.0602,
+  "max": 0.9573,
+  "unidad": "pp de crecimiento anual por log",
+  "periodo": "2002-2007",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "INE EPA, ocupados por provincia (medias anuales)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "asociación",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); MCO, errores HC3, IC95"
+ },
+ {
+  "id": "V19-P2-DISIMILITUD-EMPLEO-VIVIENDA",
+  "indicador": "Índice de disimilitud entre el reparto provincial del empleo nuevo y el de la vivienda nueva, 2021-2025",
+  "valor": 15.6726,
+  "min": null,
+  "max": null,
+  "unidad": "% (parte que habría que reubicar)",
+  "periodo": "2021-2025",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "INE EPA, ocupados por provincia (medias anuales)",
+   "V17 D3 (altas 2021-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P2-DISIMILITUD-HOGARES-VIVIENDA",
+  "indicador": "Índice de disimilitud entre el reparto provincial de los hogares nuevos y el de la vivienda nueva, 2021-2025",
+  "valor": 15.0094,
+  "min": null,
+  "max": null,
+  "unidad": "% (parte que habría que reubicar)",
+  "periodo": "2021-2025",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "V17 D3 (hogares y altas 2021-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P2-CUOTA-HOGARES-TOP5-DEFICIT",
+  "indicador": "Cuota de los hogares nuevos proyectados en las cinco provincias no selladas con más déficit",
+  "valor": 52.1262,
+  "min": 50.2517,
+  "max": 48.4516,
+  "unidad": "%",
+  "periodo": "2026-2030 (min = 2036-2040; max = observado 2021-2025)",
+  "cobertura": "41 provincias no selladas",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "V17 D3"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p2",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19)"
+ }
+]

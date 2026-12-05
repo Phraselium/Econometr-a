@@ -110,7 +110,9 @@ def cifras_sin_cambios() -> list[str]:
     # V17 (fase 5): las cifras V17 (siempre C4, a posteriori; check_v17) entran con el mismo criterio desde output/v17/
     # V18 (fase 6): las cifras V18 (siempre C4, clasificacion_v18 al lado; check_v18) entran solo desde output/v18/f6/hechos.json
     dos = lambda i: (i.startswith(("V15-", "V16-", "V17-")) and str(ck.at[i, "origen"]).startswith(("output/v15/", "output/v16/", "output/v17/"))  # noqa: E731
-                     or i.startswith("V18-") and str(ck.at[i, "origen"]).startswith("output/v18/f6/hechos.json:"))
+                     or i.startswith("V18-") and str(ck.at[i, "origen"]).startswith("output/v18/f6/hechos.json:")
+                     # V19 (ampliación a posteriori, orden del autor del 2026-12-05): solo desde output/v19/hechos.json
+                     or i.startswith("V19-") and str(ck.at[i, "origen"]).startswith("output/v19/hechos.json:"))
     err += [f"cifra nueva en V13 (sin análisis nuevo): {i}" for i in ck.index if i not in base.index and not nueva(i) and not dos(i)]
     return err
 

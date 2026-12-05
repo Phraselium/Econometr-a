@@ -62,6 +62,8 @@ def estrato(r: pd.Series) -> str:
 def muestra() -> pd.DataFrame:
     ck = pd.read_csv(RAIZ / "output" / "v5" / "cifras_clave.csv")
     ck = ck[ck.id.isin(citadas()) & (ck.valor.notna() | ck["min"].notna())].copy()
+    # V19 (2026-12-05): la ampliación a posteriori no entra en el marco de muestreo, para que la muestra de la 2.0 no cambie
+    ck = ck[~ck.id.str.startswith("V19-")]
     anexo = M.fichas_anexo()
     ck["grupo"] = [M.grupo(r, anexo) for r in ck.itertuples()]
     ck["estrato"] = [estrato(r) for _, r in ck.iterrows()]

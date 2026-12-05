@@ -46,7 +46,8 @@ C18 = _cargar("check_v18_final", RAIZ / "src" / "v18" / "check_v18.py")
 CAB = """# La subida del precio de la vivienda en España: qué sabemos, con qué confianza y qué falta (documento final)
 
 Borja Romero, economista (firma individual, independiente). Documento final del proyecto, preparado para la publicación 2.0: reúne
-lo que permiten decir las versiones internas V15 a V18 sobre lo publicado en las anteriores, sin análisis nuevo. Toda cifra procede
+lo que permiten decir las versiones internas V15 a V18 sobre lo publicado en las anteriores, sin análisis nuevo, y una ampliación
+a posteriori (V19, parte IV bis y anexo F) sobre cuándo deja de ser construir la solución y la concentración territorial. Toda cifra procede
 de output/v5/cifras_clave.csv con su id, su capa y, en las cifras V18, su clasificación. Lo que es juicio experto va rotulado como tal.
 Generado por src/documento_final/documento_final.py (`make documento_final`); no se edita a mano.
 """

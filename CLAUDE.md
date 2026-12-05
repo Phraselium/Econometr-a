@@ -33,3 +33,4 @@
 - V14: ficheros con Write o heredoc entrecomillado; nunca make clean, make all ni objetivos de estimación sin orden expresa del autor (`make check` rechaza heredocs sin comillas en src/ y el Makefile: src/v14/check_v14.py).
 - V18 en curso (bibliografía, replicación e impactos): leer docs/v18/plan.md y docs/v18/estado.md al empezar o tras compactar
 - V17 se ejecuta dentro de V18 (fases 0-3 y 5); leer docs/v17/plan.md
+- V19 (2026-12-05): ampliación a posteriori, C4, sin estimación nueva: cuándo deja de ser construir la solución, concentración del empleo y la demanda, fuentes por autoridad y nivel (docs/v19/decisiones.md, docs/v19/estado.md; `make v19`; documento final, parte IV bis y anexo F)

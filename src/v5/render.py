@@ -46,6 +46,8 @@ def fmt_num(x: float, unidad: str = "") -> str:
     if pd.isna(x):
         return "—"
     x = float(x)
+    if unidad == "año natural":   # V19: años de calendario (2038), sin separador de millares
+        return str(int(round(x)))
     # recuentos (instrumentos, referencias, afirmaciones...): enteros sin decimales
     if x.is_integer() and str(unidad).split(" ")[0] in CONTEOS:
         return f"{x:,.0f}".replace(",", ".")

@@ -101,6 +101,7 @@ v7_2:
 # lo copia a publicacion/documento_final/. revision_externa_2_0: muestra de 40 cifras por capa y clase, PDF del resumen y guía.
 documento_final:
 	$(PY) src/documento_final/documento_final.py
+	$(PY) src/v19/informe_ejecutivo.py
 
 # V19 (ampliación a posteriori, orden del autor del 2026-12-05): cuándo deja de ser construir la solución y concentración
 # territorial; después cifras_clave, documento final y publicación (docs/v19/decisiones.md)
@@ -109,6 +110,7 @@ v19:
 	$(PY) src/v19/areas_suelo.py
 	$(PY) src/v5/cifras_clave.py
 	$(PY) src/documento_final/documento_final.py
+	$(PY) src/v19/informe_ejecutivo.py
 
 check_final:
 	$(PY) src/documento_final/check_final.py

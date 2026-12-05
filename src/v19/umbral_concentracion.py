@@ -249,6 +249,16 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
                               "atraso_inicial": A["central"] - M, "anio_cierre": anio, "brecha_2041": float(tray.iloc[-1]) if anio is None else 0.0})
     nac = pd.DataFrame(filas_nac)
     nac.to_csv(OUT / "p1_calendario_nacional.csv", index=False)
+    # Trayectorias completas de la brecha central (para gráficos; sin parar al cerrar; negativa = superávit contable)
+    tr = {}
+    for nombre, forma in (("ritmo_actual", "constante"), ("x2", "constante"), ("x3", "constante"), ("x3", "rampa")):
+        prod = q_actual * ESCENARIOS[nombre] if forma == "constante" else rampa(q_actual, q_actual * ESCENARIOS[nombre], dHn.index)
+        g, serie = A["central"], {2026: A["central"]}
+        for anio, dh in dHn.items():
+            g = g + dh + R - (prod.loc[anio] if isinstance(prod, pd.Series) else prod)
+            serie[anio + 1] = g
+        tr[f"{nombre}_{forma}"] = serie
+    pd.DataFrame(tr).rename_axis("a_1_de_enero").to_csv(OUT / "p1_trayectorias.csv")
     # Niveles absolutos (K10): la base de producción discrepa entre fuentes (83.700 V17; unas 92.000 BdE 2025; 100.980 OVS 2024)
     absol = []
     for nivel in NIVELES_ABS:

@@ -18,7 +18,10 @@
 
 - 2026-12-05 · Verificación bibliográfica cerrada (K24-K25): 162 de 164 DOI en Crossref; 144 con cuartil Scimago (32 del año de publicación, 112 con SJR 2025 como aproximación). Zonas inundables integradas.
 
+- 2026-12-05 · Informe ejecutivo, versión 2 (K26): 28 páginas apaisadas con hilo conductor, debate público y medidas contrastados, contraste con las instituciones y 50 fuentes numeradas con enlace. P7: 11 cifras V19-P7-* (src/v19/series_nacionales.py; en `make v19` antes de cifras_clave). PDF en output/v19/informe_ejecutivo/informe_ejecutivo.pdf.
+
 ## Siguiente (tareas del autor o de una sesión con acceso)
+- Revisar el informe ejecutivo v2 y comprobar los enlaces del anexo de fuentes desde un navegador (desde la nube no se pueden abrir).
 - Lo pendiente del panel (sintesis.md, sección 3): veredictos de las partes II, VII y VIII; medidas fiscales de 2026 y coste público en la parte VII; tabla de efectos distributivos; ECV por quintil; escenarios migratorios de la AIReF.
 - Leer los originales marcados como no leídos (BdE IA 2025 cap. 2 completo, Semestre Europeo 2025-2026, OCDE Brick by Brick, FMI Article IV, Defensor del Pueblo 2026).
 - Coste de construcción por provincia con una fuente oficial o colegial (sustituiría la calibración K3).

@@ -1145,5 +1145,217 @@
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Alicante - Elche; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025); zona de flujo preferente: 2,4 %; 0 en un municipio significa que no tiene tramos estudiados en el SNCZI, no que no tenga riesgo: es una cota inferior"
+ },
+ {
+  "id": "V19-P7-VT-NOMINAL",
+  "indicador": "Valor tasado medio de la vivienda libre, 2026T2",
+  "valor": 2355.0,
+  "min": 1455.8,
+  "max": 2101.4,
+  "unidad": "€/m²",
+  "periodo": "2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); min: mínimo de 2014T3; max: máximo previo de 2008T1"
+ },
+ {
+  "id": "V19-P7-VT-NOMINAL-FRENTE-2008",
+  "indicador": "Variación del valor tasado nominal de 2008T1 a 2026T2",
+  "valor": 12.0681,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2008T1-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-VT-NOMINAL-DESDE-MINIMO",
+  "indicador": "Variación del valor tasado nominal de 2014T3 a 2026T2",
+  "valor": 61.7667,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2014T3-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-VT-REAL-FRENTE-2008",
+  "indicador": "Variación del valor tasado real (deflactor del PIB) de 2008T1 a 2026T2",
+  "valor": -15.1714,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2008T1-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)",
+   "INE, Contabilidad Nacional Trimestral (deflactor del PIB)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); real con el deflactor del PIB, no con el IPC"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-MIN",
+  "indicador": "Viviendas terminadas en el año mínimo de la serie (2014)",
+  "valor": 35382.0,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas",
+  "periodo": "2014",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-HOGARES-POR-VIVIENDA-2021-2025",
+  "indicador": "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)",
+  "valor": 2.9688,
+  "min": null,
+  "max": null,
+  "unidad": "hogares por vivienda",
+  "periodo": "2021-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta Continua de Población (hogares, tabla 60131)",
+   "MIVAU, certificados de fin de obra"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); hogares 1.222.836; terminadas 411.900; sin reposición ni vivienda secundaria"
+ },
+ {
+  "id": "V19-P7-CREDITO-PIB-PICO",
+  "indicador": "Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo (2010T2)",
+  "valor": 61.8246,
+  "min": null,
+  "max": null,
+  "unidad": "% del PIB",
+  "periodo": "2010T2",
+  "cobertura": "España",
+  "fuentes": [
+   "BCE, BSI (saldo de crédito a hogares para vivienda)",
+   "INE, CNT (PIB nominal)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); último dato (2026T2): 30,3 %; el Banco de España publica su propia serie (V17-B5-CREDITO-PIB)"
+ },
+ {
+  "id": "V19-P7-IPC-ALQ-2021-2024",
+  "indicador": "Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024",
+  "valor": 5.6934,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2021-2024",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, IPC, subclase alquiler de vivienda (serie IPC290887)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); mismo periodo que A23-A9 y A23-A10 (contratos nuevos); nominal"
+ },
+ {
+  "id": "V19-P7-HPI-ES-DESDE-2015",
+  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: España",
+  "valor": 100.605,
+  "min": 21.0,
+  "max": 201.43,
+  "unidad": "% de variación",
+  "periodo": "2015-2026T2",
+  "cobertura": "España y seis referencias (zona del euro, DE, FR, IT, NL, PT)",
+  "fuentes": [
+   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); min-max: el menor y el mayor de las referencias; Alemania 54 %; Zona del euro 59 %; Francia 26 %; Italia 21 %; Países Bajos 123 %; Portugal 201 %"
+ },
+ {
+  "id": "V19-P7-HPI-EA20-DESDE-2015",
+  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: zona del euro (20)",
+  "valor": 58.814,
+  "min": null,
+  "max": null,
+  "unidad": "% de variación",
+  "periodo": "2015-2026T2",
+  "cobertura": "Zona del euro (20)",
+  "fuentes": [
+   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-HPI-ES-FRENTE-2007",
+  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat (España) de su máximo previo (2007T3) a 2026T2",
+  "valor": 32.9357,
+  "min": null,
+  "max": null,
+  "unidad": "% de variación",
+  "periodo": "2007T3-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
  }
 ]

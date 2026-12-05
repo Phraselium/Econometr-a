@@ -108,6 +108,7 @@ documento_final:
 v19:
 	$(PY) src/v19/umbral_concentracion.py
 	$(PY) src/v19/areas_suelo.py
+	$(PY) src/v19/series_nacionales.py
 	$(PY) src/v5/cifras_clave.py
 	$(PY) src/documento_final/documento_final.py
 	$(PY) src/v19/informe_ejecutivo.py

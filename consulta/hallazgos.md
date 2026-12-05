@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 55; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2273.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 66; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2284.
 
 ## Versión v4
 
@@ -2294,6 +2294,17 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P6-PROD-CIERRE-2041-MIGR` | Producción anual constante que cerraría la brecha central a 1-1-2041 según el escenario de población del INE | 224.477 viviendas/año (174.183 a 274.996) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P6-PROV-Q-BAJO-075-OBRA-NUEVA` | Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años (2024) por debajo de 0,75 veces el coste mínimo con s… | 17 provincias | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA` | Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años (2024) por encima de 1,25 veces el coste mínimo con s… | 5 provincias | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-CREDITO-PIB-PICO` | Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo (2010T2) | 61,82 % del PIB | C4 | 2010T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-HOGARES-POR-VIVIENDA-2021-2025` | Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025) | 2,97 hogares por vivienda | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-HPI-EA20-DESDE-2015` | Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: zona del euro (20) | 58,81 % de variación | C4 | 2015-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-HPI-ES-DESDE-2015` | Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: España | 100,6 % de variación | C4 | 2015-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-HPI-ES-FRENTE-2007` | Variación nominal del índice de precios de vivienda de Eurostat (España) de su máximo previo (2007T3) a 2026T2 | 32,94 % de variación | C4 | 2007T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-IPC-ALQ-2021-2024` | Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024 | 5,69 % | C4 | 2021-2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-TERMINADAS-MIN` | Viviendas terminadas en el año mínimo de la serie (2014) | 35.382 viviendas | C4 | 2014 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-VT-NOMINAL` | Valor tasado medio de la vivienda libre, 2026T2 | 2.355 €/m² | C4 | 2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-VT-NOMINAL-DESDE-MINIMO` | Variación del valor tasado nominal de 2014T3 a 2026T2 | 61,77 % | C4 | 2014T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-VT-NOMINAL-FRENTE-2008` | Variación del valor tasado nominal de 2008T1 a 2026T2 | 12,07 % | C4 | 2008T1-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-VT-REAL-FRENTE-2008` | Variación del valor tasado real (deflactor del PIB) de 2008T1 a 2026T2 | -15,17 % | C4 | 2008T1-2026T2 | [hechos.json](../output/v19/hechos.json) |
 
 ## Versión v2
 

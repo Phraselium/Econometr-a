@@ -236,6 +236,17 @@ Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2
 Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis mayores áreas con cobertura: 1,04 (con ejecución del 75 %: 0,78; con densidad un 50 % mayor: 1,57). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.
 Red Natura 2000: 18,1 % de la superficie de las seis mayores áreas (media de áreas). Zona inundable a 100 años (SNCZI): 5,6 % (cota inferior: el SNCZI solo cubre los tramos estudiados). Las dos capas se solapan en parte y no se restan del SIU, que no da la localización de cada sector.
 Detalle: p5_areas.csv y p5_municipios_area.csv.
+<a id="p7"></a>
+## P7. Series nacionales del informe ejecutivo
+
+Descriptivo (C4), sin estimación: resume con identificador lo que dibuja el informe ejecutivo (output/v19/informe_ejecutivo). Topes de sellado de V18; último periodo 2026T2.
+
+- Valor tasado: 2.355 €/m² en 2026T2, 12,1 % frente a 2008T1 en nominal y -15,2 % en real (deflactor del PIB).
+- Viviendas terminadas: mínimo de 35.382 en 2014; 2,97 hogares nuevos por vivienda terminada en 2021-2025.
+- Crédito para vivienda sobre el PIB: máximo de 61,8 % en 2010T2; 30,3 % en 2026T2.
+- Eurostat (2015=100): España 101 %, zona del euro 59 % hasta 2026T2.
+
+Detalle: p7_series_anuales.csv, p7_series_trimestrales.csv y p7_hpi_paises.csv.
 
 ## Límites
 

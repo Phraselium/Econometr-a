@@ -148,3 +148,9 @@ Estado que resulta para las referencias de este fichero con DOI: Glaeser y Gyour
 proyecto (DOI y cuartil) ninguna pasa todavía a VERIFICADA. Pendiente del autor: anotar a mano el cuartil SJR de cada revista en la columna
 cuartil_sjr del CSV.
 
+**Cuartiles (decisión del autor, 2026-12-05: cuartil Scimago del año de publicación).** src/v19/cuartiles.py rellena la columna
+cuartil_sjr desde el extracto data/raw/v19/referencias/scimago_cuartiles_referencias.csv. Con las tablas SJR 2021-2025 descargadas:
+35 referencias con cuartil (31 Q1 y 4 Q2; 3 de ellas de 2026 con el SJR 2025 como aproximación rotulada); 34 anteriores a 1999 sin
+cuartil posible (Scimago empieza en 1999); 11 sin ISSN en Crossref; 78 pendientes de las tablas SJR de 1999, 2001-2003 y 2005-2020.
+Las referencias 13, 19, 21 y 23 de este fichero siguen «cuartil no verificado» hasta tener las tablas de 2010, 2018 y 2019 (la 13 no tiene ISSN).
+

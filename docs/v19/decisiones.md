@@ -122,3 +122,6 @@ jefatura; por eso el rango publicado excluye el saldo nulo y lo da en nota. Cale
 
 **K24 (bibliografía).** Crossref consultado desde el PC del autor: 162 de 164 DOI existen. Sin cuartil Scimago (403), ninguna referencia
 pasa a VERIFICADA; las que tienen DOI comprobado se marcan «DOI verificado; cuartil no verificado».
+
+**K25 (cuartil del año de publicación).** Por decisión del autor (2026-12-05), el cuartil es el SJR del año de publicación de cada
+artículo; para 2026, el SJR 2025 rotulado como aproximación; antes de 1999, «no disponible». src/v19/cuartiles.py, sin red.

@@ -1,0 +1,514 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T23:06:54Z",
+   "timestamp": 1796425614276,
+   "version": "4.11.3"
+  },
+  "reference-count": 26,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       6
+      ]
+     ],
+     "date-time": "2018-05-06T00:00:00Z",
+     "timestamp": 1525564800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2018,
+       5,
+       6
+      ]
+     ],
+     "date-time": "2018-05-06T00:00:00Z",
+     "timestamp": 1525564800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100000155",
+    "name": "Social Sciences and Humanities Research Council of Canada",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "psychoceramics-1152342"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "psychoceramics-1152342"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100000155",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1111/ectj.12107",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2017,
+     11,
+     15
+    ]
+   ],
+   "date-time": "2017-11-15T22:52:38Z",
+   "timestamp": 1510786358000
+  },
+  "page": "114-135",
+  "source": "Crossref",
+  "is-referenced-by-count": 341,
+  "title": [
+   "The wild bootstrap for few (treated) clusters"
+  ],
+  "prefix": "10.1093",
+  "volume": "21",
+  "author": [
+   {
+    "given": "James G.",
+    "family": "MacKinnon",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Economics, Queen's University, Kingston ON, K7L 3N6, Canada jgm@econ.queensu.ca"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthew D.",
+    "family": "Webb",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Economics, Carleton University, Ottawa ON, K1S 5B6, Canada matt.webb@carleton.ca"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "286",
+  "published-online": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     6
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0001",
+    "doi-asserted-by": "crossref",
+    "first-page": "1551",
+    "DOI": "10.1111/j.1468-0262.2005.00629.x",
+    "article-title": "Cross‐section regression with common shocks",
+    "volume": "73",
+    "author": "Andrews",
+    "year": "2005",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "343",
+    "DOI": "10.1086/319564",
+    "article-title": "Does teacher training affect pupil learning? Evidence from matched comparisons in Jerusalem public schools",
+    "volume": "19",
+    "author": "Angrist",
+    "year": "2001",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0003",
+    "first-page": "169",
+    "article-title": "Bias reduction in standard errors for linear regression with multi‐stage samples",
+    "volume": "28",
+    "author": "Bell",
+    "year": "2002",
+    "journal-title": "Survey Methodology"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "137",
+    "DOI": "10.1016/j.jeconom.2011.01.007",
+    "article-title": "Inference with dependent data using cluster covariance estimators",
+    "volume": "165",
+    "author": "Bester",
+    "year": "2011",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "317",
+    "DOI": "10.3368/jhr.50.2.317",
+    "article-title": "A practitioner's guide to cluster robust inference",
+    "volume": "50",
+    "author": "Cameron",
+    "year": "2015",
+    "journal-title": "Journal of Human Resources"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0006",
+    "doi-asserted-by": "crossref",
+    "first-page": "414",
+    "DOI": "10.1162/rest.90.3.414",
+    "article-title": "Bootstrap‐based improvements for inference with clustered errors",
+    "volume": "90",
+    "author": "Cameron",
+    "year": "2008",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0007",
+    "doi-asserted-by": "crossref",
+    "first-page": "698",
+    "DOI": "10.1162/REST_a_00639",
+    "article-title": "Asymptotic behavior of a t test robust to cluster heterogeneity",
+    "volume": "99",
+    "author": "Carter",
+    "year": "2017",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0008",
+    "doi-asserted-by": "crossref",
+    "first-page": "113",
+    "DOI": "10.1162/REST_a_00049",
+    "article-title": "Inference with “Difference in Differences” with a small number of policy changes",
+    "volume": "93",
+    "author": "Conley",
+    "year": "2011",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0009",
+    "doi-asserted-by": "crossref",
+    "first-page": "162",
+    "DOI": "10.1016/j.jeconom.2008.08.003",
+    "article-title": "The wild bootstrap, tamed at last",
+    "volume": "146",
+    "author": "Davidson",
+    "year": "2008",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "128",
+    "DOI": "10.1198/jbes.2009.07221",
+    "article-title": "Wild bootstrap tests for IV regression",
+    "volume": "28",
+    "author": "Davidson",
+    "year": "2010",
+    "journal-title": "Journal of Business and Economic Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0011",
+    "volume-title": "Asymptotic theory and wild bootstrap inference with clustered errors",
+    "author": "Djogbenou",
+    "year": "2018"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0012",
+    "volume-title": "Inference in differences‐in‐differences with few treated groups and heteroskedasticity",
+    "author": "Ferman",
+    "year": "2015"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "745",
+    "DOI": "10.1017/S0266466610000496",
+    "article-title": "Block bootstrap HAC robust tests: the sophistication of the naive bootstrap",
+    "volume": "27",
+    "author": "Gonçalves",
+    "year": "2011",
+    "journal-title": "Econometric Theory"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0014",
+    "doi-asserted-by": "crossref",
+    "first-page": "83",
+    "DOI": "10.1162/REST_a_00545",
+    "article-title": "Inference with few heterogeneous clusters",
+    "volume": "98",
+    "author": "Ibragimov",
+    "year": "2016",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "701",
+    "DOI": "10.1162/REST_a_00552",
+    "article-title": "Robust standard errors in small samples: some practical advice",
+    "volume": "98",
+    "author": "Imbens",
+    "year": "2016",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "1696",
+    "DOI": "10.1214/aos/1176351062",
+    "article-title": "Bootstrap procedures under some non‐I.I.D. models",
+    "volume": "16",
+    "author": "Liu",
+    "year": "1988",
+    "journal-title": "Annals of Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0017",
+    "doi-asserted-by": "crossref",
+    "first-page": "437",
+    "DOI": "10.1007/978-1-4614-1653-1_17",
+    "volume-title": "Recent Advances and Future Directions in Causality, Prediction, and Specification Analysis",
+    "author": "MacKinnon",
+    "year": "2013"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0018",
+    "doi-asserted-by": "crossref",
+    "first-page": "11",
+    "DOI": "10.7202/1036912ar",
+    "article-title": "Wild cluster bootstrap confidence intervals",
+    "volume": "91",
+    "author": "MacKinnon",
+    "year": "2015",
+    "journal-title": "L'Actualité Economique"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0019",
+    "first-page": "20",
+    "article-title": "Pitfalls when estimating treatment effects with clustered data",
+    "volume": "24",
+    "author": "MacKinnon",
+    "year": "2017",
+    "journal-title": "The Political Methodologist"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "233",
+    "DOI": "10.1002/jae.2508",
+    "article-title": "Wild bootstrap inference for wildly different cluster sizes",
+    "volume": "32",
+    "author": "MacKinnon",
+    "year": "2017",
+    "journal-title": "Journal of Applied Econometrics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0021",
+    "volume-title": "Randomization inference for difference‐in‐differences with few treated clusters",
+    "author": "MacKinnon",
+    "year": "2018"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0021a",
+    "volume-title": "Wild bootstrap randomization inference for few treated clusters",
+    "author": "MacKinnon",
+    "year": "2018"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0022",
+    "doi-asserted-by": "crossref",
+    "first-page": "305",
+    "DOI": "10.1016/0304-4076(85)90158-7",
+    "article-title": "Some heteroskedasticity consistent covariance matrix estimators with improved finite sample properties",
+    "volume": "29",
+    "author": "MacKinnon",
+    "year": "1985",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0023",
+    "volume-title": "Reworking wild bootstrap based inference for clustered errors",
+    "author": "Webb",
+    "year": "2014"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0024",
+    "doi-asserted-by": "crossref",
+    "first-page": "1261",
+    "DOI": "10.1214/aos/1176350142",
+    "article-title": "Jackknife, bootstrap and other resampling methods in regression analysis",
+    "volume": "14",
+    "author": "Wu",
+    "year": "1986",
+    "journal-title": "Annals of Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20181008133234901_ectj12107-bib-0025",
+    "volume-title": "Improved, nearly exact, statistical inference with robust and clustered covariance matrices using effective degrees of freedom corrections",
+    "author": "Young",
+    "year": "2016"
+   }
+  ],
+  "container-title": [
+   "The Econometrics Journal"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fectj.12107",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "http://academic.oup.com/ectj/article-pdf/21/2/114/25961480/ectj0114.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     28
+    ]
+   ],
+   "date-time": "2023-08-28T11:47:56Z",
+   "timestamp": 1693223276000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://academic.oup.com/ectj/article/21/2/114-135/5078969"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     6
+    ]
+   ]
+  },
+  "references-count": 26,
+  "journal-issue": {
+   "issue": "2",
+   "published-online": {
+    "date-parts": [
+     [
+      2018,
+      5,
+      6
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2018,
+      6,
+      1
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1111/ectj.12107",
+  "relation": {},
+  "ISSN": [
+   "1368-4221",
+   "1368-423X"
+  ],
+  "issn-type": [
+   {
+    "value": "1368-4221",
+    "type": "print"
+   },
+   {
+    "value": "1368-423X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published-other": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     6
+    ]
+   ]
+  }
+ }
+}

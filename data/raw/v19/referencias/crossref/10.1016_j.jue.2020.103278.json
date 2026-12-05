@@ -1,0 +1,494 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T02:04:52Z",
+   "timestamp": 1796436292633,
+   "version": "4.11.3"
+  },
+  "reference-count": 21,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2020-09-01T00:00:00Z",
+     "timestamp": 1598918400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2020-09-01T00:00:00Z",
+     "timestamp": 1598918400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       9,
+       2
+      ]
+     ],
+     "date-time": "2020-09-02T00:00:00Z",
+     "timestamp": 1599004800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 1,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100003329",
+    "name": "Ministerio de Economía y Competitividad",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100003329",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100004837",
+    "name": "Ministerio de Ciencia e Innovación",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100004837",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100002809",
+    "name": "Generalitat de Catalunya",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100002809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     9
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jue.2020.103278",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     9
+    ]
+   ],
+   "date-time": "2020-09-09T04:34:25Z",
+   "timestamp": 1599626065000
+  },
+  "page": "103278",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 274,
+  "special_numbering": "C",
+  "title": [
+   "Do short-term rental platforms affect housing markets? Evidence from Airbnb in Barcelona"
+  ],
+  "prefix": "10.1016",
+  "volume": "119",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-0515-2922",
+    "authenticated-orcid": false,
+    "given": "Miquel-Àngel",
+    "family": "Garcia-López",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3668-5243",
+    "authenticated-orcid": false,
+    "given": "Jordi",
+    "family": "Jofre-Monseny",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2296-2820",
+    "authenticated-orcid": false,
+    "given": "Rodrigo",
+    "family": "Martínez-Mazza",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mariona",
+    "family": "Segú",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0001",
+    "article-title": "Location Sorting and Endogeneous Amenities: Evidence from Amsterdam",
+    "author": "Almagro",
+    "year": "2020",
+    "journal-title": "NYU, mimeo"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2020.103278_bib0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "791",
+    "DOI": "10.3368/jhr.XL.4.791",
+    "article-title": "An evaluation of instrumental variable strategies for estimating the effects of catholic schooling",
+    "volume": "40",
+    "author": "Altonji",
+    "year": "2005",
+    "journal-title": "J. Hum. Resour."
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0003",
+    "series-title": "Mostly Harmless Econometrics: An Empiricist’s Companion",
+    "author": "Angrist",
+    "year": "2008"
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0004",
+    "article-title": "The Effect of Home-Sharing on House Prices and Rent: Evidence from Airbnb",
+    "volume": "forthcoming",
+    "author": "Barron",
+    "year": "2020",
+    "journal-title": "Marketing Science"
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0005",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Baum-Snow, N., Hartley, D.A., 2020. Accounting for Central Neighborhood Change, 1980–2010. Journal of Urban Economics. 37 (May), 103228.",
+    "DOI": "10.1016/j.jue.2019.103228"
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0006",
+    "unstructured": "Behrens, C., Boualam, B., Martin, J., Mayneris, F., 2018. Gentrification and pioneer businesses. CEPR Discussion Paper 13296."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2020.103278_bib0007",
+    "doi-asserted-by": "crossref",
+    "first-page": "249",
+    "DOI": "10.1162/003355304772839588",
+    "article-title": "How Much Should We Trust Differences-In-Differences Estimates?*",
+    "volume": "119",
+    "author": "Bertrand",
+    "year": "2004",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0008",
+    "series-title": "The Distributional Impact of the Sharing Economy on the Housing Market",
+    "author": "Calder-Wang",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0009",
+    "article-title": "Can big data increases our knowledge of the rental market?",
+    "author": "Chapelle",
+    "year": "2018",
+    "journal-title": "Sci. Po Mimeo"
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0010",
+    "article-title": "Urban revival in America",
+    "volume": "37",
+    "author": "Couture",
+    "year": "2020",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.jue.2020.103278_bib0011",
+    "doi-asserted-by": "crossref",
+    "first-page": "2586",
+    "DOI": "10.1257/aer.20181047",
+    "article-title": "Bartik instruments: What, when, why, and how",
+    "volume": "110",
+    "author": "Goldsmith-Pinkham",
+    "year": "2020",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2020.103278_bib0012",
+    "first-page": "419",
+    "article-title": "Can urban renewal policies reverse neighborhood ethnic dynamics?",
+    "volume": "20",
+    "author": "González-Pampillón",
+    "year": "2020",
+    "journal-title": "J. Econ. Geogr."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2020.103278_bib0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "333",
+    "DOI": "10.1093/qje/qjt033",
+    "article-title": "Migration and wage effects of taxing top earners: evidence from the Foreigners’ tax scheme in denmark",
+    "volume": "129",
+    "author": "Kleven",
+    "year": "2014",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0014",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Koster, H., van Ommeren, J., Volkhausen, N., 2020. Short-term Rentals and the Housing Market: Quasi-experimental Evidence from Airbnb in Los Angeles. CEPR Discussion Paper 13094.",
+    "DOI": "10.1016/j.jue.2021.103356"
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0015",
+    "series-title": "Technical Report",
+    "article-title": "Global Destination Cities Index",
+    "author": "MasterCard",
+    "year": "2019"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2020.103278_bib0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "853",
+    "DOI": "10.1086/702650",
+    "article-title": "Minimum Wages and Spatial Equilibrium: Theory and Evidence",
+    "volume": "37",
+    "author": "Monras",
+    "year": "2019",
+    "journal-title": "J. Labor Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2020.103278_bib0017",
+    "doi-asserted-by": "crossref",
+    "first-page": "187",
+    "DOI": "10.1080/07350015.2016.1227711",
+    "article-title": "Unobservable selection and coefficient stability: theory and evidence",
+    "volume": "37",
+    "author": "Oster",
+    "year": "2019",
+    "journal-title": "J. Bus. Econ. Stat."
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0018",
+    "unstructured": "Sheppard, S., Udell, A., 2016. Do Airbnb Properties Affect House Prices. Williams College Department of Economics Working Papers 2016-03."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jue.2020.103278_bib0019",
+    "doi-asserted-by": "crossref",
+    "first-page": "1802",
+    "DOI": "10.1257/aer.96.5.1802",
+    "article-title": "Did unilateral divorce laws raise divorce rates? a reconciliation and new results",
+    "volume": "96",
+    "author": "Wolfers",
+    "year": "2006",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2020.103278_bib0020",
+    "series-title": "Technical Report",
+    "article-title": "UNWTO Tourism Highlights. 2018 Edition",
+    "author": "WTO",
+    "year": "2018"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jue.2020.103278_bib0021",
+    "doi-asserted-by": "crossref",
+    "first-page": "687",
+    "DOI": "10.1509/jmr.15.0204",
+    "article-title": "The rise of the sharing economy: estimating the impact of airbnb on the hotel industry",
+    "volume": "54",
+    "author": "Zervas",
+    "year": "2017",
+    "journal-title": "J. Market. Res."
+   }
+  ],
+  "container-title": [
+   "Journal of Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119020300498?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119020300498?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     25
+    ]
+   ],
+   "date-time": "2025-09-25T14:19:14Z",
+   "timestamp": 1758809954000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094119020300498"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     9
+    ]
+   ]
+  },
+  "references-count": 21,
+  "alternative-id": [
+   "S0094119020300498"
+  ],
+  "URL": "https://doi.org/10.1016/j.jue.2020.103278",
+  "relation": {},
+  "ISSN": [
+   "0094-1190"
+  ],
+  "issn-type": [
+   {
+    "value": "0094-1190",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     9
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Do short-term rental platforms affect housing markets? Evidence from Airbnb in Barcelona",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jue.2020.103278",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2020 The Author(s). Published by Elsevier Inc.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103278"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2026-10-16T03:22:49Z",
+   "timestamp": 1792120969482,
+   "version": "4.4.0"
+  },
+  "reference-count": 2,
+  "publisher": "International Monetary Fund (IMF)",
+  "issue": "065",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "abstract": "<jats:p>This paper studies how house prices shape internal migration across Spain’s provinces and the implications for the spatial allocation of labor. Using a gravity-style framework, we estimate the causal impact of destination and origin house prices on bilateral migration flows between 2007-2023. To address the potential endogeneity of house prices, we instrument provincial house prices with a Bartik-style predictor of external inflows of foreign migrants, allowing this housing demand shock to have larger price effects in provinces with tighter land constraints. The instrumental variable (IV) estimates show that housing costs constitute a significant barrier to internal migrants—a 10 percent increase in destination house prices reduces inflows by about 4.0 percent, while a 10 percent increase in origin house prices increases outflows by about 2.8 percent. These push effects of origin house prices are larger for foreign-born and foreign-born young individuals compared to natives. Rental costs have even stronger effects than home sale prices. A simple back-of-the-envelope calculation suggests that if house prices in high-productivity provinces had not grown faster than the inflation over 2017-23, about 63,000 more working-age individuals would have migrated to these provinces, as opposed to just 1,700 (in net terms) in practice. While the direct implied GDP gain would have been small—about 0.05 percent over this period, such gains would accumulate over time if regional divergence in house prices were left unaddressed. Furthermore, this estimate does not factor in the much larger gains from attracting a large number of recent foreign immigrants—not studied here—to the most-productive regions.</jats:p>",
+  "DOI": "10.5089/9798229042475.001",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     3
+    ]
+   ],
+   "date-time": "2026-04-03T20:05:06Z",
+   "timestamp": 1775246706000
+  },
+  "page": "1",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "The Impact of House Prices on Internal Migration"
+  ],
+  "prefix": "10.5089",
+  "volume": "2026",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-4549-035X",
+    "authenticated-orcid": true,
+    "given": "Ha",
+    "family": "Nguyen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ashwini",
+    "family": "Arulrajhan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carlo",
+    "family": "Pizzinelli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3984-4676",
+    "authenticated-orcid": true,
+    "given": "Ippei",
+    "family": "Shibata",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "3029",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5089/9798229042475.001.A000",
+    "volume": "2026",
+    "author": "Ha Nguyen",
+    "year": "2026",
+    "unstructured": "Ha Nguyen, Ashwini Arulrajhan, Carlo Pizzinelli, Mr. Ippei Shibata, Front Matter, 2026, 2026",
+    "journal-title": "Front Matter"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5089/9798229042475.001.A001",
+    "volume": "2026",
+    "author": "Ha Nguyen",
+    "year": "2026",
+    "unstructured": "Ha Nguyen, Ashwini Arulrajhan, Carlo Pizzinelli, Mr. Ippei Shibata, The Impact of House Prices on Internal Migration: Case of Spain, 2026, 2026",
+    "journal-title": "The Impact of House Prices on Internal Migration: Case of Spain"
+   }
+  ],
+  "container-title": [
+   "IMF Working Papers"
+  ],
+  "original-title": [],
+  "language": "en",
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     1
+    ]
+   ],
+   "date-time": "2026-08-01T05:22:48Z",
+   "timestamp": 1785561768000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://elibrary.imf.org/view/journals/001/2026/065/001.2026.issue-065-en.xml?cid=575184-com-dsp-crossref"
+   }
+  },
+  "subtitle": [
+   "Case of Spain"
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "references-count": 2,
+  "journal-issue": {
+   "issue": "065",
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      4
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "001A001"
+  ],
+  "URL": "https://doi.org/10.5089/9798229042475.001",
+  "relation": {},
+  "ISSN": [
+   "1018-5941"
+  ],
+  "issn-type": [
+   {
+    "value": "1018-5941",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  }
+ }
+}

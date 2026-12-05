@@ -1,0 +1,342 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ],
+   "date-time": "2026-11-24T02:47:10Z",
+   "timestamp": 1795488430840,
+   "version": "4.11.0"
+  },
+  "reference-count": 17,
+  "publisher": "Elsevier BV",
+  "issue": "5-6",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2009,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2009-06-01T00:00:00Z",
+     "timestamp": 1243814400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Public Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2009,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jpubeco.2009.01.001",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2009,
+     1,
+     24
+    ]
+   ],
+   "date-time": "2009-01-24T04:37:40Z",
+   "timestamp": 1232771860000
+  },
+  "page": "654-666",
+  "source": "Crossref",
+  "is-referenced-by-count": 205,
+  "title": [
+   "The effects of low income housing tax credit developments on neighborhoods"
+  ],
+  "prefix": "10.1016",
+  "volume": "93",
+  "author": [
+   {
+    "given": "Nathaniel",
+    "family": "Baum-Snow",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Justin",
+    "family": "Marion",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib2",
+    "series-title": "Quantifying the benefits of the low income housing tax program to recipient households: a market based approach",
+    "author": "Burge",
+    "year": "2007"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "376",
+    "DOI": "10.1086/427462",
+    "article-title": "Does air quality matter? Evidence from the housing market",
+    "volume": "113",
+    "author": "Chay",
+    "year": "2005",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib4",
+    "series-title": "Spatial Econometrics. New Palgrave Dictionary of Economics",
+    "author": "Conley",
+    "year": "2008"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "S60",
+    "DOI": "10.1086/379947",
+    "article-title": "Identification and estimation of hedonic models",
+    "volume": "112",
+    "author": "Ekeland",
+    "year": "2004",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib6",
+    "series-title": "Crowd out, stigma and the effect of place-based subsidized rental housing",
+    "author": "Eriksen",
+    "year": "2007"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib7",
+    "series-title": "The Center for Urban Land Economics Research",
+    "article-title": "Low income housing tax credit housing developments and property values",
+    "author": "Green",
+    "year": "2002"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib8",
+    "series-title": "Analysis of state qualified allocation plans for the low-income housing tax credit program",
+    "author": "Gustafson",
+    "year": "2002"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "83",
+    "DOI": "10.1111/j.1468-0262.2007.00733.x",
+    "article-title": "Experimental analysis of neighborhood effects",
+    "volume": "75",
+    "author": "Kling",
+    "year": "2007",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "75",
+    "DOI": "10.1080/10511482.1999.9521328",
+    "article-title": "The differential impact of federally assisted housing programs on nearby property values: a Philadelphia case study",
+    "volume": "10",
+    "author": "Lee",
+    "year": "1999",
+    "journal-title": "Housing Policy Debate"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib15",
+    "series-title": "State Housing Finance Agency Factbook",
+    "author": "National Council of State Housing Agencies",
+    "year": "2005"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib16",
+    "series-title": "Means Tested Transfer Programs in the U.S.",
+    "article-title": "Housing programs for low income households",
+    "author": "Olsen",
+    "year": "2003"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib18",
+    "doi-asserted-by": "crossref",
+    "first-page": "34",
+    "DOI": "10.1086/260169",
+    "article-title": "Hedonic prices and implicit markets: product differentiation in pure competition",
+    "volume": "82",
+    "author": "Rosen",
+    "year": "1974",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib19",
+    "doi-asserted-by": "crossref",
+    "first-page": "143",
+    "DOI": "10.1080/0022250X.1971.9989794",
+    "article-title": "Dynamic models of segregation",
+    "volume": "1",
+    "author": "Schelling",
+    "year": "1971",
+    "journal-title": "Journal of Mathematical Sociology"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib20",
+    "first-page": "697",
+    "article-title": "The external effects of subsidized housing investment",
+    "volume": "36",
+    "author": "Schwartz",
+    "year": "2006",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib21",
+    "doi-asserted-by": "crossref",
+    "first-page": "2137",
+    "DOI": "10.1016/j.jpubeco.2004.06.015",
+    "article-title": "Do low-income housing subsidies increase the occupied housing stock?",
+    "volume": "89",
+    "author": "Sinai",
+    "year": "2005",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpubeco.2009.01.001_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "416",
+    "DOI": "10.1086/257839",
+    "article-title": "A pure theory of local expenditure",
+    "volume": "64",
+    "author": "Tiebout",
+    "year": "1956",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2009.01.001_bib23",
+    "series-title": "House Ways and Means Committee Green Book",
+    "author": "U.S. House of Representatives",
+    "year": "2004"
+   }
+  ],
+  "container-title": [
+   "Journal of Public Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0047272709000024?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0047272709000024?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     22
+    ]
+   ],
+   "date-time": "2018-12-22T02:51:43Z",
+   "timestamp": 1545447103000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0047272709000024"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     6
+    ]
+   ]
+  },
+  "references-count": 17,
+  "journal-issue": {
+   "issue": "5-6",
+   "published-print": {
+    "date-parts": [
+     [
+      2009,
+      6
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0047272709000024"
+  ],
+  "URL": "https://doi.org/10.1016/j.jpubeco.2009.01.001",
+  "relation": {},
+  "ISSN": [
+   "0047-2727"
+  ],
+  "issn-type": [
+   {
+    "value": "0047-2727",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2009,
+     6
+    ]
+   ]
+  }
+ }
+}

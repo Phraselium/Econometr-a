@@ -1,0 +1,657 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     3
+    ]
+   ],
+   "date-time": "2026-11-03T04:08:33Z",
+   "timestamp": 1793678913117,
+   "version": "4.5.1"
+  },
+  "reference-count": 29,
+  "publisher": "Elsevier BV",
+  "issue": "11",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       1
+      ]
+     ],
+     "date-time": "2019-11-01T00:00:00Z",
+     "timestamp": 1572566400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       1
+      ]
+     ],
+     "date-time": "2019-11-01T00:00:00Z",
+     "timestamp": 1572566400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001598",
+    "name": "Mental Health Commission",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100001598",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100000226",
+    "name": "Ontario Ministry of Health and Long-Term Care",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "HSRF #259"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "HSRF #259"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100000226",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100000024",
+    "name": "Canadian Institute of Health Research",
+    "doi-asserted-by": "crossref",
+    "award": [
+     "CIHR MOP-130405"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "CIHR MOP-130405"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100000024",
+      "id-type": "DOI",
+      "asserted-by": "crossref"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "clinicalkey.com",
+    "clinicalkey.com.au",
+    "clinicalkey.es",
+    "clinicalkey.fr",
+    "clinicalkey.jp",
+    "thelancet.com",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "The Lancet Psychiatry"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     11
+    ]
+   ]
+  },
+  "DOI": "10.1016/s2215-0366(19)30371-2",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     7
+    ]
+   ],
+   "date-time": "2019-10-07T18:30:58Z",
+   "timestamp": 1570473058000
+  },
+  "page": "915-925",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 93,
+  "title": [
+   "Long-term effects of rent supplements and mental health support services on housing and health outcomes of homeless adults with mental illness: extension study of the At Home/Chez Soi randomised controlled trial"
+  ],
+  "prefix": "10.1016",
+  "volume": "6",
+  "author": [
+   {
+    "given": "Vicky",
+    "family": "Stergiopoulos",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cilia",
+    "family": "Mejia-Lancheros",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rosane",
+    "family": "Nisenbaum",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ri",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "James",
+    "family": "Lachaud",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patricia",
+    "family": "O'Campo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stephen W",
+    "family": "Hwang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1529",
+    "DOI": "10.1016/S0140-6736(14)61132-6",
+    "article-title": "The health of homeless people in high-income countries: descriptive epidemiology, health consequences, and clinical and policy recommendations",
+    "volume": "384",
+    "author": "Fazel",
+    "year": "2014",
+    "journal-title": "Lancet"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "509",
+    "DOI": "10.1007/s11205-012-9998-7",
+    "article-title": "Subjective quality of life among individuals who are homeless: a review of current knowledge",
+    "volume": "115",
+    "author": "Hubley",
+    "year": "2014",
+    "journal-title": "Soc Indic Res"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib4",
+    "author": "Johnson"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib5",
+    "author": "Busch-Geertsema"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib6",
+    "series-title": "Housing First manual: the Pathways model to end homelessness for people with mental illness and addiction",
+    "author": "Tsemberis",
+    "year": "2010"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "379",
+    "DOI": "10.1136/jech-2018-210981",
+    "article-title": "Effects of Housing First approaches on health and well-being of adults who are homeless or at risk of homelessness: systematic review and meta-analysis of randomised controlled trials",
+    "volume": "73",
+    "author": "Baxter",
+    "year": "2019",
+    "journal-title": "J Epidemiol Community Health"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib8",
+    "series-title": "Effectiveness of interventions to reduce homelessness: a systematic review",
+    "author": "Munthe-Kaas",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "81",
+    "DOI": "10.1037/prj0000101",
+    "article-title": "Exiting homelessness: perceived changes, barriers, and facilitators among formerly homeless adults with mental disorders",
+    "volume": "38",
+    "author": "Patterson",
+    "year": "2015",
+    "journal-title": "Psychiatr Rehabil J"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib10",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1136/bmjopen-2011-000323",
+    "article-title": "The At Home/Chez Soi trial protocol: a pragmatic, multi-site, randomised controlled trial of a Housing First intervention for homeless individuals with mental illness in five Canadian cities",
+    "volume": "1",
+    "author": "Goering",
+    "year": "2011",
+    "journal-title": "BMJ Open"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "E576",
+    "DOI": "10.9778/cmajo.20170018",
+    "article-title": "Costs of services for homeless people with mental illness in 5 Canadian cities: a large prospective follow-up study",
+    "volume": "5",
+    "author": "Latimer",
+    "year": "2017",
+    "journal-title": "CMAJ Open"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1371/journal.pone.0130281",
+    "article-title": "Effectiveness of housing first with intensive case management in an ethnically diverse sample of homeless adults with mental illness: a randomized controlled trial",
+    "volume": "10",
+    "author": "Stergiopoulos",
+    "year": "2015",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib13",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1136/bmjopen-2015-010581",
+    "article-title": "How did a Housing First intervention improve health and social outcomes among homeless adults with mental illness in Toronto? Two-year outcomes from a randomised trial",
+    "volume": "6",
+    "author": "O'Campo",
+    "year": "2016",
+    "journal-title": "BMJ Open"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "275",
+    "DOI": "10.1176/appi.ps.201400587",
+    "article-title": "A multiple-city RCT of Housing First with assertive community treatment for homeless Canadians with serious mental illness",
+    "volume": "67",
+    "author": "Aubry",
+    "year": "2016",
+    "journal-title": "Psychiatr Serv"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib15",
+    "doi-asserted-by": "crossref",
+    "first-page": "905",
+    "DOI": "10.1001/jama.2015.1163",
+    "article-title": "Effect of scattered-site housing using rent supplements and intensive case management on housing stability among homeless adults with mental illness: a randomized trial",
+    "volume": "313",
+    "author": "Stergiopoulos",
+    "year": "2015",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib16",
+    "doi-asserted-by": "crossref",
+    "first-page": "787",
+    "DOI": "10.1186/1471-2458-12-787",
+    "article-title": "Ending homelessness among people with mental illness: the At Home/Chez Soi randomized trial of a Housing First intervention in Toronto",
+    "volume": "12",
+    "author": "Hwang",
+    "year": "2012",
+    "journal-title": "BMC Public Health"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib17",
+    "first-page": "22",
+    "article-title": "The Mini-International Neuropsychiatric Interview (M.I.N.I.): the development and validation of a structured diagnostic psychiatric interview for DSM-IV and ICD-10",
+    "volume": "59",
+    "author": "Sheehan",
+    "year": "1998",
+    "journal-title": "J Clin Psychiatry"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib18",
+    "doi-asserted-by": "crossref",
+    "first-page": "29",
+    "DOI": "10.1002/jcop.20132",
+    "article-title": "Measuring homelessness and residential stability: the residential time-line follow-back inventory",
+    "volume": "35",
+    "author": "Tsemberis",
+    "year": "2007",
+    "journal-title": "J Community Psychol"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib19",
+    "doi-asserted-by": "crossref",
+    "first-page": "78",
+    "DOI": "10.1007/BF00801903",
+    "article-title": "Measures of quality of life among persons with severe and persistent mental disorders",
+    "volume": "31",
+    "author": "Lehman",
+    "year": "1996",
+    "journal-title": "Soc Psychiatry Psychiatr Epidemiol"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib20",
+    "doi-asserted-by": "crossref",
+    "first-page": "1853",
+    "DOI": "10.1007/s11136-017-1522-8",
+    "article-title": "Changes in quality of life from a homelessness intervention: true change, response shift, or random variation",
+    "volume": "26",
+    "author": "Powell",
+    "year": "2017",
+    "journal-title": "Qual Life Res"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib21",
+    "doi-asserted-by": "crossref",
+    "first-page": "41",
+    "DOI": "10.1016/S0149-7189(98)00039-1",
+    "article-title": "Graded response modeling of the Quality of Life Interview",
+    "volume": "22",
+    "author": "Uttaro",
+    "year": "1999",
+    "journal-title": "Eval Program Plann"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "199",
+    "DOI": "10.1016/0168-8510(90)90421-9",
+    "article-title": "EuroQol—a new facility for the measurement of health-related quality of life",
+    "volume": "16",
+    "year": "1990",
+    "journal-title": "Health Policy"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib23",
+    "doi-asserted-by": "crossref",
+    "first-page": "459",
+    "DOI": "10.1007/BF02189063",
+    "article-title": "A community ability scale for chronically mentally Ill consumers: Part II. Applications",
+    "volume": "30",
+    "author": "Barker",
+    "year": "1994",
+    "journal-title": "Community Ment Health J"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "80",
+    "DOI": "10.1080/10550490601006055",
+    "article-title": "Development and validation of the GAIN Short Screener (GSS) for internalizing, externalizing and substance use disorders and crime/violence problems among adolescents and adults",
+    "volume": "15",
+    "author": "Dennis",
+    "year": "2006",
+    "journal-title": "Am J Addict"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib25",
+    "doi-asserted-by": "crossref",
+    "first-page": "240",
+    "DOI": "10.1080/15487768.2013.847741",
+    "article-title": "The pathways housing first fidelity scale for individuals with psychiatric disabilities",
+    "volume": "16",
+    "author": "Stefancic",
+    "year": "2013",
+    "journal-title": "Am J Psychiatr Rehabil"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib26",
+    "doi-asserted-by": "crossref",
+    "first-page": "114",
+    "DOI": "10.1002/ajcp.12119",
+    "article-title": "What happens after the demonstration phase? The sustainability of Canada's At Home/Chez Soi Housing First programs for homeless persons with mental illness",
+    "volume": "59",
+    "author": "Nelson",
+    "year": "2017",
+    "journal-title": "Am J Community Psychol"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib27",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1186/s12889-016-3768-4",
+    "article-title": "The effectiveness of a Housing First adaptation for ethnic minority groups: findings of a pragmatic randomized controlled trial",
+    "volume": "16",
+    "author": "Stergiopoulos",
+    "year": "2016",
+    "journal-title": "BMC Public Health"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib28",
+    "doi-asserted-by": "crossref",
+    "first-page": "265",
+    "DOI": "10.1007/s10935-007-0093-9",
+    "article-title": "Housing first for long-term shelter dwellers with psychiatric disabilities in a suburban county: A four-year study of housing access and retention",
+    "volume": "28",
+    "author": "Stefancic",
+    "year": "2007",
+    "journal-title": "J Prim Prev"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib29",
+    "doi-asserted-by": "crossref",
+    "first-page": "71",
+    "DOI": "10.2174/1874924001003020071",
+    "article-title": "Recovery and homeless services: new directions for the field",
+    "volume": "3",
+    "author": "Gillis",
+    "year": "2010",
+    "journal-title": "Open Health Serv Policy J"
+   },
+   {
+    "key": "10.1016/S2215-0366(19)30371-2_bib30",
+    "doi-asserted-by": "crossref",
+    "first-page": "153",
+    "DOI": "10.1080/15504263.2016.1175262",
+    "article-title": "The role of recovery housing: prioritizing choice in homeless services",
+    "volume": "12",
+    "author": "Paquette",
+    "year": "2016",
+    "journal-title": "J Dual Diagn"
+   }
+  ],
+  "container-title": [
+   "The Lancet Psychiatry"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2215036619303712?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2215036619303712?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     6
+    ]
+   ],
+   "date-time": "2025-11-06T06:15:40Z",
+   "timestamp": 1762409740000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2215036619303712"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     11
+    ]
+   ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+   "issue": "11",
+   "published-print": {
+    "date-parts": [
+     [
+      2019,
+      11
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S2215036619303712"
+  ],
+  "URL": "https://doi.org/10.1016/s2215-0366(19)30371-2",
+  "relation": {},
+  "ISSN": [
+   "2215-0366"
+  ],
+  "issn-type": [
+   {
+    "value": "2215-0366",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     11
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Long-term effects of rent supplements and mental health support services on housing and health outcomes of homeless adults with mental illness: extension study of the At Home/Chez Soi randomised controlled trial",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "The Lancet Psychiatry",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/S2215-0366(19)30371-2",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "https://doi.org/10.1016/S2215-0366(19)30372-4",
+    "name": "associatedlink",
+    "label": "CrossRef DOI link to the associated document"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2019 Elsevier Ltd. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ }
+}

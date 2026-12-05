@@ -1,0 +1,780 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T15:56:48Z",
+   "timestamp": 1791215808475,
+   "version": "4.1.0"
+  },
+  "reference-count": 56,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2026-12-01T00:00:00Z",
+     "timestamp": 1796083200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       25
+      ]
+     ],
+     "date-time": "2026-09-25T00:00:00Z",
+     "timestamp": 1790294400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Cities"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.cities.2026.107628",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     28
+    ]
+   ],
+   "date-time": "2026-09-28T19:56:00Z",
+   "timestamp": 1790625360000
+  },
+  "page": "107628",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "special_numbering": "C",
+  "title": [
+   "How does regulation impact housing rental prices? Evidence from Spain using fractional integration techniques"
+  ],
+  "prefix": "10.1016",
+  "volume": "179",
+  "author": [
+   {
+    "given": "Sofía",
+    "family": "Borgia",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Manuel",
+    "family": "Monge",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carlos",
+    "family": "Poza",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0005",
+    "series-title": "The perverse effects of rent control: Evidence from a large-scale stringent regulation in Catalonia",
+    "author": "Abel",
+    "year": "2024"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0010",
+    "first-page": "1095",
+    "article-title": "On large-sample estimation for the mean of a stationary random sequence",
+    "author": "Adenstedt",
+    "year": "1974",
+    "journal-title": "The Annals of Statistics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "255",
+    "DOI": "10.1093/biomet/60.2.255",
+    "article-title": "Maximum likelihood identification of Gaussian autoregressive moving average models",
+    "volume": "60",
+    "author": "Akaike",
+    "year": "1973",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0020",
+    "series-title": "Teoría de los derechos fundamentales (traducción de E. GARZÓN VALDÉS)",
+    "author": "Alexy",
+    "year": "2001"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0025",
+    "series-title": "The mismatch between supply and demand determines the behavior of Spain’s real estate market",
+    "author": "Álvarez Ondina",
+    "year": "2024"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0030",
+    "series-title": "Housing markets and structural policies in OECD countries",
+    "author": "Andrews",
+    "year": "2011"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.cities.2026.107628_bb0035",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1086/675536",
+    "article-title": "Housing market spillovers: Evidence from the end of rent control in Cambridge, Massachusetts",
+    "volume": "122",
+    "author": "Autor",
+    "year": "2014",
+    "journal-title": "The Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0040",
+    "series-title": "The housing market in Spain: 2014-2019",
+    "author": "Banco de España",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0045",
+    "series-title": "The housing market in Spain: Recent evolution, risks and accessibility problems",
+    "author": "Banco de España",
+    "year": "2024"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0050",
+    "series-title": "Comments on the Spanish Constitution of 1978, directed by Oscar Alzaga Villamil, Volume IV",
+    "author": "Bassols Coma",
+    "year": "1996"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0055",
+    "doi-asserted-by": "crossref",
+    "first-page": "217",
+    "DOI": "10.1093/biomet/60.2.217",
+    "article-title": "An exponential model for the spectrum of a scalar time series",
+    "volume": "60",
+    "author": "Bloomfield",
+    "year": "1973",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0060",
+    "series-title": "1970: Time series analysis, forecasting and control",
+    "author": "Box",
+    "year": "1970"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0065",
+    "series-title": "Forecasting CPI shelter under falling market-rent growth",
+    "author": "Cotton",
+    "year": "2023"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.cities.2026.107628_bb0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "1194",
+    "DOI": "10.1108/JES-01-2020-0008",
+    "article-title": "Analysis of the effects of (de)regulation on housing prices in Spain 1977-2019",
+    "volume": "48",
+    "author": "De Jorge-Huertas",
+    "year": "2021",
+    "journal-title": "Journal of Economic Studies"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.cities.2026.107628_bb0075",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1257/aer.20181289",
+    "article-title": "The effects of rent control expansion on tenants, landlords, and inequality: Evidence from San Francisco",
+    "volume": "109",
+    "author": "Diamond",
+    "year": "2019",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0080",
+    "series-title": "Monetary policy, housing rents and inflation dynamics",
+    "author": "Dias",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0085",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.2307/1912517",
+    "article-title": "Likelihood ratio statistics for autoregressive time series with a unit root",
+    "volume": "49",
+    "author": "Dickey",
+    "year": "1981",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "366",
+    "key": "10.1016/j.cities.2026.107628_bb0090",
+    "doi-asserted-by": "crossref",
+    "first-page": "427",
+    "DOI": "10.2307/2286348",
+    "article-title": "Distributions of the estimators for autoregressive time series with a unit root",
+    "volume": "74",
+    "author": "Dickey",
+    "year": "1979",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0095",
+    "doi-asserted-by": "crossref",
+    "first-page": "155",
+    "DOI": "10.1016/0165-1765(91)90163-F",
+    "article-title": "On the power of Dickey-Fuller tests against fractional alternatives",
+    "volume": "35",
+    "author": "Diebold",
+    "year": "1991",
+    "journal-title": "Economics Letters"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0105",
+    "series-title": "Microeconomics and behaviour",
+    "author": "Frank",
+    "year": "2025"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.cities.2026.107628_bb0110",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.1111/j.1467-9892.1983.tb00371.x",
+    "article-title": "The estimation and application of long memory time series models",
+    "volume": "4",
+    "author": "Geweke",
+    "year": "1983",
+    "journal-title": "Journal of Time Series Analysis"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0115",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/su13137485",
+    "article-title": "Impact of evictions and tourist apartments on the residential rental market in Spain",
+    "volume": "13",
+    "author": "Gonzalez-Morales",
+    "year": "2021",
+    "journal-title": "Sustainability"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0120",
+    "doi-asserted-by": "crossref",
+    "first-page": "227",
+    "DOI": "10.1016/0304-4076(80)90092-5",
+    "article-title": "Long memory relationships and the aggregation of dynamic models",
+    "volume": "14",
+    "author": "Granger",
+    "year": "1980",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.cities.2026.107628_bb0125",
+    "doi-asserted-by": "crossref",
+    "first-page": "121",
+    "DOI": "10.1016/0304-4076(81)90079-8",
+    "article-title": "Some properties of time series data and their use in econometric model specification",
+    "volume": "16",
+    "author": "Granger",
+    "year": "1981",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.cities.2026.107628_bb0130",
+    "doi-asserted-by": "crossref",
+    "first-page": "15",
+    "DOI": "10.1111/j.1467-9892.1980.tb00297.x",
+    "article-title": "An introduction to long-memory time series models and fractional differencing",
+    "volume": "1",
+    "author": "Granger",
+    "year": "1980",
+    "journal-title": "Journal of Time Series Analysis"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.cities.2026.107628_bb0135",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1016/0165-1765(94)90049-3",
+    "article-title": "On the power of unit root tests against fractional alternatives",
+    "volume": "45",
+    "author": "Hassler",
+    "year": "1994",
+    "journal-title": "Economics Letters"
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.cities.2026.107628_bb0140",
+    "doi-asserted-by": "crossref",
+    "first-page": "1898",
+    "DOI": "10.1029/WR020i012p01898",
+    "article-title": "Modeling persistence in hydrological time series using fractional differencing",
+    "volume": "20",
+    "author": "Hosking",
+    "year": "1981",
+    "journal-title": "Water Resources Research"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0145",
+    "author": "INE"
+   },
+   {
+    "issue": "ahead-of-print",
+    "key": "10.1016/j.cities.2026.107628_bb0150",
+    "article-title": "The rent control paradox: A quasi-experimental evaluation of Spain’s Housing Law 12/2023 in Catalonia (2023–2025)",
+    "volume": "ahead-of-print",
+    "author": "Izquierdo Llanes",
+    "year": "2026",
+    "journal-title": "International Journal of Housing Markets and Analysis"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.cities.2026.107628_bb0155",
+    "first-page": "73",
+    "article-title": "Rent control: Do economists agree?",
+    "volume": "6",
+    "author": "Jenkins",
+    "year": "2009",
+    "journal-title": "Econ Journal Watch"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.cities.2026.107628_bb0160",
+    "doi-asserted-by": "crossref",
+    "first-page": "2667",
+    "DOI": "10.3982/ECTA9299",
+    "article-title": "Likelihood inference for a fractionally cointegrated vector autoregressive model",
+    "volume": "80",
+    "author": "Johansen",
+    "year": "2012",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.cities.2026.107628_bb0165",
+    "doi-asserted-by": "crossref",
+    "first-page": "994",
+    "DOI": "10.1080/10511482.2020.1789889",
+    "article-title": "Long-term, multicountry perspective on rental market regulations",
+    "volume": "30",
+    "author": "Kholodilin",
+    "year": "2020",
+    "journal-title": "Housing Policy Debate"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0170",
+    "article-title": "The impact of governmental regulations on housing market: Findings of a meta-study of empirical literature",
+    "volume": "No. 2113",
+    "author": "Kholodilin",
+    "year": "2025"
+   },
+   {
+    "issue": "1–3",
+    "key": "10.1016/j.cities.2026.107628_bb0175",
+    "doi-asserted-by": "crossref",
+    "first-page": "159",
+    "DOI": "10.1016/0304-4076(92)90104-Y",
+    "article-title": "Testing the null hypothesis of stationarity against the alternative of a unit root",
+    "volume": "54",
+    "author": "Kwiatkowski",
+    "year": "1992",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.cities.2026.107628_bb0180",
+    "doi-asserted-by": "crossref",
+    "first-page": "285",
+    "DOI": "10.1016/0304-4076(95)01741-0",
+    "article-title": "On the power of the KPSS test of stationarity against fractionally-integrated alternatives",
+    "volume": "73",
+    "author": "Lee",
+    "year": "1996",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0185",
+    "doi-asserted-by": "crossref",
+    "first-page": "39",
+    "DOI": "10.1016/0197-3975(93)90003-U",
+    "article-title": "Measuring the urban policy environment: An exploratory analysis using rent controls",
+    "volume": "17",
+    "author": "Malpezzi",
+    "year": "1993",
+    "journal-title": "Habitat International"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0190",
+    "series-title": "Principles of economics",
+    "author": "Mankiw",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0195",
+    "series-title": "Strong demand and short supply shape Spain’s real estate sector",
+    "author": "Montoriol Garriga",
+    "year": "2024"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0200",
+    "doi-asserted-by": "crossref",
+    "first-page": "108",
+    "DOI": "10.1108/IJLBE-03-2017-0013",
+    "article-title": "A legal perspective of current challenges of the Spanish residential rental market",
+    "volume": "9",
+    "author": "Nasarre-Aznar",
+    "year": "2017",
+    "journal-title": "International Journal of Law in the Built Environment"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0205",
+    "doi-asserted-by": "crossref",
+    "first-page": "139",
+    "DOI": "10.1016/0304-3932(82)90012-5",
+    "article-title": "Trends and random walks in macroeconmic time series: Some evidence and implications",
+    "volume": "10",
+    "author": "Nelson",
+    "year": "1982",
+    "journal-title": "Journal of Monetary Economics"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0210",
+    "unstructured": "P9_TA(2021)0020 Access to decent and affordable housing for all European Parliament resolution of 21 January 2021 on access to decent and affordable housing for all (2019/2187(INI))."
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0215",
+    "series-title": "Effectiveness of rent controls: Evidence from Spain",
+    "author": "Pérez García",
+    "year": "2026"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0220",
+    "doi-asserted-by": "crossref",
+    "first-page": "277",
+    "DOI": "10.2307/1913237",
+    "article-title": "Time series regression with a unit root",
+    "author": "Phillips",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0225",
+    "series-title": "Discrete Fourier transforms of fractional processes",
+    "author": "Phillips",
+    "year": "1999"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.cities.2026.107628_bb0230",
+    "doi-asserted-by": "crossref",
+    "first-page": "104",
+    "DOI": "10.1016/j.jeconom.2006.05.017",
+    "article-title": "Unit root log periodogram regression",
+    "volume": "138",
+    "author": "Phillips",
+    "year": "2007",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0235",
+    "doi-asserted-by": "crossref",
+    "first-page": "335",
+    "DOI": "10.1093/biomet/75.2.335",
+    "article-title": "Testing for a unit root in time series regression",
+    "volume": "75",
+    "author": "Phillips",
+    "year": "1988",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0240",
+    "series-title": "La Ley: Revista jurídica española de doctrina, jurisprudencia y bibliografía. ISSN 0211-2744, N° 4, págs",
+    "first-page": "1506",
+    "author": "Rafael Herranz",
+    "year": "2003"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0245",
+    "doi-asserted-by": "crossref",
+    "first-page": "1420",
+    "DOI": "10.1080/01621459.1994.10476881",
+    "article-title": "Efficient tests of nonstationary hypotheses",
+    "volume": "89",
+    "author": "Robinson",
+    "year": "1994",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0250",
+    "doi-asserted-by": "crossref",
+    "first-page": "1630",
+    "DOI": "10.1214/aos/1176324317",
+    "article-title": "Gaussian semi-parametric estimation of long range dependence",
+    "volume": "23",
+    "author": "Robinson",
+    "year": "1995",
+    "journal-title": "Annals of Statistics"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.cities.2026.107628_bb0255",
+    "doi-asserted-by": "crossref",
+    "first-page": "1048",
+    "DOI": "10.1214/aos/1176324636",
+    "article-title": "Log periodogram regression of time series with long range dependence",
+    "volume": "23",
+    "author": "Robinson",
+    "year": "1995",
+    "journal-title": "Annals of Statistics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0260",
+    "doi-asserted-by": "crossref",
+    "first-page": "461",
+    "DOI": "10.1214/aos/1176344136",
+    "article-title": "Estimating the dimension of a model",
+    "volume": "6",
+    "author": "Schwarz",
+    "year": "1978",
+    "journal-title": "The Annals of Statistics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.cities.2026.107628_bb0265",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1016/j.jue.2006.06.004",
+    "article-title": "Out of control: What can we learn from the end of Massachusetts rent control?",
+    "volume": "61",
+    "author": "Sims",
+    "year": "2007",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "1–3",
+    "key": "10.1016/j.cities.2026.107628_bb0270",
+    "doi-asserted-by": "crossref",
+    "first-page": "165",
+    "DOI": "10.1016/0304-4076(92)90084-5",
+    "article-title": "Maximum likelihood estimation of stationary univariate fractionally integrated time series models",
+    "volume": "53",
+    "author": "Sowell",
+    "year": "1992",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.cities.2026.107628_bb0275",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1108/14635780310469102",
+    "article-title": "Determinants of housing prices in Spanish cities",
+    "volume": "21",
+    "author": "Taltavull de La Paz",
+    "year": "2003",
+    "journal-title": "Journal of Property Investment & Finance"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0280",
+    "series-title": "Theory and applications of time series analysis and forecasting. ITISE 2021. Contributions to Statistics",
+    "article-title": "Predicting housing prices for Spanish regions",
+    "author": "Taltavull de La Paz",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.cities.2026.107628_bb0285",
+    "series-title": "The regulation of private tenancies — A multi-country analysis",
+    "author": "Weber",
+    "year": "2017"
+   }
+  ],
+  "container-title": [
+   "Cities"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0264275126008619?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0264275126008619?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T15:33:58Z",
+   "timestamp": 1791214438000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0264275126008619"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "references-count": 56,
+  "alternative-id": [
+   "S0264275126008619"
+  ],
+  "URL": "https://doi.org/10.1016/j.cities.2026.107628",
+  "relation": {},
+  "ISSN": [
+   "0264-2751"
+  ],
+  "issn-type": [
+   {
+    "value": "0264-2751",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "How does regulation impact housing rental prices? Evidence from Spain using fractional integration techniques",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Cities",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.cities.2026.107628",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2026 The Authors. Published by Elsevier Ltd.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "107628"
+ }
+}

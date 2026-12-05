@@ -1,0 +1,153 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T17:14:46Z",
+   "timestamp": 1796404486412,
+   "version": "4.11.3"
+  },
+  "reference-count": 0,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "3",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Quarterly Journal of Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2010,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1162/qjec.2010.125.3.1253",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2010,
+     8,
+     26
+    ]
+   ],
+   "date-time": "2010-08-26T09:37:54Z",
+   "timestamp": 1282815474000
+  },
+  "page": "1253-1296",
+  "source": "Crossref",
+  "is-referenced-by-count": 1813,
+  "title": [
+   "The Geographic Determinants of Housing Supply\n                    <sup>*</sup>"
+  ],
+  "prefix": "10.1093",
+  "volume": "125",
+  "author": [
+   {
+    "given": "Albert",
+    "family": "Saiz",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "286",
+  "container-title": [
+   "Quarterly Journal of Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://academic.oup.com/qje/article-pdf/125/3/1253/5373851/125-3-1253.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2017,
+     8,
+     24
+    ]
+   ],
+   "date-time": "2017-08-24T02:47:18Z",
+   "timestamp": 1503542838000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://academic.oup.com/qje/article-lookup/doi/10.1162/qjec.2010.125.3.1253"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     8
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2010,
+      8
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1162/qjec.2010.125.3.1253"
+  ],
+  "URL": "https://doi.org/10.1162/qjec.2010.125.3.1253",
+  "relation": {},
+  "ISSN": [
+   "0033-5533",
+   "1531-4650"
+  ],
+  "issn-type": [
+   {
+    "value": "0033-5533",
+    "type": "print"
+   },
+   {
+    "value": "1531-4650",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2010,
+     8
+    ]
+   ]
+  }
+ }
+}

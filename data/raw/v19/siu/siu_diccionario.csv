@@ -1,0 +1,34 @@
+columna,descripcion,tabla
+ProvINE,Código INE municipio,areas_desarrollo_mun
+DenoMun,Denominación del municipio,areas_desarrollo_mun
+Planeamiento,Figura del planeamiento y año,areas_desarrollo_mun
+fechaimafo,Año en el que se tomó la imagen que ha servido de base para la fotointerpretación,areas_desarrollo_mun
+munsupadgr,Superficie total suma de todas las Áreas de Suelo de Desarrollo del municipio [según base cartográfica] (m2s),areas_desarrollo_mun
+munpradsnu,Total municipio porcentaje Áreas de Suelo de Desarrollo que no han iniciado la urbanización (%),areas_desarrollo_mun
+munpradusu,Total municipio porcentaje Áreas de Suelo de Desarrollo urbanizadas o en proceso de urbanización o edificadas o en proceso de edificación o desarrollos consolidados (%),areas_desarrollo_mun
+munnumviv,Número total de viviendas previstas en las Áreas de Suelo de Desarrollo del municipio (unidades),areas_desarrollo_mun
+munnvivpnd,Número total de viviendas previstas pendientes de materializar en las Áreas de Suelo de Desarrollo del municipio (unidades),areas_desarrollo_mun
+dens_viv,Número de viviendas por hectárea,areas_desarrollo_mun
+munedifres,Total municipio superficie edificable uso residencial (m2t) en Áreas de Suelo de Desarrollo,areas_desarrollo_mun
+munedrepnd,Total municipio superficie edificable uso residencial pendiente de materializar (m2t) en Áreas de Suelo de Desarrollo,areas_desarrollo_mun
+munedifae,Total municipio superficie edificable uso actividades económicas (m2t) en Áreas de Suelo de Desarrollo,areas_desarrollo_mun
+munedaepnd,Total municipio superficie edificable uso actividades económicas pendiente de materializar (m2t) en Áreas de Suelo de Desarrollo,areas_desarrollo_mun
+munedifind,Total municipio superficie edificable uso industrial (m2t) en Áreas de Suelo de Desarrollo,areas_desarrollo_mun
+munedinpnd,Total municipio superficie edificable uso industrial pendiente de materializar (m2t) en Áreas de Suelo de Desarrollo,areas_desarrollo_mun
+munediftsu,"Total municipio superficie edificable uso terciario total: comercial, oficinas y terciario",areas_desarrollo_mun
+munedtspnd,"Total municipio superficie edificable uso comercial, oficinas y terciario pendiente de materializar (m2t) en Áreas de Suelo de Desarrollo",areas_desarrollo_mun
+Fuente,Fuente de la información,areas_desarrollo_mun
+FechaAct,Fecha (dd/mm/aaaa) de actualización de la información urbanística,areas_desarrollo_mun
+ProvINE,Código INE del municipio,clases_suelo_mun
+DenoMun,Denominación del municipio,clases_suelo_mun
+Planeamiento,Figura de planeamiento y año,clases_suelo_mun
+MunTotSue,Superficie total suma de todas las clases de suelo del municipio,clases_suelo_mun
+MunPrSuCon,Total municipio porcentaje Suelo Urbano Consolidado (%),clases_suelo_mun
+MunPrADes,Total municipio porcentaje Áreas de Suelo de Desarrollo (%),clases_suelo_mun
+MunPrSuNoC,Total municipio porcentaje Suelo Urbano No Consolidado (%),clases_suelo_mun
+MunPrSuzDe,Total municipio porcentaje Suelo Urbanizable Delimitado o Sectorizado (%),clases_suelo_mun
+MunPrSuzNd,Total municipio porcentaje Suelo Urbanizable No Delimitado o Sectorizado (%),clases_suelo_mun
+MunPrSnUzb,Total municipio porcentaje Suelo No Urbanizable (%),clases_suelo_mun
+MunPrOtr,Total municipio porcentaje Sistemas Generales y otros suelos no adscritos (%),clases_suelo_mun
+Fuente,Fuente de la información,clases_suelo_mun
+FechaAct,Fecha (dd/mm/aaaa) de actualización de la información urbanística.,clases_suelo_mun

@@ -1,0 +1,128 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     18
+    ]
+   ],
+   "date-time": "2026-06-18T09:53:26Z",
+   "timestamp": 1781776406374,
+   "version": "3.54.5"
+  },
+  "publisher-location": "Madrid",
+  "reference-count": 0,
+  "publisher": "Banco de España",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "DOI": "10.53479/43565",
+  "type": "report",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     18
+    ]
+   ],
+   "date-time": "2026-06-18T09:05:53Z",
+   "timestamp": 1781773553000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Informe Anual 2025"
+  ],
+  "prefix": "10.53479",
+  "author": [
+   {
+    "name": "Banco de España",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "12603",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     18
+    ]
+   ]
+  },
+  "container-title": [
+   "Informe Anual"
+  ],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     18
+    ]
+   ],
+   "date-time": "2026-06-18T09:05:53Z",
+   "timestamp": 1781773553000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://repositorio.bde.es/handle/123456789/43565"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     18
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.53479/43565",
+  "relation": {},
+  "ISSN": [
+   "1579-8615",
+   "0067-3315"
+  ],
+  "issn-type": [
+   {
+    "value": "1579-8615",
+    "type": "electronic"
+   },
+   {
+    "value": "0067-3315",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     18
+    ]
+   ]
+  }
+ }
+}

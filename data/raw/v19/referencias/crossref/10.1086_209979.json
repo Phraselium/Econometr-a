@@ -1,0 +1,368 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T21:40:25Z",
+   "timestamp": 1796161225726,
+   "version": "4.11.3"
+  },
+  "reference-count": 37,
+  "publisher": "University of Chicago Press",
+  "issue": "1",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Labor Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2001,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1086/209979",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2002,
+     7,
+     26
+    ]
+   ],
+   "date-time": "2002-07-26T17:09:45Z",
+   "timestamp": 1027703385000
+  },
+  "page": "22-64",
+  "source": "Crossref",
+  "is-referenced-by-count": 1417,
+  "title": [
+   "Immigrant Inflows, Native Outflows, and the Local Labor Market Impacts of Higher Immigration"
+  ],
+  "prefix": "10.1086",
+  "volume": "19",
+  "author": [
+   {
+    "given": "David",
+    "family": "Card",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "200",
+  "reference": [
+   {
+    "key": "p_n_2",
+    "volume-title": "and Friedberg and Hunt",
+    "author": "Borjas",
+    "year": "1994"
+   },
+   {
+    "key": "p_n_4",
+    "volume-title": "who simulates the effects of immigration on the relative wages of different education groups under various assumptions about technology",
+    "author": "Jaeger",
+    "year": "1995"
+   },
+   {
+    "key": "p_n_8",
+    "volume-title": "compare the relative wages of different cohorts of immigrants within cities: their approach is, therefore, quite similar to the one in this article",
+    "author": "Topel",
+    "year": "1991"
+   },
+   {
+    "key": "p_n_11",
+    "volume-title": "consider a more general technology in their analysis of the role of demand shifts in wage inequality, although they reach substantially the same conclusions as Bound and Johnson",
+    "author": "Murphy",
+    "year": "1992"
+   },
+   {
+    "key": "p_n_18",
+    "volume-title": "e.g., Katz and Murphy",
+    "year": "1992"
+   },
+   {
+    "key": "p_n_22",
+    "volume-title": "Other cities with high inflow rates are San Francisco",
+    "author": "Anaheim-Santa Ana CA"
+   },
+   {
+    "key": "p_n_38",
+    "volume-title": "also obtains relatively large elasticities of substitution",
+    "author": "Jaeger",
+    "year": "1995"
+   },
+   {
+    "key": "p_n_39",
+    "volume-title": "average wages are significantly higher in cities with high overall immigrant inflow rates (see table A1). This is consistent with the existing literature, e.g., with Schoeni",
+    "year": "1996"
+   },
+   {
+    "key": "p_34",
+    "volume-title": "Immigration, Trade and Labor, edited by John M",
+    "author": "Altonji Joseph G",
+    "year": "1991"
+   },
+   {
+    "key": "p_35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/298213"
+   },
+   {
+    "key": "p_36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/001979398704000305"
+   },
+   {
+    "key": "p_38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7208/chicago/9780226066707.001.0001"
+   },
+   {
+    "key": "p_39",
+    "volume-title": "5454",
+    "year": "1996"
+   },
+   {
+    "key": "p_40",
+    "first-page": "371",
+    "volume": "82",
+    "author": "Bound John",
+    "year": "1992",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "p_41",
+    "first-page": "292",
+    "volume": "81",
+    "author": "Butcher Kristin F",
+    "year": "1991",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "p_42",
+    "volume-title": "Working Paper no. 6630",
+    "author": "Butcher Kristin F",
+    "year": "1998"
+   },
+   {
+    "key": "p_43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/001979399004300205"
+   },
+   {
+    "key": "p_45",
+    "volume-title": "MA: National Bureau of Economic Research",
+    "author": "Cambridge",
+    "year": "1997"
+   },
+   {
+    "key": "p_46",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/136408"
+   },
+   {
+    "key": "p_47",
+    "volume-title": "Immigration and the Work Force: Economic Consequences for the United States and Source Areas, edited by George J",
+    "author": "Filer Randall K",
+    "year": "1992"
+   },
+   {
+    "key": "p_48",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/BF02208119"
+   },
+   {
+    "key": "p_50",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/jep.9.2.23"
+   },
+   {
+    "key": "p_51",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/260267"
+   },
+   {
+    "key": "p_52",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1923944"
+   },
+   {
+    "key": "p_53",
+    "volume-title": "Working Paper no. 273.",
+    "author": "Jaeger David A",
+    "year": "1995"
+   },
+   {
+    "key": "p_54",
+    "volume-title": "Handbook of Labor Economics",
+    "volume": "3",
+    "author": "Johnson George",
+    "year": "1999"
+   },
+   {
+    "key": "p_55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2118324"
+   },
+   {
+    "key": "p_56",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2118323"
+   },
+   {
+    "key": "p_57",
+    "volume-title": "Immigration, Trade and Labor, edited by John M",
+    "author": "LaLonde Robert J",
+    "year": "1991"
+   },
+   {
+    "key": "p_58",
+    "volume-title": "The Heckscher-Ohlin Model in Theory and Practice. Princeton Studies in International Finance",
+    "volume": "77",
+    "author": "Leamer Edward E",
+    "year": "1995"
+   },
+   {
+    "key": "p_59",
+    "first-page": "1333",
+    "volume": "30",
+    "author": "Levy Frank",
+    "year": "1992",
+    "journal-title": "Journal of Economic Literature"
+   },
+   {
+    "key": "p_60",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0165-1765(95)00778-4"
+   },
+   {
+    "key": "p_61",
+    "volume-title": "Unpublished manuscript.",
+    "author": "Schoeni Robert F",
+    "year": "1996"
+   },
+   {
+    "key": "p_62",
+    "volume-title": "SB/94-9.",
+    "author": "United States Department of Commerce Bureau of the Census.",
+    "year": "1994"
+   },
+   {
+    "key": "p_63",
+    "volume-title": "The Migratory Response of Native Born Workers to the Presence of Immigrants in the Labor Market",
+    "author": "White Michael J",
+    "year": "1993"
+   },
+   {
+    "key": "p_64",
+    "volume-title": "Unpublished manuscript.",
+    "author": "White Michael J",
+    "year": "1994"
+   },
+   {
+    "key": "p_65",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/144449"
+   }
+  ],
+  "container-title": [
+   "Journal of Labor Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.journals.uchicago.edu/doi/pdf/10.1086/209979",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     7
+    ]
+   ],
+   "date-time": "2018-04-07T01:07:36Z",
+   "timestamp": 1523063256000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.journals.uchicago.edu/doi/10.1086/209979"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2001,
+     1
+    ]
+   ]
+  },
+  "references-count": 37,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      2001,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1086/209979"
+  ],
+  "URL": "https://doi.org/10.1086/209979",
+  "relation": {},
+  "ISSN": [
+   "0734-306X",
+   "1537-5307"
+  ],
+  "issn-type": [
+   {
+    "value": "0734-306X",
+    "type": "print"
+   },
+   {
+    "value": "1537-5307",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2001,
+     1
+    ]
+   ]
+  }
+ }
+}

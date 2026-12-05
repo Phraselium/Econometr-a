@@ -1,0 +1,937 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ],
+   "date-time": "2026-11-24T06:04:14Z",
+   "timestamp": 1795500254615,
+   "version": "4.11.0"
+  },
+  "reference-count": 71,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2024-09-01T00:00:00Z",
+     "timestamp": 1725148800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2024-09-01T00:00:00Z",
+     "timestamp": 1725148800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       13
+      ]
+     ],
+     "date-time": "2024-08-13T00:00:00Z",
+     "timestamp": 1723507200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     9
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jue.2024.103689",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     23
+    ]
+   ],
+   "date-time": "2024-08-23T04:38:05Z",
+   "timestamp": 1724387885000
+  },
+  "page": "103689",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 36,
+  "special_numbering": "C",
+  "title": [
+   "Making housing affordable? The local effects of relaxing land-use regulation"
+  ],
+  "prefix": "10.1016",
+  "volume": "143",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-1128-4240",
+    "authenticated-orcid": false,
+    "given": "Simon",
+    "family": "Büchler",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3904-7012",
+    "authenticated-orcid": false,
+    "given": "Elena",
+    "family": "Lutz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jue.2024.103689_b1",
+    "series-title": "Estimating the Economic Value of Zoning Reform",
+    "author": "Anagol",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b2",
+    "first-page": "1",
+    "article-title": "Local effects of large new apartment buildings in low-income areas",
+    "author": "Asquith",
+    "year": "2021",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2024.103689_b3",
+    "doi-asserted-by": "crossref",
+    "first-page": "597",
+    "DOI": "10.1111/rssb.12268",
+    "article-title": "Approximate residual balancing: Debiased inference of average treatment effects in high dimensions",
+    "volume": "80",
+    "author": "Athey",
+    "year": "2018",
+    "journal-title": "J. R. Stat. Soc. Ser. B Stat. Methodol."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b4",
+    "series-title": "The costs of housing regulation: Evidence from generative regulatory measurement",
+    "author": "Bartik",
+    "year": "2023"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2024.103689_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "25",
+    "DOI": "10.1080/10511482.2018.1476899",
+    "article-title": "Supply skepticism: Housing supply and affordability",
+    "volume": "29",
+    "author": "Been",
+    "year": "2019",
+    "journal-title": "Hous. Policy Debate"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2024.103689_b6",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1016/j.regsciurbeco.2004.02.004",
+    "article-title": "Analyzing building-height restrictions: Predicted impacts and welfare costs",
+    "volume": "35",
+    "author": "Bertaud",
+    "year": "2005",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b7",
+    "series-title": "Revisiting Event Study Designs",
+    "author": "Borusyak",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b8",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1093/restud/rdae007",
+    "article-title": "Revisiting event study designs: Robust and efficient estimation",
+    "author": "Borusyak",
+    "year": "2024",
+    "journal-title": "Rev. Econ. Stud."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b9",
+    "doi-asserted-by": "crossref",
+    "first-page": "286",
+    "DOI": "10.1016/0094-1190(81)90002-4",
+    "article-title": "The short-run comparative statics of a rental housing market",
+    "volume": "10",
+    "author": "Braid",
+    "year": "1981",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b10",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2022.103528",
+    "article-title": "JUE Insight: City-wide effects of new housing supply: Evidence from moving chains",
+    "author": "Bratu",
+    "year": "2023",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2020.103239",
+    "article-title": "Stringency of land-use regulation: Building heights in US cities",
+    "volume": "116",
+    "author": "Brueckner",
+    "year": "2020",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jue.2024.103689_b12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1059",
+    "DOI": "10.1093/jeg/lbad009",
+    "article-title": "Quantifying land-use regulation and its determinants",
+    "volume": "23",
+    "author": "Büchler",
+    "year": "2023",
+    "journal-title": "J. Econ. Geogr."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b13",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2021.103370",
+    "article-title": "The amplifying effect of capitalization rates on housing supply",
+    "volume": "126",
+    "author": "Büchler",
+    "year": "2021",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b14",
+    "series-title": "On the value of market signals: Evidence from commercial real estate redevelopment",
+    "author": "Büchler",
+    "year": "2023"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2024.103689_b15",
+    "doi-asserted-by": "crossref",
+    "first-page": "200",
+    "DOI": "10.1016/j.jeconom.2020.12.001",
+    "article-title": "Difference-in-differences with multiple time periods",
+    "volume": "225",
+    "author": "Callaway",
+    "year": "2021",
+    "journal-title": "J. Econometrics"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b16",
+    "series-title": "How to increase housing affordability: Understanding local deterrents to building multifamily housing",
+    "author": "Chiumenti",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b17",
+    "unstructured": "Damiano, A., Frenier, C., 2020. Build Baby Build? Housing Submarkets and the Effects of New Construction on Existing Rents. University of Minnesota Center for Urban and Regional Affairs Working Paper."
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.jue.2024.103689_b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "2964",
+    "DOI": "10.1257/aer.20181169",
+    "article-title": "Two-way fixed effects estimators with heterogeneous treatment effects",
+    "volume": "110",
+    "author": "De Chaisemartin",
+    "year": "2020",
+    "journal-title": "Amer. Econ. Rev."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "1063",
+    "DOI": "10.1086/701354",
+    "article-title": "Who wants affordable housing in their backyard? An equilibrium analysis of low-income property development",
+    "volume": "127",
+    "author": "Diamond",
+    "year": "2019",
+    "journal-title": "J. Polit. Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b20",
+    "doi-asserted-by": "crossref",
+    "first-page": "4",
+    "DOI": "10.1016/j.jhe.2017.12.002",
+    "article-title": "Institutional settings and urban sprawl: Evidence from Europe",
+    "volume": "42",
+    "author": "Ehrlich",
+    "year": "2018",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2024.103689_b21",
+    "doi-asserted-by": "crossref",
+    "first-page": "157",
+    "DOI": "10.17310/ntj.2001.1.08",
+    "article-title": "Homevoters, municipal corporate governance, and the benefit view of the property tax",
+    "volume": "54",
+    "author": "Fischel",
+    "year": "2001",
+    "journal-title": "Natl. Tax J."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b22",
+    "series-title": "The Homevoter Hypothesis: How Home Values Influence Local Government Taxation, School Finance, and Land-Use Policies",
+    "author": "Fischel",
+    "year": "2002"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b23",
+    "doi-asserted-by": "crossref",
+    "first-page": "758",
+    "DOI": "10.1177/1078087418824672",
+    "article-title": "Upzoning Chicago: Impacts of a zoning reform on property values and housing construction",
+    "volume": "56",
+    "author": "Freemark",
+    "year": "2020",
+    "journal-title": "Urban Aff. Rev."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.jue.2024.103689_b24",
+    "doi-asserted-by": "crossref",
+    "first-page": "761",
+    "DOI": "10.1093/aje/kwq439",
+    "article-title": "Doubly robust estimation of causal effects",
+    "volume": "173",
+    "author": "Funk",
+    "year": "2011",
+    "journal-title": "Am. J. Epidemiol."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "76",
+    "DOI": "10.1016/j.jue.2017.07.002",
+    "article-title": "Why has regional income convergence in the US declined?",
+    "volume": "102",
+    "author": "Ganong",
+    "year": "2017",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2024.103689_b26",
+    "doi-asserted-by": "crossref",
+    "first-page": "224",
+    "DOI": "10.1016/j.landusepol.2008.02.010",
+    "article-title": "Containing urban sprawl—Evaluating effectiveness of urban growth boundaries set by the Swiss Land Use Plan",
+    "volume": "26",
+    "author": "Gennaio",
+    "year": "2009",
+    "journal-title": "Land Use Policy"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2024.103689_b27",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1257/jep.32.1.3",
+    "article-title": "The economic implications of housing supply",
+    "volume": "32",
+    "author": "Glaeser",
+    "year": "2018",
+    "journal-title": "J. Econ. Perspect."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b28",
+    "doi-asserted-by": "crossref",
+    "first-page": "265",
+    "DOI": "10.1016/j.jue.2008.06.003",
+    "article-title": "The causes and consequences of land use regulation: Evidence from greater Boston",
+    "volume": "65",
+    "author": "Glaeser",
+    "year": "2009",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b29",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2021.103759",
+    "article-title": "Spillover effects from new housing supply",
+    "volume": "92",
+    "author": "González-Pampillón",
+    "year": "2022",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b30",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jeconom.2021.03.014",
+    "article-title": "Difference-in-differences with variation in treatment timing",
+    "author": "Goodman-Bacon",
+    "year": "2021",
+    "journal-title": "J. Econometrics"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b31",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2023.103555",
+    "article-title": "The impact of upzoning on housing construction in Auckland",
+    "volume": "136",
+    "author": "Greenaway-McGrevy",
+    "year": "2023",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b32",
+    "doi-asserted-by": "crossref",
+    "first-page": "45",
+    "DOI": "10.1016/j.jpubeco.2013.02.001",
+    "article-title": "Endogenous gentrification and housing price dynamics",
+    "volume": "100",
+    "author": "Guerrieri",
+    "year": "2013",
+    "journal-title": "J. Public Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2024.103689_b33",
+    "first-page": "167",
+    "article-title": "Superstar cities",
+    "volume": "5",
+    "author": "Gyourko",
+    "year": "2013",
+    "journal-title": "Am. Econ. J.: Econ. Policy"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b34",
+    "series-title": "Handbook of Regional and Urban Economics",
+    "doi-asserted-by": "crossref",
+    "first-page": "1289",
+    "DOI": "10.1016/B978-0-444-59531-7.00019-3",
+    "article-title": "Regulation and housing supply",
+    "volume": "Vol. 5",
+    "author": "Gyourko",
+    "year": "2015"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b35",
+    "doi-asserted-by": "crossref",
+    "first-page": "473",
+    "DOI": "10.1017/S0003055418000035",
+    "article-title": "When do renters behave like homeowners? High rent, price anxiety, and NIMBYism",
+    "volume": "112",
+    "author": "Hankinson",
+    "year": "2018",
+    "journal-title": "Am. Political Sci. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b36",
+    "series-title": "Planning regulations: Two tests to determine if we have confused the cure with the disease",
+    "author": "Harris",
+    "year": "2024"
+   },
+   {
+    "issue": "591",
+    "key": "10.1016/j.jue.2024.103689_b37",
+    "doi-asserted-by": "crossref",
+    "first-page": "358",
+    "DOI": "10.1111/ecoj.12213",
+    "article-title": "The impact of supply constraints on house prices in England",
+    "volume": "126",
+    "author": "Hilber",
+    "year": "2016",
+    "journal-title": "Econ. J."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b38",
+    "doi-asserted-by": "crossref",
+    "first-page": "405",
+    "DOI": "10.1017/pan.2020.33",
+    "article-title": "On the use of two-way fixed effects regression models for causal inference with panel data",
+    "volume": "29",
+    "author": "Imai",
+    "year": "2021",
+    "journal-title": "Political Anal."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b39",
+    "series-title": "Die Siedlungsentwicklung nach innen umsetzen",
+    "author": "Kanton Zurich",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b40",
+    "series-title": "Bevölkerung in Zahlen",
+    "author": "Kanton Zürich",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b41",
+    "series-title": "Wohnungsmieten",
+    "author": "Kanton Zurich",
+    "year": "2023"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2024.103689_b42",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.1257/aer.20150501",
+    "article-title": "No price like home: Global house prices, 1870-2012",
+    "volume": "107",
+    "author": "Knoll",
+    "year": "2017",
+    "journal-title": "Amer. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b43",
+    "series-title": "Reclaiming local control: School finance reforms and housing supply restrictions",
+    "author": "Krimmel",
+    "year": "2021"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b44",
+    "doi-asserted-by": "crossref",
+    "first-page": "232",
+    "DOI": "10.1080/01944366508978170",
+    "article-title": "Housing policy goals and the turnover of housing",
+    "volume": "31",
+    "author": "Kristof",
+    "year": "1965",
+    "journal-title": "J. Am Inst Plan."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jue.2024.103689_b45",
+    "doi-asserted-by": "crossref",
+    "first-page": "1309",
+    "DOI": "10.1093/jeg/lbab034",
+    "article-title": "Do new housing units in your backyard raise your rents?",
+    "volume": "22",
+    "author": "Li",
+    "year": "2022",
+    "journal-title": "J. Econ. Geogr."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b46",
+    "series-title": "The Effect of Rezoning on Local Housing Supply and Demand: Evidence from New York City",
+    "author": "Liao",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b47",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2024.104023",
+    "article-title": "Do households value lower density: Theory, evidence, and implications from Washington, DC",
+    "author": "Lin",
+    "year": "2024",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b48",
+    "article-title": "Creating inequality in access to public transit? Densification, gentrification, and displacement",
+    "author": "Lutz",
+    "year": "2024",
+    "journal-title": "Environ. Plan. B"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2024.103689_b49",
+    "doi-asserted-by": "crossref",
+    "first-page": "919",
+    "DOI": "10.1016/j.landusepol.2008.11.004",
+    "article-title": "Institutional causes of urban and rural sprawl in Switzerland",
+    "volume": "26",
+    "author": "Mann",
+    "year": "2009",
+    "journal-title": "Land Use Policy"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b50",
+    "article-title": "JUE Insight: the effect of new market-rate housing construction on the low-income housing market",
+    "author": "Mast",
+    "year": "2021",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b51",
+    "doi-asserted-by": "crossref",
+    "first-page": "573",
+    "DOI": "10.1016/j.jue.2008.06.002",
+    "article-title": "Changes in the distribution of house prices over time: Structural characteristics, neighborhood, or coefficients?",
+    "volume": "64",
+    "author": "McMillen",
+    "year": "2008",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b52",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2018.03.007",
+    "article-title": "The effect of housing supply regulation on housing affordability: A review",
+    "volume": "80",
+    "author": "Molloy",
+    "year": "2020",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2024.103689_b53",
+    "doi-asserted-by": "crossref",
+    "first-page": "154",
+    "DOI": "10.1257/mic.6.1.154",
+    "article-title": "On the political economy of urban growth: Homeownership versus affordability",
+    "volume": "6",
+    "author": "Ortalo-Magné",
+    "year": "2014",
+    "journal-title": "Am. Econ. J. Microecon."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b54",
+    "series-title": "Local causes and aggregate implications of land use regulation",
+    "author": "Parkhomenko",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b55",
+    "article-title": "Does building new housing cause displacement?: The supply and demand effects of construction in san francisco",
+    "author": "Pennington",
+    "year": "2021",
+    "journal-title": "The Supply and Demand Effects of Construction in San Francisco (June 15, 2021)"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jue.2024.103689_b56",
+    "doi-asserted-by": "crossref",
+    "first-page": "601",
+    "DOI": "10.1016/0166-0462(94)02059-0",
+    "article-title": "The theory and estimation of endogenous zoning",
+    "volume": "24",
+    "author": "Pogodzinski",
+    "year": "1994",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2024.103689_b57",
+    "doi-asserted-by": "crossref",
+    "first-page": "687",
+    "DOI": "10.1257/aer.104.2.687",
+    "article-title": "Are private markets and filtering a viable source of low-income housing? Estimates from a “repeat income” model",
+    "volume": "104",
+    "author": "Rosenthal",
+    "year": "2014",
+    "journal-title": "Amer. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b58",
+    "doi-asserted-by": "crossref",
+    "first-page": "2001",
+    "DOI": "10.1016/S1574-0080(99)80016-9",
+    "article-title": "Sorting and voting: A review of the literature on urban public finance",
+    "volume": "3",
+    "author": "Ross",
+    "year": "1999",
+    "journal-title": "Handb. Reg. Urban Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b59",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "The geographic determinants of housing supply",
+    "volume": "125",
+    "author": "Saiz",
+    "year": "2010",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.jue.2024.103689_b60",
+    "doi-asserted-by": "crossref",
+    "first-page": "1231",
+    "DOI": "10.1080/09654313.2020.1840522",
+    "article-title": "The compliance of land-use planning with strategic spatial planning–Insights from Zurich, Switzerland",
+    "volume": "29",
+    "author": "Schmid",
+    "year": "2021",
+    "journal-title": "Eur. Plan. Stud."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2024.103689_b61",
+    "doi-asserted-by": "crossref",
+    "first-page": "441",
+    "DOI": "10.1080/01944360903146806",
+    "article-title": "31 Flavors of inclusionary zoning: Comparing policies from San Francisco, Washington, DC, and suburban Boston",
+    "volume": "75",
+    "author": "Schuetz",
+    "year": "2009",
+    "journal-title": "J. Am. Plan. Assoc."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b62",
+    "series-title": "Developing an Inventory and Typology of Land-Use Planning Systems and Policy Instruments in OECD Countries",
+    "author": "Silva",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b63",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1177/00420980231159500",
+    "article-title": "Land-use reforms and housing costs: Does allowing for increased density lead to greater affordability?",
+    "author": "Stacy",
+    "year": "2023",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b64",
+    "series-title": "Bauordnung der Stadt Zurich",
+    "author": "Stadt Zurich Hochbaudepartement",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b65",
+    "unstructured": "Strezhnev, A., 2018. Semiparametric weighting estimators for multi-period difference-in-differences designs. In: Annual Conference of the American Political Science Association, August. Vol. 30."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2024.103689_b66",
+    "doi-asserted-by": "crossref",
+    "first-page": "175",
+    "DOI": "10.1016/j.jeconom.2020.09.006",
+    "article-title": "Estimating dynamic treatment effects in event studies with heterogeneous treatment effects",
+    "volume": "225",
+    "author": "Sun",
+    "year": "2021",
+    "journal-title": "J. Econometrics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2024.103689_b67",
+    "doi-asserted-by": "crossref",
+    "first-page": "147",
+    "DOI": "10.2307/1913691",
+    "article-title": "Quality, commodity hierarchies, and housing markets",
+    "volume": "42",
+    "author": "Sweeney",
+    "year": "1974",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2024.103689_b68",
+    "doi-asserted-by": "crossref",
+    "first-page": "443",
+    "DOI": "10.1017/S0003055419000844",
+    "article-title": "The geography of inequality: How land use regulation produces segregation",
+    "volume": "114",
+    "author": "Trounstine",
+    "year": "2020",
+    "journal-title": "Am. Political Sci. Rev."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2024.103689_b69",
+    "doi-asserted-by": "crossref",
+    "first-page": "337",
+    "DOI": "10.1080/02673039708720900",
+    "article-title": "Home ownership and rent control in Switzerland",
+    "volume": "12",
+    "author": "Werczberger",
+    "year": "1997",
+    "journal-title": "Hous. Stud."
+   },
+   {
+    "key": "10.1016/j.jue.2024.103689_b70",
+    "series-title": "Does land use regulation lower the average price of housing in cities?",
+    "author": "Yezer",
+    "year": "2024"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jue.2024.103689_b71",
+    "doi-asserted-by": "crossref",
+    "first-page": "571",
+    "DOI": "10.1016/j.regsciurbeco.2011.06.002",
+    "article-title": "The impact of minimum lot size regulations on house prices in Eastern Massachusetts",
+    "volume": "41",
+    "author": "Zabel",
+    "year": "2011",
+    "journal-title": "Reg. Sci. Urban Econ."
+   }
+  ],
+  "container-title": [
+   "Journal of Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119024000597?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119024000597?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     24
+    ]
+   ],
+   "date-time": "2025-01-24T10:21:18Z",
+   "timestamp": 1737714078000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094119024000597"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9
+    ]
+   ]
+  },
+  "references-count": 71,
+  "alternative-id": [
+   "S0094119024000597"
+  ],
+  "URL": "https://doi.org/10.1016/j.jue.2024.103689",
+  "relation": {},
+  "ISSN": [
+   "0094-1190"
+  ],
+  "issn-type": [
+   {
+    "value": "0094-1190",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     9
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Making housing affordable? The local effects of relaxing land-use regulation",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jue.2024.103689",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2024 The Author(s). Published by Elsevier Inc.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103689"
+ }
+}

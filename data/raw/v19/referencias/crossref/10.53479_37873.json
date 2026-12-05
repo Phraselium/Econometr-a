@@ -1,0 +1,201 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     31
+    ]
+   ],
+   "date-time": "2026-07-31T01:14:07Z",
+   "timestamp": 1785460447162,
+   "version": "3.56.0"
+  },
+  "publisher-location": "Madrid",
+  "reference-count": 8,
+  "publisher": "Banco de España",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "abstract": "<jats:p>Este documento describe la evolución del mercado de la vivienda residencial en la economía española considerando una perspectiva temporal amplia. Asimismo, este trabajo complementa los principales análisis sobre dicho mercado a los que se hace referencia en el capítulo 4 del Informe Anual 2023 del Banco de España y en el Documento Ocasional 2432, que examina la evolución del mercado del alquiler residencial. La evidencia presentada muestra un notable dinamismo del mercado de la vivienda, en términos de compraventas y precios medios, desde la recuperación económica iniciada en 2014. En el período más reciente, el incremento acumulado de las compraventas se basaría, en buena medida, en el crecimiento demográfico y en la demanda de no residentes. En este contexto, el limitado crecimiento de la oferta de vivienda nueva habría contribuido a sostener el aumento de los precios. Al mismo tiempo, se documentan una recuperación de los flujos de crédito hipotecario y unas condiciones financieras holgadas hasta 2021. Estos desarrollos han sido compatibles con un notable desendeudamiento de los hogares y con la corrección de los desequilibrios acumulados en el mercado inmobiliario durante la primera década del siglo XXI. Además, las vulnerabilidades y los riesgos para la estabilidad financiera asociados al mercado de la vivienda en España se encuentran actualmente contenidos. A esta contención ha contribuido, entre otros factores, la aplicación durante la última década de estándares crediticios más exigentes que los prevalentes antes de la crisis financiera global. La comparación de los indicadores de actividad, precios y crédito inmobiliario con los de las principales economías avanzadas muestra una elevada heterogeneidad en las tendencias observadas y sugiere que el tamaño relativo del mercado de la vivienda residencial en España no se encontraría sobredimensionado.</jats:p>",
+  "DOI": "10.53479/37873",
+  "type": "report",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2024-10-16T09:45:14Z",
+   "timestamp": 1729071914000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+   "El mercado de la vivienda residencial en España: evolución reciente y comparación internacional"
+  ],
+  "prefix": "10.53479",
+  "author": [
+   {
+    "given": "Andrés",
+    "family": "Lajer Baron",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "BANCO DE ESPAÑA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "López Rodríguez",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "BANCO DE ESPAÑA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lucio",
+    "family": "San Juan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "BANCO DE ESPAÑA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "12603",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     16
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref01",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Alves, Pana, Carmen Broto, María Gil y Matías Lamas. (2023). “Indicadores de riesgos yvulnerabilidades en el mercado de la vivienda en España”. Documentos Ocasionales, 2314,Banco de España. https://doi.org/10.53479/33154",
+    "DOI": "10.53479/33154"
+   },
+   {
+    "key": "ref02",
+    "unstructured": "Banco de España. (2024). “Capítulo 4. El mercado de la vivienda en España: evolución reciente,riesgos y problemas de accesibilidad”. En Banco de España, Informe Anual 2023, pp. 230-300. https://repositorio.bde.es/handle/123456789/36492"
+   },
+   {
+    "key": "ref03",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Cuadrado, Pilar, Ángel Luis Gómez y Teresa Sastre. (2024). “Una caracterización de los flujosmigratorios hacia España y otros países de la Unión Europea”. Boletín Económico - Bancode España, 2024/T3, 06. https://doi.org/10.53479/37372",
+    "DOI": "10.53479/37372"
+   },
+   {
+    "key": "ref04",
+    "unstructured": "European Systemic Risk Board. (2024). Follow-up report on vulnerabilities in the residentialreal estate sectors of the EEA countries. https://www.esrb.europa.eu/pub/pdf/reports/esrb.report.vulnerabilitiesresidentialrealestatesectors202402~df77b00f9a.en.pdf?d862a6be57d42a021d79e3e16cfd305b"
+   },
+   {
+    "key": "ref05",
+    "unstructured": "Instituto Nacional de Estadística. (2024). Estadística Continua de Población. https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177095&menu=ultiDatos&idp=1254735572981"
+   },
+   {
+    "key": "ref06",
+    "unstructured": "Khametshin, Dmitry, David López Rodríguez y Luis Pérez García. (2024). “El mercado del alquilerde vivienda residencial en España: evolución reciente, determinantes e indicadores deesfuerzo”. Documentos Ocasionales, 2432, Banco de España."
+   },
+   {
+    "key": "ref07",
+    "unstructured": "OCDE. (2024). Analytical house price indicators. OECD Data Explorer. https://data-explorer.oecd.org/vis?df[ds]=DisseminateFinalDMZ&df[id]=DSD_AN_HOUSE_PRICES %40DF_HOUSE_PRICES&df[ag]=OECD.ECO.MPD&dq=.Q.RHP.&lom=LASTNPERIODS&lo=20&to[TIME_PERIOD]=false"
+   },
+   {
+    "key": "ref08",
+    "doi-asserted-by": "crossref",
+    "unstructured": "San Juan, Lucio. (2023). “El desajuste entre la oferta y la demanda de vivienda, y su relacióncon los precios”. Boletín Económico - Banco de España, 2023/T2, 09. https://doi.org/10.53479/30189",
+    "DOI": "10.53479/30189"
+   }
+  ],
+  "container-title": [
+   "Documentos Ocasionales"
+  ],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2024-10-16T09:45:24Z",
+   "timestamp": 1729071924000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://repositorio.bde.es/handle/123456789/37873"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     16
+    ]
+   ]
+  },
+  "references-count": 8,
+  "URL": "https://doi.org/10.53479/37873",
+  "relation": {},
+  "ISSN": [
+   "1696-2230"
+  ],
+  "issn-type": [
+   {
+    "value": "1696-2230",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     16
+    ]
+   ]
+  }
+ }
+}

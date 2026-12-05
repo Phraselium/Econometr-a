@@ -1,0 +1,544 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     21
+    ]
+   ],
+   "date-time": "2026-05-21T14:05:31Z",
+   "timestamp": 1779372331483,
+   "version": "3.53.1"
+  },
+  "reference-count": 25,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2026-06-01T00:00:00Z",
+     "timestamp": 1780272000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100006966",
+    "name": "New York University Furman Center for Real Estate and Urban Policy",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100006966",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000875",
+    "name": "The Pew Charitable Trusts",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100000875",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003803",
+    "name": "The University of Hong Kong",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100003803",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.regsciurbeco.2026.104219",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ],
+   "date-time": "2026-03-10T07:19:44Z",
+   "timestamp": 1773127184000
+  },
+  "page": "104219",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "special_numbering": "C",
+  "title": [
+   "Upzoning with strings attached: Evidence from Seattle’s affordable housing mandate"
+  ],
+  "prefix": "10.1016",
+  "volume": "119",
+  "author": [
+   {
+    "given": "Jacob",
+    "family": "Krimmel",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2421-8675",
+    "authenticated-orcid": false,
+    "given": "Betty X.",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b1",
+    "series-title": "Cities start to question an American ideal: A house with a yard on every lot",
+    "author": "Badger",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b2",
+    "series-title": "Seattle struck a ‘grand bargain’ on housing. Now city hall is reviewing the initial results",
+    "author": "Beekman",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b3",
+    "article-title": "Supply skepticism revisited",
+    "author": "Been",
+    "year": "2023",
+    "journal-title": "NYU Law Econ. Res. Pap. Forthcom."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b4",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2024.103689",
+    "article-title": "Making housing affordable? The local effects of relaxing land-use regulation",
+    "volume": "143",
+    "author": "Büchler",
+    "year": "2024",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b5",
+    "article-title": "Exploring the impacts of zoning and upzoning on housing development: A quasi-experimental analysis at the parcel level",
+    "author": "Dong",
+    "year": "2021",
+    "journal-title": "J. Plan. Educ. Res."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b6",
+    "article-title": "Housing prices and land use regulations: A study of 250 major US cities",
+    "volume": "2008",
+    "author": "Eicher",
+    "year": "2008",
+    "journal-title": "Northwest J. Bus. Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.regsciurbeco.2026.104219_b7",
+    "doi-asserted-by": "crossref",
+    "first-page": "758",
+    "DOI": "10.1177/1078087418824672",
+    "article-title": "Upzoning Chicago: Impacts of a zoning reform on property values and housing construction",
+    "volume": "56",
+    "author": "Freemark",
+    "year": "2020",
+    "journal-title": "Urban Aff. Rev."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.regsciurbeco.2026.104219_b8",
+    "doi-asserted-by": "crossref",
+    "first-page": "548",
+    "DOI": "10.1177/08854122231166961",
+    "article-title": "Zoning change: Upzonings, downzonings, and their impacts on residential construction, housing costs, and neighborhood demographics",
+    "volume": "38",
+    "author": "Freemark",
+    "year": "2023",
+    "journal-title": "J. Plan. Lit."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b9",
+    "series-title": "The impact of zoning on housing affordability",
+    "author": "Glaeser",
+    "year": "2002"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b10",
+    "series-title": "The impact of upzoning on housing construction in Auckland: Update and extended results",
+    "author": "Greenaway-McGrevy",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2023.103555",
+    "article-title": "The impact of upzoning on housing construction in Auckland",
+    "volume": "136",
+    "author": "Greenaway-McGrevy",
+    "year": "2023",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b12",
+    "series-title": "Causal Inference in Statistics, Social, and Biomedical Sciences",
+    "author": "Imbens",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b13",
+    "series-title": "Seattle’s affordable housing plan includes ‘grand bargain’",
+    "author": "Kinney",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b14",
+    "series-title": "Seattle “grand bargain”",
+    "author": "Lab",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b15",
+    "article-title": "Housing policy with home-biased landlords: Evidence from French rental markets",
+    "author": "Levy",
+    "year": "2021",
+    "journal-title": "Unpubl. Manuscr."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b16",
+    "unstructured": "Levy, A., 2023. Regulating Housing Quality: evidence from France. Technical Report, Technical report."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b17",
+    "series-title": "Value capture reconsidered: What if LA was actually building too little?",
+    "author": "Manville",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b18",
+    "article-title": "JUE insight: The effect of new market-rate housing construction on the low-income housing market",
+    "author": "Mast",
+    "year": "2021",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b19",
+    "article-title": "Does building new housing cause displacement?: The supply and demand effects of construction in San Francisco",
+    "author": "Pennington",
+    "year": "2021",
+    "journal-title": "Supply Demand Eff. Constr. San Fr. (June 15, 2021)"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b20",
+    "article-title": "Modeling inclusionary Zoning’s impact on housing production in Los Angeles: Tradeoffs and policy implications",
+    "author": "Phillips",
+    "year": "2024",
+    "journal-title": "Terner Cent. Hous. Innov."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.regsciurbeco.2026.104219_b21",
+    "doi-asserted-by": "crossref",
+    "first-page": "441",
+    "DOI": "10.1080/01944360903146806",
+    "article-title": "31 Flavors of inclusionary zoning: Comparing policies from San Francisco, Washington, DC, and suburban Boston",
+    "volume": "75",
+    "author": "Schuetz",
+    "year": "2009",
+    "journal-title": "J. Am. Plan. Assoc."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.regsciurbeco.2026.104219_b22",
+    "doi-asserted-by": "crossref",
+    "first-page": "297",
+    "DOI": "10.1177/0042098009360683",
+    "article-title": "Silver bullet or Trojan horse? The effects of inclusionary zoning on local housing markets in the United States",
+    "volume": "48",
+    "author": "Schuetz",
+    "year": "2011",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b23",
+    "first-page": "1",
+    "article-title": "The price of inclusion: Evidence from housing developer behavior",
+    "author": "Soltas",
+    "year": "2022",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2026.104219_b24",
+    "series-title": "Tax incentives and the supply of low-income housing",
+    "author": "Soltas",
+    "year": "2023"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.regsciurbeco.2026.104219_b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "443",
+    "DOI": "10.1017/S0003055419000844",
+    "article-title": "The geography of inequality: How land use regulation produces segregation",
+    "volume": "114",
+    "author": "Trounstine",
+    "year": "2020",
+    "journal-title": "Am. Political Sci. Rev."
+   }
+  ],
+  "container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046226000293?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046226000293?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     21
+    ]
+   ],
+   "date-time": "2026-05-21T13:08:33Z",
+   "timestamp": 1779368913000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0166046226000293"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6
+    ]
+   ]
+  },
+  "references-count": 25,
+  "alternative-id": [
+   "S0166046226000293"
+  ],
+  "URL": "https://doi.org/10.1016/j.regsciurbeco.2026.104219",
+  "relation": {},
+  "ISSN": [
+   "0166-0462"
+  ],
+  "issn-type": [
+   {
+    "value": "0166-0462",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     6
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Upzoning with strings attached: Evidence from Seattle’s affordable housing mandate",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Regional Science and Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.regsciurbeco.2026.104219",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "104219"
+ }
+}

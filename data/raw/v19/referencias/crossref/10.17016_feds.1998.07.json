@@ -1,0 +1,335 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     30
+    ]
+   ],
+   "date-time": "2026-07-30T16:09:28Z",
+   "timestamp": 1785427768777,
+   "version": "3.56.0"
+  },
+  "reference-count": 28,
+  "publisher": "Board of Governors of the Federal Reserve System",
+  "issue": "7",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1998,
+       1,
+       1
+      ]
+     ],
+     "date-time": "1998-01-01T00:00:00Z",
+     "timestamp": 883612800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "http://www.usa.gov/publicdomain/label/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       1998,
+       1,
+       1
+      ]
+     ],
+     "date-time": "1998-01-01T00:00:00Z",
+     "timestamp": 883612800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://www.usa.gov/publicdomain/label/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "FEDS"
+  ],
+  "abstract": "<jats:p>The recent explosion in personal bankruptcy filings has motivated research into whether credit markets are being adversely afected by generous legal provisions. Empirically, this question is examined by comparing credit conditions and bankruptcy exemptions across states. We note that the literature has focused on aggregate household credit, making no distinction between secured and unsecured credit. We argue that such aggregation obscures important differences in forms of credit. Most significantly, property exemptions do not prevent the home mortgage lender from foreclosing on the home if not fully repaid.</jats:p>",
+  "DOI": "10.17016/feds.1998.07",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     8,
+     7
+    ]
+   ],
+   "date-time": "2019-08-07T13:02:01Z",
+   "timestamp": 1565182921000
+  },
+  "page": "1-41",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Bankruptcy Exemptions and the Market for Mortgage Loans"
+  ],
+  "prefix": "10.17016",
+  "volume": "1998.0",
+  "author": [
+   {
+    "given": "Jeremy",
+    "family": "Berkowitz",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "id": [
+       {
+        "id": "https://ror.org/00v448643",
+        "id-type": "ROR",
+        "asserted-by": "publisher"
+       }
+      ],
+      "name": "Board of Governors of the Federal Reserve System (U.S.)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard",
+    "family": "Hynes",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "6751",
+  "published-online": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Apilado, V. P., J. J. Dauten, and D. E. Smith, (1978), \"Personal Bankruptcies,\" Journal of Legal Studies, 7, 371-393.",
+    "DOI": "10.1086/467599"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1475-4991.1988.tb00575.x"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/467112"
+   },
+   {
+    "key": "ref4",
+    "unstructured": "Buckley, F. H. and M. F. Brinig (1996), \"The Bankruptcy Puzzle,\" George Mason University Working Paper, no. 21."
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/467298"
+   },
+   {
+    "key": "ref6",
+    "unstructured": "Eisenberg, T. (1981), \"Bankruptcy Law in Perspective,\" UCLA Law Review, 28, 953."
+   },
+   {
+    "key": "ref7",
+    "unstructured": "Elias, S., A. Renauer and R. Leonard (1995), How to Declare Personal Bankruptcy. Berkeley, California: Nolo Press."
+   },
+   {
+    "key": "ref8",
+    "unstructured": "Frank, S. E. (1996), \"Over Your Head in Debt? Bankruptcy Offers New Start\", Wall Street Journal, C1, August 23."
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/003355397555172"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Hausman, J. (1978), \"Specification Tests in Econometrics,\" Econometrica, 46, 69-85.",
+    "DOI": "10.2307/1913827"
+   },
+   {
+    "key": "ref11",
+    "unstructured": "Hynes, R. M. (1997), \"Property Exemptions and the Bankruptcy Filing Rate: A Re- examination of the Simple Hypothesis,\" manuscript, University of Chicago."
+   },
+   {
+    "key": "ref12",
+    "unstructured": "Hynes, R. M. (1998), Three Essays on Property Exemptions, Doctoral Dissertation, University of Pennsylvania."
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.17016/bulletin.1997.83-1"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.17016/bulletin.1997.83-1"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.26509/frbc-wp-199513"
+   },
+   {
+    "key": "ref16",
+    "unstructured": "Lopucki, L. M. (1991) Strategies for Creditors in Bankruptcy Proceedings. Boston, Massachusetts: Little, Brown."
+   },
+   {
+    "key": "ref17",
+    "unstructured": "Modigliani, F. and M. H. Miller, (1958) \"The Cost of Capital, Corporation Finance and the Theory of Investment\", American Economic Review, 48, 261-275."
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0148-6195(84)90015-8"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1465-7295.1984.tb00678.x"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Schwartz, A. (1981), \"Security Interests and Bankruptcy Priorities: A Review of Current Theories,\" Journal of Legal Studies, 10, 1-37.",
+    "DOI": "10.1086/467669"
+   },
+   {
+    "key": "ref21",
+    "unstructured": "Schwartz, A. (1997), \"Priority Contracts and Priority in Bankruptcy,\" manuscript, Yale University Law School."
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1745-6606.1987.tb00203.x"
+   },
+   {
+    "key": "ref23",
+    "unstructured": "Sieger, S. E., M. Vadner and B. Watkins (1994), \"Survey: Fraud as an Impediment to Discharge -denial of Discharge and Exceptions to Discharge under the Bankruptcy Code,\" Journal of Bankruptcy Law and Practice, 3, 469-546."
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.248.4954.501"
+   },
+   {
+    "key": "ref25",
+    "unstructured": "Sullivan, T. A. E. Warren and J. L. Westbrook (1994), \"Consumer Debtors Ten Years Later: A Financial Comparison of Consumer Bankrupts 1981-1991,\" American Bankruptcy, 68, 121-139."
+   },
+   {
+    "key": "ref26",
+    "unstructured": "Welch, K. D. (1996), \"Bankruptcy, Debtor's Prison and Collateral in Optimal Debt Contracts,\" manuscript."
+   },
+   {
+    "key": "ref27",
+    "unstructured": "White, M. and W. Petropolous (1996), \"Creditor's Remedies and Debtor's Right to file for Bankruptcy: Why don't more Households Go Bankrupt?\" manuscript, University of Michigan."
+   },
+   {
+    "key": "ref28",
+    "unstructured": "White, M. (1987), \"Personal Bankruptcy Under the 1978 Bankruptcy Code: An Economic Analysis,\" Indiana Law Journal, 63:1, 1-53."
+   }
+  ],
+  "container-title": [
+   "Finance and Economics Discussion Series"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://www.federalreserve.gov/pubs/feds/1998/199807/199807pap.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.federalreserve.gov/pubs/feds/1998/199807/199807pap.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     10
+    ]
+   ],
+   "date-time": "2025-10-10T13:22:30Z",
+   "timestamp": 1760102550000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.federalreserve.gov/econres/feds/bankruptcy-exemptions-and-the-market-for-mortgage-loans.htm"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "references-count": 28,
+  "journal-issue": {
+   "issue": "7",
+   "published-online": {
+    "date-parts": [
+     [
+      1998
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.17016/feds.1998.07",
+  "relation": {},
+  "ISSN": [
+   "1936-2854"
+  ],
+  "issn-type": [
+   {
+    "value": "1936-2854",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,201 @@
+escenario,anio,poblacion
+Central,2026,49590099.0
+Central,2027,50078768.0
+Central,2028,50553931.0
+Central,2029,51001180.0
+Central,2030,51412025.0
+Central,2031,51782446.0
+Central,2032,52112051.0
+Central,2033,52402913.0
+Central,2034,52658761.0
+Central,2035,52884144.0
+Central,2036,53083941.0
+Central,2037,53262817.0
+Central,2038,53425053.0
+Central,2039,53574079.0
+Central,2040,53712473.0
+Central,2041,53841249.0
+Central,2042,53961425.0
+Central,2043,54073030.0
+Central,2044,54175533.0
+Central,2045,54268446.0
+Central,2046,54350928.0
+Central,2047,54421975.0
+Central,2048,54480684.0
+Central,2049,54526290.0
+Central,2050,54558628.0
+Fecundidad alta,2026,49590099.0
+Fecundidad alta,2027,50080683.0
+Fecundidad alta,2028,50562758.0
+Fecundidad alta,2029,51021977.0
+Fecundidad alta,2030,51449922.0
+Fecundidad alta,2031,51842663.0
+Fecundidad alta,2032,52199905.0
+Fecundidad alta,2033,52523831.0
+Fecundidad alta,2034,52818284.0
+Fecundidad alta,2035,53087936.0
+Fecundidad alta,2036,53337784.0
+Fecundidad alta,2037,53572597.0
+Fecundidad alta,2038,53796741.0
+Fecundidad alta,2039,54013689.0
+Fecundidad alta,2040,54226018.0
+Fecundidad alta,2041,54434685.0
+Fecundidad alta,2042,54636657.0
+Fecundidad alta,2043,54831778.0
+Fecundidad alta,2044,55019305.0
+Fecundidad alta,2045,55198537.0
+Fecundidad alta,2046,55368423.0
+Fecundidad alta,2047,55527769.0
+Fecundidad alta,2048,55675507.0
+Fecundidad alta,2049,55810741.0
+Fecundidad alta,2050,55933215.0
+Fecundidad baja,2026,49590099.0
+Fecundidad baja,2027,50075950.0
+Fecundidad baja,2028,50543334.0
+Fecundidad baja,2029,50977782.0
+Fecundidad baja,2030,51370723.0
+Fecundidad baja,2031,51718049.0
+Fecundidad baja,2032,52019268.0
+Fecundidad baja,2033,52276349.0
+Fecundidad baja,2034,52492900.0
+Fecundidad baja,2035,52673356.0
+Fecundidad baja,2036,52822481.0
+Fecundidad baja,2037,52944837.0
+Fecundidad baja,2038,53044628.0
+Fecundidad baja,2039,53125245.0
+Fecundidad baja,2040,53189273.0
+Fecundidad baja,2041,53237789.0
+Fecundidad baja,2042,53275734.0
+Fecundidad baja,2043,53303331.0
+Fecundidad baja,2044,53320261.0
+Fecundidad baja,2045,53326258.0
+Fecundidad baja,2046,53320697.0
+Fecundidad baja,2047,53302779.0
+Fecundidad baja,2048,53271782.0
+Fecundidad baja,2049,53227085.0
+Fecundidad baja,2050,53168641.0
+Fecundidad y saldo migratorio altos,2026,49590099.0
+Fecundidad y saldo migratorio altos,2027,50081825.0
+Fecundidad y saldo migratorio altos,2028,50570968.0
+Fecundidad y saldo migratorio altos,2029,51047516.0
+Fecundidad y saldo migratorio altos,2030,51506347.0
+Fecundidad y saldo migratorio altos,2031,51945593.0
+Fecundidad y saldo migratorio altos,2032,52365784.0
+Fecundidad y saldo migratorio altos,2033,52768864.0
+Fecundidad y saldo migratorio altos,2034,53157593.0
+Fecundidad y saldo migratorio altos,2035,53534987.0
+Fecundidad y saldo migratorio altos,2036,53904055.0
+Fecundidad y saldo migratorio altos,2037,54267468.0
+Fecundidad y saldo migratorio altos,2038,54627566.0
+Fecundidad y saldo migratorio altos,2039,54985988.0
+Fecundidad y saldo migratorio altos,2040,55343754.0
+Fecundidad y saldo migratorio altos,2041,55700583.0
+Fecundidad y saldo migratorio altos,2042,56052396.0
+Fecundidad y saldo migratorio altos,2043,56398377.0
+Fecundidad y saldo migratorio altos,2044,56737374.0
+Fecundidad y saldo migratorio altos,2045,57068467.0
+Fecundidad y saldo migratorio altos,2046,57390519.0
+Fecundidad y saldo migratorio altos,2047,57702321.0
+Fecundidad y saldo migratorio altos,2048,58002827.0
+Fecundidad y saldo migratorio altos,2049,58291151.0
+Fecundidad y saldo migratorio altos,2050,58567019.0
+Fecundidad y saldo migratorio bajos,2026,49590099.0
+Fecundidad y saldo migratorio bajos,2027,50074811.0
+Fecundidad y saldo migratorio bajos,2028,50535126.0
+Fecundidad y saldo migratorio bajos,2029,50952258.0
+Fecundidad y saldo migratorio bajos,2030,51314351.0
+Fecundidad y saldo migratorio bajos,2031,51615272.0
+Fecundidad y saldo migratorio bajos,2032,51853744.0
+Fecundidad y saldo migratorio bajos,2033,52032036.0
+Fecundidad y saldo migratorio bajos,2034,52154904.0
+Fecundidad y saldo migratorio bajos,2035,52228517.0
+Fecundidad y saldo migratorio bajos,2036,52259703.0
+Fecundidad y saldo migratorio bajos,2037,52255201.0
+Fecundidad y saldo migratorio bajos,2038,52221323.0
+Fecundidad y saldo migratorio bajos,2039,52163363.0
+Fecundidad y saldo migratorio bajos,2040,52085531.0
+Fecundidad y saldo migratorio bajos,2041,51990203.0
+Fecundidad y saldo migratorio bajos,2042,51883205.0
+Fecundidad y saldo migratorio bajos,2043,51765421.0
+Fecundidad y saldo migratorio bajos,2044,51636945.0
+Fecundidad y saldo migratorio bajos,2045,51497730.0
+Fecundidad y saldo migratorio bajos,2046,51347233.0
+Fecundidad y saldo migratorio bajos,2047,51184661.0
+Fecundidad y saldo migratorio bajos,2048,51009270.0
+Fecundidad y saldo migratorio bajos,2049,50820420.0
+Fecundidad y saldo migratorio bajos,2050,50618077.0
+Saldo migratorio alto,2026,49590099.0
+Saldo migratorio alto,2027,50079909.0
+Saldo migratorio alto,2028,50562140.0
+Saldo migratorio alto,2029,51026713.0
+Saldo migratorio alto,2030,51468424.0
+Saldo migratorio alto,2031,51885302.0
+Saldo migratorio alto,2032,52277756.0
+Saldo migratorio alto,2033,52647595.0
+Saldo migratorio alto,2034,52997429.0
+Saldo migratorio alto,2035,53330116.0
+Saldo migratorio alto,2036,53648510.0
+Saldo migratorio alto,2037,53955138.0
+Saldo migratorio alto,2038,54252219.0
+Saldo migratorio alto,2039,54541313.0
+Saldo migratorio alto,2040,54823412.0
+Saldo migratorio alto,2041,55098261.0
+Saldo migratorio alto,2042,55365914.0
+Saldo migratorio alto,2043,55625740.0
+Saldo migratorio alto,2044,55876800.0
+Saldo migratorio alto,2045,56118387.0
+Saldo migratorio alto,2046,56349577.0
+Saldo migratorio alto,2047,56569355.0
+Saldo migratorio alto,2048,56776843.0
+Saldo migratorio alto,2049,56971288.0
+Saldo migratorio alto,2050,57152510.0
+Saldo migratorio bajo,2026,49590099.0
+Saldo migratorio bajo,2027,50077629.0
+Saldo migratorio bajo,2028,50545721.0
+Saldo migratorio bajo,2029,50975649.0
+Saldo migratorio bajo,2030,51355626.0
+Saldo migratorio bajo,2031,51679592.0
+Saldo migratorio bajo,2032,51946345.0
+Saldo migratorio bajo,2033,52158236.0
+Saldo migratorio bajo,2034,52320102.0
+Saldo migratorio bajo,2035,52438192.0
+Saldo migratorio bajo,2036,52519413.0
+Saldo migratorio bajo,2037,52570564.0
+Saldo migratorio bajo,2038,52598000.0
+Saldo migratorio bajo,2039,52607018.0
+Saldo migratorio bajo,2040,52601787.0
+Saldo migratorio bajo,2041,52584596.0
+Saldo migratorio bajo,2042,52557426.0
+Saldo migratorio bajo,2043,52520969.0
+Saldo migratorio bajo,2044,52475105.0
+Saldo migratorio bajo,2045,52419568.0
+Saldo migratorio bajo,2046,52353602.0
+Saldo migratorio bajo,2047,52276209.0
+Saldo migratorio bajo,2048,52186472.0
+Saldo migratorio bajo,2049,52083603.0
+Saldo migratorio bajo,2050,51967458.0
+Saldo migratorio nulo,2026,49590099.0
+Saldo migratorio nulo,2027,49459346.0
+Saldo migratorio nulo,2028,49319844.0
+Saldo migratorio nulo,2029,49171629.0
+Saldo migratorio nulo,2030,49014933.0
+Saldo migratorio nulo,2031,48849864.0
+Saldo migratorio nulo,2032,48676636.0
+Saldo migratorio nulo,2033,48495415.0
+Saldo migratorio nulo,2034,48306371.0
+Saldo migratorio nulo,2035,48109592.0
+Saldo migratorio nulo,2036,47905175.0
+Saldo migratorio nulo,2037,47693120.0
+Saldo migratorio nulo,2038,47473480.0
+Saldo migratorio nulo,2039,47246069.0
+Saldo migratorio nulo,2040,47010561.0
+Saldo migratorio nulo,2041,46765787.0
+Saldo migratorio nulo,2042,46511319.0
+Saldo migratorio nulo,2043,46246259.0
+Saldo migratorio nulo,2044,45969600.0
+Saldo migratorio nulo,2045,45680718.0
+Saldo migratorio nulo,2046,45378851.0
+Saldo migratorio nulo,2047,45063197.0
+Saldo migratorio nulo,2048,44733084.0
+Saldo migratorio nulo,2049,44387939.0
+Saldo migratorio nulo,2050,44027722.0

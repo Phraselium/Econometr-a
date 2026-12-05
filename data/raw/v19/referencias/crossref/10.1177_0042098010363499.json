@@ -1,0 +1,411 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2026-11-19T21:12:23Z",
+   "timestamp": 1795122743664,
+   "version": "4.10.3"
+  },
+  "reference-count": 37,
+  "publisher": "SAGE Publications",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       7,
+       19
+      ]
+     ],
+     "date-time": "2010-07-19T00:00:00Z",
+     "timestamp": 1279497600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "journals.sagepub.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Urban Studies"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     2
+    ]
+   ]
+  },
+  "abstract": "<jats:p>There is growing international interest in the impact of regulatory controls on the supply of housing. Most research focuses on the supply impacts of prescribed limits on land use but housing supply may also be affected by the process of planning monitoring and approval but this is hard to measure in detail. The UK has a particularly restrictive planning regime and a detailed and uncertain process of development control linked to it, but does offer the opportunity of detailed site-based investigation of planning delay. This paper presents the findings of empirical research on the time taken to gain planning permission for selected recent major housing projects in southern England. The scale of delay found was far greater than is indicated by average official data measuring the extent to which local authorities meet planning delay targets. Hedonic modelling indicated that there is considerable variation in the time it takes local authorities to process planning applications. Housing association developments are processed more quickly than those of large developers and small sites appear to be particularly time-intensive. These results suggest that delays in development control may be a significant contributory factor to the low responsiveness of UK housing supply to upturns in market activity.</jats:p>",
+  "DOI": "10.1177/0042098010363499",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2010,
+     7,
+     19
+    ]
+   ],
+   "date-time": "2010-07-19T20:35:28Z",
+   "timestamp": 1279571728000
+  },
+  "page": "349-362",
+  "update-policy": "https://doi.org/10.1177/sage-journals-update-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 70,
+  "title": [
+   "Planning Delay and the Responsiveness of English Housing Supply"
+  ],
+  "prefix": "10.1177",
+  "volume": "48",
+  "author": [
+   {
+    "given": "Michael",
+    "family": "Ball",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Michael Ball is in the School of Real Estate and Planning, University of Reading, Whiteknights, PO Box 219, Reading, RG6 6AW, UK,"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "179",
+  "published-online": {
+   "date-parts": [
+    [
+     2010,
+     7,
+     19
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "atypb1",
+    "volume-title": "The planning system: matching expectations and capacity",
+    "author": "Audit Commission",
+    "year": "2006"
+   },
+   {
+    "key": "atypb2",
+    "volume-title": "Land economy",
+    "author": "Balen, M.",
+    "year": "2006"
+   },
+   {
+    "key": "atypb3",
+    "volume-title": "Housing supply revisited: evidence from international, national, regional, local and company data",
+    "author": "Ball, M.",
+    "year": "2009"
+   },
+   {
+    "key": "atypb4",
+    "volume-title": "Barker Review of Housing Supply: Interim Report",
+    "author": "Barker, K.",
+    "year": "2004"
+   },
+   {
+    "key": "atypb5",
+    "volume-title": "Barker Review of Housing Supply: Final Report",
+    "author": "Barker, K.",
+    "year": "2004"
+   },
+   {
+    "key": "atypb6",
+    "volume-title": "Barker Review of Land Use Planning: Interim Report-Analysis",
+    "author": "Barker, K.",
+    "year": "2006"
+   },
+   {
+    "key": "atypb7",
+    "volume-title": "Barker Review of Land Use Planning: Final Report-Recommendations",
+    "author": "Barker, K.",
+    "year": "2006"
+   },
+   {
+    "key": "atypb8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1006/jhec.2001.0293"
+   },
+   {
+    "key": "atypb9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/9780470690680.ch11"
+   },
+   {
+    "issue": "14",
+    "key": "atypb10",
+    "volume": "7",
+    "author": "Burgess, G.",
+    "year": "2007",
+    "journal-title": "Research Paper Series"
+   },
+   {
+    "key": "atypb11",
+    "volume-title": "The provision of affordable housing through Section 106: an update",
+    "author": "Burgess, G.",
+    "year": "2008"
+   },
+   {
+    "key": "atypb12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-0297.2008.02149.x"
+   },
+   {
+    "key": "atypb13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0094-1190(02)00003-7"
+   },
+   {
+    "key": "atypb14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.regsciurbeco.2004.03.001"
+   },
+   {
+    "key": "atypb15",
+    "volume-title": "Planning Bill: impact assessment",
+    "author": "CLG (Communities and Local Government",
+    "year": "2007"
+   },
+   {
+    "key": "atypb16",
+    "volume-title": "Planning for a Sustainable Future. White Paper. Cm7120",
+    "author": "CLG",
+    "year": "2007"
+   },
+   {
+    "key": "atypb17",
+    "volume-title": "Householder development consents review: implementation of recommendations",
+    "author": "CLG",
+    "year": "2007"
+   },
+   {
+    "key": "atypb18",
+    "volume-title": "Planning Policy Statement 12: local spatial planning",
+    "author": "CLG",
+    "year": "2008"
+   },
+   {
+    "key": "atypb19",
+    "volume-title": "Taking forward the government’s response to the Killian Pretty Review Progress Report",
+    "author": "CLG",
+    "year": "2009"
+   },
+   {
+    "key": "atypb20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0264-8377(01)00038-2"
+   },
+   {
+    "key": "atypb21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/00420989120081091"
+   },
+   {
+    "key": "atypb22",
+    "volume-title": "Better homes, greener cities",
+    "author": "Evans, A.",
+    "year": "2006"
+   },
+   {
+    "key": "atypb23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2008.07.007"
+   },
+   {
+    "key": "atypb24",
+    "volume-title": "Paper presented to the European Real Estate Society Conference",
+    "author": "Hilber, C.A.L."
+   },
+   {
+    "key": "atypb25",
+    "volume-title": "Planning applications: a faster and more responsive system. Final report: executive summary and recommendations",
+    "author": "Killian Pretty Review",
+    "year": "2008"
+   },
+   {
+    "key": "atypb26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/3147174"
+   },
+   {
+    "key": "atypb27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1006/jhec.2001.0283"
+   },
+   {
+    "key": "atypb28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/3146994"
+   },
+   {
+    "key": "atypb29",
+    "volume-title": "Speeding up planning applications for major housing developments in England",
+    "author": "NAO (National Audit Office",
+    "year": "2008"
+   },
+   {
+    "key": "atypb30",
+    "volume-title": "Homebuilding in the UK: a market study",
+    "author": "OFT (Office of Fair Trading)",
+    "year": "2008"
+   },
+   {
+    "key": "atypb31",
+    "volume-title": "Liberating the land: the case for private land use planning",
+    "author": "Pennington, M.",
+    "year": "2002"
+   },
+   {
+    "key": "atypb32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(89)90054-5"
+   },
+   {
+    "key": "atypb33",
+    "volume-title": "On local housing supply elasticity. Discussion Paper",
+    "author": "Saiz, A.",
+    "year": "2008"
+   },
+   {
+    "key": "atypb34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2007.12.003"
+   },
+   {
+    "issue": "1",
+    "key": "atypb35",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1080/10835547.2005.12090154",
+    "volume": "13",
+    "author": "Sirmans, G.S.",
+    "year": "2005",
+    "journal-title": "Journal of Real Estate Literature"
+   },
+   {
+    "key": "atypb36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/0042098032000074263"
+   },
+   {
+    "key": "atypb37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.0022-4146.2006.00433.x"
+   }
+  ],
+  "container-title": [
+   "Urban Studies"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0042098010363499",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0042098010363499",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     1
+    ]
+   ],
+   "date-time": "2026-05-01T13:20:50Z",
+   "timestamp": 1777641650000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://journals.sagepub.com/doi/10.1177/0042098010363499"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     7,
+     19
+    ]
+   ]
+  },
+  "references-count": 37,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2011,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1177/0042098010363499"
+  ],
+  "URL": "https://doi.org/10.1177/0042098010363499",
+  "relation": {},
+  "ISSN": [
+   "0042-0980",
+   "1360-063X"
+  ],
+  "issn-type": [
+   {
+    "value": "0042-0980",
+    "type": "print"
+   },
+   {
+    "value": "1360-063X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2010,
+     7,
+     19
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T00:32:51Z",
+   "timestamp": 1796430771085,
+   "version": "4.11.3"
+  },
+  "reference-count": 22,
+  "publisher": "Informa UK Limited",
+  "issue": "6-10",
+  "content-domain": {
+   "domain": [
+    "www.tandfonline.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Econometric Reviews"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2015,
+     5,
+     22
+    ]
+   ]
+  },
+  "DOI": "10.1080/07474938.2014.956623",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2014,
+     9,
+     4
+    ]
+   ],
+   "date-time": "2014-09-04T12:20:07Z",
+   "timestamp": 1409833207000
+  },
+  "page": "1089-1117",
+  "update-policy": "https://doi.org/10.1080/tandf_crossmark_01",
+  "source": "Crossref",
+  "is-referenced-by-count": 2891,
+  "title": [
+   "Testing Weak Cross-Sectional Dependence in Large Panels"
+  ],
+  "prefix": "10.1080",
+  "volume": "34",
+  "author": [
+   {
+    "given": "M. Hashem",
+    "family": "Pesaran",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "301",
+  "published-online": {
+   "date-parts": [
+    [
+     2014,
+     12,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "CIT0001",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-94-015-7799-1"
+   },
+   {
+    "key": "CIT0002",
+    "volume-title": "A Companion to Theoretical Econometrics",
+    "author": "Anselin L.",
+    "year": "2001"
+   },
+   {
+    "key": "CIT0003",
+    "volume-title": "University of Cambridge Working Papers in Economics",
+    "author": "Bailey N.",
+    "year": "2012"
+   },
+   {
+    "key": "CIT0004",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1368-423X.2010.00331.x"
+   },
+   {
+    "key": "CIT0005",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2297111"
+   },
+   {
+    "key": "CIT0006",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1912276"
+   },
+   {
+    "key": "CIT0007",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1368-423X.2010.00330.x"
+   },
+   {
+    "key": "CIT0008",
+    "volume-title": "Spatial Aurocorrection",
+    "author": "Cliff A.",
+    "year": "1973"
+   },
+   {
+    "key": "CIT0009",
+    "volume-title": "Spatial Processes: Models and Applications",
+    "author": "Cliff A.",
+    "year": "1981"
+   },
+   {
+    "key": "CIT0010",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.670"
+   },
+   {
+    "key": "CIT0011",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4076(94)01658-M"
+   },
+   {
+    "key": "CIT0012",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/CBO9780511754944"
+   },
+   {
+    "key": "CIT0013",
+    "author": "Hsiao C.",
+    "year": "2012",
+    "journal-title": "Oxford Bulletin of Economics and Statsitics"
+   },
+   {
+    "key": "CIT0014",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/biomet/81.4.681"
+   },
+   {
+    "key": "CIT0015",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1467-6419.2008.00571.x"
+   },
+   {
+    "key": "CIT0016",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/biomet/35.1-2.203"
+   },
+   {
+    "key": "CIT0017",
+    "author": "Pesaran M. H.",
+    "year": "2004",
+    "journal-title": "CESifo Working Paper Series No. 1229; IZA Discussion Paper No. 1240"
+   },
+   {
+    "key": "CIT0018",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1198/073500104000000019"
+   },
+   {
+    "key": "CIT0019",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1368-423X.2007.00227.x"
+   },
+   {
+    "key": "CIT0020",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2008.10.006"
+   },
+   {
+    "key": "CIT0021",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/07474938.2011.611458"
+   },
+   {
+    "key": "CIT0022",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2283326"
+   }
+  ],
+  "container-title": [
+   "Econometric Reviews"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.tandfonline.com/doi/pdf/10.1080/07474938.2014.956623",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2016,
+     12,
+     13
+    ]
+   ],
+   "date-time": "2016-12-13T00:48:31Z",
+   "timestamp": 1481590111000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.tandfonline.com/doi/abs/10.1080/07474938.2014.956623"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     12,
+     17
+    ]
+   ]
+  },
+  "references-count": 22,
+  "journal-issue": {
+   "issue": "6-10",
+   "published-online": {
+    "date-parts": [
+     [
+      2014,
+      12,
+      17
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2015,
+      5,
+      22
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1080/07474938.2014.956623"
+  ],
+  "URL": "https://doi.org/10.1080/07474938.2014.956623",
+  "relation": {},
+  "ISSN": [
+   "0747-4938",
+   "1532-4168"
+  ],
+  "issn-type": [
+   {
+    "value": "0747-4938",
+    "type": "print"
+   },
+   {
+    "value": "1532-4168",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     12,
+     17
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "The publishing and review policy for this title is described in its Aims & Scope.",
+    "order": 1,
+    "name": "peerreview_statement",
+    "label": "Peer Review Statement"
+   },
+   {
+    "value": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=lecr20",
+    "URL": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=lecr20",
+    "order": 2,
+    "name": "aims_and_scope_url",
+    "label": "Aim & Scope"
+   }
+  ]
+ }
+}

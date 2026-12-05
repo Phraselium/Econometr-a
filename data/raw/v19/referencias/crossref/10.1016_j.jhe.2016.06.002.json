@@ -1,0 +1,947 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     7
+    ]
+   ],
+   "date-time": "2026-11-07T15:30:54Z",
+   "timestamp": 1794065454677,
+   "version": "4.8.0"
+  },
+  "reference-count": 68,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2016,
+       12,
+       1
+      ]
+     ],
+     "date-time": "2016-12-01T00:00:00Z",
+     "timestamp": 1480550400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Housing Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jhe.2016.06.002",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2016,
+     6,
+     27
+    ]
+   ],
+   "date-time": "2016-06-27T20:56:40Z",
+   "timestamp": 1467061000000
+  },
+  "page": "15-29",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 41,
+  "special_numbering": "C",
+  "title": [
+   "The effect of mortgage interest deduction and mortgage characteristics on house prices"
+  ],
+  "prefix": "10.1016",
+  "volume": "34",
+  "author": [
+   {
+    "given": "Sven",
+    "family": "Damen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Frank",
+    "family": "Vastmans",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Erik",
+    "family": "Buyst",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "2-3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0001",
+    "doi-asserted-by": "crossref",
+    "first-page": "477",
+    "DOI": "10.1111/jmcb.12011",
+    "article-title": "House prices and fundamentals: 355 years of evidence",
+    "volume": "45",
+    "author": "Ambrose",
+    "year": "2013",
+    "journal-title": "J. Money Credit Banking"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "2127",
+    "DOI": "10.1080/00036846.2014.896988",
+    "article-title": "Testing for persistence in housing price-to-income and price-to-rentratios in 16 oecd countries",
+    "volume": "46(18)",
+    "author": "André",
+    "year": "2014",
+    "journal-title": "Appl. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0003",
+    "doi-asserted-by": "crossref",
+    "first-page": "145",
+    "DOI": "10.1002/jae.2367",
+    "article-title": "Econometric regime shifts and the us subprime bubble",
+    "volume": "30",
+    "author": "Anundsen",
+    "year": "2015",
+    "journal-title": "J. Appl. Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "192",
+    "DOI": "10.1016/j.jhe.2013.07.001",
+    "article-title": "Self-reinforcing effects between housing prices and credit",
+    "volume": "22",
+    "author": "Anundsen",
+    "year": "2013",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0005",
+    "series-title": "Econometric Analysis of Panel Data",
+    "author": "Baltagi",
+    "year": "2008"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0007",
+    "series-title": "Handbook of Macroeconomics",
+    "doi-asserted-by": "crossref",
+    "first-page": "1341",
+    "DOI": "10.1016/S1574-0048(99)10034-X",
+    "article-title": "The financial accelerator in a quantitative business cycle framework",
+    "author": "Bernanke",
+    "year": "1999"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0009",
+    "doi-asserted-by": "crossref",
+    "first-page": "146",
+    "DOI": "10.1007/s11146-008-9109-3",
+    "article-title": "The interaction between mortgage financing and house prices in greece",
+    "volume": "39",
+    "author": "Brissimis",
+    "year": "2009",
+    "journal-title": "J. Real Estate Finance Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "135",
+    "DOI": "10.1093/rfs/hhm043",
+    "article-title": "Money illusion and housing frenzies",
+    "volume": "21",
+    "author": "Brunnermeier",
+    "year": "2008",
+    "journal-title": "Rev. Financ. Stud."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0011",
+    "doi-asserted-by": "crossref",
+    "first-page": "90",
+    "DOI": "10.1016/j.jue.2009.06.002",
+    "article-title": "What moves housing markets: a variance decomposition of the rent-price ratio",
+    "volume": "66",
+    "author": "Campbell",
+    "year": "2009",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0012",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Case, K. (2008). The Central Role of Home Prices in the Current Financial Crisis: How Will the Market Clear? Brookings Papers on Economic Activity, 2008, 161-193. Retrieved from http://www.jstor.org/stable/27720398.",
+    "DOI": "10.1353/eca.0.0021"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "653",
+    "DOI": "10.1016/j.jbankfin.2010.07.035",
+    "article-title": "House prices, non-fundamental components and interstate spillovers: The Australian experience",
+    "volume": "35",
+    "author": "Costello",
+    "year": "2011",
+    "journal-title": "J. Bank. Finance"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0014",
+    "first-page": "1",
+    "article-title": "Housing prices, bank lending, and monetary policy",
+    "author": "De Haas",
+    "year": "2000",
+    "journal-title": "Research Series Supervision Paper No. 31, De Nederlandsche Bank"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.1007/s10901-008-9131-z",
+    "article-title": "Equilibrium between interest payments and income in the housing market",
+    "volume": "24",
+    "author": "De Vries",
+    "year": "2009",
+    "journal-title": "J. Hous. Built Env."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0017",
+    "series-title": "Technical Report 1104",
+    "article-title": "Shifting Credit Standards and the Boom and Bust in US Home Prices.",
+    "author": "Duca",
+    "year": "2011"
+   },
+   {
+    "issue": "552",
+    "key": "10.1016/j.jhe.2016.06.002_bib0018",
+    "doi-asserted-by": "crossref",
+    "first-page": "533",
+    "DOI": "10.1111/j.1468-0297.2011.02424.x",
+    "article-title": "House prices and credit constraints: making sense of the US experience",
+    "volume": "121",
+    "author": "Duca",
+    "year": "2011",
+    "journal-title": "Econ. J."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0019",
+    "doi-asserted-by": "crossref",
+    "first-page": "251",
+    "DOI": "10.2307/1913236",
+    "article-title": "Co-integration and error correction: Representation, estimation, and testing",
+    "volume": "55",
+    "author": "Engle",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "80",
+    "DOI": "10.1093/oxrep/15.3.80",
+    "article-title": "The swedish banking crisis: roots and consequences",
+    "volume": "15",
+    "author": "Englund",
+    "year": "1999",
+    "journal-title": "Oxford Rev. Econ. Policy"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0022",
+    "doi-asserted-by": "crossref",
+    "first-page": "807",
+    "DOI": "10.1111/j.1468-0084.2008.00531.x",
+    "article-title": "Log income vs. linear income: an application of the encompassing principle",
+    "volume": "70",
+    "author": "Ermini",
+    "year": "2008",
+    "journal-title": "Oxford Bull. Econ. Stat."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0023",
+    "doi-asserted-by": "crossref",
+    "first-page": "401",
+    "DOI": "10.1002/jae.907",
+    "article-title": "Long-run trends in internal migrations in italy: a study in panel cointegration with dependent units",
+    "volume": "22",
+    "author": "Fachin",
+    "year": "2007",
+    "journal-title": "J. Appl. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0024",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.1111/j.1467-9957.2007.01004.x",
+    "article-title": "House prices and mortgage credit: empirical evidence for Ireland",
+    "volume": "75",
+    "author": "Fitzpatrick",
+    "year": "2007",
+    "journal-title": "Manchester Sch."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "7",
+    "DOI": "10.1016/S0165-1765(98)00014-7",
+    "article-title": "On the sensitivity of unit root inference to nonlinear data transformations",
+    "volume": "59",
+    "author": "Franses",
+    "year": "1998",
+    "journal-title": "Econ. Lett."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0026",
+    "doi-asserted-by": "crossref",
+    "first-page": "351",
+    "DOI": "10.1257/jel.40.2.351",
+    "article-title": "Time discounting and time preference: a critical review",
+    "volume": "40",
+    "author": "Frederick",
+    "year": "2002",
+    "journal-title": "J. Econ. Lit."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0029",
+    "doi-asserted-by": "crossref",
+    "first-page": "417",
+    "DOI": "10.1111/j.1540-6229.2006.00172.x",
+    "article-title": "The long-run relationship between house prices and income: evidence from local housing markets",
+    "volume": "34",
+    "author": "Gallin",
+    "year": "2006",
+    "journal-title": "Real Estate Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2016.06.002_bib0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "635",
+    "DOI": "10.1111/j.1540-6229.2008.00225.x",
+    "article-title": "The long-run relationship between house prices and rents",
+    "volume": "36",
+    "author": "Gallin",
+    "year": "2008",
+    "journal-title": "Real Estate Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0031",
+    "doi-asserted-by": "crossref",
+    "first-page": "461",
+    "DOI": "10.1016/j.jbankfin.2004.05.015",
+    "article-title": "Bank lending and property prices in Hong Kong",
+    "volume": "29",
+    "author": "Gerlach",
+    "year": "2005",
+    "journal-title": "J. Bank. Finance"
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.jhe.2016.06.002_bib0032",
+    "doi-asserted-by": "crossref",
+    "first-page": "1849",
+    "DOI": "10.1016/j.jbankfin.2009.12.011",
+    "article-title": "The relationship between house prices and house purchase loans: the Spanish case",
+    "volume": "34",
+    "author": "Gimeno",
+    "year": "2010",
+    "journal-title": "J. Bank. Finance"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0033",
+    "series-title": "Housing and The Financial Crisis",
+    "article-title": "Can cheap credit explain the housing boom?",
+    "author": "Glaeser",
+    "year": "2013"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0034",
+    "doi-asserted-by": "crossref",
+    "first-page": "424",
+    "DOI": "10.2307/1912791",
+    "article-title": "Investigating causal relations by econometric models and cross-spectral methods",
+    "volume": "37",
+    "author": "Granger",
+    "year": "1969",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0035",
+    "series-title": "The Algebra of I(1)",
+    "author": "Granger",
+    "year": "1988"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0036",
+    "doi-asserted-by": "crossref",
+    "first-page": "99",
+    "DOI": "10.1016/0304-4076(69)41685-7",
+    "article-title": "Residual-based tests for cointegration in models with regime shifts",
+    "volume": "70",
+    "author": "Gregory",
+    "year": "1996",
+    "journal-title": "J. Econ."
+   },
+   {
+    "issue": "1–2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0037",
+    "doi-asserted-by": "crossref",
+    "first-page": "89",
+    "DOI": "10.1016/0304-4076(94)01696-8",
+    "article-title": "Tests for cointegration a monte carlo comparison",
+    "volume": "71",
+    "author": "Haug",
+    "year": "1996",
+    "journal-title": "J. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0038",
+    "series-title": "Econometrics",
+    "author": "Hayashi",
+    "year": "2000"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0039",
+    "doi-asserted-by": "crossref",
+    "first-page": "50",
+    "DOI": "10.1016/j.jue.2006.01.003",
+    "article-title": "The sensitivity of homeowner leverage to the deductibility of home mortgage interest",
+    "volume": "60",
+    "author": "Hendershott",
+    "year": "2006",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0041",
+    "first-page": "98",
+    "article-title": "A model of housing tenure choice",
+    "volume": "73",
+    "author": "Henderson",
+    "year": "1983",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2016.06.002_bib0042",
+    "doi-asserted-by": "crossref",
+    "first-page": "618",
+    "DOI": "10.1162/REST_a_00427",
+    "article-title": "The mortgage interest deduction and its impact on homeownership decisions",
+    "volume": "96",
+    "author": "Hilber",
+    "year": "2014",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2016.06.002_bib0043",
+    "doi-asserted-by": "crossref",
+    "first-page": "67",
+    "DOI": "10.1257/089533005775196769",
+    "article-title": "Assessing high house prices: bubbles, fundamentals and misperceptions",
+    "volume": "19",
+    "author": "Himmelberg",
+    "year": "2005",
+    "journal-title": "J. Econ. Perspect."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0044",
+    "doi-asserted-by": "crossref",
+    "first-page": "203",
+    "DOI": "10.1111/j.1367-0271.2004.00136.x",
+    "article-title": "The determinants of private sector credit in industrialised countries: do property prices matter?",
+    "volume": "7",
+    "author": "Hofmann",
+    "year": "2004",
+    "journal-title": "Int. Finance"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "160",
+    "DOI": "10.1016/j.jeconom.2010.03.040",
+    "article-title": "A spatio-temporal model of house prices in the USA",
+    "volume": "158",
+    "author": "Holly",
+    "year": "2010",
+    "journal-title": "J. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0046",
+    "unstructured": "International Monetary Fund, 2004. World Economic Outlook: The Global Demographic Transition. Washington, September. Chapter 2: Three current policy issues, 71–136."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0047",
+    "doi-asserted-by": "crossref",
+    "first-page": "231",
+    "DOI": "10.1016/0165-1889(88)90041-3",
+    "article-title": "Statistical analysis of cointegration vectors",
+    "volume": "12",
+    "author": "Johansen",
+    "year": "1988",
+    "journal-title": "J. Econ. Dyn. Control"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0048",
+    "doi-asserted-by": "crossref",
+    "first-page": "103",
+    "DOI": "10.1016/j.econlet.2007.06.004",
+    "article-title": "Cointegration, variance shifts and the limiting distribution of the ols estimator",
+    "volume": "99",
+    "author": "Kourogenis",
+    "year": "2008",
+    "journal-title": "Econ. Lett."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0049",
+    "doi-asserted-by": "crossref",
+    "first-page": "313",
+    "DOI": "10.1016/S0165-1765(01)00554-7",
+    "article-title": "Testing for unit roots in the context of misspecified logarithmic random walks",
+    "volume": "74",
+    "author": "Kramer",
+    "year": "2002",
+    "journal-title": "Econ. Lett."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0051",
+    "unstructured": "Levin, A., Lin, C.-F., 1992. Unit root tests in panel data: asymptotic and finite-sample properties. Working Paper, UC San Diego."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0052",
+    "doi-asserted-by": "crossref",
+    "first-page": "391",
+    "DOI": "10.1006/juec.1997.2079",
+    "article-title": "Evidence on the demand for mortgage debt by owner occupiers",
+    "volume": "44",
+    "author": "Ling",
+    "year": "1998",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0053",
+    "doi-asserted-by": "crossref",
+    "first-page": "619",
+    "DOI": "10.1007/s00181-010-0440-1",
+    "article-title": "The role of the log transformation in forecasting economic variables",
+    "volume": "42",
+    "author": "Lütkepohl",
+    "year": "2012",
+    "journal-title": "Emp. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0055",
+    "doi-asserted-by": "crossref",
+    "first-page": "429",
+    "DOI": "10.2307/20076206",
+    "article-title": "On the use of panel data methods with cross-country data",
+    "volume": "55–56",
+    "author": "Maddala",
+    "year": "1999",
+    "journal-title": "Annales d’Economie et de Statistique"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0056",
+    "doi-asserted-by": "crossref",
+    "first-page": "21",
+    "DOI": "10.1016/j.jebo.2011.12.010",
+    "article-title": "A behavioral model of house prices",
+    "volume": "82",
+    "author": "Madsen",
+    "year": "2012",
+    "journal-title": "J. Econ. Behav. Org."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0057",
+    "doi-asserted-by": "crossref",
+    "first-page": "27",
+    "DOI": "10.1006/jhec.1999.0240",
+    "article-title": "A simple error correction model of house prices",
+    "volume": "8",
+    "author": "Malpezzi",
+    "year": "1999",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0058",
+    "series-title": "Paper Presented at the Federal Reserve Bank of Boston Conference Implications of Behavioral Economics on Economic Policy, September 27–28",
+    "article-title": "Housing and behavioral finance",
+    "author": "Mayer",
+    "year": "2007"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0059",
+    "series-title": "Research Technical Paper 15/RT/06",
+    "article-title": "Assessing the role of income and interest rates in determining house prices",
+    "author": "McQuinn",
+    "year": "2006"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0060",
+    "series-title": "Research Technical Paper 5/RT/07",
+    "article-title": "A model of cross-country house prices",
+    "author": "McQuinn",
+    "year": "2007"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0061",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1006/jhec.2001.0307",
+    "article-title": "The time-series behavior of house prices: a transatlantic divide?",
+    "volume": "11",
+    "author": "Meen",
+    "year": "2002",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0062",
+    "doi-asserted-by": "crossref",
+    "first-page": "140",
+    "DOI": "10.1016/j.jhe.2009.03.001",
+    "article-title": "Do house prices reflect fundamentals? Aggregate and panel data evidence",
+    "volume": "18",
+    "author": "Mikhed",
+    "year": "2009",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0063",
+    "doi-asserted-by": "crossref",
+    "first-page": "366",
+    "DOI": "10.1007/s11146-007-9090-2",
+    "article-title": "Testing for bubbles in housing markets: a panel data approach",
+    "volume": "38",
+    "author": "Mikhed",
+    "year": "2009",
+    "journal-title": "J. Real Estate Finance Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0064",
+    "series-title": "Paper Presented at the Property Markets and Financial Stability conference",
+    "article-title": "When is a housing market overheated enough to threaten stability?",
+    "author": "Muellbauer",
+    "year": "2012"
+   },
+   {
+    "key": "10.1016/j.jhe.2016.06.002_bib0065",
+    "series-title": "The CEP-OECD Institutions Data Set (1960–2004)",
+    "author": "Nickell",
+    "year": "2006"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2016.06.002_bib0066",
+    "doi-asserted-by": "crossref",
+    "first-page": "957",
+    "DOI": "10.1086/259584",
+    "article-title": "The effects of property taxes and local public spending on property values: an empirical study of tax capitalization and the tiebout hypothesis",
+    "volume": "77",
+    "author": "Oates",
+    "year": "1969",
+    "journal-title": "J. Polit. Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2016.06.002_bib0067",
+    "doi-asserted-by": "crossref",
+    "first-page": "747",
+    "DOI": "10.1016/j.jbankfin.2008.11.004",
+    "article-title": "Interaction between housing prices and household borrowing: the Finnish case",
+    "volume": "33",
+    "author": "Oikarinen",
+    "year": "2009",
+    "journal-title": "J. Bank. Finance"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jhe.2016.06.002_bib0068",
+    "doi-asserted-by": "crossref",
+    "first-page": "1099",
+    "DOI": "10.1086/250041",
+    "article-title": "New evidence on property tax capit",
+    "volume": "106",
+    "author": "Palmon",
+    "year": "1998",
+    "journal-title": "J. Polit. Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0069",
+    "doi-asserted-by": "crossref",
+    "first-page": "597",
+    "DOI": "10.1017/S0266466604203073",
+    "article-title": "Panel cointegration: Asymptotic and finite sample properties of pooled time series tests",
+    "volume": "20",
+    "author": "Pedroni",
+    "year": "2004",
+    "journal-title": "Econ. Theory"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "265",
+    "DOI": "10.1002/jae.951",
+    "article-title": "A simple panel unit root test in the presence of cross section dependence",
+    "volume": "22",
+    "author": "Pesaran",
+    "year": "2007",
+    "journal-title": "J. Appl. Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2016.06.002_bib0071",
+    "doi-asserted-by": "crossref",
+    "first-page": "545",
+    "DOI": "10.1016/j.econlet.2012.04.049",
+    "article-title": "On the interpretation of panel unit root tests",
+    "volume": "116",
+    "author": "Pesaran",
+    "year": "2012",
+    "journal-title": "Econ. Lett."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2016.06.002_bib0072",
+    "doi-asserted-by": "crossref",
+    "first-page": "165",
+    "DOI": "10.2307/2938339",
+    "article-title": "Asymptotic properties of residual based tests for cointegration",
+    "volume": "58",
+    "author": "Phillips",
+    "year": "1990",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0073",
+    "doi-asserted-by": "crossref",
+    "first-page": "335",
+    "DOI": "10.1093/biomet/75.2.335",
+    "article-title": "Testing for a unit root in time series regressions",
+    "volume": "75",
+    "author": "Phillips",
+    "year": "1988",
+    "journal-title": "Biometrika"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2016.06.002_bib0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "729",
+    "DOI": "10.2307/1883123",
+    "article-title": "Tax subsidies to owner-occupied housing: an asset market approach",
+    "volume": "99",
+    "author": "Poterba",
+    "year": "1984",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0078",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1080/14616710802037359",
+    "article-title": "Mortgage product innovation in advanced economies: more choice, more risk",
+    "volume": "8",
+    "author": "Scanlon",
+    "year": "2008",
+    "journal-title": "Eur. J. Hous. Policy"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2016.06.002_bib0085",
+    "doi-asserted-by": "crossref",
+    "first-page": "161",
+    "DOI": "10.1016/0094-1190(85)90014-2",
+    "article-title": "Life-cycle theory, inflation, and the demand for housing",
+    "volume": "18",
+    "author": "Wheaton",
+    "year": "1985",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2016.06.002_bib0086",
+    "doi-asserted-by": "crossref",
+    "first-page": "906",
+    "DOI": "10.2307/1061577",
+    "article-title": "The power of cointegration tests versus data frequency and time spans",
+    "volume": "67",
+    "author": "Zhou",
+    "year": "2001",
+    "journal-title": "South. Econ. J."
+   }
+  ],
+  "container-title": [
+   "Journal of Housing Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1051137716301206?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1051137716301206?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     9,
+     10
+    ]
+   ],
+   "date-time": "2018-09-10T18:31:04Z",
+   "timestamp": 1536604264000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1051137716301206"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "references-count": 68,
+  "alternative-id": [
+   "S1051137716301206"
+  ],
+  "URL": "https://doi.org/10.1016/j.jhe.2016.06.002",
+  "relation": {},
+  "ISSN": [
+   "1051-1377"
+  ],
+  "issn-type": [
+   {
+    "value": "1051-1377",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "The effect of mortgage interest deduction and mortgage characteristics on house prices",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Housing Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jhe.2016.06.002",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2016 Elsevier Inc. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ }
+}

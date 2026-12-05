@@ -1,0 +1,290 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ],
+   "date-time": "2026-12-01T19:45:09Z",
+   "timestamp": 1796154309404,
+   "version": "4.11.3"
+  },
+  "reference-count": 19,
+  "publisher": "University of Chicago Press",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "The Journal of Law and Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2005,
+     10
+    ]
+   ]
+  },
+  "DOI": "10.1086/429979",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2005,
+     11,
+     11
+    ]
+   ],
+   "date-time": "2005-11-11T14:38:25Z",
+   "timestamp": 1131719905000
+  },
+  "page": "331-369",
+  "source": "Crossref",
+  "is-referenced-by-count": 502,
+  "title": [
+   "Why Is Manhattan So Expensive? Regulation and the Rise in Housing Prices"
+  ],
+  "prefix": "10.1086",
+  "volume": "48",
+  "author": [
+   {
+    "given": "Edward L.",
+    "family": "Glaeser",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joseph",
+    "family": "Gyourko",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Raven",
+    "family": "Saks",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "200",
+  "reference": [
+   {
+    "key": "rf1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1023/A:1007785315925"
+   },
+   {
+    "key": "rf2",
+    "volume-title": "The Economics of Zoning Laws",
+    "author": "Fischel William",
+    "year": "1985"
+   },
+   {
+    "key": "rf3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/CBO9780511625862"
+   },
+   {
+    "issue": "2",
+    "key": "rf4",
+    "first-page": "21",
+    "volume": "9",
+    "author": "Glaeser Edward",
+    "year": "2003",
+    "journal-title": "Economic Policy Review"
+   },
+   {
+    "key": "rf5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/427465"
+   },
+   {
+    "key": "rf6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/319563"
+   },
+   {
+    "key": "rf7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/1051-1377(92)90008-E"
+   },
+   {
+    "key": "rf8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2003.09.004"
+   },
+   {
+    "key": "rf9",
+    "first-page": "474",
+    "volume": "70",
+    "author": "Halvorsen Robert",
+    "year": "1980",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "rf10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(78)90040-2"
+   },
+   {
+    "key": "rf11",
+    "volume-title": "Theories of Urban Externalities",
+    "author": "Kanemoto Yoshitsugu",
+    "year": "1980"
+   },
+   {
+    "key": "rf12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/467133"
+   },
+   {
+    "key": "rf13",
+    "volume-title": "Commercial Cost Explorer (CD‐ROM)",
+    "author": "Swift",
+    "year": "2003"
+   },
+   {
+    "key": "rf14",
+    "volume-title": "Mass.: R. S",
+    "author": "Means Company",
+    "year": "1996"
+   },
+   {
+    "key": "rf15",
+    "volume-title": "Residential Cost Data",
+    "author": "Means Company",
+    "year": "2000",
+    "edition": "19"
+   },
+   {
+    "key": "rf16",
+    "volume-title": "Working paper.",
+    "author": "Salama Schill",
+    "year": "1999"
+   },
+   {
+    "key": "rf17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1023/A:1007785312398"
+   },
+   {
+    "key": "rf18",
+    "volume-title": "Housing and Household Economic Statistics Division. American Housing Survey",
+    "author": "U.S. Census Bureau",
+    "year": "1998"
+   },
+   {
+    "key": "rf19",
+    "volume-title": "Prepared by Anita A. Summers and Peter Linneman",
+    "author": "Land Use Control Survey",
+    "year": "1989"
+   }
+  ],
+  "container-title": [
+   "The Journal of Law and Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.journals.uchicago.edu/doi/pdf/10.1086/429979",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     7
+    ]
+   ],
+   "date-time": "2018-04-07T07:53:33Z",
+   "timestamp": 1523087613000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.journals.uchicago.edu/doi/10.1086/429979"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     10
+    ]
+   ]
+  },
+  "references-count": 19,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2005,
+      10
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1086/429979"
+  ],
+  "URL": "https://doi.org/10.1086/429979",
+  "relation": {},
+  "ISSN": [
+   "0022-2186",
+   "1537-5285"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-2186",
+    "type": "print"
+   },
+   {
+    "value": "1537-5285",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2005,
+     10
+    ]
+   ]
+  }
+ }
+}

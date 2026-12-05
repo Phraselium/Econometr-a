@@ -1,0 +1,324 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     2
+    ]
+   ],
+   "date-time": "2026-12-02T15:14:10Z",
+   "timestamp": 1796224450194,
+   "version": "4.11.3"
+  },
+  "reference-count": 29,
+  "publisher": "University of Chicago Press",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Political Economy"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2005,
+     4
+    ]
+   ]
+  },
+  "DOI": "10.1086/427465",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2005,
+     3,
+     21
+    ]
+   ],
+   "date-time": "2005-03-21T15:30:25Z",
+   "timestamp": 1111419025000
+  },
+  "page": "345-375",
+  "source": "Crossref",
+  "is-referenced-by-count": 686,
+  "title": [
+   "Urban Decline and Durable Housing"
+  ],
+  "prefix": "10.1086",
+  "volume": "113",
+  "author": [
+   {
+    "given": "Edward L.",
+    "family": "Glaeser",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joseph",
+    "family": "Gyourko",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "200",
+  "reference": [
+   {
+    "key": "rf1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0166-0462(80)90048-4"
+   },
+   {
+    "key": "rf2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/250060"
+   },
+   {
+    "key": "rf3",
+    "first-page": "89",
+    "volume": "78",
+    "author": "Blomquist Glenn C",
+    "year": "1988",
+    "journal-title": "A.E.R."
+   },
+   {
+    "key": "rf4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(88)90004-6"
+   },
+   {
+    "key": "rf5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(80)90039-X"
+   },
+   {
+    "key": "rf6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1467-9787.1981.tb00678.x"
+   },
+   {
+    "key": "rf7",
+    "volume-title": "Economics of Cities: Theoretical Perspectives, edited by Jean‐Marie Huriot and Jacques‐Francois Thisse",
+    "author": "Brueckner Jan K"
+   },
+   {
+    "key": "rf8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/003465399558030"
+   },
+   {
+    "key": "rf9",
+    "volume-title": "Pindyck",
+    "author": "Dixit Avinash K",
+    "year": "1994"
+   },
+   {
+    "key": "rf10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0166-0462(97)80005-1"
+   },
+   {
+    "key": "rf11",
+    "volume-title": "Working Paper no. 8598 (November), NBER",
+    "author": "Glaeser Edward L"
+   },
+   {
+    "key": "rf12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/429979"
+   },
+   {
+    "key": "rf14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261856"
+   },
+   {
+    "key": "rf15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-3932(95)01206-2"
+   },
+   {
+    "key": "rf16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1467-9787.00293"
+   },
+   {
+    "key": "rf17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/00335530360535162"
+   },
+   {
+    "key": "rf18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/1051-1377(92)90008-E"
+   },
+   {
+    "key": "rf19",
+    "volume-title": "Working paper (March)",
+    "author": "Gyourko Joseph"
+   },
+   {
+    "key": "rf20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261778"
+   },
+   {
+    "key": "rf21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1913387"
+   },
+   {
+    "key": "rf22",
+    "first-page": "80",
+    "volume": "81",
+    "author": "Krugman Paul",
+    "year": "1991",
+    "journal-title": "A.E.R. Papers and Proc."
+   },
+   {
+    "key": "rf23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261763"
+   },
+   {
+    "key": "rf24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1468-0262.00338"
+   },
+   {
+    "key": "rf25",
+    "first-page": "141",
+    "volume": "30",
+    "author": "Muth Richard E",
+    "year": "1973",
+    "journal-title": "Assoc."
+   },
+   {
+    "key": "rf27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261120"
+   },
+   {
+    "key": "rf28",
+    "volume-title": "Current Issues in Urban Economics, edited by Peter Mieszkowski and Mahlon Straszheim.",
+    "author": "Rosen Sherwin"
+   },
+   {
+    "key": "rf29",
+    "volume-title": "Residential Cost Data",
+    "author": "Means",
+    "edition": "19"
+   },
+   {
+    "key": "rf30",
+    "volume-title": "Square Foot Costs",
+    "author": "Means",
+    "edition": "21"
+   },
+   {
+    "key": "rf31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(82)90004-3"
+   }
+  ],
+  "container-title": [
+   "Journal of Political Economy"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.journals.uchicago.edu/doi/pdf/10.1086/427465",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     7
+    ]
+   ],
+   "date-time": "2018-04-07T12:16:41Z",
+   "timestamp": 1523103401000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.journals.uchicago.edu/doi/10.1086/427465"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     4
+    ]
+   ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2005,
+      4
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1086/427465"
+  ],
+  "URL": "https://doi.org/10.1086/427465",
+  "relation": {},
+  "ISSN": [
+   "0022-3808",
+   "1537-534X"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-3808",
+    "type": "print"
+   },
+   {
+    "value": "1537-534X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2005,
+     4
+    ]
+   ]
+  }
+ }
+}

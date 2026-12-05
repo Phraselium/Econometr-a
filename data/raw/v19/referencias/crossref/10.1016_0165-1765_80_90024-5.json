@@ -1,0 +1,252 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T09:25:00Z",
+   "timestamp": 1796462700375,
+   "version": "4.11.3"
+  },
+  "reference-count": 7,
+  "publisher": "Elsevier BV",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1980,
+       1,
+       1
+      ]
+     ],
+     "date-time": "1980-01-01T00:00:00Z",
+     "timestamp": 315532800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Economics Letters"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1980,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1016/0165-1765(80)90024-5",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2002,
+     7,
+     25
+    ]
+   ],
+   "date-time": "2002-07-25T23:35:10Z",
+   "timestamp": 1027640110000
+  },
+  "page": "255-259",
+  "source": "Crossref",
+  "is-referenced-by-count": 3343,
+  "title": [
+   "Efficient tests for normality, homoscedasticity and serial independence of regression residuals"
+  ],
+  "prefix": "10.1016",
+  "volume": "6",
+  "author": [
+   {
+    "given": "Carlos M.",
+    "family": "Jarque",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anil K.",
+    "family": "Bera",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/0165-1765(80)90024-5_BIB1",
+    "doi-asserted-by": "crossref",
+    "first-page": "365",
+    "DOI": "10.1016/0304-4076(77)90006-9",
+    "article-title": "A note on a heteroscedastic model",
+    "volume": "6",
+    "author": "Amemiya",
+    "year": "1977",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "10.1016/0165-1765(80)90024-5_BIB2",
+    "doi-asserted-by": "crossref",
+    "first-page": "334",
+    "DOI": "10.1111/j.1467-8454.1978.tb00635.x",
+    "article-title": "Testing for autocorrelation in dynamic linear models",
+    "volume": "17",
+    "author": "Breusch",
+    "year": "1978",
+    "journal-title": "Australian Economic Papers"
+   },
+   {
+    "key": "10.1016/0165-1765(80)90024-5_BIB3",
+    "doi-asserted-by": "crossref",
+    "first-page": "1287",
+    "DOI": "10.2307/1911963",
+    "article-title": "A simple test for heteroscedasticity and random coefficient variation",
+    "volume": "47",
+    "author": "Breusch",
+    "year": "1979",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/0165-1765(80)90024-5_BIB4",
+    "first-page": "409",
+    "article-title": "Testing for serial correlation in least squares regression I",
+    "volume": "37",
+    "author": "Durbin",
+    "year": "1950",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/0165-1765(80)90024-5_BIB5",
+    "article-title": "An efficient large sample test for normality of observations and regression residuals",
+    "author": "Jarque",
+    "year": "1980",
+    "journal-title": "Paper submitted to the Journal of the American Statistical Association"
+   },
+   {
+    "key": "10.1016/0165-1765(80)90024-5_BIB6",
+    "volume": "Vol. 1",
+    "author": "Kendall",
+    "year": "1969"
+   },
+   {
+    "key": "10.1016/0165-1765(80)90024-5_BIB7",
+    "doi-asserted-by": "crossref",
+    "first-page": "16",
+    "DOI": "10.2307/2287373",
+    "article-title": "Some large sample tests for non-normality in linear regression models",
+    "volume": "75",
+    "author": "White",
+    "year": "1980",
+    "journal-title": "Journal of the American Statistical Association"
+   }
+  ],
+  "container-title": [
+   "Economics Letters"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:0165176580900245?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:0165176580900245?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     13
+    ]
+   ],
+   "date-time": "2019-04-13T05:55:06Z",
+   "timestamp": 1555134906000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/0165176580900245"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1980,
+     1
+    ]
+   ]
+  },
+  "references-count": 7,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      1980,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "0165176580900245"
+  ],
+  "URL": "https://doi.org/10.1016/0165-1765(80)90024-5",
+  "relation": {},
+  "ISSN": [
+   "0165-1765"
+  ],
+  "issn-type": [
+   {
+    "value": "0165-1765",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1980,
+     1
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,936 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     19
+    ]
+   ],
+   "date-time": "2026-10-19T23:43:27Z",
+   "timestamp": 1792453407267,
+   "version": "4.5.0"
+  },
+  "reference-count": 72,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       11
+      ]
+     ],
+     "date-time": "2023-04-11T00:00:00Z",
+     "timestamp": 1681171200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       11
+      ]
+     ],
+     "date-time": "2023-04-11T00:00:00Z",
+     "timestamp": 1681171200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Swiss J Economics Statistics"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>This paper examines the short-run immigration effects on prices for owner-occupied housing and rents in Switzerland, exploiting regional variation at the level of 106 local labor markets (“Mobilité Spatiale” regions) and 26 cantons, respectively. We propose two empirical strategies that exploit the Agreement on the Free Movement of Persons (AFMP) with the European Union (EU), enacted in 2002, as an exogenous shock to immigration. The first approach uses the AFMP reform within an instrumental variable approach, instrumenting current regional inflows of immigrants based on the historical distribution of immigrants across regions. The second conducts an event study of housing price changes before and after the reform, distinguishing between regions with historically high, medium, and low immigration from EU-15 countries. The analysis based on data at the level of local labor markets for the years 1985–2016 suggests that immigration triggered off by the AFMP reform has substantially raised prices of single-family homes and of owner-occupied apartments. Before the reform, immigration has not affected house prices. Estimates based on cantonal data for the years 1998–2016 suggest that immigration has raised rental prices even more than prices of owner-occupied housing.</jats:p>",
+  "DOI": "10.1186/s41937-023-00110-1",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     11
+    ]
+   ],
+   "date-time": "2023-04-11T11:03:24Z",
+   "timestamp": 1681211004000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 7,
+  "title": [
+   "How does immigration affect housing costs in Switzerland?"
+  ],
+  "prefix": "10.1186",
+  "volume": "159",
+  "author": [
+   {
+    "given": "Fabienne",
+    "family": "Helfer",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8917-3503",
+    "authenticated-orcid": false,
+    "given": "Volker",
+    "family": "Grossmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aderonke",
+    "family": "Osikominu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     11
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "4",
+    "key": "110_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "1949",
+    "DOI": "10.1093/qje/qjz025",
+    "volume": "134",
+    "author": "R Adãao",
+    "year": "2019",
+    "unstructured": "Adãao, R., Kolesár, M., & Morales, E. (2019). Shift-share designs: Theory and inference. The Quarterly Journal of Economics, 134(4), 1949–2010.",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "issue": "13",
+    "key": "110_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1645",
+    "DOI": "10.1080/00036846.2010.548788",
+    "volume": "44",
+    "author": "AH Akbari",
+    "year": "2012",
+    "unstructured": "Akbari, A. H., & Aydede, Y. (2012). Effects of immigration on house prices in Canada. Applied Economics, 44(13), 1645–1658.",
+    "journal-title": "Applied Economics"
+   },
+   {
+    "key": "110_CR3",
+    "unstructured": "Altonji, J. G., & Card, D. (1991). “The Effects of Immigration on the Labor Market Outcomes of Less-skilled Natives”. Immigration, Trade and the Labor Market. Ed. by Abowd, J. M. & Freeman, R. B. Chicago: University of Chicago Press, (pp. 201–234)."
+   },
+   {
+    "key": "110_CR4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1515/9781400829828",
+    "volume-title": "Mostly harmless econometrics: An EM-piricist’s companion",
+    "author": "J Angrist",
+    "year": "2009",
+    "unstructured": "Angrist, J., & Pischke, J.-S. (2009). Mostly harmless econometrics: An EM-piricist’s companion. Princeton: Princeton University Press."
+   },
+   {
+    "issue": "1",
+    "key": "110_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "157",
+    "DOI": "10.1162/00335530360535171",
+    "volume": "118",
+    "author": "DH Autor",
+    "year": "2003",
+    "unstructured": "Autor, D. H., & Duggan, M. G. (2003). The rise in the disability rolls and the decline in unemployment. The Quarterly Journal of Economics, 118(1), 157–206.",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "issue": "4",
+    "key": "110_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "371",
+    "DOI": "10.1086/298213",
+    "volume": "7",
+    "author": "AP Bartel",
+    "year": "1989",
+    "unstructured": "Bartel, A. P. (1989). Where do the new U.S. immigrants live? Journal of Labor Economics, 7(4), 371–391.",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "110_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1016/j.jhe.2015.07.001",
+    "volume": "30",
+    "author": "C Basten",
+    "year": "2015",
+    "unstructured": "Basten, C., & Koch, C. (2015). The causal effect of house prices on mortgage demand and mortgage supply: Evidence from Switzerland. Journal of Housing Economics, 30, 1–22.",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "issue": "3",
+    "key": "110_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "976",
+    "DOI": "10.1257/aer.20181779",
+    "volume": "111",
+    "author": "A Beerli",
+    "year": "2021",
+    "unstructured": "Beerli, A., Ruffner, J., Siegenthaler, M., & Peri, G. (2021). The abolition of immigration restrictions and the performance of firms and workers: Evidence from Switzerland. American Economic Review, 111(3), 976–1012.",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "4",
+    "key": "110_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "1278",
+    "DOI": "10.1162/REST\\_a_00337",
+    "volume": "95",
+    "author": "B Bell",
+    "year": "2013",
+    "unstructured": "Bell, B., Fasani, F., & Machin, S. (2013). Crime and immigration: Evidence from large immigrant waves. Review of Economics and Statistics, 95(4), 1278–1290. https://doi.org/10.1162/REST_a_00337",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "issue": "3",
+    "key": "110_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "193",
+    "DOI": "10.53383/100112",
+    "volume": "12",
+    "author": "KJ Borowiecki",
+    "year": "2009",
+    "unstructured": "Borowiecki, K. J. (2009). The determinants of house prices and construction: An empirical investigation of the Swiss housing economy. International Real Estate Review, 12(3), 193–220.",
+    "journal-title": "International Real Estate Review"
+   },
+   {
+    "issue": "1",
+    "key": "110_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "181",
+    "DOI": "10.1093/restud/rdab030",
+    "volume": "89",
+    "author": "K Borusyak",
+    "year": "2022",
+    "unstructured": "Borusyak, K., Hull, P., & Jaravel, X. (2022). Quasi-experimental shift-share research designs. The Review of Economic Studies, 89(1), 181–213.",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "issue": "2",
+    "key": "110_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "89",
+    "DOI": "10.1007/BF03399414",
+    "volume": "151",
+    "author": "M Brown",
+    "year": "2015",
+    "unstructured": "Brown, M., & Guin, B. (2015). The exposure of mortgage borrowers to interest rate risk and house price risk—Evidence from Swiss Loan application data. Swiss Journal of Economics and Statistics, 151(2), 89–123.",
+    "journal-title": "Swiss Journal of Economics and Statistics"
+   },
+   {
+    "key": "110_CR13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2021.103370",
+    "volume": "126",
+    "author": "S Büchler",
+    "year": "2021",
+    "unstructured": "Büchler, S., Ehrlich, M., & Schöni, O. (2021). The amplifying effect of capitalization rates on housing supply. Journal of Urban Economics, 126, 103370. https://doi.org/10.1016/j.jue.2021.103370",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "3",
+    "key": "110_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "414",
+    "DOI": "10.1162/rest.90.3.414",
+    "volume": "90",
+    "author": "AC Cameron",
+    "year": "2008",
+    "unstructured": "Cameron, A. C., Gelbach, J. B., & Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. The Review of Economics and Statistics, 90(3), 414–427.",
+    "journal-title": "The Review of Economics and Statistics"
+   },
+   {
+    "issue": "1",
+    "key": "110_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "22",
+    "DOI": "10.1086/209979",
+    "volume": "19",
+    "author": "D Card",
+    "year": "2001",
+    "unstructured": "Card, D. (2001). Immigrant in ows, native out ows, and the local labor market impacts of higher immigration. Journal of Labor Economics, 19(1), 22–64.",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "110_CR16",
+    "unstructured": "Card, D. (2007). “How immigration affects U.S. Cities”. CReAM Discussion Paper Series 11/07."
+   },
+   {
+    "issue": "3",
+    "key": "110_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "381",
+    "DOI": "10.1086/589756",
+    "volume": "116",
+    "author": "P Cortes",
+    "year": "2008",
+    "unstructured": "Cortes, P. (2008). The effect of low-skilled immigration on U.S. prices: Evidence from CPI data. Journal of Political Economy, 116(3), 381–422.",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "110_CR18",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Dambon, J. A., Fahrländer, S. S., Karlen, S., Lehner, M., Schlesinger, J., Sigrist, F., & Zimmermann, A. (2022). Examining the vintage effect in hedonic pricing using spatially varying coefficients models: A case study of single-family houses in the Canton of Zurich. Swiss Journal of Economics and Statistics. https://doi.org/10.1186/s41937-021-00080-2",
+    "DOI": "10.1186/s41937-021-00080-2"
+   },
+   {
+    "issue": "1",
+    "key": "110_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "15",
+    "DOI": "10.1007/BF03399433",
+    "volume": "153",
+    "author": "K Degen",
+    "year": "2017",
+    "unstructured": "Degen, K., & Fischer, A. M. (2017). Immigration and Swiss house prices. Swiss Journal of Economics and Statistics, 153(1), 15–36. https://doi.org/10.1007/BF03399433",
+    "journal-title": "Swiss Journal of Economics and Statistics"
+   },
+   {
+    "key": "110_CR20",
+    "unstructured": "Directorate for European Affairs. (2020). “Personenfreizügigkeit FZA”. https://www.personenfreizuegigkeit.admin.ch/fza/de/home/abkommen/."
+   },
+   {
+    "issue": "2",
+    "key": "110_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "393",
+    "DOI": "10.1016/j.jeconom.2019.04.035",
+    "volume": "212",
+    "author": "AA Djogbenou",
+    "year": "2019",
+    "unstructured": "Djogbenou, A. A., MacKinnon, J. G., & Nielsen, M. Ø. (2019). Asymptotic theory and wild bootstrap inference with clustered errors. Journal of Econometrics, 212(2), 393–412. https://doi.org/10.1016/j.jeconom.2019.04.035",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "110_CR22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dustmann, C., Fabbri, F., & Preston, I. (2005). The impact of immigration on the British labour market. The Economic Journal, 115(Nov), F324–F341.",
+    "DOI": "10.1111/j.1468-0297.2005.01038.x"
+   },
+   {
+    "key": "110_CR23",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dustmann, C., Fitzenberger, B., & Zimmermann, M. (2018). “Housing expenditures and income inequality”. CReAM Discussion Paper Series CPD 16/18.",
+    "DOI": "10.2139/ssrn.3301705"
+   },
+   {
+    "key": "110_CR24",
+    "unstructured": "Federal Office for Spatial Development ARE. (2022). “Second homes [Data]”. https://www.are.admin.ch/are/de/home/raumentwicklung-und-raumplanung/raumplanungsrecht/zweitwohnungen.html."
+   },
+   {
+    "key": "110_CR25",
+    "unstructured": "Federal Statistical Office. (1980). “Population census [Data]”. https://www.bfs.admin.ch/bfs/de/home/grundlagen/volkszaehlung.html."
+   },
+   {
+    "key": "110_CR26",
+    "unstructured": "Federal Statistical Office. (2017a). “Annual population statistics (ESPOP) [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/bevoelkerung/erhebungen/espop.html."
+   },
+   {
+    "key": "110_CR27",
+    "unstructured": "Federal Statistical Office. (2017b). “Buildings and dwellings statistics [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/bau-wohnungswesen/erhebungen/gws2009.html."
+   },
+   {
+    "key": "110_CR28",
+    "unstructured": "Federal Statistical Office. (2017c). “Empty dwellings census [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/bau-wohnungswesen/erhebungen/lwz.html."
+   },
+   {
+    "key": "110_CR29",
+    "unstructured": "Federal Statistical Office. (2017d). “Population and household statistics (STATPOP) [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/bevoelkerung/erhebungen/statpop.html."
+   },
+   {
+    "key": "110_CR30",
+    "unstructured": "Federal Statistical Office. (2017e). “Swiss construction price statistics [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/preise/erhebungen/bap.html."
+   },
+   {
+    "key": "110_CR31",
+    "unstructured": "Federal Statistical Office. (2017f). “Swiss earnings structure survey [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/arbeit-erwerb/erhebungen/lse.html."
+   },
+   {
+    "key": "110_CR32",
+    "unstructured": "Federal Statistical Office. (2017g). “Swiss official commune register”. https://www.bfs.admin.ch/bfs/de/home/grundlagen/agvch.html."
+   },
+   {
+    "key": "110_CR33",
+    "unstructured": "Federal Statistical Office. (2019). “Grossregionen und Kantone der Schweiz [Map]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/querschnittsthemen/raeumliche-analysen/raeumliche-gliederungen/analyseregionen.html."
+   },
+   {
+    "key": "110_CR34",
+    "unstructured": "Federal Statistical Office. (2020a). “Home ownership rate [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/bau-wohnungswesen/wohnungen/wohnverhaeltnisse/mieter-eigentuemer.html."
+   },
+   {
+    "key": "110_CR35",
+    "unstructured": "Federal Statistical Office. (2020b). “Vacancy rate [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/bau-wohnungswesen/wohnungen/leerwohnungen.html."
+   },
+   {
+    "key": "110_CR36",
+    "unstructured": "Federal Statistical Office. (2022). “Statistics of foreign resident population (PETRA) [Data]”. https://www.bfs.admin.ch/bfs/de/home/statistiken/bevoelkerung/erhebungen/petra.html."
+   },
+   {
+    "key": "110_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "389",
+    "DOI": "10.1016/j.regsciurbeco.2011.11.003",
+    "volume": "42",
+    "author": "AM Fischer",
+    "year": "2012",
+    "unstructured": "Fischer, A. M. (2012). Immigrant language barriers and house prices. Regional Science and Urban Economics, 42, 389–395.",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "110_CR38",
+    "unstructured": "Fischer, A. M., & Zachmann, L. (2020). The effect of self-financed property buyers on local house prices. CEPR Discussion Papers, 14632."
+   },
+   {
+    "key": "110_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "198",
+    "DOI": "10.1016/j.jue.2008.07.007",
+    "volume": "64",
+    "author": "EL Glaeser",
+    "year": "2008",
+    "unstructured": "Glaeser, E. L., Gyourko, J., & Saiz, A. (2008). Housing supply and housing bubbles. Journal of Urban Economics, 64, 198–217.",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "8",
+    "key": "110_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "2586",
+    "DOI": "10.1257/aer.20181047",
+    "volume": "110",
+    "author": "P Goldsmith-Pinkham",
+    "year": "2020",
+    "unstructured": "Goldsmith-Pinkham, P., Sorkin, I., & Swift, H. (2020). Bartik instruments: What, when, why, and how. American Economic Review, 110(8), 2586–2624.",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "1",
+    "key": "110_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "37",
+    "DOI": "10.1111/jors.12010",
+    "volume": "53",
+    "author": "L Gonzalez",
+    "year": "2013",
+    "unstructured": "Gonzalez, L., & Ortega, F. (2013). Immigration and housing booms: Evidence from Spain*. Journal of Regional Science, 53(1), 37–59. https://doi.org/10.1111/jors.12010",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "key": "110_CR42",
+    "unstructured": "Graf, S., Jans, A., & Sager, D. (2010). Personenfreizügigkeit undWohnungsmärkte in den Schweizer Agglomerationen. DIe Volkswirtschaft 7/8."
+   },
+   {
+    "key": "110_CR43",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Grossmann, V. (2021). “How immigration affects investment and productivity in host and home countries”. IZA World of Labor (292).",
+    "DOI": "10.15185/izawol.292.v2"
+   },
+   {
+    "key": "110_CR44",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Grossmann, V., Larin, B., Löfflad, H. T., & Steger, T. (2021a). Distributional consequences of surging housing rents. Journal of Economic Theory,196(105275). https://doi.org/10.1016/j.jet.2021.105275",
+    "DOI": "10.1016/j.jet.2021.105275"
+   },
+   {
+    "key": "110_CR45",
+    "unstructured": "Grossmann, V., Larin, B., & Steger, T. (2021b). “Das House Kapital”. Working Papers SES No. 523."
+   },
+   {
+    "key": "110_CR46",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1016/j.jinteco.2017.05.006",
+    "volume": "109",
+    "author": "V Grossmann",
+    "year": "2017",
+    "unstructured": "Grossmann, V., Schäfer, A., Steger, T., & Fuchs, B. (2017). Reversal of migration ows: A fresh look at the German reunification. Journal of International Economics, 109, 1–15. https://doi.org/10.1016/j.jinteco.2017.05.006",
+    "journal-title": "Journal of International Economics"
+   },
+   {
+    "key": "110_CR47",
+    "unstructured": "Häcki, D. (2015). Einwanderung und der Schweizer Immobilienmarkt. Master the-sis: University of Lucerne."
+   },
+   {
+    "key": "110_CR48",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2020.103266",
+    "volume": "118",
+    "author": "CAL Hilber",
+    "year": "2020",
+    "unstructured": "Hilber, C. A. L., & Schöni, O. (2020). On the economic impacts of constraining second home investments. Journal of Urban Economics, 118, 103266. https://doi.org/10.1016/j.jue.2020.103266",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "2",
+    "key": "110_CR49",
+    "doi-asserted-by": "publisher",
+    "first-page": "31",
+    "DOI": "10.1257/mac.2.2.31",
+    "volume": "2",
+    "author": "J Hunt",
+    "year": "2010",
+    "unstructured": "Hunt, J., & Gauthier-Loiselle, M. (2010). How much does immigration boost innovation? American Economic Journal: Macroeconomics, 2(2), 31–56. https://doi.org/10.1257/mac.2.2.31",
+    "journal-title": "American Economic Journal: Macroeconomics"
+   },
+   {
+    "key": "110_CR50",
+    "unstructured": "Jaeger, D. A., Ruist, J., & Stuhler, J. (2018). “Shift-Share Instruments and Dynamic Adjustmens: The Case of Immigration”. NBER Working Paper No. 24285."
+   },
+   {
+    "issue": "85",
+    "key": "110_CR51",
+    "doi-asserted-by": "publisher",
+    "first-page": "107",
+    "DOI": "10.1093/epolic/eiv017",
+    "volume": "31",
+    "author": "Ò Jordà",
+    "year": "2016",
+    "unstructured": "Jordà, Ò., Schularick, M., & Taylor, A. M. (2016). The great mortgaging: Housing finance, crises and business cycles. Economic Policy, 31(85), 107–152.",
+    "journal-title": "Economic Policy"
+   },
+   {
+    "issue": "1",
+    "key": "110_CR52",
+    "doi-asserted-by": "publisher",
+    "first-page": "128",
+    "DOI": "10.1093/jeea/jvaa004",
+    "volume": "19",
+    "author": "L Kaas",
+    "year": "2021",
+    "unstructured": "Kaas, L., Kocharkov, G., Preugschat, E., & Siassi, N. (2021). Low homeownership in Germany—A quantitative exploration. Journal of the European Economic Association, 19(1), 128–164.",
+    "journal-title": "Journal of the European Economic Association"
+   },
+   {
+    "issue": "2",
+    "key": "110_CR53",
+    "doi-asserted-by": "publisher",
+    "first-page": "331",
+    "DOI": "10.1257/aer.20150501",
+    "volume": "107",
+    "author": "K Knoll",
+    "year": "2017",
+    "unstructured": "Knoll, K., Schularick, M., & Steger, T. (2017). No price like home: Global house prices, 1870–2012. American Economic Review, 107(2), 331–353. https://doi.org/10.1257/aer.20150501",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "9",
+    "key": "110_CR54",
+    "doi-asserted-by": "publisher",
+    "first-page": "3469",
+    "DOI": "10.1086/708815",
+    "volume": "128",
+    "author": "M Kuhn",
+    "year": "2020",
+    "unstructured": "Kuhn, M., Schularick, M., & Steins, U. I. (2020). Income and wealth inequality in America, 1949–2016. Journal of Political Economy, 128(9), 3469–3519.",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "110_CR55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2022.04.001",
+    "author": "JG MacKinnon",
+    "year": "2022",
+    "unstructured": "MacKinnon, J. G., Nielsen, M. Ø., & Webb, M. D. (2022). Clusterrobust inference: A guide to empirical practice. Journal of Econometrics. https://doi.org/10.1016/j.jeconom.2022.04.001",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "110_CR56",
+    "unstructured": "Ottaviano, G. I. P., & Peri, G. (2007). “The effects of immigration on U.S. wages and rents: A general equilibrium approach.” CReAM Discussion Paper Series 13/07."
+   },
+   {
+    "issue": "1",
+    "key": "110_CR57",
+    "doi-asserted-by": "publisher",
+    "first-page": "348",
+    "DOI": "10.1162/REST_a_00137",
+    "volume": "94",
+    "author": "G Peri",
+    "year": "2012",
+    "unstructured": "Peri, G. (2012). The effect of immigration on productivity: Evidence from U.S. states. Review of Economics and Statistics, 94(1), 348–358.",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "issue": "3",
+    "key": "110_CR58",
+    "doi-asserted-by": "publisher",
+    "first-page": "1255",
+    "DOI": "10.1093/qje/qju018",
+    "volume": "129",
+    "author": "T Piketty",
+    "year": "2014",
+    "unstructured": "Piketty, T., & Zucman, G. (2014). Capital is back: Wealth-income ratios in rich countries 1700–2010. The Quarterly Journal of Economics, 129(3), 1255–1310. https://doi.org/10.1093/qje/qju018",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "issue": "1",
+    "key": "110_CR59",
+    "doi-asserted-by": "publisher",
+    "first-page": "4",
+    "DOI": "10.1177/1536867X19830877",
+    "volume": "19",
+    "author": "D Roodman",
+    "year": "2019",
+    "unstructured": "Roodman, D., Nielsen, M. Ø., MacKinnon, J. G., & Webb, M. D. (2019). Fast and wild: Bootstrap inference in Stata using boottest. The Stata Journal, 19(1), 4–60. https://doi.org/10.1177/1536867X19830877",
+    "journal-title": "The Stata Journal"
+   },
+   {
+    "issue": "587",
+    "key": "110_CR60",
+    "doi-asserted-by": "publisher",
+    "first-page": "1393",
+    "DOI": "10.1111/ecoj.12158",
+    "volume": "125",
+    "author": "F Sá",
+    "year": "2015",
+    "unstructured": "Sá, F. (2015). Immigration and house prices in the UK. The Economic Journal, 125(587), 1393–1424. https://doi.org/10.1111/ecoj.12158",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "issue": "3",
+    "key": "110_CR61",
+    "doi-asserted-by": "publisher",
+    "first-page": "502",
+    "DOI": "10.1162/003465303322369687",
+    "volume": "85",
+    "author": "A Saiz",
+    "year": "2003",
+    "unstructured": "Saiz, A. (2003). Room in the kitchen for the melting pot: Immigration and rental prices. The Review of Economics and Statistics, 85(3), 502–521.",
+    "journal-title": "The Review of Economics and Statistics"
+   },
+   {
+    "issue": "2",
+    "key": "110_CR62",
+    "doi-asserted-by": "publisher",
+    "first-page": "345",
+    "DOI": "10.1016/j.jue.2006.07.004",
+    "volume": "61",
+    "author": "A Saiz",
+    "year": "2007",
+    "unstructured": "Saiz, A. (2007). Immigration and housing rents in American cities. Journal of Urban Economics, 61(2), 345–371. https://doi.org/10.1016/j.jue.2006.07.004",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "2",
+    "key": "110_CR63",
+    "first-page": "169",
+    "volume": "3",
+    "author": "A Saiz",
+    "year": "2011",
+    "unstructured": "Saiz, A., & Wachter, S. (2011). Immigration and the neighborhood. American Economic Journal: Economic Policy, 3(2), 169–188.",
+    "journal-title": "American Economic Journal: Economic Policy"
+   },
+   {
+    "issue": "2",
+    "key": "110_CR64",
+    "doi-asserted-by": "publisher",
+    "first-page": "212",
+    "DOI": "10.1016/j.jeconom.2015.06.004",
+    "volume": "190",
+    "author": "E Sanderson",
+    "year": "2016",
+    "unstructured": "Sanderson, E., & Windmeijer, F. (2016). A weak instrument F-test in linear IV models with multiple endogenous variables. Journal of Econometrics, 190(2), 212–221. https://doi.org/10.1016/j.jeconom.2015.06.004",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "110_CR65",
+    "unstructured": "State Secretariat for Economic Affairs. (2017). “Unemplyment statistics [Data]”. https://www.seco.admin.ch/seco/de/home/wirtschaftslage---wirtschaftspolitik/Wirtschaftslage/Arbeitslosenzahlen.html."
+   },
+   {
+    "key": "110_CR66",
+    "unstructured": "State Secretariat for Migration SEM. (2022). “Naturalizations [Data]”. https://www.sem.admin.ch/sem/de/home/publiservice/statistik/auslaenderstatistik/einbuergerungen.html."
+   },
+   {
+    "key": "110_CR67",
+    "unstructured": "Swiss votes. (2022a). “Bilaterale Abkommen mit der EU. Bilaterale Abkommen I”. https://swissvotes.ch/vote/464.00."
+   },
+   {
+    "key": "110_CR68",
+    "unstructured": "Swiss votes. (2022b). “Zweitwohnungsinitiative”. https://swissvotes.ch/vote/555.00."
+   },
+   {
+    "issue": "3",
+    "key": "110_CR69",
+    "doi-asserted-by": "publisher",
+    "first-page": "337",
+    "DOI": "10.1080/02673039708720900",
+    "volume": "12",
+    "author": "E Werczberger",
+    "year": "1997",
+    "unstructured": "Werczberger, E. (1997). Home ownership and rent control in Switzerland. Housing Studies, 12(3), 337–353. https://doi.org/10.1080/02673039708720900",
+    "journal-title": "Housing Studies"
+   },
+   {
+    "key": "110_CR70",
+    "volume-title": "Introductory econometrics: A modern approach",
+    "author": "JM Wooldridge",
+    "year": "2012",
+    "unstructured": "Wooldridge, J. M. (2012). Introductory econometrics: A modern approach (5th ed.). South-Western: Cengage Learning.",
+    "edition": "5"
+   },
+   {
+    "key": "110_CR71",
+    "unstructured": "Wüest Partner. (2017). “Indices [Data]”. https://www.wuestpartner.com/data/indices."
+   },
+   {
+    "key": "110_CR72",
+    "unstructured": "Wüest Partner. (2019). “Räumliche Gliderung in Marktregionen [Map]”. https://www.wuestpartner.com/online_services_classic/allgemeine_informationen/."
+   }
+  ],
+  "updated-by": [
+   {
+    "DOI": "10.1186/s41937-023-00112-z",
+    "type": "correction",
+    "label": "Correction",
+    "source": "publisher",
+    "updated": {
+     "date-parts": [
+      [
+       2023,
+       5,
+       10
+      ]
+     ],
+     "date-time": "2023-05-10T00:00:00Z",
+     "timestamp": 1683676800000
+    }
+   }
+  ],
+  "container-title": [
+   "Swiss Journal of Economics and Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s41937-023-00110-1.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1186/s41937-023-00110-1/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s41937-023-00110-1.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     10
+    ]
+   ],
+   "date-time": "2023-05-10T10:16:16Z",
+   "timestamp": 1683713776000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://sjes.springeropen.com/articles/10.1186/s41937-023-00110-1"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     11
+    ]
+   ]
+  },
+  "references-count": 72,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "110"
+  ],
+  "URL": "https://doi.org/10.1186/s41937-023-00110-1",
+  "relation": {
+   "correction": [
+    {
+     "id-type": "doi",
+     "id": "10.1186/s41937-023-00112-z",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2235-6282"
+  ],
+  "issn-type": [
+   {
+    "value": "2235-6282",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     11
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "18 April 2022",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "3 March 2023",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "11 April 2023",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "10 May 2023",
+    "order": 4,
+    "name": "change_date",
+    "label": "Change Date",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "Correction",
+    "order": 5,
+    "name": "change_type",
+    "label": "Change Type",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "A Correction to this paper has been published:",
+    "order": 6,
+    "name": "change_details",
+    "label": "Change Details",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "https://doi.org/10.1186/s41937-023-00112-z",
+    "URL": "https://doi.org/10.1186/s41937-023-00112-z",
+    "order": 7,
+    "name": "change_details",
+    "label": "Change Details",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "The authors declare that they have no competing interests.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "5"
+ }
+}

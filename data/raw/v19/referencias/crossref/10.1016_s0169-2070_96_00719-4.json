@@ -1,0 +1,247 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T08:36:16Z",
+   "timestamp": 1796459776949,
+   "version": "4.11.3"
+  },
+  "reference-count": 6,
+  "publisher": "Elsevier BV",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1997,
+       6,
+       1
+      ]
+     ],
+     "date-time": "1997-06-01T00:00:00Z",
+     "timestamp": 865123200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "International Journal of Forecasting"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1997,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1016/s0169-2070(96)00719-4",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2003,
+     4,
+     23
+    ]
+   ],
+   "date-time": "2003-04-23T17:13:10Z",
+   "timestamp": 1051117990000
+  },
+  "page": "281-291",
+  "source": "Crossref",
+  "is-referenced-by-count": 1867,
+  "title": [
+   "Testing the equality of prediction mean squared errors"
+  ],
+  "prefix": "10.1016",
+  "volume": "13",
+  "author": [
+   {
+    "given": "David",
+    "family": "Harvey",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Stephen",
+    "family": "Leybourne",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paul",
+    "family": "Newbold",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/S0169-2070(96)00719-4_BIB1",
+    "doi-asserted-by": "crossref",
+    "first-page": "1149",
+    "DOI": "10.2307/1912176",
+    "article-title": "Advertising and aggregate consumption: An analysis of causality",
+    "volume": "48",
+    "author": "Ashley",
+    "year": "1980",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/S0169-2070(96)00719-4_BIB2",
+    "doi-asserted-by": "crossref",
+    "first-page": "253",
+    "DOI": "10.1080/07350015.1995.10524599",
+    "article-title": "Comparing predictive accuracy",
+    "volume": "13",
+    "author": "Diebold",
+    "year": "1995",
+    "journal-title": "Journal of Business and Economic Statistics"
+   },
+   {
+    "key": "10.1016/S0169-2070(96)00719-4_BIB3",
+    "series-title": "Forecasting Economic Time Series",
+    "author": "Granger",
+    "year": "1977"
+   },
+   {
+    "key": "10.1016/S0169-2070(96)00719-4_BIB4",
+    "series-title": "Rank Correlation Methods",
+    "author": "Kendall",
+    "year": "1990"
+   },
+   {
+    "key": "10.1016/S0169-2070(96)00719-4_BIB5",
+    "first-page": "13",
+    "article-title": "A test for significance of the difference between the two variances in a sample from a normal bivariate population",
+    "volume": "31",
+    "author": "Morgan",
+    "year": "1939",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/S0169-2070(96)00719-4_BIB6",
+    "series-title": "Asymptotic Theory for Econometricians",
+    "author": "White",
+    "year": "1984"
+   }
+  ],
+  "container-title": [
+   "International Journal of Forecasting"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0169207096007194?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0169207096007194?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2024-12-04T21:09:48Z",
+   "timestamp": 1733346588000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0169207096007194"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1997,
+     6
+    ]
+   ]
+  },
+  "references-count": 6,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      1997,
+      6
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0169207096007194"
+  ],
+  "URL": "https://doi.org/10.1016/s0169-2070(96)00719-4",
+  "relation": {},
+  "ISSN": [
+   "0169-2070"
+  ],
+  "issn-type": [
+   {
+    "value": "0169-2070",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1997,
+     6
+    ]
+   ]
+  }
+ }
+}

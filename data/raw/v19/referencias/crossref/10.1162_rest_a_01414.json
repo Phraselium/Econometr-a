@@ -1,0 +1,575 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T20:21:21Z",
+   "timestamp": 1796415681116,
+   "version": "4.11.3"
+  },
+  "reference-count": 35,
+  "publisher": "MIT Press",
+  "issue": "4",
+  "content-domain": {
+   "domain": [
+    "direct.mit.edu"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     17
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>We study treatment-effect estimation using panel data. The treatment may be nonbinary, nonabsorbing, and the outcome may be affected by treatment lags. We make a parallel-trends assumption and propose event-study estimators of the effect of being exposed to a weakly higher treatment dose for ℓ periods. We also propose normalized estimators that estimate a weighted average of the effects of the current treatment and its lags. We also analyze commonly used two-way fixed-effects regressions. Unlike our estimators, they can be biased in the presence of heterogeneous treatment effects. A local-projection version of those regressions is biased even with homogeneous effects.</jats:p>",
+  "DOI": "10.1162/rest_a_01414",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     9
+    ]
+   ],
+   "date-time": "2024-02-09T20:50:03Z",
+   "timestamp": 1707511803000
+  },
+  "page": "863-880",
+  "update-policy": "https://doi.org/10.1162/mitpressjournals.corrections.policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 414,
+  "title": [
+   "Difference-in-Differences Estimators of Intertemporal Treatment Effects"
+  ],
+  "prefix": "10.1162",
+  "volume": "108",
+  "author": [
+   {
+    "given": "Clément",
+    "family": "de Chaisemartin",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Sciences Po Paris, Economics Department"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xavier",
+    "family": "D’Haultfœuille",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CREST-ENSAE and Institut Polytechnique de Paris"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "281",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "1",
+    "key": "2026072020512360500_bib1",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1111/0034-6527.00321",
+    "article-title": "Semiparametric Difference-in-Differences Estimators",
+    "volume": "72",
+    "author": "Abadie",
+    "year": "2005",
+    "journal-title": "Review ofEconomic Studies"
+   },
+   {
+    "issue": "5",
+    "key": "2026072020512360500_bib2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1491",
+    "DOI": "10.1111/1468-0262.00456",
+    "article-title": "The Nonparametric Identification of Treatment Effects in Duration Models.",
+    "volume": "71",
+    "author": "Abbring",
+    "year": "2003",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "2026072020512360500_bib3",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.2307/j.ctvcm4j72",
+    "volume-title": "Mostly Harmless Econometrics",
+    "author": "Angrist",
+    "year": "2008"
+   },
+   {
+    "key": "2026072020512360500_bib4",
+    "first-page": "230",
+    "article-title": "Google Scholar’s Ranking Algorithm: An Introductory Overview",
+    "volume-title": "Proceedings of the 12th International Conference on Scientometrics and Informetrics (ISSI'09)",
+    "author": "Beel",
+    "year": "2009"
+   },
+   {
+    "issue": "1",
+    "key": "2026072020512360500_bib5",
+    "doi-asserted-by": "publisher",
+    "first-page": "249",
+    "DOI": "10.1162/003355304772839588",
+    "article-title": "How Much Should We Trust Differences-in-Differences Estimates?",
+    "volume": "119",
+    "author": "Bertrand",
+    "year": "2004",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "issue": "4",
+    "key": "2026072020512360500_bib6",
+    "doi-asserted-by": "publisher",
+    "first-page": "1171",
+    "DOI": "10.3982/QE1744",
+    "article-title": "Panel Experiments and Dynamic Causal Effects: A Finite Population Perspective",
+    "volume": "12",
+    "author": "Bojinov",
+    "year": "2021",
+    "journal-title": "Quantitative Economics"
+   },
+   {
+    "issue": "6",
+    "key": "2026072020512360500_bib7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdae007",
+    "article-title": "Revisiting Event Study Designs: Robust and Efficient Estimation.",
+    "volume": "91",
+    "author": "Borusyak",
+    "year": "2024",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "issue": "1",
+    "key": "2026072020512360500_bib8",
+    "doi-asserted-by": "publisher",
+    "first-page": "73",
+    "DOI": "10.1002/jae.2583",
+    "article-title": "Difference-in-Differences When the Treatment Status Is Observed in Only One Period",
+    "volume": "33",
+    "author": "Botosaru",
+    "year": "2018",
+    "journal-title": "Journal of Applied Econometrics"
+   },
+   {
+    "issue": "6",
+    "key": "2026072020512360500_bib9",
+    "doi-asserted-by": "publisher",
+    "first-page": "1817",
+    "DOI": "10.1257/aer.20131031",
+    "article-title": "The Value of Democracy: Evidence from Road Building in Kenya",
+    "volume": "105",
+    "author": "Burgess",
+    "year": "2015",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "2026072020512360500_bib10",
+    "author": "Callaway",
+    "year": "2021",
+    "journal-title": "Difference-in-Differences with a Continuous Treatment"
+   },
+   {
+    "issue": "2",
+    "key": "2026072020512360500_bib11",
+    "doi-asserted-by": "publisher",
+    "first-page": "200",
+    "DOI": "10.1016/j.jeconom.2020.12.001",
+    "article-title": "Difference-in-Differences with Multiple Time Periods",
+    "volume": "225",
+    "author": "Callaway",
+    "year": "2021",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "2",
+    "key": "2026072020512360500_bib12",
+    "doi-asserted-by": "publisher",
+    "first-page": "999",
+    "DOI": "10.1093/restud/rdx049",
+    "article-title": "Fuzzy Differences-in-Differences",
+    "volume": "85",
+    "author": "de Chaisemartin",
+    "year": "2018",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "issue": "9",
+    "key": "2026072020512360500_bib13",
+    "doi-asserted-by": "publisher",
+    "first-page": "2964",
+    "DOI": "10.1257/aer.20181169",
+    "article-title": "Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects",
+    "volume": "110",
+    "author": "de Chaisemartin",
+    "year": "2020",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "2026072020512360500_bib14",
+    "author": "de Chaisemartin",
+    "year": "2020",
+    "journal-title": "Difference-in-Differences Estimators of Intertemporal Treatment Effects"
+   },
+   {
+    "issue": "2",
+    "key": "2026072020512360500_bib15",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jeconom.2023.105480",
+    "article-title": "Two-Way Fixed Effects and Differences-in-Differences Estimators with Several Treatments",
+    "volume": "236",
+    "author": "de Chaisemartin",
+    "year": "2023",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "2026072020512360500_bib16",
+    "doi-asserted-by": "crossref",
+    "first-page": "C1",
+    "DOI": "10.1093/ectj/utac017",
+    "article-title": "Two-Way Fixed Effects and Differences-in-Differences with Heterogeneous Treatment Effects: A Survey",
+    "volume": "26",
+    "author": "de Chaisemartin",
+    "year": "2023",
+    "journal-title": "Econometrics Journal"
+   },
+   {
+    "key": "2026072020512360500_bib17",
+    "author": "de Chaisemartin",
+    "year": "2022",
+    "journal-title": "Difference-in-Differences for Continuous Treatments and Instruments with Stayers"
+   },
+   {
+    "key": "2026072020512360500_bib18",
+    "article-title": "DID_MULTIPLEGT_DYN: Stata Module to Estimate Event-Study Difference-in-Difference (DID) Estimators in Designs with Multiple Groups and Periods, with a Potentially Non-Binary Treatment That May Increase or Decrease Multiple Times",
+    "author": "de Chaisemartin",
+    "year": "2023"
+   },
+   {
+    "issue": "3",
+    "key": "2026072020512360500_bib19",
+    "doi-asserted-by": "publisher",
+    "first-page": "168",
+    "DOI": "10.1257/pol.20140296",
+    "article-title": "The Fiscal Cost of Hurricanes: Disaster Aid versus Social Insurance",
+    "volume": "9",
+    "author": "Deryugina",
+    "year": "2017",
+    "journal-title": "American Economic Journal: Economic Policy"
+   },
+   {
+    "key": "2026072020512360500_bib20",
+    "article-title": "A Local Projections Approach to Difference-in-Differences Event Studies",
+    "author": "Dube",
+    "year": "2023"
+   },
+   {
+    "key": "2026072020512360500_bib21",
+    "doi-asserted-by": "publisher",
+    "first-page": "98",
+    "DOI": "10.1257/aer.20210937",
+    "article-title": "Multigenerational Impacts of Childhood Access to the Safety Net: Early Life Exposure to Medicaid and the Next Generation’s Health",
+    "volume": "1131",
+    "author": "East",
+    "year": "2023",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "2026072020512360500_bib22",
+    "doi-asserted-by": "publisher",
+    "first-page": "958",
+    "DOI": "10.1257/aer.20121416",
+    "article-title": "Credit Supply and the Price of Housing",
+    "volume": "105",
+    "author": "Favara",
+    "year": "2015",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "2",
+    "key": "2026072020512360500_bib23",
+    "doi-asserted-by": "publisher",
+    "first-page": "393",
+    "DOI": "10.1257/aer.20130570",
+    "article-title": "Do Higher Corporate Taxes Reduce Wages? Micro Evidence from Germany",
+    "volume": "108",
+    "author": "Fuest",
+    "year": "2018",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "2",
+    "key": "2026072020512360500_bib24",
+    "doi-asserted-by": "publisher",
+    "first-page": "254",
+    "DOI": "10.1016/j.jeconom.2021.03.014",
+    "article-title": "Difference-in-Differences with Variation in Treatment Timing",
+    "volume": "225",
+    "author": "Goodman-Bacon",
+    "year": "2021",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "2026072020512360500_bib25",
+    "article-title": "Difference-in-Differences and Efficient Estimation of Treatment Effects",
+    "author": "Harmon",
+    "year": "2022"
+   },
+   {
+    "issue": "1",
+    "key": "2026072020512360500_bib26",
+    "doi-asserted-by": "crossref",
+    "first-page": "161",
+    "DOI": "10.1257/0002828053828518",
+    "article-title": "Estimation and Inference of Impulse Responses by Local Projections",
+    "volume": "95",
+    "author": "Jordà",
+    "year": "2005",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "5",
+    "key": "2026072020512360500_bib27",
+    "doi-asserted-by": "publisher",
+    "first-page": "1232",
+    "DOI": "10.1177/0019793917743707",
+    "article-title": "Choosing a Control Group for Displaced Workers",
+    "volume": "71",
+    "author": "Krolikowski",
+    "year": "2018",
+    "journal-title": "ILR Review"
+   },
+   {
+    "key": "2026072020512360500_bib28",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1016/j.jpubeco.2015.01.001",
+    "article-title": "Interpreting Pre-Trends as Anticipation: Impact on Estimated Treatment Effects from Tort Reform",
+    "volume": "124",
+    "author": "Malani",
+    "year": "2015",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "issue": "456",
+    "key": "2026072020512360500_bib29",
+    "doi-asserted-by": "publisher",
+    "first-page": "1410",
+    "DOI": "10.1198/016214501753382327",
+    "article-title": "Marginal Mean Models for Dynamic Regimes",
+    "volume": "96",
+    "author": "Murphy",
+    "year": "2001",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "issue": "7",
+    "key": "2026072020512360500_bib30",
+    "doi-asserted-by": "publisher",
+    "first-page": "1632",
+    "DOI": "10.1257/aer.20131578",
+    "article-title": "The Surprisingly Swift Decline of US Manufacturing Employment",
+    "volume": "106",
+    "author": "Pierce",
+    "year": "2016",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "2026072020512360500_bib31",
+    "doi-asserted-by": "publisher",
+    "first-page": "861",
+    "DOI": "10.1111/j.1540-6261.2010.01555.x",
+    "article-title": "Does Credit Competition Affect Small-Firm Finance?",
+    "volume": "65",
+    "author": "Rice",
+    "year": "2010",
+    "journal-title": "Journal of Finance"
+   },
+   {
+    "issue": "9–12",
+    "key": "2026072020512360500_bib32",
+    "doi-asserted-by": "publisher",
+    "first-page": "1393",
+    "DOI": "10.1016/0270-0255(86)90088-6",
+    "article-title": "A New Approach to Causal Inference in Mortality Studies with a Sustained Exposure Period: Application to Control of the Healthy Worker Survivor Effect",
+    "volume": "7",
+    "author": "Robins",
+    "year": "1986",
+    "journal-title": "Mathematical Modelling"
+   },
+   {
+    "issue": "4",
+    "key": "2026072020512360500_bib33",
+    "first-page": "305",
+    "article-title": "Pretest with Caution: Event-Study Estimates after Testing for Parallel Trends",
+    "volume": "32",
+    "author": "Roth",
+    "year": "2022",
+    "journal-title": "American Economic Review: Insights"
+   },
+   {
+    "issue": "4",
+    "key": "2026072020512360500_bib34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/17-STS623",
+    "article-title": "Instrumental Variable Estimation with a Stochastic Monotonicity Assumption",
+    "volume": "32",
+    "author": "Small",
+    "year": "2017",
+    "journal-title": "Statistical Science"
+   },
+   {
+    "key": "2026072020512360500_bib35",
+    "doi-asserted-by": "publisher",
+    "first-page": "175",
+    "DOI": "10.1016/j.jeconom.2020.09.006",
+    "article-title": "Estimating Dynamic Treatment Effects in Event Studies with Heterogeneous Treatment Effects",
+    "volume": "225",
+    "author": "Sun",
+    "year": "2021",
+    "journal-title": "Journal of Econometrics"
+   }
+  ],
+  "container-title": [
+   "Review of Economics and Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://direct.mit.edu/rest/article-pdf/108/4/863/2332912/rest_a_01414.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "https://direct.mit.edu/rest/article-pdf/108/4/863/2332912/rest_a_01414.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     21
+    ]
+   ],
+   "date-time": "2026-07-21T00:51:32Z",
+   "timestamp": 1784595092000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://direct.mit.edu/rest/article/108/4/863/119488/Difference-in-Differences-Estimators-of"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "references-count": 35,
+  "journal-issue": {
+   "issue": "4",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      17
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2026,
+      7,
+      17
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1162/rest_a_01414",
+  "relation": {},
+  "ISSN": [
+   "0034-6535",
+   "1530-9142"
+  ],
+  "issn-type": [
+   {
+    "value": "0034-6535",
+    "type": "print"
+   },
+   {
+    "value": "1530-9142",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published-other": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  }
+ }
+}

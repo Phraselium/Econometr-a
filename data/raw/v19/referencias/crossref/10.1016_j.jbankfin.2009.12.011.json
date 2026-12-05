@@ -1,0 +1,317 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     26
+    ]
+   ],
+   "date-time": "2026-11-26T19:12:36Z",
+   "timestamp": 1795720356892,
+   "version": "4.11.3"
+  },
+  "reference-count": 16,
+  "publisher": "Elsevier BV",
+  "issue": "8",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2010-08-01T00:00:00Z",
+     "timestamp": 1280620800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Banking &amp; Finance"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2010,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jbankfin.2009.12.011",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2010,
+     1,
+     5
+    ]
+   ],
+   "date-time": "2010-01-05T09:18:00Z",
+   "timestamp": 1262683080000
+  },
+  "page": "1849-1855",
+  "source": "Crossref",
+  "is-referenced-by-count": 110,
+  "title": [
+   "The relationship between house prices and house purchase loans: The Spanish case"
+  ],
+  "prefix": "10.1016",
+  "volume": "34",
+  "author": [
+   {
+    "given": "Ricardo",
+    "family": "Gimeno",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carmen",
+    "family": "Martínez-Carrascal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "388",
+    "DOI": "10.1016/j.jbankfin.2009.08.005",
+    "article-title": "What determines the composition of banks’ loan portfolios? Evidence from transition countries",
+    "volume": "34",
+    "author": "de Haas",
+    "year": "2010",
+    "journal-title": "Journal of Banking and Finance"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib2",
+    "unstructured": "del Río, A., 2002. El endeudamiento de los hogares españoles. Working Paper 0228, Banco de España."
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "3563",
+    "DOI": "10.1016/j.jbankfin.2007.01.009",
+    "article-title": "Joint size and ownership specialization in bank lending",
+    "volume": "31",
+    "author": "Delgado",
+    "year": "2007",
+    "journal-title": "Journal of Banking and Finance"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib4",
+    "series-title": "Modelling Dynamic Systems Using PcFiml 9.0 for Windows",
+    "author": "Doornik",
+    "year": "1997"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib5",
+    "unstructured": "Ellis, L., 2005. Disinflation and the Dynamics of Mortgage Debt. Working Paper 022, Bank for International Settlements."
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib6",
+    "unstructured": "Fitzpatrick, T., McQuinn, K., 2004. House Prices and Mortgage Credit: Empirical Evidence for Ireland. Research Technical Paper 5, Bank of Ireland."
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "461",
+    "DOI": "10.1016/j.jbankfin.2004.05.015",
+    "article-title": "Bank lending and property prices in Hong Kong",
+    "volume": "29",
+    "author": "Gerlach",
+    "year": "2005",
+    "journal-title": "Journal of Banking and Finance"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib8",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hofmann, B., 2004a. Bank Lending and Property Prices: Some International Evidence. MMF Research Group Conference 2003 46, Money MACRO and Finance Research Group.",
+    "DOI": "10.2139/ssrn.1009079"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "203",
+    "DOI": "10.1111/j.1367-0271.2004.00136.x",
+    "article-title": "The determinants of bank credit in industrialized countries: do property prices matter?",
+    "volume": "7",
+    "author": "Hofmann",
+    "year": "2004",
+    "journal-title": "International Finance"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "739",
+    "DOI": "10.1257/0002828054201477",
+    "article-title": "House prices, borrowing constraints and monetary policy in the business cycle",
+    "volume": "95",
+    "author": "Iacoviello",
+    "year": "2005",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib11",
+    "unstructured": "Martínez-Carrascal, C., del Río, A., 2004. Household Borrowing and Consumption in Spain: A VECM Approach. Working Paper 0421, Banco de España."
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib12",
+    "unstructured": "Martínez-Pagés, J., Maza, L.-A., 2003. Analysis of House Prices in Spain. Working Paper 0307, Banco de España."
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "514",
+    "DOI": "10.1016/j.jbankfin.2008.09.008",
+    "article-title": "Does collateral fuel moral hazard in banking?",
+    "volume": "33",
+    "author": "Niinimäki",
+    "year": "2009",
+    "journal-title": "Journal of Banking and Finance"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "747",
+    "DOI": "10.1016/j.jbankfin.2008.11.004",
+    "article-title": "Interaction between house prices and household borrowing: the Finnish case",
+    "volume": "33",
+    "author": "Oikarinen",
+    "year": "2009",
+    "journal-title": "Journal of Banking and Finance"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib15",
+    "doi-asserted-by": "crossref",
+    "first-page": "293",
+    "DOI": "10.1016/S0304-4076(99)00073-1",
+    "article-title": "Structural analysis of vector error correction models with exogenous I(1) variables",
+    "volume": "97",
+    "author": "Pesaran",
+    "year": "2000",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "10.1016/j.jbankfin.2009.12.011_bib16",
+    "doi-asserted-by": "crossref",
+    "first-page": "557",
+    "DOI": "10.1016/j.jbankfin.2009.08.021",
+    "article-title": "Endogenous housing market cycles",
+    "volume": "34",
+    "author": "Sommervoll",
+    "year": "2010",
+    "journal-title": "Journal of Banking and Finance"
+   }
+  ],
+  "container-title": [
+   "Journal of Banking &amp; Finance"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0378426609003379?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0378426609003379?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     24
+    ]
+   ],
+   "date-time": "2019-05-24T22:48:19Z",
+   "timestamp": 1558738099000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378426609003379"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     8
+    ]
+   ]
+  },
+  "references-count": 16,
+  "journal-issue": {
+   "issue": "8",
+   "published-print": {
+    "date-parts": [
+     [
+      2010,
+      8
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0378426609003379"
+  ],
+  "URL": "https://doi.org/10.1016/j.jbankfin.2009.12.011",
+  "relation": {},
+  "ISSN": [
+   "0378-4266"
+  ],
+  "issn-type": [
+   {
+    "value": "0378-4266",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2010,
+     8
+    ]
+   ]
+  }
+ }
+}

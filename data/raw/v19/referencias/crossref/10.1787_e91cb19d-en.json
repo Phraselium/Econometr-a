@@ -1,0 +1,219 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     12
+    ]
+   ],
+   "date-time": "2026-11-12T20:23:46Z",
+   "timestamp": 1794515026499,
+   "version": "4.9.1"
+  },
+  "reference-count": 0,
+  "publisher": "OECD Publishing",
+  "isbn-type": [
+   {
+    "value": "9789264539365",
+    "type": "print"
+   },
+   {
+    "value": "9789264841666",
+    "type": "electronic"
+   },
+   {
+    "value": "9789264858008",
+    "type": "electronic"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1787/e91cb19d-en",
+  "type": "monograph",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     7
+    ]
+   ],
+   "date-time": "2023-06-07T03:27:55Z",
+   "timestamp": 1686108475000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "Brick by Brick (Volume 2)"
+  ],
+  "prefix": "10.1787",
+  "author": [
+   {
+    "name": "OECD",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1963",
+  "container-title": [],
+  "original-title": [],
+  "language": "en",
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2025-10-23T16:36:58Z",
+   "timestamp": 1761237418000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.oecd.org/en/publications/brick-by-brick-volume-2_e91cb19d-en.html"
+   }
+  },
+  "subtitle": [
+   "Better Housing Policies in the Post-COVID-19 Era"
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     7
+    ]
+   ]
+  },
+  "ISBN": [
+   "9789264539365",
+   "9789264841666",
+   "9789264858008"
+  ],
+  "references-count": 0,
+  "aliases": [
+   "10.1787/1596cfef-en",
+   "10.1787/0f771162-en",
+   "10.1787/1076b217-en",
+   "10.1787/23f482d4-en",
+   "10.1787/17ab6f13-en",
+   "10.1787/240da51f-en",
+   "10.1787/1e74f1c5-en",
+   "10.1787/0db4c8cb-en",
+   "10.1787/0417a551-en",
+   "10.1787/16c78d5b-en",
+   "10.1787/2940f26f-en",
+   "10.1787/16a7535b-en",
+   "10.1787/443b8039-en",
+   "10.1787/3aab6ec3-en",
+   "10.1787/47c95b62-en",
+   "10.1787/4b3b509e-en",
+   "10.1787/4a21cea4-en",
+   "10.1787/21e5ec3b-en",
+   "10.1787/4073b53f-en",
+   "10.1787/3eb0539b-en",
+   "10.1787/4211c282-en",
+   "10.1787/515f8527-en",
+   "10.1787/0114e138-en",
+   "10.1787/5b2d89e6-en",
+   "10.1787/4ca99ba2-en",
+   "10.1787/5703dd79-en",
+   "10.1787/3359930f-en",
+   "10.1787/468b4919-en",
+   "10.1787/5c29ccea-en",
+   "10.1787/55fcd455-en",
+   "10.1787/0a8f18a8-en",
+   "10.1787/60236bf3-en",
+   "10.1787/687ab305-en",
+   "10.1787/77c3ec4a-en",
+   "10.1787/765232cc-en",
+   "10.1787/4deea637-en",
+   "10.1787/6640fb60-en",
+   "10.1787/7d4be055-en",
+   "10.1787/58c351b1-en",
+   "10.1787/73a0b804-en",
+   "10.1787/780bfbf5-en",
+   "10.1787/431b19c4-en",
+   "10.1787/6b3271fa-en",
+   "10.1787/8ea0f536-en",
+   "10.1787/4fe5b735-en",
+   "10.1787/4b3488eb-en",
+   "10.1787/93af9e64-en",
+   "10.1787/9e0a7341-en",
+   "10.1787/a9d2d7fe-en",
+   "10.1787/ad2ea2a6-en",
+   "10.1787/ad9a375f-en",
+   "10.1787/a986fb5b-en",
+   "10.1787/c13330af-en",
+   "10.1787/9859f39d-en",
+   "10.1787/cbb976a3-en",
+   "10.1787/cafaf8dd-en",
+   "10.1787/ccacd6f9-en",
+   "10.1787/9c35b2ff-en",
+   "10.1787/d47e024e-en",
+   "10.1787/e164893f-en",
+   "10.1787/d6e3d66e-en",
+   "10.1787/aeae1d17-en",
+   "10.1787/ec42c94d-en",
+   "10.1787/e0f6ccc0-en",
+   "10.1787/eabc51fa-en",
+   "10.1787/da73ca97-en",
+   "10.1787/e2ed737e-en",
+   "10.1787/f1f5ab5d-en",
+   "10.1787/fbac9d13-en",
+   "10.1787/fb4535ac-en",
+   "10.1787/f6d63a9e-en"
+  ],
+  "URL": "https://doi.org/10.1787/e91cb19d-en",
+  "relation": {
+   "has-part": [
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1787/ad2ea2a6-en",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "https://doi.org/10.1787/ad2ea2a6-en",
+     "asserted-by": "subject"
+    }
+   ]
+  },
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     7
+    ]
+   ]
+  }
+ }
+}

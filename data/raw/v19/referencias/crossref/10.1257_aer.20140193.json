@@ -1,0 +1,435 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     29
+    ]
+   ],
+   "date-time": "2026-08-29T11:40:05Z",
+   "timestamp": 1788003605448,
+   "version": "build-2784847793"
+  },
+  "reference-count": 45,
+  "publisher": "American Economic Association",
+  "issue": "6",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "American Economic Review"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:p> This paper shows that a macro model with segmented financial markets can generate sizable movements in housing prices in response to changes in credit conditions. We establish theoretically that reductions in mortgage rates always have a positive effect on prices, whereas the relaxation of loan-to-value constraints has ambiguous effects. A quantitative version of the model under perfect foresight accounts for about one-half of the observed price increase in the United States in the 2000s. When we include shocks to expectations about housing finance conditions, the model’s ability to match house values improves significantly. The framework reconciles the observed disconnect between house prices and rents since, in general equilibrium, financial shocks can decrease rents and increase prices. (JEL E44, G21, R31) </jats:p>",
+  "DOI": "10.1257/aer.20140193",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     5,
+     31
+    ]
+   ],
+   "date-time": "2019-05-31T11:09:53Z",
+   "timestamp": 1559300993000
+  },
+  "page": "2036-2072",
+  "source": "Crossref",
+  "is-referenced-by-count": 83,
+  "title": [
+   "A Macroeconomic Model of Price Swings in the Housing Market"
+  ],
+  "prefix": "10.1257",
+  "volume": "109",
+  "author": [
+   {
+    "given": "Carlos",
+    "family": "Garriga",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Research Division, Federal Reserve Bank of St. Louis, PO Box 442, St. Louis, MO 63166 (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rodolfo",
+    "family": "Manuelli",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Economics, Washington University in St. Louis, Campus Box 1208, One Brookings Drive, St. Louis, MO 63130, and Federal Reserve Bank of St. Louis (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Adrian",
+    "family": "Peralta-Alva",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Fiscal Affairs Department, International Monetary Fund, 1900 Pennsylvania Avenue NW, Washington, DC 20431 (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "11",
+  "reference": [
+   {
+    "key": "p_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/663990"
+   },
+   {
+    "key": "p_2",
+    "first-page": "2010",
+    "author": "Barlevy Gadi",
+    "year": "2010",
+    "journal-title": "Federal Reserve Bank of Chicago Working Paper"
+   },
+   {
+    "key": "p_3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdx060"
+   },
+   {
+    "key": "p_4",
+    "first-page": "2005",
+    "volume": "10",
+    "author": "Bernanke Ben",
+    "year": "2005",
+    "journal-title": "The Federal Reserve Board"
+   },
+   {
+    "key": "p_6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/686732"
+   },
+   {
+    "issue": "1",
+    "key": "p_7",
+    "first-page": "223",
+    "volume": "85",
+    "author": "Caballero Ricardo J",
+    "year": "2017",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "key": "p_8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.98.1.358"
+   },
+   {
+    "key": "p_9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2009.06.002"
+   },
+   {
+    "key": "p_10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1353/eca.2004.0004"
+   },
+   {
+    "key": "p_11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-2354.2009.00544.x"
+   },
+   {
+    "key": "p_13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.104.9.2797"
+   },
+   {
+    "key": "p_14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-2354.2005.00345.x"
+   },
+   {
+    "key": "p_15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jmoneco.2007.06.023"
+   },
+   {
+    "key": "p_18",
+    "first-page": "2007",
+    "author": "Doms Mark",
+    "year": "2007",
+    "journal-title": "Federal Reserve Bank of San Francisco Working Paper"
+   },
+   {
+    "key": "p_19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjs023"
+   },
+   {
+    "key": "p_21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/689606"
+   },
+   {
+    "key": "p_22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/680580"
+   },
+   {
+    "key": "p_23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/511994"
+   },
+   {
+    "key": "p_24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.98.1.474"
+   },
+   {
+    "key": "p_25",
+    "first-page": "2007",
+    "author": "Garriga Carlos",
+    "year": "2016",
+    "journal-title": "Federal Reserve Bank of St. Louis Working Paper"
+   },
+   {
+    "key": "p_26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/rfs/hhx043"
+   },
+   {
+    "key": "p_28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/jmcb.12504"
+   },
+   {
+    "key": "p_30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2008.07.007"
+   },
+   {
+    "key": "p_31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/000282805774669961"
+   },
+   {
+    "key": "p_33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.red.2010.11.004"
+   },
+   {
+    "key": "p_34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjx005"
+   },
+   {
+    "key": "p_35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.101.2.431"
+   },
+   {
+    "key": "p_36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.red.2014.10.005"
+   },
+   {
+    "key": "p_37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/089533005775196769"
+   },
+   {
+    "key": "p_39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2202/1935-1682.2223"
+   },
+   {
+    "key": "p_41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/0002828054201477"
+   },
+   {
+    "key": "p_42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/mac.2.2.125"
+   },
+   {
+    "key": "p_43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jmoneco.2015.08.005"
+   },
+   {
+    "key": "p_44",
+    "first-page": "2017",
+    "author": "Justiniano Alejandro",
+    "year": "2017",
+    "journal-title": "Federal Reserve Bank of Chicago Working Paper"
+   },
+   {
+    "key": "p_47",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1538-4616.2011.00374.x"
+   },
+   {
+    "key": "p_49",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/rfs/hhx026"
+   },
+   {
+    "key": "p_51",
+    "first-page": "149",
+    "author": "Leamer Edward E",
+    "year": "2007",
+    "journal-title": "Proceedings of the Economic Policy Symposium Jackson Hole, Federal Reserve Bank of Kansas City"
+   },
+   {
+    "key": "p_52",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA8994"
+   },
+   {
+    "key": "p_53",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(81)90040-1"
+   },
+   {
+    "key": "p_54",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjt020"
+   },
+   {
+    "key": "p_55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/qjec.2009.124.4.1449"
+   },
+   {
+    "key": "p_57",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1467-937X.2006.383_1.x"
+   },
+   {
+    "key": "p_59",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1883123"
+   },
+   {
+    "key": "p_61",
+    "first-page": "89",
+    "author": "Shiller Robert J",
+    "year": "2007",
+    "journal-title": "Federal Reserve Bank of Kansas City Proceedings"
+   },
+   {
+    "key": "p_62",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jmoneco.2013.04.017"
+   }
+  ],
+  "container-title": [
+   "American Economic Review"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://pubs.aeaweb.org/doi/pdf/10.1257/aer.20140193",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     2
+    ]
+   ],
+   "date-time": "2020-06-02T20:44:03Z",
+   "timestamp": 1591130643000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://pubs.aeaweb.org/doi/10.1257/aer.20140193"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     1
+    ]
+   ]
+  },
+  "references-count": 45,
+  "journal-issue": {
+   "issue": "6",
+   "published-print": {
+    "date-parts": [
+     [
+      2019,
+      6,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1257/aer.20140193"
+  ],
+  "URL": "https://doi.org/10.1257/aer.20140193",
+  "relation": {},
+  "ISSN": [
+   "0002-8282"
+  ],
+  "issn-type": [
+   {
+    "value": "0002-8282",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     1
+    ]
+   ]
+  }
+ }
+}

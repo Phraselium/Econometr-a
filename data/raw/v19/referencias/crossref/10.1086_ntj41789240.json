@@ -1,0 +1,451 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     30
+    ]
+   ],
+   "date-time": "2026-09-30T23:11:06Z",
+   "timestamp": 1790809866706,
+   "version": "4.1.0"
+  },
+  "reference-count": 37,
+  "publisher": "University of Chicago Press",
+  "issue": "1",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "National Tax Journal"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1997,
+     3,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1086/ntj41789240",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     12
+    ]
+   ],
+   "date-time": "2021-03-12T16:54:05Z",
+   "timestamp": 1615568045000
+  },
+  "page": "1-21",
+  "source": "Crossref",
+  "is-referenced-by-count": 85,
+  "title": [
+   "THE IMPACT OF URBAN LAND TAXATION: THE PITTSBURGH EXPERIENCE"
+  ],
+  "prefix": "10.1086",
+  "volume": "50",
+  "author": [
+   {
+    "given": "WALLACE E.",
+    "family": "OATES",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "ROBERT M.",
+    "family": "SCHWAB",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "200",
+  "reference": [
+   {
+    "key": "p_n_2",
+    "volume-title": "Ellen Ku of BOMA International, and Stan Montgomery at the U",
+    "author": "James Heil Jonathan Lewis"
+   },
+   {
+    "key": "p_n_7",
+    "volume-title": "and Follain and Miyake",
+    "author": "DiMasi",
+    "year": "1987"
+   },
+   {
+    "key": "p_n_11",
+    "volume-title": "alternatively, on revenues from other tax sources. It also ignores possible changes in behavior by landowners (or others) from the associated income and portfolio effects (Feldstein",
+    "year": "1977"
+   },
+   {
+    "key": "p_n_12",
+    "volume-title": "points up another potential source",
+    "author": "Wildasin",
+    "year": "1982"
+   },
+   {
+    "key": "p_n_14",
+    "volume-title": "has emphasized to us, the timing effect depends critically on the systematic association of land assessments with actual use",
+    "author": "As Tideman",
+    "year": "1982"
+   },
+   {
+    "key": "p_n_26",
+    "volume-title": "PPG Place (six buildings, including a 40-story office tower)"
+   },
+   {
+    "key": "p_n_35",
+    "volume-title": "central city"
+   },
+   {
+    "key": "p_n_36",
+    "volume-title": "of the",
+    "year": "1987"
+   },
+   {
+    "key": "p_n_39",
+    "volume-title": "We have investigated this issue by reestimating these equations using a variety of approaches to defining a variable for the expected occupancy rate"
+   },
+   {
+    "key": "p_n_44",
+    "volume-title": "estimated that a one-percentage-point increase in the wage tax in Philadelphia in 1976 led to a 10 to 1 5 percent loss in employment in the city by",
+    "author": "Grieson",
+    "year": "1980"
+   },
+   {
+    "key": "p_n_45",
+    "volume-title": "the tax is a commuter tax",
+    "author": "Philadelphia"
+   },
+   {
+    "key": "p_41",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.17848/9780585223940",
+    "volume-title": "Who Benefits from State and Local Economic Development Policies? Kalamazoo",
+    "author": "Bartik Timothy J",
+    "year": "1991"
+   },
+   {
+    "key": "p_42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/260797"
+   },
+   {
+    "issue": "1",
+    "key": "p_43",
+    "doi-asserted-by": "crossref",
+    "first-page": "113",
+    "DOI": "10.1086/NTJ41862426",
+    "volume": "35",
+    "author": "Bentick Brian L",
+    "year": "1982",
+    "journal-title": "National Tax Journal"
+   },
+   {
+    "key": "p_44",
+    "doi-asserted-by": "crossref",
+    "first-page": "317",
+    "DOI": "10.2307/3146304",
+    "volume": "64",
+    "author": "Bentick Brian L",
+    "year": "1988",
+    "journal-title": "Land Economics"
+   },
+   {
+    "issue": "4",
+    "key": "p_45",
+    "doi-asserted-by": "crossref",
+    "first-page": "433",
+    "DOI": "10.1086/NTJ41788983",
+    "volume": "45",
+    "author": "Bonham Carl",
+    "year": "1992",
+    "journal-title": "National Tax Journal"
+   },
+   {
+    "key": "p_46",
+    "doi-asserted-by": "crossref",
+    "first-page": "101",
+    "DOI": "10.1111/j.1536-7150.1990.tb02264.x",
+    "volume": "49",
+    "author": "Bourassa Steven C",
+    "year": "1990",
+    "journal-title": "American Journal of Economics and Sociology"
+   },
+   {
+    "issue": "4",
+    "key": "p_47",
+    "doi-asserted-by": "crossref",
+    "first-page": "44",
+    "DOI": "10.1111/j.1468-2257.1987.tb00087.x",
+    "volume": "18",
+    "author": "Bourassa Steven C",
+    "year": "1987",
+    "journal-title": "Growth and Change"
+   },
+   {
+    "issue": "1",
+    "key": "p_48",
+    "doi-asserted-by": "crossref",
+    "first-page": "49",
+    "DOI": "10.1086/NTJ41792157",
+    "volume": "39",
+    "author": "Brueckner Jan K",
+    "year": "1986",
+    "journal-title": "National Tax Journal"
+   },
+   {
+    "key": "p_49",
+    "volume-title": "National Tax Journal AO No. 4 (December",
+    "author": "DiMasi Joseph A",
+    "year": "1987"
+   },
+   {
+    "key": "p_50",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/260566"
+   },
+   {
+    "issue": "4",
+    "key": "p_51",
+    "doi-asserted-by": "crossref",
+    "first-page": "451",
+    "DOI": "10.1086/NTJ41788626",
+    "volume": "39",
+    "author": "Follain James R",
+    "year": "1986",
+    "journal-title": "National Tax Journal"
+   },
+   {
+    "issue": "1",
+    "key": "p_52",
+    "doi-asserted-by": "crossref",
+    "first-page": "123",
+    "DOI": "10.1016/0094-1190(80)90059-5",
+    "volume": "8",
+    "author": "Grieson Ronald E",
+    "year": "1980",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "4",
+    "key": "p_53",
+    "doi-asserted-by": "crossref",
+    "first-page": "574",
+    "DOI": "10.2307/1924801",
+    "volume": "67",
+    "author": "Helms L. Jay.",
+    "year": "1985",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "p_54",
+    "first-page": "5",
+    "author": "Inman Robert R",
+    "year": "1992",
+    "journal-title": "Business Review of the Federal Reserve Bank of Philadelphia"
+   },
+   {
+    "issue": "1",
+    "key": "p_55",
+    "doi-asserted-by": "crossref",
+    "first-page": "125",
+    "DOI": "10.1086/NTJ41862356",
+    "volume": "34",
+    "author": "Mills David E",
+    "year": "1981",
+    "journal-title": "National Tax Journal"
+   },
+   {
+    "key": "p_56",
+    "volume-title": "The Theory of Public Finance",
+    "author": "Musgrave Richard A",
+    "year": "1959"
+   },
+   {
+    "key": "p_57",
+    "volume-title": "Economics of the Property Tax",
+    "author": "Netzer Dick",
+    "year": "1966"
+   },
+   {
+    "issue": "2",
+    "key": "p_58",
+    "doi-asserted-by": "crossref",
+    "first-page": "215",
+    "DOI": "10.1016/0094-1190(88)90015-0",
+    "volume": "23",
+    "author": "Newman Robert J",
+    "year": "1988",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "p_59",
+    "volume-title": "Pittsburgh: Pennsylvania Economic League",
+    "author": "Pennsylvania Economy League",
+    "year": "1985"
+   },
+   {
+    "key": "p_60",
+    "volume-title": "Lincoln Institute Monograph #82-8",
+    "author": "Pollakowski Henry O",
+    "year": "1982"
+   },
+   {
+    "key": "p_61",
+    "first-page": "1",
+    "author": "Rybeck Walter",
+    "year": "1991",
+    "journal-title": "NTA Forum"
+   },
+   {
+    "key": "p_62",
+    "volume-title": "Public-Private Partnership in American Cities : Seven Case Studies",
+    "author": "Stewman Shelby",
+    "year": "1982"
+   },
+   {
+    "issue": "1",
+    "key": "p_63",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1086/NTJ41862425",
+    "volume": "35",
+    "author": "Tideman T. Nicolaus.",
+    "year": "1982",
+    "journal-title": "National Tax Journal"
+   },
+   {
+    "key": "p_64",
+    "volume-title": "The Assessment of Land Value, edited by Daniel M. Holland.",
+    "author": "Vickrey William",
+    "year": "1970"
+   },
+   {
+    "issue": "2",
+    "key": "p_65",
+    "first-page": "71",
+    "volume": "5",
+    "author": "Weir Michael",
+    "year": "1986",
+    "journal-title": "Property Tax Journal"
+   },
+   {
+    "issue": "1",
+    "key": "p_66",
+    "doi-asserted-by": "crossref",
+    "first-page": "105",
+    "DOI": "10.1086/NTJ41862424",
+    "volume": "35",
+    "author": "Wildasin David E",
+    "year": "1982",
+    "journal-title": "National Tax Journal"
+   }
+  ],
+  "container-title": [
+   "National Tax Journal"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.journals.uchicago.edu/doi/pdf/10.1086/NTJ41789240",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     21
+    ]
+   ],
+   "date-time": "2022-12-21T09:23:01Z",
+   "timestamp": 1671614581000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.journals.uchicago.edu/doi/10.1086/NTJ41789240"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1997,
+     3,
+     1
+    ]
+   ]
+  },
+  "references-count": 37,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      1997,
+      3,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1086/NTJ41789240"
+  ],
+  "URL": "https://doi.org/10.1086/ntj41789240",
+  "relation": {},
+  "ISSN": [
+   "0028-0283",
+   "1944-7477"
+  ],
+  "issn-type": [
+   {
+    "value": "0028-0283",
+    "type": "print"
+   },
+   {
+    "value": "1944-7477",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1997,
+     3,
+     1
+    ]
+   ]
+  }
+ }
+}

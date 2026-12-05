@@ -1,0 +1,379 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T00:32:36Z",
+   "timestamp": 1796430756311,
+   "version": "4.11.3"
+  },
+  "reference-count": 25,
+  "publisher": "Elsevier BV",
+  "issue": "2-3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1988,
+       6,
+       1
+      ]
+     ],
+     "date-time": "1988-06-01T00:00:00Z",
+     "timestamp": 581126400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Economic Dynamics and Control"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1988,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1016/0165-1889(88)90041-3",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2002,
+     7,
+     26
+    ]
+   ],
+   "date-time": "2002-07-26T00:07:22Z",
+   "timestamp": 1027642042000
+  },
+  "page": "231-254",
+  "source": "Crossref",
+  "is-referenced-by-count": 10838,
+  "title": [
+   "Statistical analysis of cointegration vectors"
+  ],
+  "prefix": "10.1016",
+  "volume": "12",
+  "author": [
+   {
+    "given": "Søren",
+    "family": "Johansen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB1",
+    "series-title": "Estimation for partially nonstationary multivariate autoregressive models",
+    "author": "Ahn",
+    "year": "1987"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB2",
+    "series-title": "An introduction to multivariate statistical analysis",
+    "author": "Anderson",
+    "year": "1984"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB3",
+    "doi-asserted-by": "crossref",
+    "first-page": "392",
+    "DOI": "10.1214/aos/1176346149",
+    "article-title": "Distribution of eigenvalues in multivariate statistical analysis",
+    "volume": "11",
+    "author": "Andersson",
+    "year": "1983",
+    "journal-title": "Annals of Statistics"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB4",
+    "series-title": "Cointegration in linear dynamic systems",
+    "author": "Davidson",
+    "year": "1986"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB5",
+    "doi-asserted-by": "crossref",
+    "first-page": "427",
+    "DOI": "10.2307/2286348",
+    "article-title": "Distribution of the estimators for autoregressive time series with a unit root",
+    "volume": "74",
+    "author": "Dickey",
+    "year": "1979",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB6",
+    "doi-asserted-by": "crossref",
+    "first-page": "251",
+    "DOI": "10.2307/1913236",
+    "article-title": "Co-integration and error correction: Representation, estimation and testing",
+    "volume": "55",
+    "author": "Engle",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB7",
+    "doi-asserted-by": "crossref",
+    "first-page": "121",
+    "DOI": "10.1016/0304-4076(81)90079-8",
+    "article-title": "Some properties of time series data and their use in econometric model specification",
+    "volume": "16",
+    "author": "Granger",
+    "year": "1981",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB8",
+    "series-title": "Dynamic model specification with equilibrium constraints",
+    "author": "Granger",
+    "year": "1985"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB9",
+    "series-title": "Studies in economic time series and multivariate statistics",
+    "article-title": "Time series analysis of error correction models",
+    "author": "Granger",
+    "year": "1983"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB10",
+    "series-title": "Lecture notes in statistics",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1007/978-1-4612-5244-3",
+    "article-title": "Functional relations, random coefficients, and non-linear regression with application to kinetic data",
+    "author": "Johansen",
+    "year": "1984"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1090/conm/080/999021",
+    "article-title": "The mathematical structure of error correction models",
+    "author": "Johansen",
+    "year": "1988",
+    "journal-title": "Contemporary Mathematics"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB12",
+    "article-title": "Understanding spurious regression in econometrics",
+    "author": "Phillips",
+    "year": "1985",
+    "journal-title": "Cowles Foundation discussion paper no. 757"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB13",
+    "article-title": "Multiple regression with integrated time series",
+    "author": "Phillips",
+    "year": "1987",
+    "journal-title": "Cowles Foundation discussion paper no. 852"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB14",
+    "doi-asserted-by": "crossref",
+    "first-page": "473",
+    "DOI": "10.2307/2297602",
+    "article-title": "Multiple time series regression with integrated processes",
+    "volume": "53",
+    "author": "Phillips",
+    "year": "1986",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB15",
+    "article-title": "Testing for cointegration",
+    "author": "Phillips",
+    "year": "1986",
+    "journal-title": "Cowles Foundation discussion paper no. 809"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB16",
+    "article-title": "Asymptotic properties of residual based tests for cointegration",
+    "author": "Phillips",
+    "year": "1987",
+    "journal-title": "Cowles Foundation discussion paper no. 847"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB17",
+    "article-title": "Asymptotic equivalence of OLS and GLS in regression with integrated regressors",
+    "author": "Phillips",
+    "year": "1986",
+    "journal-title": "Cowles Foundation discussion paper no. 802"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB18",
+    "article-title": "Statistical inference in regressions with integrated processes: Part 1",
+    "author": "Phillips",
+    "year": "1986",
+    "journal-title": "Cowles Foundation discussion paper no. 811"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB19",
+    "article-title": "Statistical inference in regressions with integrated processes: Part 2",
+    "author": "Phillips",
+    "year": "1987",
+    "journal-title": "Cowles Foundation discussion paper no. 819"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB20",
+    "doi-asserted-by": "crossref",
+    "first-page": "447",
+    "DOI": "10.1093/biomet/52.3-4.447",
+    "article-title": "The theory of least squares when the parameters are stochastic and its applications to the analysis of growth curves",
+    "volume": "52",
+    "author": "Rao",
+    "year": "1965",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB21",
+    "series-title": "Linear statistical inference and its applications",
+    "author": "Rao",
+    "year": "1973"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB22",
+    "author": "Sims",
+    "year": "1986",
+    "journal-title": "Inference in linear time series models with some unit roots"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB23",
+    "doi-asserted-by": "crossref",
+    "first-page": "1035",
+    "DOI": "10.2307/1911260",
+    "article-title": "Asymptotic properties of least squares estimates of cointegration vectors",
+    "volume": "55",
+    "author": "Stock",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB24",
+    "series-title": "Working paper in econometrics",
+    "article-title": "Testing for common trends",
+    "author": "Stock",
+    "year": "1987"
+   },
+   {
+    "key": "10.1016/0165-1889(88)90041-3_BIB25",
+    "doi-asserted-by": "crossref",
+    "first-page": "105",
+    "DOI": "10.1093/biomet/73.1.105",
+    "article-title": "Reduced rank models for multiple time series",
+    "volume": "73",
+    "author": "Velu",
+    "year": "1986",
+    "journal-title": "Biometrika"
+   }
+  ],
+  "container-title": [
+   "Journal of Economic Dynamics and Control"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:0165188988900413?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:0165188988900413?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     12
+    ]
+   ],
+   "date-time": "2019-04-12T14:25:41Z",
+   "timestamp": 1555079141000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/0165188988900413"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1988,
+     6
+    ]
+   ]
+  },
+  "references-count": 25,
+  "journal-issue": {
+   "issue": "2-3",
+   "published-print": {
+    "date-parts": [
+     [
+      1988,
+      6
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "0165188988900413"
+  ],
+  "URL": "https://doi.org/10.1016/0165-1889(88)90041-3",
+  "relation": {},
+  "ISSN": [
+   "0165-1889"
+  ],
+  "issn-type": [
+   {
+    "value": "0165-1889",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1988,
+     6
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,484 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T00:51:48Z",
+   "timestamp": 1796431908708,
+   "version": "4.11.3"
+  },
+  "reference-count": 43,
+  "publisher": "Wiley",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       5,
+       19
+      ]
+     ],
+     "date-time": "2023-05-19T00:00:00Z",
+     "timestamp": 1684454400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100000155",
+    "name": "Social Sciences and Humanities Research Council of Canada",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "435‐2016‐0871"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "435‐2016‐0871"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100000155",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Canadian J of Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Cluster‐robust inference is increasingly common in empirical research. With few clusters, inference is often conducted using the wild cluster bootstrap. With conventional bootstrap weights the set of valid ‐values can create ambiguities in inference. I consider several modifications to the bootstrap procedure to resolve these ambiguities. Monte Carlo simulations provide evidence that both a new 6‐point bootstrap weight distribution and a kernel density estimation approach improve the reliability of inference. A brief empirical example highlights the implications of these findings.</jats:p>",
+  "DOI": "10.1111/caje.12661",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     19
+    ]
+   ],
+   "date-time": "2023-05-19T03:56:15Z",
+   "timestamp": 1684468575000
+  },
+  "page": "839-858",
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 167,
+  "title": [
+   "Reworking wild bootstrap‐based inference for clustered errors"
+  ],
+  "prefix": "10.1111",
+  "volume": "56",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-4682-2862",
+    "authenticated-orcid": false,
+    "given": "Matthew D.",
+    "family": "Webb",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Economics Carleton University"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     19
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_9_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-0084.1987.mp49004006.x"
+   },
+   {
+    "key": "e_1_2_9_3_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/003355304772839588"
+   },
+   {
+    "key": "e_1_2_9_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2011.01.007"
+   },
+   {
+    "key": "e_1_2_9_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/S0266466614000814"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_2_9_6_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1515/jem-2017-0005",
+    "article-title": "Inference with difference‐in‐differences revisited",
+    "volume": "7",
+    "author": "Brewer M.",
+    "year": "2018",
+    "journal-title": "Journal of Econometric Methods"
+   },
+   {
+    "key": "e_1_2_9_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/rest.90.3.414"
+   },
+   {
+    "key": "e_1_2_9_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3368/jhr.50.2.317"
+   },
+   {
+    "key": "e_1_2_9_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/rest_a_00887"
+   },
+   {
+    "key": "e_1_2_9_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/REST_a_00639"
+   },
+   {
+    "key": "e_1_2_9_11_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/REST_a_00049"
+   },
+   {
+    "key": "e_1_2_9_12_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.econlet.2007.01.020"
+   },
+   {
+    "key": "e_1_2_9_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2008.08.003"
+   },
+   {
+    "key": "e_1_2_9_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/S0266466699153040"
+   },
+   {
+    "key": "e_1_2_9_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/07474930008800459"
+   },
+   {
+    "key": "e_1_2_9_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2019.04.035"
+   },
+   {
+    "key": "e_1_2_9_17_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/rest.89.2.221"
+   },
+   {
+    "key": "e_1_2_9_18_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aos/1176344552"
+   },
+   {
+    "key": "e_1_2_9_19_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/psrm.2017.42"
+   },
+   {
+    "key": "e_1_2_9_20_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.csda.2004.05.018"
+   },
+   {
+    "key": "e_1_2_9_21_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/01621459.2016.1148610"
+   },
+   {
+    "key": "e_1_2_9_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1198/jbes.2009.08046"
+   },
+   {
+    "key": "e_1_2_9_23_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/REST_a_00552"
+   },
+   {
+    "key": "e_1_2_9_24_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1911134"
+   },
+   {
+    "key": "e_1_2_9_25_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/biomet/73.1.13"
+   },
+   {
+    "key": "e_1_2_9_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aos/1176351062"
+   },
+   {
+    "key": "e_1_2_9_27_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/app.2.2.46"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_2_9_28_1",
+    "first-page": "11",
+    "article-title": "Wild cluster bootstrap confidence intervals",
+    "volume": "91",
+    "author": "MacKinnon J.G.",
+    "year": "2015",
+    "journal-title": "L'Actualité Économique"
+   },
+   {
+    "key": "e_1_2_9_29_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/caje.12388"
+   },
+   {
+    "key": "e_1_2_9_30_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/07350015.2019.1677473"
+   },
+   {
+    "key": "e_1_2_9_31_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2022.04.001"
+   },
+   {
+    "key": "e_1_2_9_32_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.2508"
+   },
+   {
+    "key": "e_1_2_9_33_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/ectj.12107"
+   },
+   {
+    "key": "e_1_2_9_34_1",
+    "unstructured": "MacKinnon J.G. andM. D.Webb(2019) “When and how to deal with clustered errors in regression models ” QED working paper no. 1420 Queen's University Department of Economics"
+   },
+   {
+    "key": "e_1_2_9_35_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2020.04.024"
+   },
+   {
+    "key": "e_1_2_9_36_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aos/1176349025"
+   },
+   {
+    "key": "e_1_2_9_37_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA15383"
+   },
+   {
+    "key": "e_1_2_9_38_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2109724"
+   },
+   {
+    "key": "e_1_2_9_39_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.csda.2006.11.013"
+   },
+   {
+    "key": "e_1_2_9_40_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/03610910601161256"
+   },
+   {
+    "issue": "13",
+    "key": "e_1_2_9_41_1",
+    "first-page": "19",
+    "article-title": "Regression standard errors in clustered samples",
+    "volume": "3",
+    "author": "Rogers W.",
+    "year": "1994",
+    "journal-title": "Stata Technical Bulletin"
+   },
+   {
+    "key": "e_1_2_9_42_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/1536867X19830877"
+   },
+   {
+    "key": "e_1_2_9_43_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jfineco.2010.08.016"
+   },
+   {
+    "key": "e_1_2_9_44_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aos/1176350142"
+   }
+  ],
+  "container-title": [
+   "Canadian Journal of Economics/Revue canadienne d'économique"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/caje.12661",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     20
+    ]
+   ],
+   "date-time": "2024-10-20T15:09:55Z",
+   "timestamp": 1729436995000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1111/caje.12661"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     19
+    ]
+   ]
+  },
+  "references-count": 43,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      8
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1111/caje.12661"
+  ],
+  "URL": "https://doi.org/10.1111/caje.12661",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0008-4085",
+   "1540-5982"
+  ],
+  "issn-type": [
+   {
+    "value": "0008-4085",
+    "type": "print"
+   },
+   {
+    "value": "1540-5982",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     19
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2021-03-04",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2022-07-08",
+    "order": 1,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2023-05-19",
+    "order": 2,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T23:00:50Z",
+   "timestamp": 1796425250011,
+   "version": "4.11.3"
+  },
+  "reference-count": 14,
+  "publisher": "American Economic Association",
+  "issue": "9",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "American Economic Review"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:p>Linear regressions with period and group fixed effects are widely used to estimate treatment effects. We show that they estimate weighted sums of the average treatment effects (ATE ) in each group and period, with weights that may be negative. Due to the negative weights, the linear regression coefficient may for instance be negative while all the ATEs are positive. We propose another estimator that solves this issue. In the two applications we revisit, it is significantly different from the linear regression estimator. (JEL C21, C23, D72, J31, J51, L82)</jats:p>",
+  "DOI": "10.1257/aer.20181169",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     1
+    ]
+   ],
+   "date-time": "2020-09-01T07:47:28Z",
+   "timestamp": 1598946448000
+  },
+  "page": "2964-2996",
+  "source": "Crossref",
+  "is-referenced-by-count": 5419,
+  "title": [
+   "Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects"
+  ],
+  "prefix": "10.1257",
+  "volume": "110",
+  "author": [
+   {
+    "given": "Clément",
+    "family": "de Chaisemartin",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of California at Santa Barbara (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xavier",
+    "family": "D’Haultfœuille",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "CREST-ENSAE (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "11",
+  "reference": [
+   {
+    "key": "p_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1924332"
+   },
+   {
+    "key": "p_4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/3087465"
+   },
+   {
+    "key": "p_5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/344122"
+   },
+   {
+    "key": "p_8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2171852"
+   },
+   {
+    "key": "p_9",
+    "first-page": "2011",
+    "author": "de Chaisemartin Clément",
+    "year": "2011",
+    "journal-title": "Center for Research in Economics and Statistics Working Paper"
+   },
+   {
+    "key": "p_11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdx049"
+   },
+   {
+    "key": "p_14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/1536867X19854019"
+   },
+   {
+    "key": "p_15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.91.4.795"
+   },
+   {
+    "key": "p_16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/nav.3800030109"
+   },
+   {
+    "key": "p_17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/298021"
+   },
+   {
+    "issue": "2",
+    "key": "p_18",
+    "first-page": "244",
+    "volume": "38",
+    "author": "Freeman Richard B",
+    "year": "1984",
+    "journal-title": "ILR Review"
+   },
+   {
+    "key": "p_19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.101.7.2980"
+   },
+   {
+    "key": "p_22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2297947"
+   },
+   {
+    "key": "p_23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/(SICI)1099-1255(199803/04)13:2<163::AID-JAE460>3.0.CO;2-Y"
+   }
+  ],
+  "container-title": [
+   "American Economic Review"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://pubs.aeaweb.org/doi/pdf/10.1257/aer.20181169",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     1
+    ]
+   ],
+   "date-time": "2020-09-01T07:47:57Z",
+   "timestamp": 1598946477000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://pubs.aeaweb.org/doi/10.1257/aer.20181169"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     1
+    ]
+   ]
+  },
+  "references-count": 14,
+  "journal-issue": {
+   "issue": "9",
+   "published-print": {
+    "date-parts": [
+     [
+      2020,
+      9,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1257/aer.20181169"
+  ],
+  "URL": "https://doi.org/10.1257/aer.20181169",
+  "relation": {},
+  "ISSN": [
+   "0002-8282"
+  ],
+  "issn-type": [
+   {
+    "value": "0002-8282",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     1
+    ]
+   ]
+  }
+ }
+}

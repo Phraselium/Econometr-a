@@ -1,0 +1,162 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     7
+    ]
+   ],
+   "date-time": "2026-10-07T18:42:53Z",
+   "timestamp": 1791398573581,
+   "version": "4.3.3"
+  },
+  "reference-count": 5,
+  "publisher": "PERSEE Program",
+  "issue": "1",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "estat"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "DOI": "10.3406/estat.2005.7207",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2010,
+     2,
+     4
+    ]
+   ],
+   "date-time": "2010-02-04T06:20:31Z",
+   "timestamp": 1265264431000
+  },
+  "page": "17-40",
+  "source": "Crossref",
+  "is-referenced-by-count": 39,
+  "title": [
+   "Pourquoi les ménages pauvres paient-ils des loyers de plus en plus élevés ?"
+  ],
+  "prefix": "10.3406",
+  "volume": "381",
+  "author": [
+   {
+    "given": "Gabrielle",
+    "family": "Fack",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "2000",
+  "reference": [
+   {
+    "key": "10.3406/estat.7207/ecop.5766",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3406/ecop.1995.5766"
+   },
+   {
+    "key": "10.3406/estat.7207/estat.6343",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3406/estat.1999.6343"
+   },
+   {
+    "key": "10.3406/estat.7207/estat.7496",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3406/estat.2000.7496"
+   },
+   {
+    "key": "10.3406/estat.7207/estat.7403",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3406/estat.2002.7403"
+   },
+   {
+    "key": "10.3406/estat.7207/estat.7213",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3406/estat.2005.7213"
+   }
+  ],
+  "container-title": [
+   "Economie et statistique"
+  ],
+  "original-title": [],
+  "language": "fr",
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     22
+    ]
+   ],
+   "date-time": "2025-09-22T08:20:37Z",
+   "timestamp": 1758529237000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.persee.fr/web/revues/home/prescript/article/estat_0336-1454_2005_num_381_1_7207"
+   }
+  },
+  "subtitle": [
+   "L’incidence des aides au logement en France (1973-2002)"
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "references-count": 5,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      2005
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.3406/estat.2005.7207",
+  "relation": {},
+  "ISSN": [
+   "0336-1454"
+  ],
+  "issn-type": [
+   {
+    "value": "0336-1454",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  }
+ }
+}

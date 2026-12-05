@@ -1,0 +1,482 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     14
+    ]
+   ],
+   "date-time": "2026-11-14T02:47:59Z",
+   "timestamp": 1794624479909,
+   "version": "4.9.1"
+  },
+  "reference-count": 16,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       16
+      ]
+     ],
+     "date-time": "2024-06-16T00:00:00Z",
+     "timestamp": 1718496000000
+    },
+    "content-version": "am",
+    "delay-in-days": 351,
+    "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.regsciurbeco.2023.103916",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     8
+    ]
+   ],
+   "date-time": "2023-06-08T15:43:29Z",
+   "timestamp": 1686239009000
+  },
+  "page": "103916",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 29,
+  "special_numbering": "C",
+  "title": [
+   "Effectiveness and supply effects of high-coverage rent control policies"
+  ],
+  "prefix": "10.1016",
+  "volume": "101",
+  "author": [
+   {
+    "given": "Jordi",
+    "family": "Jofre-Monseny",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rodrigo",
+    "family": "Martínez-Mazza",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2033-3633",
+    "authenticated-orcid": false,
+    "given": "Mariona",
+    "family": "Segú",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "3",
+    "key": "10.1016/j.regsciurbeco.2023.103916_b1",
+    "doi-asserted-by": "crossref",
+    "first-page": "661",
+    "DOI": "10.1086/675536",
+    "article-title": "Housing market spillovers: Evidence from the end of rent control in Cambridge, Massachusetts",
+    "volume": "122",
+    "author": "Autor",
+    "year": "2014",
+    "journal-title": "J. Polit. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b2",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2022.103774",
+    "article-title": "The virus that devastated tourism: The impact of covid-19 on the housing market",
+    "volume": "95",
+    "author": "Batalha",
+    "year": "2022",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b3",
+    "article-title": "Temporal dynamics of rent regulations – the case of the German rent control",
+    "author": "Breidenbach",
+    "year": "2021",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b4",
+    "article-title": "JUE insight: How do cities change when we work from home?",
+    "author": "Delventhal",
+    "year": "2021",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.regsciurbeco.2023.103916_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "3365",
+    "DOI": "10.1257/aer.20181289",
+    "article-title": "The effects of rent control expansion on tenants, landlords, and inequality: Evidence from San Francisco",
+    "volume": "109",
+    "author": "Diamond",
+    "year": "2019",
+    "journal-title": "Amer. Econ. Rev."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.regsciurbeco.2023.103916_b6",
+    "doi-asserted-by": "crossref",
+    "first-page": "293",
+    "DOI": "10.1093/restud/rdac024",
+    "article-title": "Affordable housing and city welfare",
+    "volume": "90",
+    "author": "Favilukis",
+    "year": "2023",
+    "journal-title": "Rev. Econom. Stud."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b7",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2020.103278",
+    "article-title": "Do short-term rental platforms affect housing markets? Evidence from airbnb in Barcelona",
+    "volume": "119",
+    "author": "Garcia-López",
+    "year": "2020",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.regsciurbeco.2023.103916_b8",
+    "doi-asserted-by": "crossref",
+    "first-page": "1027",
+    "DOI": "10.1257/000282803769206188",
+    "article-title": "The misallocation of housing under rent control",
+    "volume": "93",
+    "author": "Glaeser",
+    "year": "2003",
+    "journal-title": "Amer. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b9",
+    "article-title": "Flattening the curve: Pandemic-induced revaluation of urban real estate",
+    "author": "Gupta",
+    "year": "2021",
+    "journal-title": "J. Financ. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b10",
+    "first-page": "385",
+    "article-title": "The effects of second-generation rent control on land values",
+    "volume": "vol. 109",
+    "author": "Mense",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2022.103513",
+    "article-title": "Rent control, market segmentation, and misallocation: Causal evidence from a large-scale policy intervention",
+    "volume": "134",
+    "author": "Mense",
+    "year": "2023",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b12",
+    "series-title": "The Effect of Second Generation Rent Controls: New Evidence from Catalonia",
+    "author": "Monràs",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b13",
+    "series-title": "OECD affordable housing database",
+    "author": "OECD",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b14",
+    "series-title": "The Donut Effect of COVID-19 on Cities",
+    "author": "Ramani",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2023.103916_b15",
+    "article-title": "JUE insight: Are city centers losing their appeal? Commercial real estate, urban spatial structure, and COVID-19",
+    "author": "Rosenthal",
+    "year": "2021",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.regsciurbeco.2023.103916_b16",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1016/j.jue.2006.06.004",
+    "article-title": "Out of control: What can we learn from the end of Massachusetts rent control?",
+    "volume": "61",
+    "author": "Sims",
+    "year": "2007",
+    "journal-title": "J. Urban Econ."
+   }
+  ],
+  "container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046223000510?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046223000510?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     23
+    ]
+   ],
+   "date-time": "2024-09-23T20:32:09Z",
+   "timestamp": 1727123529000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0166046223000510"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7
+    ]
+   ]
+  },
+  "references-count": 16,
+  "alternative-id": [
+   "S0166046223000510"
+  ],
+  "URL": "https://doi.org/10.1016/j.regsciurbeco.2023.103916",
+  "relation": {},
+  "ISSN": [
+   "0166-0462"
+  ],
+  "issn-type": [
+   {
+    "value": "0166-0462",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     7
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Effectiveness and supply effects of high-coverage rent control policies",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Regional Science and Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.regsciurbeco.2023.103916",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2023 Elsevier B.V. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103916"
+ }
+}

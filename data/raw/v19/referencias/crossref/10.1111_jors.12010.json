@@ -1,0 +1,374 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ],
+   "date-time": "2026-11-24T08:39:43Z",
+   "timestamp": 1795509583953,
+   "version": "4.11.0"
+  },
+  "reference-count": 31,
+  "publisher": "Wiley",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2012,
+       11,
+       30
+      ]
+     ],
+     "date-time": "2012-11-30T00:00:00Z",
+     "timestamp": 1354233600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Regional Science"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     2
+    ]
+   ]
+  },
+  "abstract": "<jats:p>\n                    <jats:bold>ABSTRACT</jats:bold>\n                    We provide causal estimates of the effect of immigration on house prices and construction activity in Spain over the period 2000–2010. During this period Spain experienced spectacular swings in both immigration and the housing market. Our instrumental‐variables estimates suggest that between 2000 and 2010, immigration led to an average 1.5 percent\n                    <jats:italic>annual</jats:italic>\n                    increase in the working‐age population. This was responsible for an annual increase in housing prices of about 2 percent, and for a 1.2–1.5 percent increase in housing units. Overall, immigration was responsible for one quarter of the increase in prices and about half of the construction activity over the decade.\n                  </jats:p>",
+  "DOI": "10.1111/jors.12010",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2012,
+     11,
+     30
+    ]
+   ],
+   "date-time": "2012-11-30T08:15:08Z",
+   "timestamp": 1354263308000
+  },
+  "page": "37-59",
+  "source": "Crossref",
+  "is-referenced-by-count": 211,
+  "title": [
+   "IMMIGRATION AND HOUSING BOOMS: EVIDENCE FROM SPAIN*"
+  ],
+  "prefix": "10.1111",
+  "volume": "53",
+  "author": [
+   {
+    "given": "Libertad",
+    "family": "Gonzalez",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Francesc",
+    "family": "Ortega",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2012,
+     11,
+     30
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_9_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1467-8543.2007.00614.x"
+   },
+   {
+    "key": "e_1_2_9_3_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s13209-009-0002-y"
+   },
+   {
+    "key": "e_1_2_9_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00181-011-0534-4"
+   },
+   {
+    "key": "e_1_2_9_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.labeco.2011.02.002"
+   },
+   {
+    "key": "e_1_2_9_6_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4076(82)90095-1"
+   },
+   {
+    "key": "e_1_2_9_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2297968"
+   },
+   {
+    "key": "e_1_2_9_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/656360"
+   },
+   {
+    "key": "e_1_2_9_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/wber/lhr004"
+   },
+   {
+    "key": "e_1_2_9_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jdeveco.2012.09.004"
+   },
+   {
+    "key": "e_1_2_9_11_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bohn Sarah LofstromMagnus andStevenRaphael.2011. “Did the 2007 Legal Arizona Workers Act Reduce the State's Unauthorized Immigrant Population?” IZA Discussion Paper 5682.",
+    "DOI": "10.2139/ssrn.1835322"
+   },
+   {
+    "key": "e_1_2_9_12_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/209979"
+   },
+   {
+    "key": "e_1_2_9_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s00148-006-0112-9"
+   },
+   {
+    "key": "e_1_2_9_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/589756"
+   },
+   {
+    "key": "e_1_2_9_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/app.3.3.88"
+   },
+   {
+    "key": "e_1_2_9_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/oxrep/grn024"
+   },
+   {
+    "key": "e_1_2_9_17_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dustmann ChristianandAlbrechtGlitz.2011. “How Do Industries and Firms Respond to Changes in Local Labor Supply?” CReAM Discussion Paper 1118.",
+    "DOI": "10.2139/ssrn.1981213"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_2_9_18_1",
+    "article-title": "Immigration, Family Responsibilities and the Labor Supply of Skilled Native Women",
+    "volume": "11",
+    "author": "Farre Lidia",
+    "year": "2011",
+    "journal-title": "The B.E. Journal of Economic Analysis & Policy (Contributions)"
+   },
+   {
+    "key": "e_1_2_9_19_1",
+    "unstructured": "Frattini Tommaso.2009. “Immigration and prices in the UK ” mimeo."
+   },
+   {
+    "key": "e_1_2_9_20_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2008.07.007"
+   },
+   {
+    "key": "e_1_2_9_21_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.labeco.2010.06.001"
+   },
+   {
+    "key": "e_1_2_9_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1353/urb.2004.0006"
+   },
+   {
+    "key": "e_1_2_9_23_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/001979399204500310"
+   },
+   {
+    "key": "e_1_2_9_24_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lewis Ethan.2003. “Local Open Economies Within the US: How Do Industries Respond to Immigration?” Federal Reserve Bank of Philadelphia Working Paper 04‐01.",
+    "DOI": "10.21799/frbp.wp.2004.01"
+   },
+   {
+    "key": "e_1_2_9_25_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ottaviano Gianmarco I.P.andGiovanniPeri.2005. “Rethinking the Gains from Immigration: Theory and Evidence from the US ” NBER Working Paper 11672.",
+    "DOI": "10.3386/w11672"
+   },
+   {
+    "key": "e_1_2_9_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/jeg/lbi002"
+   },
+   {
+    "key": "e_1_2_9_27_1",
+    "unstructured": "Ottaviano Gianmarco I.P.andGiovanniPeri.2007. “The Effects of Immigration on US Wages and Rents: A General Equilibrium Approach ” CReAM Discussion Paper 13/07."
+   },
+   {
+    "key": "e_1_2_9_28_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/003465303322369687"
+   },
+   {
+    "key": "e_1_2_9_29_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2006.07.004"
+   },
+   {
+    "key": "e_1_2_9_30_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/qjec.2010.125.3.1253"
+   },
+   {
+    "key": "e_1_2_9_31_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jpubeco.2011.08.001"
+   },
+   {
+    "key": "e_1_2_9_32_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Stillman StevenandDavid C.Mare.2008. “Housing Markets and Migration: Evidence from New Zealand ” Working Paper 08_06 Motu Economic and Public Policy Research.",
+    "DOI": "10.29310/wp.2008.06"
+   }
+  ],
+  "container-title": [
+   "Journal of Regional Science"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fjors.12010",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fjors.12010",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jors.12010",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     10,
+     30
+    ]
+   ],
+   "date-time": "2023-10-30T13:49:02Z",
+   "timestamp": 1698673742000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jors.12010"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     11,
+     30
+    ]
+   ]
+  },
+  "references-count": 31,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      2013,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1111/jors.12010"
+  ],
+  "URL": "https://doi.org/10.1111/jors.12010",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0022-4146",
+   "1467-9787"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-4146",
+    "type": "print"
+   },
+   {
+    "value": "1467-9787",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2012,
+     11,
+     30
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T10:23:58Z",
+   "timestamp": 1796466238151,
+   "version": "4.11.3"
+  },
+  "reference-count": 0,
+  "publisher": "JSTOR",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "International Statistical Review / Revue Internationale de Statistique"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1987,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.2307/1403192",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     4,
+     18
+    ]
+   ],
+   "date-time": "2006-04-18T10:15:17Z",
+   "timestamp": 1145355317000
+  },
+  "page": "163",
+  "source": "Crossref",
+  "is-referenced-by-count": 2431,
+  "title": [
+   "A Test for Normality of Observations and Regression Residuals"
+  ],
+  "prefix": "10.2307",
+  "volume": "55",
+  "author": [
+   {
+    "given": "Carlos M.",
+    "family": "Jarque",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anil K.",
+    "family": "Bera",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1121",
+  "container-title": [
+   "International Statistical Review / Revue Internationale de Statistique"
+  ],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     18
+    ]
+   ],
+   "date-time": "2018-04-18T07:28:48Z",
+   "timestamp": 1524036528000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.jstor.org/stable/1403192?origin=crossref"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1987,
+     8
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      1987,
+      8
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.2307/1403192",
+  "relation": {},
+  "ISSN": [
+   "0306-7734"
+  ],
+  "issn-type": [
+   {
+    "value": "0306-7734",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1987,
+     8
+    ]
+   ]
+  }
+ }
+}

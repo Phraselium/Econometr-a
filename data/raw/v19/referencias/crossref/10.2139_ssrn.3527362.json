@@ -1,0 +1,1378 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     13
+    ]
+   ],
+   "date-time": "2026-08-13T17:29:16Z",
+   "timestamp": 1786642156049,
+   "version": "build-2736575974"
+  },
+  "posted": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "group-title": "SSRN",
+  "reference-count": 159,
+  "publisher": "Elsevier BV",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "abstract": "<jats:p>&lt;b&gt;English Abstract: &lt;/b&gt; In recent years, residential rental prices have experienced remarkable growth in many of the major metropolitan areas of advanced economies. On occasions, these increases in rental prices have caused a significant increase in the cost of rental housing in the household consumption basket and difficulties in access to housing for certain groups. In this context, there has been a resurgence of the debate about the role of public policies in the rental housing market, designed to mitigate both the problems of access to housing and the potential negative effects of the growth of rental prices on workers’ mobility or on the macro-financial stability of the economy. In this paper we review the main instruments of public intervention in the residential rental market, in the light of international experience among the main advanced economies. Broadly speaking, the different policies can be classified into three main groups: rent controls; public provision of rental housing; and a wide range of heterogeneous measures aimed at both incentivising the supply of private rental housing and containing the increase in household spending caused by rising rents. The experience accumulated over decades in the development of these policies and the increasing availability of quantitative evaluations of their impact illustrate some of the implementation challenges presented by support policies for residential rentals, as&lt;br&gt;well as the wanted and unwanted consequences associated with this type of intervention.&lt;br&gt;&lt;br&gt;&lt;b&gt;Spanish Abstract:&lt;/b&gt; En los últimos años, los precios del alquiler de viviendas residenciales han experimentado crecimientos notables en buena parte de las principales áreas metropolitanas de las economías avanzadas. Estos crecimientos de los precios del alquiler, en ciertas ocasiones, han generado un significativo incremento del gasto en alquiler de vivienda en la cesta del consumo de los hogares y dificultades de accesibilidad a la vivienda en determinados colectivos. En este contexto, ha resurgido el debate sobre el papel de las políticas públicas en el mercado del alquiler de vivienda para mitigar tanto los problemas de acceso a la vivienda como los potenciales efectos negativos del crecimiento de los precios del alquiler en la movilidad de los trabajadores o en la estabilidad macrofinanciera de la economía. En este documento se revisan los principales instrumentos de intervención pública en el mercado del alquiler de vivienda residencial a la luz de la experiencia internacional, relativa a las principales economías avanzadas. A grandes rasgos, las distintas políticas pueden clasificarse en tres grandes grupos: los controles de los precios del alquiler, la provisión pública de una oferta de vivienda de alquiler y un amplio conjunto de medidas de naturaleza heterogénea dirigidas tanto a incentivar la oferta privada de viviendas en arrendamiento como a contener el aumento del gasto de los hogares causado por el incremento de los precios del alquiler. La experiencia acumulada durante décadas en el desarrollo de estas políticas y la creciente disponibilidad de evaluaciones cuantitativas de su impacto permiten ilustrar algunos de los retos de implementación que presentan las políticas de apoyo al alquiler residencial, así como las consecuencias, tanto deseadas como no deseadas, asociadas a este tipo de intervenciones.</jats:p>",
+  "DOI": "10.2139/ssrn.3527362",
+  "type": "posted-content",
+  "created": {
+   "date-parts": [
+    [
+     2020,
+     1,
+     31
+    ]
+   ],
+   "date-time": "2020-01-31T06:32:00Z",
+   "timestamp": 1580452320000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "Public Intervention in the Housing Rental Market: A Review of the International Experience (La intervención pública en el mercado del alquiler de vivienda: una revisión de la experiencia internacional)"
+  ],
+  "prefix": "10.2139",
+  "author": [
+   {
+    "given": "David",
+    "family": "Lopez Rodriguez",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "María de los Llanos",
+    "family": "Matea",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "first-page": "1043",
+    "DOI": "10.1016/s0169-7218(11)02410-5",
+    "article-title": "Skills, tasks and technologies: Implications for employment and earnings",
+    "volume": "4",
+    "author": "D Acemoglu",
+    "year": "2011",
+    "journal-title": "Handbook of Labor Economics"
+   },
+   {
+    "issue": "5",
+    "key": "ref2",
+    "doi-asserted-by": "crossref",
+    "first-page": "625",
+    "DOI": "10.1257/aer.p20161084",
+    "article-title": "Borrowing constraints and Homeownership",
+    "volume": "106",
+    "author": "A Acolin",
+    "year": "2016",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "836",
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1787/5kgk8t2k9vf3-en",
+    "article-title": "Housing markets and structural policies in OECD countries",
+    "author": "D Andrews",
+    "year": "2011",
+    "journal-title": "OECD Economics Department Working Papers"
+   },
+   {
+    "issue": "1",
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "first-page": "99",
+    "DOI": "10.1257/jep.9.1.99",
+    "article-title": "Time for Revisionism on Rent Control?",
+    "volume": "9",
+    "author": "R Arnott",
+    "year": "1995",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "key": "ref5",
+    "article-title": "La transformaci�n del mercado de alquiler de fincas urbanas en Espa�a (1920-1960)",
+    "author": "M A Artola",
+    "year": "2012",
+    "journal-title": "Biblio3W. Revista Bibliogr�fica de Geograf�a y Ciencias Sociales"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "volume": "XVII",
+    "author": "August",
+    "DOI": "10.1515/9783050076010-094"
+   },
+   {
+    "key": "ref7",
+    "author": "A Atkinson",
+    "year": "2015",
+    "journal-title": "Lectures on Public Economics"
+   },
+   {
+    "issue": "3",
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "first-page": "661",
+    "DOI": "10.1086/675536",
+    "article-title": "Housing Market Spillovers: Evidence from the End of Rent Control in Cambridge Massachusetts",
+    "volume": "122",
+    "author": "D Autor",
+    "year": "2014",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "first-page": "381",
+    "DOI": "10.1257/pandp.20191022",
+    "article-title": "Ending Rent Control Reduced Crime in Cambridge",
+    "volume": "109",
+    "year": "2019",
+    "journal-title": "AEA Papers and Proceedings"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3386/w23396",
+    "author": "D Autor",
+    "year": "2014",
+    "journal-title": "The Fall of the Labor Share and the Rise of Superstar Firms"
+   },
+   {
+    "issue": "471",
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "first-page": "86",
+    "DOI": "10.1111/1468-0297.00621",
+    "article-title": "Housing Subsidies and Work Incentives in Great Britain",
+    "volume": "111",
+    "author": "P Bingley",
+    "year": "2001",
+    "journal-title": "Economic Journal"
+   },
+   {
+    "issue": "2",
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "first-page": "403",
+    "DOI": "10.1111/1540-6229.12062",
+    "article-title": "House Prices and Rents: Microevidence from a Matched Data Set in Central London",
+    "volume": "43",
+    "author": "P Bracke",
+    "year": "2015",
+    "journal-title": "Real Estate Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref13",
+    "doi-asserted-by": "publisher",
+    "first-page": "160",
+    "DOI": "10.1086/665416",
+    "article-title": "Regulated Prices, Rent Seeking, and Consumer Surplus",
+    "volume": "120",
+    "author": "J Bulow",
+    "year": "2012",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "ref14",
+    "first-page": "137",
+    "article-title": "The Price Responsiveness of Housing Supply in OECD Countries",
+    "volume": "22",
+    "author": "A Caldera",
+    "year": "2010",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "first-page": "389",
+    "DOI": "10.1257/pandp.20191024",
+    "article-title": "Spatial misallocation and rent controls",
+    "volume": "109",
+    "author": "G Chapelle",
+    "year": "2019",
+    "journal-title": "AEA Papers and Proceedings"
+   },
+   {
+    "issue": "2",
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "first-page": "126",
+    "DOI": "10.1016/j.jpubeco.2017.12.006",
+    "article-title": "Empty homes, longer commutes: The unintended consequences of more restrictive local planning",
+    "volume": "158",
+    "author": "P Cheshire",
+    "year": "2018",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "ref17",
+    "author": "T Collins",
+    "year": "2014",
+    "journal-title": "An Introduction to the New York City Rent Guidelines Board and the Rent Stabilization System"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "first-page": "59",
+    "DOI": "10.7208/chicago/9780226392523.003.0002",
+    "article-title": "Low-income housing policy",
+    "volume": "2",
+    "author": "R Collinson",
+    "year": "2016",
+    "journal-title": "Economics of Means-Tested Transfer Programs in the United States"
+   },
+   {
+    "key": "ref19",
+    "volume": "19",
+    "year": "2018",
+    "journal-title": "Estudio sobre la regulaci�n de las viviendas de uso tur�stico en Espa�a"
+   },
+   {
+    "key": "ref20",
+    "author": "C Cuerpo",
+    "year": "2014",
+    "journal-title": "Rental market regulation in the European Union"
+   },
+   {
+    "issue": "2",
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "first-page": "333",
+    "DOI": "10.1257/jel.46.2.333",
+    "article-title": "Transfers in cash and in kind: Theory meets the data",
+    "volume": "46",
+    "author": "J Currie",
+    "year": "2008",
+    "journal-title": "Journal of Economic Literature"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "first-page": "181",
+    "DOI": "10.1086/649832",
+    "volume": "24",
+    "author": "M Desai",
+    "year": "2010",
+    "journal-title": "Tax incentives for affordable housing: the Low Income Housing Tax Credit"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1257/pandp.20191021",
+    "article-title": "Who pays for rent control? Heterogeneous landlord response to San Francisco's rent control expansion",
+    "author": "R Diamond",
+    "year": "2019",
+    "journal-title": "AEA Papers and Proceedings"
+   },
+   {
+    "issue": "9",
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "first-page": "3365",
+    "DOI": "10.1257/aer.20181289",
+    "article-title": "The effects of rent control expansion on tenants, landlords, and inequality: Evidence from San Francisco",
+    "volume": "109",
+    "year": "2019",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "first-page": "1063",
+    "DOI": "10.1086/701354",
+    "article-title": "Who wants affordable housing in their backyard? An equilibrium analysis of low income property development",
+    "volume": "127",
+    "author": "R Diamond",
+    "year": "2019",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "issue": "2",
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "first-page": "453",
+    "DOI": "10.2139/ssrn.304453",
+    "article-title": "Courts: The Lex Mundi project",
+    "volume": "118",
+    "author": "S Djankov",
+    "year": "2003",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "issue": "10",
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "first-page": "2106",
+    "DOI": "10.1177/0042098017710380",
+    "article-title": "The impact of income inequality on rental affordability: An empirical study in large American metropolitan areas",
+    "volume": "55",
+    "author": "H Dong",
+    "year": "2018",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "first-page": "137",
+    "DOI": "10.1006/juec.1999.2163",
+    "article-title": "Rent control, rental housing supply, and the distribution of tenant benefits",
+    "volume": "53",
+    "author": "D W Early",
+    "year": "2000",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "ref29",
+    "first-page": "111",
+    "volume": "31",
+    "author": "M Eiglsperger",
+    "year": "2009",
+    "journal-title": "EU Housing Statistics"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "first-page": "953",
+    "DOI": "10.1016/j.jpubeco.2010.07.002",
+    "article-title": "Crowd Out Effects of Place-Based Subsidized Rental Housing: New Evidence from the LIHTC Program",
+    "volume": "94",
+    "author": "M Erikesen",
+    "year": "2010",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "ref31",
+    "article-title": "The future of cities -opportunities, challenges and the way forward",
+    "year": "2019",
+    "journal-title": "European Commission"
+   },
+   {
+    "key": "ref32",
+    "author": "Eurostat",
+    "year": "2019",
+    "journal-title": "EU Statistics on Income and Living Conditions"
+   },
+   {
+    "issue": "6",
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "first-page": "747",
+    "DOI": "10.1016/j.labeco.2006.01.001",
+    "article-title": "Are housing benefits an effective way to redistribute income? Evidence from a natural experiment in France",
+    "volume": "13",
+    "author": "G Fack",
+    "year": "2006",
+    "journal-title": "Labour Economics"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3386/w25906",
+    "author": "J Favilukis",
+    "year": "2019",
+    "journal-title": "Affordable housing and city welfare"
+   },
+   {
+    "key": "ref35",
+    "author": "Forbes",
+    "year": "2019",
+    "journal-title": "America's Housing Affordability Crisis Only Getting Worse"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "year": "2011",
+    "journal-title": "Rent Stabilization in",
+    "DOI": "10.1111/anti.12080"
+   },
+   {
+    "issue": "1",
+    "key": "ref37",
+    "doi-asserted-by": "crossref",
+    "first-page": "121",
+    "DOI": "10.1006/juec.2000.2187",
+    "article-title": "Rental housing markets, the incidence and duration of vacancy, and the natural vacancy rate",
+    "volume": "49",
+    "author": "S Gabriel",
+    "year": "2001",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "ref38",
+    "author": "M A Garc�a-L�pez",
+    "year": "2019",
+    "journal-title": "Do short-term rental platforms affect housing markets? Evidence from Airbnb in Barcelona"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "crossref",
+    "first-page": "799",
+    "DOI": "10.1016/j.jpubeco.2005.01.002",
+    "article-title": "The incidence of UK housing benefit: Evidence from the 1990s reforms",
+    "volume": "90",
+    "author": "S Gibbons",
+    "year": "2006",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "ref40",
+    "author": "E Glaeser",
+    "year": "2008",
+    "journal-title": "Rethinking Federal Housing Policy"
+   },
+   {
+    "issue": "1",
+    "key": "ref41",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1257/jep.32.1.3",
+    "article-title": "The Economic Implications of Housing Supply",
+    "volume": "32",
+    "year": "2018",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "issue": "2",
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "first-page": "198",
+    "DOI": "10.1016/j.jue.2008.07.007",
+    "article-title": "Housing Supply and Housing Bubbles",
+    "volume": "64",
+    "author": "E Glaeser",
+    "year": "2008",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "2",
+    "key": "ref43",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.1086/429979",
+    "article-title": "Why is Manhattan so Expensive? Regulation and the Rise in Housing Prices",
+    "volume": "48",
+    "author": "E Glaeser",
+    "year": "2005",
+    "journal-title": "Journal of Law and Economics"
+   },
+   {
+    "key": "ref44",
+    "doi-asserted-by": "publisher",
+    "first-page": "1027",
+    "DOI": "10.1257/000282803769206188",
+    "article-title": "The misallocation of housing under rent control",
+    "volume": "93",
+    "author": "E Glaeser",
+    "year": "2003",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "ref45",
+    "doi-asserted-by": "publisher",
+    "first-page": "265",
+    "DOI": "10.1016/j.jue.2008.06.003",
+    "article-title": "The Causes and Consequences of Land Use Regulation: Evidence from Greater Boston",
+    "volume": "65",
+    "author": "E Glaeser",
+    "year": "2009",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "ref46",
+    "author": "Gobierno Vasco",
+    "year": "2019",
+    "journal-title": "Estad�sticas de la encuesta sobre oferta inmobiliaria, Departamento de Medio Ambiente"
+   },
+   {
+    "key": "ref47",
+    "author": "I Gon�alves",
+    "year": "2019",
+    "journal-title": "It's hard to live in the city: Berlin's rent freeze and the economics of rent control"
+   },
+   {
+    "issue": "4",
+    "key": "ref48",
+    "first-page": "167",
+    "article-title": "Superstar Cities",
+    "volume": "5",
+    "author": "J Gyourko",
+    "year": "2013",
+    "journal-title": "American Economic Journal: Economic Policy"
+   },
+   {
+    "key": "ref49",
+    "doi-asserted-by": "publisher",
+    "first-page": "1289",
+    "DOI": "10.1016/b978-0-444-59531-7.00019-3",
+    "article-title": "Regulation and Housing Supply",
+    "volume": "5",
+    "author": "J Gyourko",
+    "year": "2015",
+    "journal-title": "Handbook of Regional and Urban Economics"
+   },
+   {
+    "key": "ref50",
+    "doi-asserted-by": "crossref",
+    "first-page": "813",
+    "DOI": "10.1016/B978-0-444-59531-7.00013-2",
+    "article-title": "The Microstructure of Housing Markets: Search, Bargaining, and Brokerage",
+    "author": "L Han",
+    "year": "2015",
+    "journal-title": "Handbook of Regional and Urban Economics"
+   },
+   {
+    "key": "ref51",
+    "article-title": "The State of the Nation's Housing",
+    "year": "2018",
+    "journal-title": "Harvard Joint Center of Housing Studies"
+   },
+   {
+    "issue": "4",
+    "key": "ref52",
+    "doi-asserted-by": "publisher",
+    "first-page": "1559",
+    "DOI": "10.1093/restud/rds004",
+    "article-title": "Housing Liquidity, Mobility, and the Labour Market",
+    "volume": "79",
+    "author": "A Head",
+    "year": "2012",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "key": "ref53",
+    "first-page": "420",
+    "article-title": "Is home sharing driving up rents? Evidence from Airbnb in Boston",
+    "volume": "61",
+    "author": "K Horn",
+    "year": "2017",
+    "journal-title": "Estimating Who Benefits from Productivity Growth: Direct and Indirect Effects of City Manufacturing TFP Growth on Wages, Rents, and Inequality, Working Paper"
+   },
+   {
+    "issue": "14",
+    "key": "ref54",
+    "article-title": "House Price Synchronization: What Role for Financial Factors?",
+    "volume": "328",
+    "author": "Imf",
+    "year": "2014",
+    "journal-title": "IMF Global Financial Stability Report"
+   },
+   {
+    "key": "ref55",
+    "article-title": "Encuesta de Condiciones de Vida",
+    "year": "2019",
+    "journal-title": "Instituto Nacional de Estad�sitica"
+   },
+   {
+    "issue": "1",
+    "key": "ref56",
+    "doi-asserted-by": "crossref",
+    "first-page": "272",
+    "DOI": "10.1257/aer.102.1.272",
+    "article-title": "The effects of housing assistance on labor supply: Evidence from a voucher lottery",
+    "volume": "102",
+    "author": "B Jacob",
+    "year": "2012",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "ref57",
+    "doi-asserted-by": "crossref",
+    "first-page": "436",
+    "DOI": "10.1016/j.jue.2006.07.005",
+    "article-title": "Residential mobility and social capital",
+    "volume": "61",
+    "author": "K Kan",
+    "year": "2007",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "ref58",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2139/ssrn.3146755",
+    "author": "K Kholodilin",
+    "year": "2018",
+    "journal-title": "Measuring Stick-Style Housing Policies: A Multi-Country Longitudinal Database of Governmental Regulations"
+   },
+   {
+    "key": "ref59",
+    "first-page": "453",
+    "volume": "8",
+    "author": "K Kholodilin",
+    "year": "2018",
+    "journal-title": "Rental market regulation over the last 100 years in an international comparison"
+   },
+   {
+    "key": "ref60",
+    "author": "H Koster",
+    "year": "2018",
+    "journal-title": "Short-term rentals and the housing market: Quasiexperimental evidence from Airbnb in Los Angeles, CEPR Discussion Paper 13094"
+   },
+   {
+    "issue": "1",
+    "key": "ref61",
+    "doi-asserted-by": "crossref",
+    "first-page": "36",
+    "DOI": "10.1016/j.jhe.2004.02.001",
+    "article-title": "How do housing allowances affect rents? An empirical analysis of the French case",
+    "volume": "13",
+    "author": "A Laferr�re",
+    "year": "2004",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "ref62",
+    "article-title": "Recent developments in the rental housing market in Spain",
+    "author": "D L�pez-Rodr�guez",
+    "year": "2019",
+    "journal-title": "Analytical Articles, Economic Bulletin"
+   },
+   {
+    "key": "ref63",
+    "author": "S Malpezzi",
+    "year": "2017"
+   },
+   {
+    "issue": "3",
+    "key": "ref64",
+    "doi-asserted-by": "crossref",
+    "first-page": "212",
+    "DOI": "10.1016/j.jhe.2008.06.004",
+    "article-title": "Do rising tides lift all prices? Income inequality and housing affordability",
+    "volume": "17",
+    "author": "J L Matlack",
+    "year": "2008",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "ref65",
+    "author": "J F Mcdonald",
+    "journal-title": "Urban economics and real estate: Theory and policy"
+   },
+   {
+    "key": "ref66",
+    "article-title": "Empirics on the causal effects of rent control in Germany",
+    "volume": "24",
+    "author": "A Mense",
+    "year": "2017",
+    "journal-title": "FAU) Discussion Paper in Economics"
+   },
+   {
+    "key": "ref67",
+    "doi-asserted-by": "crossref",
+    "first-page": "385",
+    "DOI": "10.1257/pandp.20191023",
+    "article-title": "The effects of second-generation rent control on land values",
+    "volume": "109",
+    "year": "2019",
+    "journal-title": "AEA Papers and Proceedings"
+   },
+   {
+    "issue": "3",
+    "key": "ref68",
+    "doi-asserted-by": "crossref",
+    "first-page": "542",
+    "DOI": "10.1016/S0094-1190(02)00502-8",
+    "article-title": "Rent control and tenancy duration",
+    "volume": "52",
+    "author": "J R Munch",
+    "year": "2002",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref69",
+    "doi-asserted-by": "crossref",
+    "first-page": "130",
+    "DOI": "10.1016/j.jue.2007.01.003",
+    "article-title": "Home ownership, job duration, and wages",
+    "volume": "63",
+    "author": "J R Munch",
+    "year": "2008",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref70",
+    "doi-asserted-by": "crossref",
+    "first-page": "91",
+    "DOI": "10.1177/0002716209344838",
+    "article-title": "Demographic Forces and Turning Points in the American City",
+    "volume": "626",
+    "author": "D Myers",
+    "year": "1950",
+    "journal-title": "The ANNALS of the American Academy of Political and Social Science"
+   },
+   {
+    "key": "ref71",
+    "author": "D Myers",
+    "year": "2016",
+    "journal-title": "Diverted Homeowners, the Rental Crisis and Foregone Household Formation, Research Institute for Housing America, Mortgage Bankers Association"
+   },
+   {
+    "key": "ref72",
+    "article-title": "Explanatory Statement: Apartment Order 51",
+    "year": "2019",
+    "journal-title": "New York City Rent Guidelines Board"
+   },
+   {
+    "key": "ref73",
+    "doi-asserted-by": "crossref",
+    "first-page": "802",
+    "DOI": "10.1111/1468-0297.00316",
+    "article-title": "Unemployment: Questions and Some Answers",
+    "volume": "108",
+    "author": "S J Nickell",
+    "year": "1998",
+    "journal-title": "Economic Journal"
+   },
+   {
+    "key": "ref74",
+    "year": "2019",
+    "journal-title": "Estudio comparado de la regulaci�n del alquiler en Par�s y Berl�n"
+   },
+   {
+    "key": "ref75",
+    "article-title": "Affordable Housing Database",
+    "author": "Oecd",
+    "year": "2016",
+    "journal-title": "OECD Online Databases"
+   },
+   {
+    "key": "ref76",
+    "article-title": "Affordable Housing",
+    "year": "2019",
+    "journal-title": "Society at a Glance"
+   },
+   {
+    "key": "ref77",
+    "doi-asserted-by": "crossref",
+    "first-page": "887",
+    "DOI": "10.1016/B978-0-444-59531-7.00014-4",
+    "article-title": "US Housing Policy",
+    "volume": "5",
+    "author": "E O Olsen",
+    "year": "2015",
+    "journal-title": "Handbook of Regional and Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref78",
+    "first-page": "154",
+    "article-title": "On the Political Economy of Urban Growth: Homeownership versus Affordability",
+    "volume": "6",
+    "author": "F Ortalo-Magne",
+    "year": "2014",
+    "journal-title": "American Economic Journal: Microeconomics"
+   },
+   {
+    "key": "ref79",
+    "doi-asserted-by": "crossref",
+    "first-page": "11",
+    "DOI": "10.1016/j.jue.2013.04.001",
+    "article-title": "Supply Constraints and Housing Market Dynamics",
+    "volume": "77",
+    "author": "A Paciorek",
+    "year": "2013",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "2",
+    "key": "ref80",
+    "doi-asserted-by": "crossref",
+    "first-page": "244",
+    "DOI": "10.1016/j.jue.2011.11.001",
+    "article-title": "Does home owning smooth the variability of future housing consumption?",
+    "volume": "71",
+    "author": "A Paciorek",
+    "year": "2012",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "ref81",
+    "author": "Pestel Institut",
+    "year": "2012",
+    "journal-title": "Bedarf an Sozialwohnungen in Deutschland"
+   },
+   {
+    "issue": "1",
+    "key": "ref82",
+    "doi-asserted-by": "crossref",
+    "first-page": "191",
+    "DOI": "10.1257/089533004773563494",
+    "article-title": "Is Housing Unaffordable? Why Isn't It More Affordable?",
+    "volume": "18",
+    "author": "J M Quigley",
+    "year": "2004",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "key": "ref83",
+    "first-page": "323",
+    "article-title": "Regulation and the High Cost of Housing in California",
+    "volume": "95",
+    "year": "2005",
+    "journal-title": "AEA Papers and Proceedings"
+   },
+   {
+    "issue": "3",
+    "key": "ref84",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "The Geographic Determinants of Housing Supply",
+    "volume": "125",
+    "author": "A Saiz",
+    "year": "2010",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "key": "ref85",
+    "author": "A Salvi Del Pero",
+    "year": "2016",
+    "journal-title": "Policies to promote access to good-quality affordable housing in OECD countries"
+   },
+   {
+    "key": "ref86",
+    "author": "J Schuetz",
+    "year": "2019",
+    "journal-title": "Is rent control making a comeback?"
+   },
+   {
+    "key": "ref87",
+    "author": "M Seg�",
+    "year": "2019",
+    "journal-title": "Taxing vacant apartments: Can fiscal policy reduce vacancy"
+   },
+   {
+    "issue": "1",
+    "key": "ref88",
+    "doi-asserted-by": "publisher",
+    "first-page": "38",
+    "DOI": "10.1016/j.jhe.2005.09.004",
+    "article-title": "Household mobility in New York City's regulated rental housing market",
+    "volume": "15",
+    "author": "T X Simmons-Mosley",
+    "year": "2006",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref89",
+    "doi-asserted-by": "publisher",
+    "first-page": "129",
+    "DOI": "10.1016/j.jue.2006.06.004",
+    "article-title": "Out of control: What can we learn from the end of Massachusetts rent control?",
+    "volume": "61",
+    "author": "D Sims",
+    "year": "2007",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "2",
+    "key": "ref90",
+    "doi-asserted-by": "publisher",
+    "first-page": "763",
+    "DOI": "10.1093/qje/120.2.763",
+    "article-title": "Owner-occupied housing as a hedge against rent risk",
+    "volume": "120",
+    "author": "T Sinai",
+    "year": "2005",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "ref91",
+    "doi-asserted-by": "crossref",
+    "first-page": "2137",
+    "DOI": "10.1016/j.jpubeco.2004.06.015",
+    "article-title": "Do low-income housing subsidies increase the occupied housing stock?",
+    "volume": "89",
+    "author": "T Sinai",
+    "year": "2005",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "issue": "1-2",
+    "key": "ref92",
+    "doi-asserted-by": "publisher",
+    "first-page": "10",
+    "DOI": "10.1016/j.jpubeco.2011.08.001",
+    "article-title": "Lobbying, political competition, and local land supply: Recent evidence from Spain",
+    "volume": "96",
+    "author": "A Sol�-Oll�",
+    "year": "2012",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref93",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1016/S0047-2727(01)00081-0",
+    "article-title": "Rent vouchers and the price of low-income housing",
+    "volume": "83",
+    "author": "S Susin",
+    "year": "2002",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "ref94",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1540-6229.12205",
+    "article-title": "Tenant protection, temporal vacancy, and frequent reconstruction in the rental housing market",
+    "author": "M Suzuki",
+    "year": "2017",
+    "journal-title": "Real Estate Economics"
+   },
+   {
+    "key": "ref95",
+    "article-title": "Europe embraces rent controls, a policy that never works",
+    "year": "2019",
+    "journal-title": "The Economist"
+   },
+   {
+    "key": "ref96",
+    "year": "2018",
+    "journal-title": "As affordable housing crisis grows, HUD sits on the sidelines"
+   },
+   {
+    "key": "ref97",
+    "doi-asserted-by": "publisher",
+    "first-page": "1341",
+    "DOI": "10.3982/ecta9823",
+    "article-title": "Land Use Regulation and Welfare",
+    "volume": "82",
+    "author": "M Turner",
+    "year": "2014",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "ref98",
+    "first-page": "11",
+    "article-title": "A review of empirical evidence on the costs and benefits of rent control",
+    "volume": "10",
+    "author": "B Turner",
+    "year": "2003",
+    "journal-title": "Swedish Economic Policy Review"
+   },
+   {
+    "key": "ref99",
+    "author": "Uk Government",
+    "year": "2017",
+    "journal-title": "UK Government's Housing White Paper, Department for Communities and Local Government"
+   },
+   {
+    "key": "ref100",
+    "article-title": "Homeownership Rates for the US and Regions: 1964 to Present",
+    "year": "2019",
+    "journal-title": "Current Population Survey/Housing Vacancy Survey"
+   },
+   {
+    "key": "ref101",
+    "article-title": "Federal housing assistance: Comparing the characteristics and costs of housing programs",
+    "year": "2002",
+    "journal-title": "US General Accounting Office"
+   },
+   {
+    "key": "ref102",
+    "author": "C Whitehead",
+    "year": "2019",
+    "journal-title": "Rent controls in London? What is being suggested is not new -indeed it looks very mainstream"
+   },
+   {
+    "key": "ref103",
+    "author": "C Whitehead",
+    "year": "2012",
+    "journal-title": "The private rented sector in the new century: a comparative approach"
+   },
+   {
+    "key": "ref104",
+    "author": "C Whitehead",
+    "year": "2016",
+    "journal-title": "Understanding the role of private renting: a four country case study"
+   },
+   {
+    "key": "ref105",
+    "article-title": "Assessing the Evidence on Rent Control from an International Perspective�, Housing Supply & Rents",
+    "author": "C Whitehead",
+    "year": "2018",
+    "journal-title": "Regulation & Enforcement Reports"
+   },
+   {
+    "key": "ref106",
+    "author": "W Wilson",
+    "year": "2017",
+    "journal-title": "A short history of rent control, Briefing Paper 6747"
+   },
+   {
+    "key": "ref107",
+    "author": "W Wilson",
+    "year": "2019",
+    "journal-title": "Private rented housing: the rent control debate, Briefing Paper 6760, House of Commons Library"
+   },
+   {
+    "key": "ref108",
+    "author": "Espa�a Banco De"
+   },
+   {
+    "key": "ref109",
+    "author": "Pablo Delgado T�llez",
+    "journal-title": "Extraordinary mechanisms for payment of General Government suppliers in Spain"
+   },
+   {
+    "key": "ref110",
+    "author": "Jos� Manuel Montero Y",
+    "journal-title": "La tasa de actividad en Espa�a: resistencia c�clica, determinantes y perspectivas futuras"
+   },
+   {
+    "key": "ref111",
+    "doi-asserted-by": "publisher",
+    "author": "Mario Izquierdo",
+    "journal-title": "Employment, wage and price reactions to the crisis in Spain: Firm-level evidence from the WDN survey",
+    "DOI": "10.2139/ssrn.2697425"
+   },
+   {
+    "key": "ref112",
+    "author": "D E Mar�a",
+    "journal-title": "La demanda potencial de vivienda principal"
+   },
+   {
+    "key": "ref113",
+    "author": "Jes�s Saurina",
+    "journal-title": "Macroprudential policy: objectives, instruments and indicators"
+   },
+   {
+    "key": "ref114",
+    "author": "Luis Molina",
+    "journal-title": "El posicionamiento exterior de la econom�a espa�ola"
+   },
+   {
+    "key": "ref115",
+    "doi-asserted-by": "publisher",
+    "author": "Pilar Cuadrado",
+    "DOI": "10.2139/ssrn.2734653"
+   },
+   {
+    "key": "ref116",
+    "doi-asserted-by": "publisher",
+    "author": "Henrique S Basso",
+    "journal-title": "Macroprudential theory: advances and challenges",
+    "DOI": "10.2139/ssrn.2756361"
+   },
+   {
+    "key": "ref117",
+    "author": "Pablo",
+    "journal-title": "An exploration of real-time revisions of output gap estimates across European countries"
+   },
+   {
+    "key": "ref118",
+    "author": "Pablo Hern�ndez De Cos",
+    "journal-title": "Public finances and inflation: the case of Spain"
+   },
+   {
+    "key": "ref119",
+    "author": "Javier J P�rez",
+    "journal-title": "The fiscal and macroeconomic effects of government wages and employment reform"
+   },
+   {
+    "key": "ref120",
+    "author": "Juan Carlos Berganza",
+    "journal-title": "Determinants and implications of low global inflation rates"
+   },
+   {
+    "key": "ref121",
+    "author": "Pablo Hern�ndez De Cos",
+    "journal-title": "The Spanish public pension system: current situation, challenges and reform alternatives"
+   },
+   {
+    "key": "ref122",
+    "author": "Eduardo Bandr�s",
+    "journal-title": "Regional business cycles across Europe"
+   },
+   {
+    "key": "ref123",
+    "author": "Luis J �lvarez",
+    "journal-title": "A suite of inflation forecasting models"
+   },
+   {
+    "key": "ref124",
+    "author": "Mario",
+    "journal-title": "Labour market adjustment in Europe during the crisis: microeconomic evidence from the Wage Dynamics Network survey"
+   },
+   {
+    "key": "ref125",
+    "author": "M �ngel Luis G�mez",
+    "journal-title": "Indicadores para el seguimiento y previsi�n de la inversi�n en construcci�n"
+   },
+   {
+    "key": "ref126",
+    "doi-asserted-by": "publisher",
+    "author": "Danilo Leiva-Leon",
+    "journal-title": "Monitoring the Spanish Economy through the Lenses of Structural Bayesian VARs",
+    "DOI": "10.2139/ssrn.3038698"
+   },
+   {
+    "key": "ref127",
+    "author": "Bover Olympia",
+    "journal-title": "Microsimulation tools for the evaluation of fiscal policy reforms at the Banco de Espa�a"
+   },
+   {
+    "key": "ref128",
+    "first-page": "1999",
+    "author": "Vicente Salas",
+    "journal-title": "The financial and real performance of non-financial corporations in the euro area"
+   },
+   {
+    "key": "ref129",
+    "doi-asserted-by": "publisher",
+    "author": "Ana Arencibia Pareja",
+    "journal-title": "New version of the quarterly Model of Banco de Espa�a (MTBE)",
+    "DOI": "10.2139/ssrn.3120252"
+   },
+   {
+    "key": "ref130",
+    "doi-asserted-by": "publisher",
+    "author": "Ana Arencibia Pareja",
+    "journal-title": "A short-term forecasting model for the Spanish economy: GDP and its demand components",
+    "DOI": "10.18800/economia.202001.001"
+   },
+   {
+    "key": "ref131",
+    "doi-asserted-by": "publisher",
+    "author": "Miguel Almunia",
+    "journal-title": "Evaluating the macro-representativeness of a firm-level database: an application for the Spanish economy",
+    "DOI": "10.2139/ssrn.3132982"
+   },
+   {
+    "key": "ref132",
+    "author": "Pablo Hern�ndez De Cos",
+    "journal-title": "The challenges of public deleveraging"
+   },
+   {
+    "key": "ref133",
+    "author": "Bover Olympia",
+    "journal-title": "The Spanish Survey of Household Finances (EFF): description and methods of the 2014 wave"
+   },
+   {
+    "key": "ref134",
+    "author": "Moral- Enrique",
+    "journal-title": "The microeconomic origins of the Spanish boom"
+   },
+   {
+    "key": "ref135",
+    "author": "Brindusa Anghel"
+   },
+   {
+    "key": "ref136",
+    "doi-asserted-by": "publisher",
+    "author": "Mar Delgado-T�llez",
+    "journal-title": "Institutional and economic determinants of regional public debt in Spain",
+    "DOI": "10.2139/ssrn.3223223"
+   },
+   {
+    "key": "ref137",
+    "author": "Chenxu Fu",
+    "journal-title": "The evolution of Spanish total factor productivity since the Global Financial Crisis"
+   },
+   {
+    "key": "ref138",
+    "author": "Concha Artola",
+    "journal-title": "Monitoring the Spanish economy from a regional perspective: main elements of analysis"
+   },
+   {
+    "key": "ref139",
+    "author": "Cristina David L�pez-Rodr�guez"
+   },
+   {
+    "key": "ref140",
+    "author": "Jorge Mart�nez",
+    "journal-title": "Previsi�n de la carga de intereses de las Administraciones P�blicas"
+   },
+   {
+    "key": "ref141",
+    "author": "Carlos Conesa",
+    "journal-title": "Bitcoin: a solution for payment systems or a solution in search of a problem?"
+   },
+   {
+    "key": "ref142",
+    "author": "Aitor Lacuesta",
+    "journal-title": "An analysis of the impact of the rise in the national minimum wage in 2017 on the probability of job loss"
+   },
+   {
+    "key": "ref143",
+    "author": "C�sar Eduardo Guti�rrez Chac�n",
+    "journal-title": "Exporting Spanish firms. Stylized facts and trends"
+   },
+   {
+    "key": "ref144",
+    "author": "Gil Mar�a",
+    "journal-title": "An application of dynamic factor models to nowcast regional economic activity in Spain"
+   },
+   {
+    "key": "ref145",
+    "author": "Juan Luis Vega ( Coord",
+    "journal-title": "Brexit: current situation and outlook"
+   },
+   {
+    "key": "ref146",
+    "author": "Jorge E",
+    "journal-title": "GAL�N: Measuring credit-to-GDP gaps. The Hodrick-Prescott filter revisited"
+   },
+   {
+    "key": "ref147",
+    "author": "Gonz�lez-D�ez V�ctor",
+    "journal-title": "The process of structural change in the Spanish economy from a historical standpoint"
+   },
+   {
+    "key": "ref148",
+    "author": "Pana Alves",
+    "journal-title": "Can survey-based information help assess investment gaps in the EU?"
+   },
+   {
+    "key": "ref149",
+    "author": "Bover Olympia",
+    "journal-title": "The Survey of Financial Competences (ECF): description and methods of the 2016 wave"
+   },
+   {
+    "key": "ref150",
+    "author": "Luis",
+    "journal-title": "El �ndice de precios de consumo: usos y posibles v�as de mejora"
+   },
+   {
+    "key": "ref151",
+    "author": "Antoine Berthou",
+    "journal-title": "Assessing the macroeconomic impact of Brexit through trade and migration channels"
+   },
+   {
+    "key": "ref152",
+    "doi-asserted-by": "publisher",
+    "author": "Rodolfo Campos",
+    "journal-title": "An estimation of the effects of Brexit on trade and migration",
+    "DOI": "10.2139/ssrn.3396986"
+   },
+   {
+    "key": "ref153",
+    "doi-asserted-by": "publisher",
+    "author": "Ana De Almeida",
+    "journal-title": "A tentative exploration of the effects of Brexit on foreign direct investment vis-�-vis the United kingdom",
+    "DOI": "10.2139/ssrn.3399942"
+   },
+   {
+    "key": "ref154",
+    "author": "Dolores Mar�a",
+    "journal-title": "Ciclos econ�micos y clusters regionales en Europa"
+   },
+   {
+    "key": "ref155",
+    "author": "Mario Alloza",
+    "journal-title": "La mejora de la situaci�n de las finanzas p�blicas de las Corporaciones Locales en la �ltima d�cada"
+   },
+   {
+    "key": "ref156",
+    "doi-asserted-by": "publisher",
+    "author": "Andr�s Alonso",
+    "journal-title": "Financial innovation for a sustainable economy",
+    "DOI": "10.2139/ssrn.3471742"
+   },
+   {
+    "key": "ref157",
+    "doi-asserted-by": "publisher",
+    "author": "�ngel Estrada",
+    "journal-title": "The use of BVARs in the analysis of emerging economies",
+    "DOI": "10.2139/ssrn.3519859"
+   },
+   {
+    "key": "ref158",
+    "author": "M David L�pez-Rodr�guez",
+    "journal-title": "Public intervention in the rental housing market: a review of international experience"
+   },
+   {
+    "key": "ref159",
+    "doi-asserted-by": "publisher",
+    "first-page": "48",
+    "journal-title": "Unidad de Servicios Generales I Alcal�",
+    "DOI": "10.11606/d.60.2014.tde-09042014-093150"
+   }
+  ],
+  "container-title": [],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     13
+    ]
+   ],
+   "date-time": "2026-08-13T16:36:28Z",
+   "timestamp": 1786638988000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.ssrn.com/abstract=3527362"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "references-count": 159,
+  "URL": "https://doi.org/10.2139/ssrn.3527362",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "subtype": "preprint"
+ }
+}

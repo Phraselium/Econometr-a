@@ -1,0 +1,257 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T20:09:11Z",
+   "timestamp": 1796414951439,
+   "version": "4.11.3"
+  },
+  "reference-count": 18,
+  "publisher": "Informa UK Limited",
+  "issue": "1",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Business &amp; Economic Statistics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2010,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1198/jbes.2009.07221",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2009,
+     12,
+     21
+    ]
+   ],
+   "date-time": "2009-12-21T08:28:52Z",
+   "timestamp": 1261384132000
+  },
+  "page": "128-144",
+  "source": "Crossref",
+  "is-referenced-by-count": 116,
+  "title": [
+   "Wild Bootstrap Tests for IV Regression"
+  ],
+  "prefix": "10.1198",
+  "volume": "28",
+  "author": [
+   {
+    "given": "Russell",
+    "family": "Davidson",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "James G.",
+    "family": "MacKinnon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "301",
+  "reference": [
+   {
+    "key": "p_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aoms/1177730090"
+   },
+   {
+    "key": "p_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-0262.2006.00680.x"
+   },
+   {
+    "key": "p_3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2289292"
+   },
+   {
+    "key": "p_5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2008.08.003"
+   },
+   {
+    "key": "p_6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/S0266466699153040"
+   },
+   {
+    "key": "p_7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/07474930008800459"
+   },
+   {
+    "key": "p_9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1368-423X.2008.00247.x"
+   },
+   {
+    "key": "p_11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-0262.2005.00618.x"
+   },
+   {
+    "key": "p_12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2006.06.008"
+   },
+   {
+    "key": "p_13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.916"
+   },
+   {
+    "key": "p_14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aos/1176345638"
+   },
+   {
+    "key": "p_15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aos/1176346705"
+   },
+   {
+    "key": "p_16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2003.10.030"
+   },
+   {
+    "key": "p_18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1468-0262.00353"
+   },
+   {
+    "key": "p_19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1475-4932.2006.00328.x"
+   },
+   {
+    "key": "p_20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1468-0262.00438"
+   },
+   {
+    "key": "p_23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2171753"
+   },
+   {
+    "key": "p_24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aos/1176350142"
+   }
+  ],
+  "container-title": [
+   "Journal of Business &amp; Economic Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.tandfonline.com/doi/pdf/10.1080/10256018808623883",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2016,
+     12,
+     14
+    ]
+   ],
+   "date-time": "2016-12-14T14:05:17Z",
+   "timestamp": 1481724317000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.tandfonline.com/doi/abs/10.1198/jbes.2009.07221"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     1
+    ]
+   ]
+  },
+  "references-count": 18,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      2010,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1198/jbes.2009.07221"
+  ],
+  "URL": "https://doi.org/10.1198/jbes.2009.07221",
+  "relation": {},
+  "ISSN": [
+   "0735-0015",
+   "1537-2707"
+  ],
+  "issn-type": [
+   {
+    "value": "0735-0015",
+    "type": "print"
+   },
+   {
+    "value": "1537-2707",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2010,
+     1
+    ]
+   ]
+  }
+ }
+}

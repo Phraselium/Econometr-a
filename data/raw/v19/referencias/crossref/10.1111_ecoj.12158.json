@@ -1,0 +1,438 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     3
+    ]
+   ],
+   "date-time": "2026-11-03T15:26:05Z",
+   "timestamp": 1793719565399,
+   "version": "4.6.1"
+  },
+  "reference-count": 26,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "587",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2015-09-01T00:00:00Z",
+     "timestamp": 1441065600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 360,
+    "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Econ J"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2015,
+     9
+    ]
+   ]
+  },
+  "DOI": "10.1111/ecoj.12158",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2014,
+     5,
+     21
+    ]
+   ],
+   "date-time": "2014-05-21T12:57:40Z",
+   "timestamp": 1400677060000
+  },
+  "page": "1393-1424",
+  "source": "Crossref",
+  "is-referenced-by-count": 190,
+  "title": [
+   "Immigration and House Prices in the UK"
+  ],
+  "prefix": "10.1093",
+  "volume": "125",
+  "author": [
+   {
+    "given": "Filipa",
+    "family": "Sá",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "King's College London and IZA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "286",
+  "published-online": {
+   "date-parts": [
+    [
+     2014,
+     9,
+     6
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "13",
+    "key": "10.1111/ecoj.12158-BIB0001|ecoj12158-cit-0001",
+    "doi-asserted-by": "crossref",
+    "first-page": "1645",
+    "DOI": "10.1080/00036846.2010.548788",
+    "article-title": "Effects of immigration on housing prices in Canada",
+    "volume": "44",
+    "author": "Akbari",
+    "year": "2012",
+    "journal-title": "Applied Economics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1111/ecoj.12158-BIB0002|ecoj12158-cit-0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "69",
+    "DOI": "10.1086/656360",
+    "article-title": "Attenuation bias in measuring the wage impact of immigration",
+    "volume": "29",
+    "author": "Aydemir",
+    "year": "2011",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "issue": "4",
+    "key": "10.1111/ecoj.12158-BIB0003|ecoj12158-cit-0003",
+    "doi-asserted-by": "crossref",
+    "first-page": "371",
+    "DOI": "10.1086/298213",
+    "article-title": "Where do the new US immigrants live?",
+    "volume": "7",
+    "author": "Bartel",
+    "year": "1989",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "issue": "4",
+    "key": "10.1111/ecoj.12158-BIB0004|ecoj12158-cit-0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "1278",
+    "DOI": "10.1162/REST_a_00337",
+    "article-title": "Crime and immigration: evidence from large immigrant waves",
+    "volume": "95",
+    "author": "Bell",
+    "year": "2013",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1111/ecoj.12158-BIB0005|ecoj12158-cit-0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.3368/jhr.XLI.2.221",
+    "article-title": "Native internal migration and the labor market impact of immigration",
+    "volume": "41",
+    "author": "Borjas",
+    "year": "2006",
+    "journal-title": "Journal of Human Resources"
+   },
+   {
+    "issue": "1",
+    "key": "10.1111/ecoj.12158-BIB0006|ecoj12158-cit-0006",
+    "doi-asserted-by": "crossref",
+    "first-page": "22",
+    "DOI": "10.1086/209979",
+    "article-title": "Immigrant inflows, native outflows, and the local labor market impacts of higher immigration",
+    "volume": "19",
+    "author": "Card",
+    "year": "2001",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0007|ecoj12158-cit-0007",
+    "unstructured": "Card , D 2007 ‘How immigration affects US cities’"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0008|ecoj12158-cit-0008",
+    "unstructured": "Degen , K Fischer , A 2009 ‘Immigration and Swiss house prices’"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0009|ecoj12158-cit-0009",
+    "volume-title": "Immigration, Jobs and Wages: Theory, Evidence and Opinion",
+    "author": "Dustmann",
+    "year": "2005"
+   },
+   {
+    "issue": "1",
+    "key": "10.1111/ecoj.12158-BIB0010|ecoj12158-cit-0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.2202/1935-1682.1655",
+    "article-title": "Racial and economic factors in attitudes to immigration",
+    "volume": "7",
+    "author": "Dustmann",
+    "year": "2007",
+    "journal-title": "B.E. Journal of Economic Analysis and Policy: Advances in Economic Analysis and Policy"
+   },
+   {
+    "issue": "507",
+    "key": "10.1111/ecoj.12158-BIB0011|ecoj12158-cit-0011",
+    "doi-asserted-by": "crossref",
+    "first-page": "F324",
+    "DOI": "10.1111/j.1468-0297.2005.01038.x",
+    "article-title": "The impact of immigration on the British labour market",
+    "volume": "115",
+    "author": "Dustmann",
+    "year": "2005",
+    "journal-title": "Economic Journal"
+   },
+   {
+    "issue": "1",
+    "key": "10.1111/ecoj.12158-BIB0012|ecoj12158-cit-0012",
+    "doi-asserted-by": "crossref",
+    "first-page": "145",
+    "DOI": "10.1093/restud/rds019",
+    "article-title": "The effect of immigration along the distribution of wages",
+    "volume": "80",
+    "author": "Dustmann",
+    "year": "2013",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0013|ecoj12158-cit-0013",
+    "unstructured": "Favara , G Imbs , J 2010 ‘Credit supply and the price of housing’"
+   },
+   {
+    "issue": "2",
+    "key": "10.1111/ecoj.12158-BIB0014|ecoj12158-cit-0014",
+    "doi-asserted-by": "crossref",
+    "first-page": "198",
+    "DOI": "10.1016/j.jue.2008.07.007",
+    "article-title": "Housing supply and housing bubbles",
+    "volume": "64",
+    "author": "Glaeser",
+    "year": "2008",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1111/ecoj.12158-BIB0015|ecoj12158-cit-0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "37",
+    "DOI": "10.1111/jors.12010",
+    "article-title": "Immigration and housing booms: evidence from Spain",
+    "volume": "53",
+    "author": "Gonzalez",
+    "year": "2013",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "issue": "507",
+    "key": "10.1111/ecoj.12158-BIB0016|ecoj12158-cit-0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "342",
+    "DOI": "10.1111/j.1468-0297.2005.01039.x",
+    "article-title": "Immigration and inter regional mobility in the UK: 1982-2000",
+    "volume": "115",
+    "author": "Hatton",
+    "year": "2005",
+    "journal-title": "Economic Journal"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0017|ecoj12158-cit-0017",
+    "unstructured": "Lim , S Pavlou , M 2007 ‘An improved national house price index using Land Registry data’ 7 11"
+   },
+   {
+    "issue": "1",
+    "key": "10.1111/ecoj.12158-BIB0018|ecoj12158-cit-0018",
+    "doi-asserted-by": "crossref",
+    "first-page": "120",
+    "DOI": "10.1111/j.1542-4774.2011.01049.x",
+    "article-title": "The impact of immigration on the structure of wages: theory and evidence from Britain",
+    "volume": "10",
+    "author": "Manacorda",
+    "year": "2012",
+    "journal-title": "Journal of the European Economic Association"
+   },
+   {
+    "issue": "3",
+    "key": "10.1111/ecoj.12158-BIB0019|ecoj12158-cit-0019",
+    "doi-asserted-by": "crossref",
+    "first-page": "510",
+    "DOI": "10.1162/rest.88.3.510",
+    "article-title": "Who is against immigration? A cross-country investigation of individual attitudes toward immigrants",
+    "volume": "88",
+    "author": "Mayda",
+    "year": "2001",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1111/ecoj.12158-BIB0020|ecoj12158-cit-0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "549",
+    "DOI": "10.1162/003355303321675455",
+    "article-title": "Networks in the modern economy Mexican migrants in the US labor market",
+    "volume": "118",
+    "author": "Munshi",
+    "year": "2003",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0021|ecoj12158-cit-0021",
+    "first-page": "107",
+    "volume-title": "Migration Impact Assessments: New Horizons",
+    "author": "Ottaviano",
+    "year": "2011"
+   },
+   {
+    "issue": "1",
+    "key": "10.1111/ecoj.12158-BIB0022|ecoj12158-cit-0022",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.1016/j.jue.2010.08.005",
+    "article-title": "Assessing inherent model bias an application to native displacement in response to immigration",
+    "volume": "69",
+    "author": "Peri",
+    "year": "2011",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0023|ecoj12158-cit-0023",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Saiz , A 2003 ‘Immigration and housing rents in American cities’",
+    "DOI": "10.21799/frbp.wp.2003.12"
+   },
+   {
+    "issue": "2",
+    "key": "10.1111/ecoj.12158-BIB0024|ecoj12158-cit-0024",
+    "doi-asserted-by": "crossref",
+    "first-page": "345",
+    "DOI": "10.1016/j.jue.2006.07.004",
+    "article-title": "Immigration and housing rents in American cities",
+    "volume": "61",
+    "author": "Saiz",
+    "year": "2007",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1111/ecoj.12158-BIB0025|ecoj12158-cit-0025",
+    "first-page": "169",
+    "article-title": "Immigration and the neighborhood",
+    "volume": "3",
+    "author": "Saiz",
+    "year": "2011",
+    "journal-title": "American Economic Journal: Economic Policy"
+   },
+   {
+    "key": "10.1111/ecoj.12158-BIB0026|ecoj12158-cit-0026",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Stillman , S Maré , D 2008 ‘Housing markets and migration: evidence from New Zealand’",
+    "DOI": "10.29310/wp.2008.06"
+   }
+  ],
+  "container-title": [
+   "The Economic Journal"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fecoj.12158",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     8,
+     10
+    ]
+   ],
+   "date-time": "2019-08-10T14:15:20Z",
+   "timestamp": 1565446520000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://academic.oup.com/ej/article/125/587/1393-1424/5077855"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     9,
+     6
+    ]
+   ]
+  },
+  "references-count": 26,
+  "journal-issue": {
+   "issue": "587",
+   "published-print": {
+    "date-parts": [
+     [
+      2015,
+      9
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1111/ecoj.12158",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0013-0133"
+  ],
+  "issn-type": [
+   {
+    "value": "0013-0133",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     9,
+     6
+    ]
+   ]
+  }
+ }
+}

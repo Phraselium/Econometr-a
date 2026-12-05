@@ -1,0 +1,361 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T22:59:47Z",
+   "timestamp": 1796425187319,
+   "version": "4.11.3"
+  },
+  "reference-count": 29,
+  "publisher": "The Econometric Society",
+  "issue": "4",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2015-09-01T00:00:00Z",
+     "timestamp": 1441065600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 3349,
+    "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Econometrica"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2006,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1468-0262.2006.00692.x",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     6,
+     19
+    ]
+   ],
+   "date-time": "2006-06-19T06:30:48Z",
+   "timestamp": 1150698648000
+  },
+  "page": "967-1012",
+  "source": "Crossref",
+  "is-referenced-by-count": 4565,
+  "title": [
+   "Estimation and Inference in Large Heterogeneous Panels with a Multifactor Error Structure"
+  ],
+  "prefix": "10.3982",
+  "volume": "74",
+  "author": [
+   {
+    "given": "M. Hashem",
+    "family": "Pesaran",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "2359",
+  "reference": [
+   {
+    "key": "b1_230",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0304-4076(00)00083-X"
+   },
+   {
+    "key": "b2_231",
+    "first-page": "310",
+    "volume-title": "A Companion to Theoretical Econometrics",
+    "author": "Anselin L.",
+    "year": "2001"
+   },
+   {
+    "key": "b3_232",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1468-0262.00392"
+   },
+   {
+    "key": "b4_233",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1468-0262.00273"
+   },
+   {
+    "key": "b5_234",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/S0266466605050413"
+   },
+   {
+    "key": "b6_235",
+    "volume-title": "A Principal Components Approach to Cross-Section Dependence in Panels",
+    "author": "Coakley J.",
+    "year": "2002"
+   },
+   {
+    "key": "b7_236",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.csda.2004.12.015"
+   },
+   {
+    "key": "b8_237",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/367681"
+   },
+   {
+    "key": "b9_238",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.670"
+   },
+   {
+    "key": "b10_239",
+    "author": "Dees S.",
+    "year": "2005",
+    "journal-title": "Journal of Applied Econometrics"
+   },
+   {
+    "key": "b11_240",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1093/oso/9780198288008.001.0001",
+    "volume-title": "Aggregation and the Microfoundations of Dynamic Macroeconomics",
+    "author": "Forni M.",
+    "year": "1997"
+   },
+   {
+    "key": "b12_241",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1467-937X.00053"
+   },
+   {
+    "key": "b13_242",
+    "doi-asserted-by": "crossref",
+    "first-page": "1371",
+    "DOI": "10.2307/1913103",
+    "volume": "56",
+    "author": "Holtz-Eakin D.",
+    "year": "1988",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "b14_243",
+    "doi-asserted-by": "crossref",
+    "first-page": "268",
+    "DOI": "10.1017/CBO9780511493140.013",
+    "volume-title": "Analysis of Panels and Limited Dependent Variables: A Volume in Honour of G. S. Maddala",
+    "author": "Hsiao C.",
+    "year": "1999"
+   },
+   {
+    "key": "b15_244",
+    "volume-title": "The Refinement of Econometric Estimation and Test Procedures: Finite Sample and Asymptotic Analysis",
+    "author": "Kapetanios G.",
+    "year": "2006"
+   },
+   {
+    "key": "b16_245",
+    "volume-title": "Analysis of Panel Data Models with Unit Roots and a Multifactor Error Structure",
+    "author": "Kapetanios G.",
+    "year": "2006"
+   },
+   {
+    "key": "b17_246",
+    "volume-title": "A Time Series-Cross Section Model with Fixed Effects with an Intertemporal Factor Structure",
+    "author": "Kiefer N. M.",
+    "year": "1980"
+   },
+   {
+    "key": "b18_247",
+    "volume-title": "Panel Data Models with Multiplicative Individual and Time Effects: Application to Compensation and Frontier Production Functions",
+    "author": "Lee Y. H.",
+    "year": "1991"
+   },
+   {
+    "key": "b19_248",
+    "doi-asserted-by": "crossref",
+    "first-page": "21",
+    "DOI": "10.2307/2234336",
+    "volume": "103",
+    "author": "Lee K. C.",
+    "year": "1993",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "key": "b20_249",
+    "doi-asserted-by": "crossref",
+    "first-page": "703",
+    "DOI": "10.2307/1913610",
+    "volume": "55",
+    "author": "Newey W. K.",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "b21_250",
+    "doi-asserted-by": "crossref",
+    "unstructured": "M. H. P\n                      esaran\n                      (2004 ): \"General Diagnostic Tests for Cross Section Dependence in Panels,\"CESifo Working Paper 1229; IZA Discussion Paper 1240.[970].",
+    "DOI": "10.2139/ssrn.572504"
+   },
+   {
+    "key": "b22_251",
+    "doi-asserted-by": "crossref",
+    "unstructured": "M. H. P\n                      esaran\n                      (2004 ): \"Estimation and Inference in Large Heterogeneous Panels with a Multifactor Error Structure,\"CESifo Working Paper 1331.[975].",
+    "DOI": "10.2139/ssrn.625981"
+   },
+   {
+    "key": "b23_252",
+    "unstructured": "M. H. P\n                      esaran\n                      (2005 ): \"A Simple Panel Unit Root Test in the Presence of Cross Section Dependence,\"Revised Version of Cambridge Working Papers in Economics 0346.[1001]."
+   },
+   {
+    "key": "b24_253",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1198/073500104000000019"
+   },
+   {
+    "key": "b25_254",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4076(94)01644-F"
+   },
+   {
+    "key": "b26_255",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1368-423X.00108"
+   },
+   {
+    "key": "b27_256",
+    "volume-title": "Factor Residuals in SUR Regressions: Estimating Panels Allowing for Cross Sectional Correlation",
+    "author": "Robertson D.",
+    "year": "2000"
+   },
+   {
+    "key": "b28_257",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1198/073500102317351921"
+   },
+   {
+    "key": "b29_258",
+    "doi-asserted-by": "crossref",
+    "first-page": "311",
+    "DOI": "10.2307/1913012",
+    "volume": "38",
+    "author": "Swamy P. A. V. B.",
+    "year": "1970",
+    "journal-title": "Econometrica"
+   }
+  ],
+  "container-title": [
+   "Econometrica"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1468-0262.2006.00692.x",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1468-0262.2006.00692.x",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     4
+    ]
+   ],
+   "date-time": "2024-02-04T17:01:24Z",
+   "timestamp": 1707066084000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://doi.wiley.com/10.1111/j.1468-0262.2006.00692.x"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     7
+    ]
+   ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+   "issue": "4",
+   "published-print": {
+    "date-parts": [
+     [
+      2006,
+      7
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1111/j.1468-0262.2006.00692.x"
+  ],
+  "URL": "https://doi.org/10.1111/j.1468-0262.2006.00692.x",
+  "relation": {},
+  "ISSN": [
+   "0012-9682",
+   "1468-0262"
+  ],
+  "issn-type": [
+   {
+    "value": "0012-9682",
+    "type": "print"
+   },
+   {
+    "value": "1468-0262",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2006,
+     7
+    ]
+   ]
+  }
+ }
+}

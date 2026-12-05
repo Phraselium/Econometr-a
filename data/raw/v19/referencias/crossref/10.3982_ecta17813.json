@@ -1,0 +1,791 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T08:43:28Z",
+   "timestamp": 1796460208216,
+   "version": "4.11.3"
+  },
+  "reference-count": 69,
+  "publisher": "The Econometric Society",
+  "issue": "2",
+  "funder": [
+   {
+    "DOI": "10.13039/100000001",
+    "name": "National Science Foundation",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100000001",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "ECTA"
+  ],
+  "abstract": "<jats:p>We prove that local projections (LPs) and Vector Autoregressions (VARs) estimate the same impulse responses. This nonparametric result only requires unrestricted lag structures. We discuss several implications: (i) LP and VAR estimators are not conceptually separate procedures; instead, they are simply two dimension reduction techniques with common estimand but different finite‐sample properties. (ii) VAR‐based structural identification—including short‐run, long‐run, or sign restrictions—can equivalently be performed using LPs, and vice versa. (iii) Structural estimation with an instrument (proxy) can be carried out by ordering the instrument first in a recursive VAR, even under noninvertibility. (iv) Linear VARs are as robust to nonlinearities as linear LPs.</jats:p>",
+  "DOI": "10.3982/ecta17813",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     15
+    ]
+   ],
+   "date-time": "2021-03-15T05:42:01Z",
+   "timestamp": 1615786921000
+  },
+  "page": "955-980",
+  "source": "Crossref",
+  "is-referenced-by-count": 686,
+  "title": [
+   "Local Projections and VARs Estimate the Same Impulse Responses"
+  ],
+  "prefix": "10.3982",
+  "volume": "89",
+  "author": [
+   {
+    "given": "Mikkel",
+    "family": "Plagborg-Møller",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Economics, Princeton University"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christian K.",
+    "family": "Wolf",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Becker Friedman Institute, University of Chicago"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "2359",
+  "published-online": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ecta200262-bib-0001",
+    "unstructured": "Alloza, M., J. Gonzalo, and C. Sanz (2019): “Dynamic Effects of Persistent Shocks,” Banco de Espana Working Paper No. 1944."
+   },
+   {
+    "key": "ecta200262-bib-0002",
+    "unstructured": "Almuzara, T., and A. Marcet (2017): “To Diff, or not to Diff?” Preprint."
+   },
+   {
+    "key": "ecta200262-bib-0003",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1515/9781400829828",
+    "volume-title": "Mostly Harmless Econometrics: An Empiricist's Companion",
+    "author": "Angrist",
+    "year": "2009"
+   },
+   {
+    "issue": "10",
+    "key": "ecta200262-bib-0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "2802",
+    "DOI": "10.1257/aer.20161852",
+    "volume": "108",
+    "author": "Antolín-Díaz",
+    "year": "2018",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "ecta200262-bib-0005",
+    "unstructured": "Baek, C., and B. Lee (2020): “A Guide to Single Equation Regressions for Impulse Response Estimations,” Manuscript, Hong Kong University of Science and Technology."
+   },
+   {
+    "issue": "8",
+    "key": "ecta200262-bib-0006",
+    "doi-asserted-by": "crossref",
+    "first-page": "950",
+    "DOI": "10.1016/j.jmoneco.2013.09.006",
+    "volume": "60",
+    "author": "Barakchian",
+    "year": "2013",
+    "journal-title": "Journal of Monetary Economics"
+   },
+   {
+    "key": "ecta200262-bib-0007",
+    "first-page": "49",
+    "volume-title": "Carnegie–Rochester Conference Series on Public Policy",
+    "volume": "25",
+    "author": "Bernanke",
+    "year": "1986"
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0008",
+    "first-page": "655",
+    "volume": "79",
+    "author": "Blanchard",
+    "year": "1989",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "ecta200262-bib-0009",
+    "first-page": "123",
+    "volume-title": "The American Business Cycle: Continuity and Change",
+    "author": "Blanchard",
+    "year": "1986"
+   },
+   {
+    "key": "ecta200262-bib-0010",
+    "series-title": "Springer Series in Statistics",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1007/978-1-4419-0320-4",
+    "volume-title": "Time Series: Theory and Methods",
+    "author": "Brockwell",
+    "year": "1991",
+    "edition": "Second"
+   },
+   {
+    "key": "ecta200262-bib-0011",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Brugnolini, L. (2018): “About Local Projection Impulse Response Function Reliability,” Manuscript, University of Rome “Tor Vergata”.",
+    "DOI": "10.2139/ssrn.3229218"
+   },
+   {
+    "issue": "6",
+    "key": "ecta200262-bib-0012",
+    "doi-asserted-by": "crossref",
+    "first-page": "1223",
+    "DOI": "10.1111/jmcb.12243",
+    "volume": "47",
+    "author": "Carriero",
+    "year": "2015",
+    "journal-title": "Journal of Money, Credit and Banking"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "453",
+    "DOI": "10.1111/j.1368-423X.2007.00216.x",
+    "volume": "10",
+    "author": "Chang",
+    "year": "2007",
+    "journal-title": "The Econometrics Journal"
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0014",
+    "doi-asserted-by": "crossref",
+    "first-page": "746",
+    "DOI": "10.1111/j.1467-6419.2007.00518.x",
+    "volume": "21",
+    "author": "Chevillon",
+    "year": "2007",
+    "journal-title": "Journal of Economic Surveys"
+   },
+   {
+    "key": "ecta200262-bib-0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "71",
+    "DOI": "10.1016/j.econlet.2019.04.017",
+    "volume": "180",
+    "author": "Choi",
+    "year": "2019",
+    "journal-title": "Economics Letters"
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1086/426038",
+    "volume": "113",
+    "author": "Christiano",
+    "year": "2005",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "issue": "2–3",
+    "key": "ecta200262-bib-0017",
+    "doi-asserted-by": "crossref",
+    "first-page": "475",
+    "DOI": "10.1162/jeea.2006.4.2-3.475",
+    "volume": "4",
+    "author": "Christiano",
+    "year": "2006",
+    "journal-title": "Journal of the European Economic Association"
+   },
+   {
+    "issue": "5",
+    "key": "ecta200262-bib-0018",
+    "doi-asserted-by": "crossref",
+    "first-page": "1099",
+    "DOI": "10.2307/2999631",
+    "volume": "66",
+    "author": "Dufour",
+    "year": "1998",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "3",
+    "key": "ecta200262-bib-0019",
+    "doi-asserted-by": "crossref",
+    "first-page": "1021",
+    "DOI": "10.1257/aer.97.3.1021",
+    "volume": "97",
+    "author": "Fernández-Villaverde",
+    "year": "2007",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.1002/jae.2665",
+    "volume": "34",
+    "author": "Forni",
+    "year": "2019",
+    "journal-title": "Journal of Applied Econometrics"
+   },
+   {
+    "key": "ecta200262-bib-0021",
+    "volume-title": "Economic Essays in Honor of Gustav Cassel",
+    "author": "Frisch",
+    "year": "1933"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0022",
+    "doi-asserted-by": "crossref",
+    "first-page": "316",
+    "DOI": "10.1016/j.jeconom.2017.12.004",
+    "volume": "203",
+    "author": "Gafarov",
+    "year": "2018",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0023",
+    "first-page": "44",
+    "volume": "7",
+    "author": "Gertler",
+    "year": "2015",
+    "journal-title": "American Economic Journal: Macroeconomics"
+   },
+   {
+    "key": "ecta200262-bib-0024",
+    "unstructured": "Giacomini, R., and T. Kitagawa (2020): “Robust Bayesian Inference for Set-Identified Models,” cemmap Working Paper CWP13/20."
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "1692",
+    "DOI": "10.1257/aer.102.4.1692",
+    "volume": "102",
+    "author": "Gilchrist",
+    "year": "2012",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0026",
+    "doi-asserted-by": "crossref",
+    "first-page": "309",
+    "DOI": "10.1111/1468-2354.t01-1-00016",
+    "volume": "43",
+    "author": "Inoue",
+    "year": "2002",
+    "journal-title": "International Economic Review"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0027",
+    "volume": "12",
+    "author": "Jarocinski",
+    "year": "2020",
+    "journal-title": "American Economic Journal: Macroeconomics"
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0028",
+    "doi-asserted-by": "crossref",
+    "first-page": "161",
+    "DOI": "10.1257/0002828053828518",
+    "volume": "95",
+    "author": "Jordà",
+    "year": "2005",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "ecta200262-bib-0029",
+    "doi-asserted-by": "crossref",
+    "first-page": "629",
+    "DOI": "10.1162/rest.91.3.629",
+    "volume": "91",
+    "author": "Jordà",
+    "year": "2009",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "ecta200262-bib-0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1111/jmcb.12069",
+    "volume": "45",
+    "author": "Jordà",
+    "year": "2013",
+    "journal-title": "Journal of Money, Credit and Banking"
+   },
+   {
+    "key": "ecta200262-bib-0031",
+    "doi-asserted-by": "crossref",
+    "first-page": "S2",
+    "DOI": "10.1016/j.jinteco.2014.12.011",
+    "volume": "96",
+    "author": "Jordà",
+    "year": "2015",
+    "journal-title": "Journal of International Economics"
+   },
+   {
+    "key": "ecta200262-bib-0032",
+    "doi-asserted-by": "crossref",
+    "first-page": "381",
+    "DOI": "10.1016/j.jmoneco.2019.01.021",
+    "volume": "112",
+    "author": "Jordà",
+    "year": "2020",
+    "journal-title": "Journal of Monetary Economics"
+   },
+   {
+    "key": "ecta200262-bib-0033",
+    "unstructured": "Kilian, L. (2006): “Not All Oil Price Shocks Are Alike: Disentangling Demand and Supply Shocks in the Crude Oil Market,” CEPR Discussion Paper 5994."
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0034",
+    "doi-asserted-by": "crossref",
+    "first-page": "1460",
+    "DOI": "10.1162/REST_a_00143",
+    "volume": "93",
+    "author": "Kilian",
+    "year": "2011",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "ecta200262-bib-0035",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1017/9781108164818",
+    "volume-title": "Structural Vector Autoregressive Analysis",
+    "author": "Kilian",
+    "year": "2017"
+   },
+   {
+    "issue": "5",
+    "key": "ecta200262-bib-0036",
+    "doi-asserted-by": "crossref",
+    "first-page": "1166",
+    "DOI": "10.1111/j.1542-4774.2012.01080.x",
+    "volume": "10",
+    "author": "Kilian",
+    "year": "2012",
+    "journal-title": "Journal of the European Economic Association"
+   },
+   {
+    "issue": "3",
+    "key": "ecta200262-bib-0037",
+    "doi-asserted-by": "crossref",
+    "first-page": "419",
+    "DOI": "10.3982/QE99",
+    "volume": "2",
+    "author": "Kilian",
+    "year": "2011",
+    "journal-title": "Quantitative Economics"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0038",
+    "first-page": "253",
+    "volume": "9",
+    "author": "Leduc",
+    "year": "2017",
+    "journal-title": "American Economic Journal: Economic Policy"
+   },
+   {
+    "issue": "3",
+    "key": "ecta200262-bib-0039",
+    "doi-asserted-by": "crossref",
+    "first-page": "393",
+    "DOI": "10.1016/0047-259X(85)90027-2",
+    "volume": "16",
+    "author": "Lewis",
+    "year": "1985",
+    "journal-title": "Journal of Multivariate Analysis"
+   },
+   {
+    "key": "ecta200262-bib-0040",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ludvigson, S. C., S. Ma, and S. Ng (2020a): “Covid19 and the Macroeconomic Effects of Costly Disasters,” NBER Working Paper No. 26987.",
+    "DOI": "10.3386/w26987"
+   },
+   {
+    "key": "ecta200262-bib-0041",
+    "unstructured": "Ludvigson, S. C., S. Ma, and S. Ng (2020b): “Shock Restricted Structural Vector-Autoregressions,” Manuscript, New York University."
+   },
+   {
+    "issue": "1–2",
+    "key": "ecta200262-bib-0042",
+    "doi-asserted-by": "crossref",
+    "first-page": "499",
+    "DOI": "10.1016/j.jeconom.2005.07.020",
+    "volume": "135",
+    "author": "Marcellino",
+    "year": "2006",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0043",
+    "doi-asserted-by": "crossref",
+    "first-page": "315",
+    "DOI": "10.1002/for.2321",
+    "volume": "34",
+    "author": "McElroy",
+    "year": "2015",
+    "journal-title": "Journal of Forecasting"
+   },
+   {
+    "key": "ecta200262-bib-0044",
+    "unstructured": "Meier, A. (2005): “How Big Is the Bias in Estimated Impulse Responses? A Horse Race Between VAR and Local Projection Methods,” Manuscript, European University Institute."
+   },
+   {
+    "issue": "12",
+    "key": "ecta200262-bib-0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "1831",
+    "DOI": "10.1016/j.jedc.2012.06.007",
+    "volume": "36",
+    "author": "Mertens",
+    "year": "2012",
+    "journal-title": "Journal of Economic Dynamics and Control"
+   },
+   {
+    "key": "ecta200262-bib-0046",
+    "unstructured": "Mertens, K. (2015): “Advances in Empirical Macroeconomics, Lecture 2,” Lecture slides, Bonn Summer School."
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0047",
+    "doi-asserted-by": "crossref",
+    "first-page": "1212",
+    "DOI": "10.1257/aer.103.4.1212",
+    "volume": "103",
+    "author": "Mertens",
+    "year": "2013",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "ecta200262-bib-0048",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Miranda-Agrippino, S. (2017): “Unsurprising Shocks: Information, Premia, and the Monetary Transmission,” Manuscript, Bank of England.",
+    "DOI": "10.2139/ssrn.2865585"
+   },
+   {
+    "key": "ecta200262-bib-0049",
+    "unstructured": "Miranda-Agrippino, S., and G. Ricco (2019): “Identification With External Instruments in Structural VARs Under Partial Invertibility,” Manuscript, Bank of England."
+   },
+   {
+    "issue": "3",
+    "key": "ecta200262-bib-0050",
+    "doi-asserted-by": "crossref",
+    "first-page": "59",
+    "DOI": "10.1257/jep.32.3.59",
+    "volume": "32",
+    "author": "Nakamura",
+    "year": "2018",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "issue": "6",
+    "key": "ecta200262-bib-0051",
+    "doi-asserted-by": "crossref",
+    "first-page": "1349",
+    "DOI": "10.2307/2951752",
+    "volume": "62",
+    "author": "Newey",
+    "year": "1994",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "ecta200262-bib-0052",
+    "unstructured": "Noh, E. (2018): “Impulse-Response Analysis With Proxy Variables,” Manuscript, University of California San Diego."
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0053",
+    "doi-asserted-by": "crossref",
+    "first-page": "690",
+    "DOI": "10.1162/rest_a_00840",
+    "volume": "102",
+    "author": "Paul",
+    "year": "2019",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0054",
+    "doi-asserted-by": "crossref",
+    "first-page": "173",
+    "DOI": "10.1016/j.jeconom.2011.02.018",
+    "volume": "164",
+    "author": "Pesaran",
+    "year": "2011",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "ecta200262-bib-0055",
+    "unstructured": "Plagborg-Møller, M., and C. K. Wolf (2019): “Instrumental Variable Identification of Dynamic Variance Decompositions,” Manuscript, Princeton University."
+   },
+   {
+    "key": "ecta200262-bib-0056",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Plagborg-Møller, M., and C. K. Wolf (2021): “Supplement to ‘Local Projections and VARs Estimate the Same Impulse Responses’,” Econometrica Supplemental Material, 89, https://doi.org/10.3982/ECTA17813.",
+    "DOI": "10.3982/ECTA17813"
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0057",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1093/qje/qjq008",
+    "volume": "126",
+    "author": "Ramey",
+    "year": "2011",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "ecta200262-bib-0058",
+    "first-page": "71",
+    "volume-title": "Handbook of Macroeconomics",
+    "volume": "2",
+    "author": "Ramey",
+    "year": "2016"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0059",
+    "doi-asserted-by": "crossref",
+    "first-page": "850",
+    "DOI": "10.1086/696277",
+    "volume": "126",
+    "author": "Ramey",
+    "year": "2018",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0060",
+    "doi-asserted-by": "crossref",
+    "first-page": "1055",
+    "DOI": "10.1257/0002828042002651",
+    "volume": "94",
+    "author": "Romer",
+    "year": "2004",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0061",
+    "doi-asserted-by": "crossref",
+    "first-page": "665",
+    "DOI": "10.1111/j.1467-937X.2009.00578.x",
+    "volume": "77",
+    "author": "Rubio-Ramírez",
+    "year": "2010",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0062",
+    "doi-asserted-by": "crossref",
+    "first-page": "99",
+    "DOI": "10.1016/j.jeconom.2004.08.009",
+    "volume": "128",
+    "author": "Schorfheide",
+    "year": "2005",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0063",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.2307/1912017",
+    "volume": "48",
+    "author": "Sims",
+    "year": "1980",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "3",
+    "key": "ecta200262-bib-0064",
+    "doi-asserted-by": "crossref",
+    "first-page": "586",
+    "DOI": "10.1257/aer.97.3.586",
+    "volume": "97",
+    "author": "Smets",
+    "year": "2007",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "ecta200262-bib-0065",
+    "unstructured": "Stock, J. H. (2008): “What's New in Econometrics: Time Series, Lecture 7,” Lecture slides, NBER Summer Institute."
+   },
+   {
+    "issue": "1",
+    "key": "ecta200262-bib-0066",
+    "doi-asserted-by": "crossref",
+    "first-page": "81",
+    "DOI": "10.1353/eca.2012.0005",
+    "volume": "2012",
+    "author": "Stock",
+    "year": "2012",
+    "journal-title": "Brookings Papers on Economic Activity"
+   },
+   {
+    "issue": "610",
+    "key": "ecta200262-bib-0067",
+    "doi-asserted-by": "crossref",
+    "first-page": "917",
+    "DOI": "10.1111/ecoj.12593",
+    "volume": "128",
+    "author": "Stock",
+    "year": "2018",
+    "journal-title": "Economic Journal"
+   },
+   {
+    "issue": "2",
+    "key": "ecta200262-bib-0068",
+    "doi-asserted-by": "crossref",
+    "first-page": "381",
+    "DOI": "10.1016/j.jmoneco.2004.05.007",
+    "volume": "52",
+    "author": "Uhlig",
+    "year": "2005",
+    "journal-title": "Journal of Monetary Economics"
+   },
+   {
+    "issue": "4",
+    "key": "ecta200262-bib-0069",
+    "first-page": "1",
+    "volume": "12",
+    "author": "Wolf",
+    "year": "2020",
+    "journal-title": "American Economic Journal: Macroeconomics"
+   }
+  ],
+  "container-title": [
+   "Econometrica"
+  ],
+  "original-title": [],
+  "language": "en",
+  "deposited": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     15
+    ]
+   ],
+   "date-time": "2021-03-15T05:58:01Z",
+   "timestamp": 1615787881000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.econometricsociety.org/doi/10.3982/ECTA17813"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "references-count": 69,
+  "journal-issue": {
+   "issue": "2",
+   "published-online": {
+    "date-parts": [
+     [
+      2021
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.3982/ECTA17813"
+  ],
+  "URL": "https://doi.org/10.3982/ecta17813",
+  "relation": {},
+  "ISSN": [
+   "0012-9682"
+  ],
+  "issn-type": [
+   {
+    "value": "0012-9682",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  }
+ }
+}

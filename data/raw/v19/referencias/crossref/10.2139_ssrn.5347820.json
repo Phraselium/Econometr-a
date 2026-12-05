@@ -1,0 +1,653 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     14
+    ]
+   ],
+   "date-time": "2026-08-14T18:36:13Z",
+   "timestamp": 1786732573253,
+   "version": "build-2736575974"
+  },
+  "posted": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "group-title": "SSRN",
+  "reference-count": 56,
+  "publisher": "Elsevier BV",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "abstract": "<jats:p>This paper studies the impact of investor citizenship and residence schemes-more colloquially known as golden visa programmes-on local real estate markets. We do so by examining the Spanish golden visa programme that was introduced in 2013 and grants visas and full residence rights to foreign investors who invest at least 500,000 Euro in the Spanish real estate market. Using the universe of real estate transactions in Spain and difference-in differences as well as spatial techniques, we obtain three main findings. First, the number of real estate transactions above the threshold increased by 43% more for non-EU relative to EU investors after the introduction of the programme. Second, non-EU investors appear to pay a premium of 11,521 Euro around the threshold relative to EU and Spaniards, but no other premium appears to exist along other parts of the real estate price distribution. Finally, we find that the programme had spillover effects on the real estate market. The average increase in golden visa exposure increases overall real estate transaction prices on average by 0.19% after the introduction of the scheme.&amp;nbsp;</jats:p>",
+  "DOI": "10.2139/ssrn.5347820",
+  "type": "posted-content",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     23
+    ]
+   ],
+   "date-time": "2025-07-23T13:37:36Z",
+   "timestamp": 1753277856000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Golden Visas and Real Estate Markets"
+  ],
+  "prefix": "10.2139",
+  "author": [
+   {
+    "given": "Dirk",
+    "family": "Foremny",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0005-1891-8631",
+    "authenticated-orcid": true,
+    "given": "Zhengming",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Clara",
+    "family": "Martinez-Toledano",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2033-3633",
+    "authenticated-orcid": true,
+    "given": "Mariona",
+    "family": "Segu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "crossref",
+    "first-page": "1635",
+    "DOI": "10.1093/rfs/hhw018",
+    "article-title": "Loan originations and defaults in the mortgage crisis: The role of the middle class",
+    "volume": "29",
+    "author": "Manuel Adelino",
+    "year": "2016",
+    "journal-title": "The Review of Financial Studies"
+   },
+   {
+    "issue": "2",
+    "key": "ref2",
+    "doi-asserted-by": "crossref",
+    "first-page": "75",
+    "DOI": "10.1016/j.jue.2009.05.002",
+    "article-title": "Current account patterns and national real estate markets",
+    "volume": "66",
+    "author": "Joshua Aizenman",
+    "year": "2009",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "crossref",
+    "first-page": "223",
+    "DOI": "10.1007/s13209-014-0115-9",
+    "article-title": "The real estate and credit bubble: evidence from Spain",
+    "author": "Ozlem Akin",
+    "year": "2014",
+    "journal-title": "SERIEs 5"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1093/ej/ueaa103",
+    "article-title": "Wealth in Spain 1900-2017 a country of two lands",
+    "volume": "131",
+    "author": "Miguel Artola",
+    "year": "2021",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "issue": "3",
+    "key": "ref5",
+    "doi-asserted-by": "crossref",
+    "first-page": "532",
+    "DOI": "10.1016/j.jfineco.2018.07.010",
+    "article-title": "Home away from home? Foreign demand and London house prices",
+    "volume": "130",
+    "author": "Cristian Badarinza",
+    "year": "2018",
+    "journal-title": "Journal of Financial Economics"
+   },
+   {
+    "key": "ref6",
+    "author": "Sergi Basco",
+    "year": "2017",
+    "journal-title": "Credit supply, education and mortgage debt: The BNP securitization shock in Spain"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1093/ej/ueae075",
+    "article-title": "House prices and misallocation: the impact of the collateral channel on productivity",
+    "volume": "135",
+    "author": "Sergi Basco",
+    "year": "2025",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "key": "ref8",
+    "year": "2020",
+    "journal-title": "N�mero de 'Golden Visa', visados de residencia v�a la Ley 14/2013 otorgadas, as� como n�mero de las que se han renovado por un periodo de cinco a�os tras expirar el plazo de dos a�os previsto por la ley"
+   },
+   {
+    "issue": "1",
+    "key": "ref9",
+    "doi-asserted-by": "crossref",
+    "first-page": "135",
+    "DOI": "10.1093/rfs/hhm043",
+    "article-title": "Money illusion and housing frenzies",
+    "volume": "21",
+    "author": "Markus K Brunnermeier",
+    "year": "2008",
+    "journal-title": "The Review of Financial Studies"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "crossref",
+    "first-page": "1088",
+    "DOI": "10.1086/686732",
+    "article-title": "Understanding booms and busts in housing markets",
+    "volume": "124",
+    "author": "Craig Burnside",
+    "year": "2016",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "crossref",
+    "first-page": "301",
+    "DOI": "10.1111/jmcb.12204",
+    "article-title": "Global liquidity, house prices, and the macroeconomy: Evidence from advanced and emerging economies",
+    "volume": "47",
+    "author": "Ambrogio Cesa-Bianchi",
+    "year": "2015",
+    "journal-title": "Journal of Money, Credit and Banking"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1556",
+    "DOI": "10.1093/restud/rdy063",
+    "article-title": "The costs of agglomeration: House and land prices in French cities",
+    "volume": "86",
+    "author": "Pierre-Philippe Combes",
+    "year": "2019",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "key": "ref13",
+    "doi-asserted-by": "crossref",
+    "first-page": "4120",
+    "DOI": "10.1287/mnsc.2020.3686",
+    "article-title": "We'll always have Paris\": Outof-country buyers in the housing market",
+    "volume": "67",
+    "author": "Dragana Cvijanovi?",
+    "year": "2021",
+    "journal-title": "Management Science"
+   },
+   {
+    "key": "ref14",
+    "article-title": "The cape of good homes: exchange rate depreciations, foreign demand and house prices",
+    "author": "Allan Davids",
+    "year": "2020",
+    "journal-title": "Foreign Demand and House Prices"
+   },
+   {
+    "issue": "6",
+    "key": "ref15",
+    "doi-asserted-by": "crossref",
+    "first-page": "3060",
+    "DOI": "10.1093/rfs/hhab091",
+    "article-title": "Capital spillover, house prices, and consumer spending: quasiexperimental evidence from house purchase restrictions",
+    "volume": "35",
+    "author": "Yinglu Deng",
+    "year": "2022",
+    "journal-title": "The Review of Financial Studies"
+   },
+   {
+    "key": "ref16",
+    "author": "Jelena D�ankic",
+    "year": "2019",
+    "journal-title": "The global market for investor citizenship"
+   },
+   {
+    "issue": "3",
+    "key": "ref17",
+    "doi-asserted-by": "crossref",
+    "first-page": "958",
+    "DOI": "10.1257/aer.20121416",
+    "article-title": "Credit supply and the price of housing",
+    "volume": "105",
+    "author": "Giovanni Favara",
+    "year": "2015",
+    "journal-title": "American economic review"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "crossref",
+    "first-page": "235",
+    "DOI": "10.7208/chicago/9780226030616.003.0007",
+    "article-title": "International Capital Flows and House Prices",
+    "author": "Jack Favilukis",
+    "year": "2013",
+    "journal-title": "Housing and the financial crisis"
+   },
+   {
+    "issue": "1",
+    "key": "ref19",
+    "doi-asserted-by": "crossref",
+    "first-page": "140",
+    "DOI": "10.1086/689606",
+    "article-title": "The macroeconomic effects of housing wealth, housing finance, and limited risk sharing in general equilibrium",
+    "volume": "125",
+    "author": "Jack Favilukis",
+    "year": "2017",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "issue": "2",
+    "key": "ref20",
+    "doi-asserted-by": "crossref",
+    "first-page": "329",
+    "DOI": "10.1257/000282805774669961",
+    "article-title": "Why have housing prices gone up?",
+    "volume": "95",
+    "author": "Edward L Glaeser",
+    "year": "2005",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "1",
+    "key": "ref21",
+    "doi-asserted-by": "crossref",
+    "first-page": "37",
+    "DOI": "10.1111/jors.12010",
+    "article-title": "Immigration and housing booms: Evidence from Spain",
+    "volume": "53",
+    "author": "Libertad Gonzalez",
+    "year": "2013",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "key": "ref22",
+    "author": "Caitlin S Gorback",
+    "year": "2020",
+    "journal-title": "Global capital and local assets: House prices, quantities, and elasticities"
+   },
+   {
+    "issue": "4",
+    "key": "ref23",
+    "first-page": "167",
+    "article-title": "Superstar cities",
+    "volume": "5",
+    "author": "Joseph Gyourko",
+    "year": "2013",
+    "journal-title": "American Economic Journal: Economic Policy"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "crossref",
+    "first-page": "2",
+    "DOI": "10.1016/j.jinteco.2014.12.011",
+    "article-title": "Betting the house",
+    "volume": "96",
+    "author": "�scar Jord�",
+    "year": "2015",
+    "journal-title": "Journal of international economics"
+   },
+   {
+    "issue": "3",
+    "key": "ref25",
+    "doi-asserted-by": "crossref",
+    "first-page": "1317",
+    "DOI": "10.1086/701440",
+    "article-title": "Credit supply and the housing boom",
+    "volume": "127",
+    "author": "Alejandro Justiniano",
+    "year": "2019",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "ref26",
+    "first-page": "3285",
+    "volume": "128",
+    "author": "Greg Kaplan",
+    "year": "2020",
+    "journal-title": "The housing boom and bust: Model meets evidence"
+   },
+   {
+    "key": "ref27",
+    "article-title": "Escaping the exchange of information: Tax evasion via citizenship-by-investment",
+    "volume": "221",
+    "author": "Dominika Langenmayr",
+    "year": "2023",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "ref28",
+    "author": "Saerom Lee",
+    "year": "2023",
+    "journal-title": "The effect of immigration policy on founding location choice: Evidence from Canada's start-up visa program"
+   },
+   {
+    "key": "ref29",
+    "author": "Gen Li",
+    "year": "2021",
+    "journal-title": "Chinese Overseas Buyers in US Housing Markets"
+   },
+   {
+    "issue": "3",
+    "key": "ref30",
+    "doi-asserted-by": "crossref",
+    "first-page": "761",
+    "DOI": "10.1093/rfs/hhad067",
+    "article-title": "Local effects of global capital flows: a china shock in the US housing market",
+    "volume": "37",
+    "author": "Zhimin Li",
+    "year": "2024",
+    "journal-title": "The Review of Financial Studies"
+   },
+   {
+    "key": "ref31",
+    "first-page": "235",
+    "volume": "19",
+    "author": "N Mankiw",
+    "year": "1989",
+    "journal-title": "The baby boom, the baby bust, and the housing market"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "crossref",
+    "first-page": "1449",
+    "DOI": "10.1162/qjec.2009.124.4.1449",
+    "article-title": "The consequences of mortgage credit expansion: Evidence from the US mortgage default crisis",
+    "volume": "124",
+    "author": "Atif Mian",
+    "year": "2009",
+    "journal-title": "The Quarterly journal of economics"
+   },
+   {
+    "issue": "2",
+    "key": "ref33",
+    "doi-asserted-by": "crossref",
+    "first-page": "680",
+    "DOI": "10.1093/rfs/hhab034",
+    "article-title": "Credit supply and housing speculation",
+    "volume": "35",
+    "author": "Atif Mian",
+    "year": "2022",
+    "journal-title": "The Review of Financial Studies"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "crossref",
+    "first-page": "3991",
+    "DOI": "10.1257/aer.104.12.3991",
+    "article-title": "Hot and cold seasons in the housing market",
+    "volume": "104",
+    "author": "L Ngai",
+    "year": "2014",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "ref35",
+    "author": "Jo�o Pereira Dos Santos",
+    "year": "2024",
+    "journal-title": "All That Glitters? Golden Visas and Real Estate"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "crossref",
+    "first-page": "1393",
+    "DOI": "10.1111/ecoj.12158",
+    "article-title": "Immigration and house prices in the UK",
+    "volume": "125",
+    "author": "Filipa S�",
+    "year": "2015",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "key": "ref37",
+    "year": "2016",
+    "journal-title": "The effect of foreign investors on local housing markets: Evidence from the UK"
+   },
+   {
+    "issue": "2",
+    "key": "ref38",
+    "doi-asserted-by": "crossref",
+    "first-page": "522",
+    "DOI": "10.1111/jeea.12047",
+    "article-title": "Capital inflows, financial structure and housing booms",
+    "volume": "12",
+    "author": "Filipa S�",
+    "year": "2014",
+    "journal-title": "Journal of the European Economic Association"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "The geographic determinants of housing supply",
+    "volume": "125",
+    "author": "Albert Saiz",
+    "year": "2010",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "key": "ref40",
+    "author": "Jung Sakong",
+    "year": "2021",
+    "journal-title": "Rich buyers and rental spillovers: Evidence from Chinese buyers in US housing markets"
+   },
+   {
+    "key": "ref41",
+    "article-title": "Decomposing the impact of immigration on house prices",
+    "volume": "100",
+    "author": "Rosa Sanchis-Guarner",
+    "year": "2023",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "crossref",
+    "first-page": "641",
+    "DOI": "10.1162/rest.88.4.641",
+    "article-title": "The log of gravity",
+    "author": "Jmc Silva",
+    "year": "2006",
+    "journal-title": "The Review of Economics and statistics"
+   },
+   {
+    "issue": "1",
+    "key": "ref43",
+    "doi-asserted-by": "crossref",
+    "first-page": "166",
+    "DOI": "10.1080/1369183X.2020.1758554",
+    "article-title": "Millionaire mobility and the sale of citizenship",
+    "volume": "47",
+    "author": "Kristin Surak",
+    "year": "2021",
+    "journal-title": "Journal of Ethnic and Migration Studies"
+   },
+   {
+    "issue": "1",
+    "key": "ref44",
+    "doi-asserted-by": "crossref",
+    "first-page": "151",
+    "DOI": "10.1080/14782804.2020.1839742",
+    "article-title": "Who wants to buy a visa? Comparing the uptake of residence by investment programs in the European Union",
+    "volume": "30",
+    "year": "2022",
+    "journal-title": "Journal of Contemporary European Studies"
+   },
+   {
+    "key": "ref45",
+    "first-page": "1",
+    "article-title": "Do passports pay off? Assessing the economic outcomes of citizenship by investment programs",
+    "year": "2023",
+    "journal-title": "Journal of Ethnic and Migration Studies"
+   },
+   {
+    "key": "ref46",
+    "doi-asserted-by": "crossref",
+    "first-page": "3367",
+    "DOI": "10.1080/1369183X.2021.1915755",
+    "article-title": "Are golden visas a golden opportunity? Assessing the economic origins and outcomes of residence by investment programmes in the EU",
+    "volume": "47",
+    "author": "Kristin Surak",
+    "year": "2021",
+    "journal-title": "Journal of Ethnic and Migration Studies"
+   },
+   {
+    "key": "ref47",
+    "author": "Xin Xu",
+    "year": "2015",
+    "journal-title": "Too much of a good thing? Prudent management of inflows under economic citizenship programs. International Monetary Fund. B Additional descriptive evidence Figure B1: Golden visas granted via real estate investments"
+   },
+   {
+    "key": "ref48",
+    "year": "2004",
+    "journal-title": "000 Golden Visas Granted via Real Estate Investment"
+   },
+   {
+    "key": "ref49",
+    "year": "2014",
+    "journal-title": "Year Men Women (b) By gender Notes: This figure depicts the annual evolution of golden visas initially granted to primary applicants through real estate investments in Spain from 2014 to 2023, decomposed by (a) age group and (b) gender. The data is sourced from Observatorio"
+   },
+   {
+    "key": "ref50",
+    "journal-title": "Figure C2: Changes in quantities above golden visa threshold -Excluding non-EU transactions with"
+   },
+   {
+    "key": "ref51",
+    "journal-title": "Panel (a) presents the estimates for all golden visa transactions above 500,000 among non-EU investors relative to transactions between 400,000-500,000 among EU investors (including Spaniards) normalized to 2012. Panel (b) presents the same estimates where the treatment sample is restricted to the top 10 non-EU investor nationalities. Transactions by non-EU buyers involving a mortgage are excluded from the sample. Standard errors are clustered at the municipality level and 95% confidence intervals are plotted"
+   },
+   {
+    "key": "ref52",
+    "journal-title": "Panel (a) presents the estimates for all golden visa transactions above 500,000 among non-EU investors relative to transactions between 400,000-500,000 among EU investors (including Spaniards) normalized to 2012. Panel (b) presents the same estimates where the treatment sample is restricted to the top 10 non-EU investor nationalities. Transactions involving a mortgage are excluded from the sample. Standard errors are clustered at the municipality level and 95% confidence intervals are plotted"
+   },
+   {
+    "key": "ref53",
+    "year": "2008",
+    "journal-title": "Notes: This figure presents the annual estimates from Equation (2), using EU and Spaniard buyers as the control group. Transactions by non-EU buyers involving a mortgage are excluded from the sample. Estimates are reported separately for three property price ranges: 200,000-400,000, 400,000-550,000, and 550,000-700,000 Euro. Standard errors are clustered at the zip-code level and 95% confidence intervals are plotted"
+   },
+   {
+    "key": "ref54",
+    "volume": "0",
+    "year": "2008",
+    "journal-title": "Standard errors are clustered at the zip-code level and 95% confidence intervals are plotted. Figure C6: Golden visa premium -Using only"
+   },
+   {
+    "key": "ref55",
+    "first-page": "0",
+    "volume": "0",
+    "year": "2008",
+    "journal-title": "Notes: This figure depicts the annual estimates of Equation (2), using only EU buyers (excluding Spanish nationals) as the control group. Estimates are reported separately for three property price ranges: 200"
+   },
+   {
+    "key": "ref56",
+    "first-page": "0",
+    "article-title": "Probability of new unit Notes: This figure depicts the annual estimates of variations of Equation (2) where the outcome is now the average surface area and a binary indicator for a house (with respect to an apartment) and for new units",
+    "volume": "8",
+    "year": "2008",
+    "journal-title": "Figure C"
+   }
+  ],
+  "container-title": [],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     14
+    ]
+   ],
+   "date-time": "2026-08-14T18:00:38Z",
+   "timestamp": 1786730438000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.ssrn.com/abstract=5347820"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "references-count": 56,
+  "URL": "https://doi.org/10.2139/ssrn.5347820",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "subtype": "preprint"
+ }
+}

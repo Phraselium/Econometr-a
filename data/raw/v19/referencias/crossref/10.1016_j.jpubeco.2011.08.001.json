@@ -1,0 +1,544 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     2
+    ]
+   ],
+   "date-time": "2026-12-02T22:46:02Z",
+   "timestamp": 1796251562635,
+   "version": "4.11.3"
+  },
+  "reference-count": 41,
+  "publisher": "Elsevier BV",
+  "issue": "1-2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2012,
+       2,
+       1
+      ]
+     ],
+     "date-time": "2012-02-01T00:00:00Z",
+     "timestamp": 1328054400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Public Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2012,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jpubeco.2011.08.001",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2011,
+     8,
+     16
+    ]
+   ],
+   "date-time": "2011-08-16T15:33:29Z",
+   "timestamp": 1313508809000
+  },
+  "page": "10-19",
+  "source": "Crossref",
+  "is-referenced-by-count": 102,
+  "title": [
+   "Lobbying, political competition, and local land supply: Recent evidence from Spain"
+  ],
+  "prefix": "10.1016",
+  "volume": "96",
+  "author": [
+   {
+    "given": "Albert",
+    "family": "Solé-Ollé",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elisabet",
+    "family": "Viladecans-Marsal",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "7",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "97",
+    "DOI": "10.1006/juec.2000.2212",
+    "article-title": "The public demand for open space: the case of Connecticut communities",
+    "volume": "50",
+    "author": "Bates",
+    "year": "2001",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "253",
+    "DOI": "10.1111/j.1467-9787.1994.tb00866.x",
+    "article-title": "The determinants of restrictive residential zoning: some empirical findings",
+    "volume": "34",
+    "author": "Bates",
+    "year": "1994",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "1329",
+    "DOI": "10.1111/j.1467-937X.2010.00606.x",
+    "article-title": "Political competition, policy and growth: theory and evidence from the United States",
+    "volume": "77",
+    "author": "Besley",
+    "year": "2010",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0020",
+    "series-title": "Environmental and Public Economics: Essays in Honor of Wallace E",
+    "article-title": "Modelling urban growth controls",
+    "author": "Brueckner",
+    "year": "1999"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "125",
+    "DOI": "10.1016/0166-0462(95)02125-6",
+    "article-title": "Urban growth controls with resident landowners",
+    "volume": "26",
+    "author": "Brueckner",
+    "year": "1996",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "25",
+    "DOI": "10.1016/j.jpubeco.2006.09.004",
+    "article-title": "On the political economy of zoning",
+    "volume": "91",
+    "author": "Calabrese",
+    "year": "2007",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0035",
+    "series-title": "“City Beautiful”, Working Papers 08–22",
+    "author": "Carlino",
+    "year": "2008"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0040",
+    "series-title": "Estadísticas históricas de España: siglo XIX-XX",
+    "author": "Carreras",
+    "year": "2005"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "619",
+    "DOI": "10.1016/j.regsciurbeco.2004.03.001",
+    "article-title": "Land markets and land market regulation: progress towards understanding",
+    "volume": "34",
+    "author": "Cheshire",
+    "year": "2004",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0050",
+    "series-title": "La política en Europa: introducción a las instituciones de 15 países",
+    "article-title": "España y Portugal",
+    "author": "Colomer",
+    "year": "1995"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0055",
+    "series-title": "Game Theory and the Transition to Democracy: The Spanish Model",
+    "author": "Colomer",
+    "year": "1996"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0060",
+    "doi-asserted-by": "crossref",
+    "first-page": "155",
+    "DOI": "10.1016/j.jue.2007.11.001",
+    "article-title": "A direct test of the homevoter hypothesis",
+    "volume": "64",
+    "author": "Dehring",
+    "year": "2008",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0065",
+    "doi-asserted-by": "crossref",
+    "first-page": "955",
+    "DOI": "10.1080/10511482.1999.9521356",
+    "article-title": "Some realities about sprawl and urban decline",
+    "volume": "10",
+    "author": "Downs",
+    "year": "1999",
+    "journal-title": "Housing Policy Debate"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0070",
+    "series-title": "EEA Report No.10/2006",
+    "article-title": "Urban sprawl in Europe: the ignored challenge",
+    "author": "European Environmental Agency",
+    "year": "2006"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0075",
+    "series-title": "Brookings-Wharton Papers on Urban Affairs",
+    "first-page": "221",
+    "article-title": "Local variation in land use regulation",
+    "author": "Evenson",
+    "year": "2003"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0080",
+    "series-title": "The Economics of Zoning Regulations: A Property Rights Approach to American Land Use Regulations",
+    "author": "Fischel",
+    "year": "1985"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0085",
+    "series-title": "The homevoter hypothesis. How home values influence local government taxation, school finance, and land-use policies",
+    "author": "Fischel",
+    "year": "2001"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0090",
+    "series-title": "IEB Working Papers 2009/36",
+    "article-title": "Do re-election probabilities influence public investment?",
+    "author": "Fiva",
+    "year": "2009"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0095",
+    "author": "Fundacion, Alternativas"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0100",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.1086/429979",
+    "article-title": "Why is Manhattan so expensive?",
+    "volume": "48",
+    "author": "Glaeser",
+    "year": "2005",
+    "journal-title": "Journal of Law and Economics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0105",
+    "doi-asserted-by": "crossref",
+    "first-page": "329",
+    "DOI": "10.1257/000282805774669961",
+    "article-title": "“Why have housing prices gone up?”, American Economic Review",
+    "volume": "95",
+    "author": "Glaeser",
+    "year": "2005",
+    "journal-title": "Papers and Proceedings"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0110",
+    "doi-asserted-by": "crossref",
+    "first-page": "265",
+    "DOI": "10.1016/j.jue.2008.06.003",
+    "article-title": "The causes and consequences of land use regulation: evidence from greater Boston",
+    "volume": "65",
+    "author": "Glaeser",
+    "year": "2006",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0115",
+    "author": "Greenpeace"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0120",
+    "first-page": "833",
+    "article-title": "Protection for sale",
+    "volume": "84",
+    "author": "Grossman",
+    "year": "1994",
+    "journal-title": "The American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0125",
+    "doi-asserted-by": "crossref",
+    "first-page": "265",
+    "DOI": "10.2307/2297852",
+    "article-title": "Electoral competition and special interest politics",
+    "volume": "63",
+    "author": "Grossman",
+    "year": "1996",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0130",
+    "doi-asserted-by": "crossref",
+    "first-page": "693",
+    "DOI": "10.1177/0042098007087341",
+    "article-title": "A new measure of the local regulatory environment for housing markets: the Wharton Residential Land Use Regulatory Index",
+    "volume": "45",
+    "author": "Gyourko",
+    "year": "2008",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0135",
+    "doi-asserted-by": "crossref",
+    "first-page": "147",
+    "DOI": "10.1080/00420989320080091",
+    "article-title": "Land use controls and housing prices in Korea",
+    "volume": "30",
+    "author": "Hannah",
+    "year": "1993",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0140",
+    "series-title": "IEB Working Papers 2010/33",
+    "article-title": "On the origins of land use regulations: theory and evidence from US metro areas",
+    "author": "Hilber",
+    "year": "2010"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0145",
+    "unstructured": "Kaplan, E. and Mukand, S. (2011): The persistence of political partisanship: evidence from 9/11, Mimeo, Stockholm University, http://people.su.se/ ekapl/."
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0150",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Larcinese, V., Snyder, J. and Testa, C. (2010): Testing models of distributive politics using exit polls to measure voters' preferences and partisanship, Mimeo, London School of Economics, http://personal.lse.ac.uk/LARCINES/LSTapril2010full.pdf.",
+    "DOI": "10.2139/ssrn.1618875"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0155",
+    "doi-asserted-by": "crossref",
+    "first-page": "135",
+    "DOI": "10.1257/jep.7.3.135",
+    "article-title": "The causes of metropolitan suburbanization",
+    "volume": "7",
+    "author": "Mieszkowski",
+    "year": "1993",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0160",
+    "series-title": "Estudio realizado a partir del proyecto Corine Land Cover. Observatorio de la Sostenibilidad en España, Ministerio de Fomento",
+    "article-title": "Cambios de ocupación del suelo en España. Implicaciones para la sostenibilidad",
+    "author": "Ministerio de Fomento",
+    "year": "2006"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0165",
+    "doi-asserted-by": "crossref",
+    "first-page": "309",
+    "DOI": "10.1086/226311",
+    "article-title": "The city as a growth machine: towards a political economy of place",
+    "volume": "82",
+    "author": "Molotch",
+    "year": "1976",
+    "journal-title": "The American Journal of Sociology"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0170",
+    "unstructured": "Ortalo-Magne, F. and Prat, A. (2011): On the political economy of urban growth: homeownership versus affordability, Mimeo, London School of Economics, http://econ.lse.ac.uk/staff/prat/papers/polecon.pdf."
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0175",
+    "series-title": "Political Economics: Explaining Economic Policy",
+    "author": "Persson",
+    "year": "2000"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0180",
+    "doi-asserted-by": "crossref",
+    "first-page": "11",
+    "DOI": "10.1080/02697459108722808",
+    "article-title": "The practice of land use planning in Spain",
+    "volume": "6",
+    "author": "Riera",
+    "year": "1991",
+    "journal-title": "Planning Practice and Research"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0185",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "On local housing supply elasticity",
+    "volume": "125",
+    "author": "Saiz",
+    "year": "2010",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0190",
+    "series-title": "Working Paper 2010/45",
+    "article-title": "Lobbying, political competition, and local land supply: recent evidence from Spain",
+    "author": "Solé-Ollé",
+    "year": "2010"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0195",
+    "series-title": "NBER Technical Working Paper Series 284",
+    "article-title": "Testing for weak instruments in linear IV regressions",
+    "author": "Stock",
+    "year": "2002"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0200",
+    "doi-asserted-by": "crossref",
+    "first-page": "355",
+    "DOI": "10.1016/j.jpubeco.2008.10.008",
+    "article-title": "Political rents in a non-corrupt democracy",
+    "volume": "93",
+    "author": "Svaleryd",
+    "year": "2009",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2011.08.001_bb0205",
+    "author": "Transparency International"
+   }
+  ],
+  "container-title": [
+   "Journal of Public Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0047272711001423?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0047272711001423?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     6,
+     13
+    ]
+   ],
+   "date-time": "2019-06-13T23:19:28Z",
+   "timestamp": 1560467968000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0047272711001423"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     2
+    ]
+   ]
+  },
+  "references-count": 41,
+  "journal-issue": {
+   "issue": "1-2",
+   "published-print": {
+    "date-parts": [
+     [
+      2012,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0047272711001423"
+  ],
+  "URL": "https://doi.org/10.1016/j.jpubeco.2011.08.001",
+  "relation": {},
+  "ISSN": [
+   "0047-2727"
+  ],
+  "issn-type": [
+   {
+    "value": "0047-2727",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2012,
+     2
+    ]
+   ]
+  }
+ }
+}

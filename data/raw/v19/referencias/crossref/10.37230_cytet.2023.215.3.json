@@ -1,0 +1,200 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     14
+    ]
+   ],
+   "date-time": "2025-05-14T11:30:58Z",
+   "timestamp": 1747222258407,
+   "version": "3.40.5"
+  },
+  "reference-count": 0,
+  "publisher": "Ciudad y Territorio Estudios Territoriales",
+  "issue": "215",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       21
+      ]
+     ],
+     "date-time": "2023-03-21T00:00:00Z",
+     "timestamp": 1679356800000
+    },
+    "content-version": "unspecified",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "cytet"
+  ],
+  "abstract": "<jats:p>Esta investigación tiene como objetivo analizar el impacto que tiene la inmigración sobre el precio de la vivienda en España de 2001 a 2019 a partir de las observaciones anuales de 50 provincias, adoptando el enfoque de Saiz (2007). También analiza el efecto que tiene este fenómeno sobre el mercado de alquiler tras la crisis económica de 2008, un hecho que hasta el momento no se había investigado para el caso español. El resultado principal que se obtiene es que durante los años de la burbuja inmobiliaria el incremento de inmigración contribuyó a la elevación del precio de la vivienda hasta en un 2,5%; mientras que, tras esos años, el retorno de inmigrantes a sus países de origen actúa en sentido inverso sobre el precio de la vivienda, contribuyendo a su reducción en un 1,12%. A su vez, se muestra que el saldo neto del conjunto del periodo analizado es negativo, es decir, ha primado más la influencia a la baja sobre el precio provocada por la etapa recesiva y de salida de inmigrantes que la presión al alza inducida por su entrada a inicios del periodo. Además, la llegada de inmigración durante el periodo 2010-2019 explica el incremento de un 5,9% del precio del alquiler.</jats:p>",
+  "DOI": "10.37230/cytet.2023.215.3",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     21
+    ]
+   ],
+   "date-time": "2023-03-21T09:10:31Z",
+   "timestamp": 1679389831000
+  },
+  "page": "47-60",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "El impacto de la inmigración sobre el precio de la vivienda española en el siglo XXI"
+  ],
+  "prefix": "10.37230",
+  "volume": "55",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5035-557X",
+    "authenticated-orcid": false,
+    "given": "Jonathan",
+    "family": "Torres-Téllez",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4358-6414",
+    "authenticated-orcid": false,
+    "given": "Alberto",
+    "family": "Montero-Soler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "22936",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     21
+    ]
+   ]
+  },
+  "container-title": [
+   "Ciudad y Territorio Estudios Territoriales"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://recyt.fecyt.es/index.php/CyTET/article/download/93518/71947",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://recyt.fecyt.es/index.php/CyTET/article/download/93518/72028",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://recyt.fecyt.es/index.php/CyTET/article/download/93518/71947",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     21
+    ]
+   ],
+   "date-time": "2023-03-21T09:10:32Z",
+   "timestamp": 1679389832000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://recyt.fecyt.es/index.php/CyTET/article/view/93518"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     21
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "215",
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      3,
+      21
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.37230/cytet.2023.215.3",
+  "relation": {},
+  "ISSN": [
+   "2659-3254",
+   "1133-4762"
+  ],
+  "issn-type": [
+   {
+    "type": "electronic",
+    "value": "2659-3254"
+   },
+   {
+    "type": "print",
+    "value": "1133-4762"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     21
+    ]
+   ]
+  }
+ }
+}

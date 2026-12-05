@@ -1,0 +1,863 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2026-10-12T03:08:13Z",
+   "timestamp": 1791774493530,
+   "version": "4.3.4"
+  },
+  "reference-count": 51,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jue.2022.103513",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     15
+    ]
+   ],
+   "date-time": "2022-12-15T18:56:02Z",
+   "timestamp": 1671130562000
+  },
+  "page": "103513",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 46,
+  "special_numbering": "C",
+  "title": [
+   "Rent Control, Market Segmentation, and Misallocation: Causal Evidence from a Large-Scale Policy Intervention"
+  ],
+  "prefix": "10.1016",
+  "volume": "134",
+  "author": [
+   {
+    "given": "Andreas",
+    "family": "Mense",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Claus",
+    "family": "Michelsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Konstantin A.",
+    "family": "Kholodilin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0001",
+    "doi-asserted-by": "crossref",
+    "first-page": "177",
+    "DOI": "10.1080/02673039883399",
+    "article-title": "Motives for investments in housing rehabilitation among private landlords under rent control",
+    "volume": "13",
+    "author": "Andersen",
+    "year": "1998",
+    "journal-title": "Housing Studies"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "99",
+    "DOI": "10.1257/jep.9.1.99",
+    "article-title": "Time for revisionism on rent control",
+    "volume": "9",
+    "author": "Arnott",
+    "year": "1995",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0003",
+    "doi-asserted-by": "crossref",
+    "first-page": "249",
+    "DOI": "10.1016/S0166-0462(00)00033-8",
+    "article-title": "Rent control, mismatch costs and search efficiency",
+    "volume": "30",
+    "author": "Arnott",
+    "year": "2000",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "25",
+    "DOI": "10.1007/BF00153704",
+    "article-title": "The economic effects of long-term rent control: The case of New York City",
+    "volume": "3",
+    "author": "Ault",
+    "year": "1990",
+    "journal-title": "The Journal of Real Estate Finance and Economics"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "661",
+    "DOI": "10.1086/675536",
+    "article-title": "Housing market spillovers: Evidence from the end of rent control in cambridge, massachusetts",
+    "volume": "122",
+    "author": "Autor",
+    "year": "2014",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0006",
+    "series-title": "Working Paper",
+    "article-title": "Gentrification and the Amenity Value of Crime Reductions: Evidence from Rent Deregulation",
+    "author": "Autor",
+    "year": "2017"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0007",
+    "doi-asserted-by": "crossref",
+    "first-page": "31",
+    "DOI": "10.1111/j.1467-6419.2007.00527.x",
+    "article-title": "Some Practical Guidance for the Implementation of Propensity Score Matching",
+    "volume": "22",
+    "author": "Caliendo",
+    "year": "2008",
+    "journal-title": "Journal of Economic Surveys"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0008",
+    "first-page": "772",
+    "article-title": "Minimum wages and employment: A case study of the fast-food industry in new jersey and pennsylvania",
+    "volume": "84",
+    "author": "Card",
+    "year": "1994",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0009",
+    "doi-asserted-by": "crossref",
+    "first-page": "567",
+    "DOI": "10.1006/juec.2000.2205",
+    "article-title": "Spatial lock-in: do falling house prices constrain residential mobility?",
+    "volume": "49",
+    "author": "Chan",
+    "year": "2001",
+    "journal-title": "Journal of urban Economics"
+   },
+   {
+    "issue": "246",
+    "key": "10.1016/j.jue.2022.103513_bib0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "247",
+    "DOI": "10.2307/2554906",
+    "article-title": "On the price of land and the value of amenities",
+    "volume": "62",
+    "author": "Cheshire",
+    "year": "1995",
+    "journal-title": "Economica"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0011",
+    "doi-asserted-by": "crossref",
+    "first-page": "212",
+    "DOI": "10.1086/660124",
+    "article-title": "The allocative cost of price ceilings in the US residential market for natural gas",
+    "volume": "119",
+    "author": "Davis",
+    "year": "2011",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.jue.2022.103513_bib0012",
+    "doi-asserted-by": "crossref",
+    "first-page": "3365",
+    "DOI": "10.1257/aer.20181289",
+    "article-title": "The effects of rent control expansion on tenants, landlords, and inequality: Evidence from san francisco",
+    "volume": "109",
+    "author": "Diamond",
+    "year": "2019",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2022.103513_bib0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "945",
+    "DOI": "10.1162/REST_a_00039",
+    "article-title": "Minimum wage effects across state borders: Estimates using contiguous counties",
+    "volume": "92",
+    "author": "Dube",
+    "year": "2010",
+    "journal-title": "The Review of Economics and Statistics"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0014",
+    "doi-asserted-by": "crossref",
+    "first-page": "663",
+    "DOI": "10.1086/685449",
+    "article-title": "Minimum Wage Shocks, Employment Flows, and Labor Market Frictions",
+    "volume": "34",
+    "author": "Dube",
+    "year": "2016",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1080/10835547.1999.12091948",
+    "article-title": "Rent regulations’ pricing effect in the uncontrolled sector: An empirical investigation",
+    "volume": "10",
+    "author": "Early",
+    "year": "1999",
+    "journal-title": "Journal of Housing Research"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "185",
+    "DOI": "10.1006/juec.1999.2163",
+    "article-title": "Rent control, rental housing supply, and the distribution of tenant benefits",
+    "volume": "48",
+    "author": "Early",
+    "year": "2000",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0017",
+    "first-page": "193",
+    "article-title": "Uncontrolled prices in a controlled market: The case of rent controls",
+    "volume": "74",
+    "author": "Fallis",
+    "year": "1984",
+    "journal-title": "The American Economic Review"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0018",
+    "doi-asserted-by": "crossref",
+    "first-page": "652",
+    "DOI": "10.2307/135026",
+    "article-title": "Price effects of rent control on controlled and uncontrolled rental housing in Toronto: A hedonic index approach",
+    "volume": "18",
+    "author": "Fallis",
+    "year": "1985",
+    "journal-title": "The Canadian Journal of Economics / Revue canadienne d’Economique"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0020",
+    "first-page": "179",
+    "article-title": "Does rent control reduce segregation?",
+    "volume": "10",
+    "author": "Glaeser",
+    "year": "2003",
+    "journal-title": "Swedish Economic Policy Review"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0021",
+    "doi-asserted-by": "crossref",
+    "first-page": "1027",
+    "DOI": "10.1257/000282803769206188",
+    "article-title": "The misallocation of housing under rent control",
+    "volume": "93",
+    "author": "Glaeser",
+    "year": "2003",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0022",
+    "series-title": "Technical Report",
+    "article-title": "Regression discontinuity in time: Considerations for empirical applications",
+    "author": "Hausman",
+    "year": "2017"
+   },
+   {
+    "issue": "April 17, 2015",
+    "key": "10.1016/j.jue.2022.103513_bib0023",
+    "article-title": "Renters, first-time buyers and owners — how will the election affect you?",
+    "author": "Kelly",
+    "year": "2015",
+    "journal-title": "The Guardian"
+   },
+   {
+    "issue": "January 2, 2013",
+    "key": "10.1016/j.jue.2022.103513_bib0024",
+    "article-title": "Squeezed out: Rocketing rents become election issue in Germany",
+    "author": "Knaup",
+    "year": "2013",
+    "journal-title": "Spiegel Online International"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "213",
+    "DOI": "10.1111/1540-6229.00038",
+    "article-title": "Listing price, time on market, and ultimate selling price: Causes and effects of listing price changes",
+    "volume": "30",
+    "author": "Knight",
+    "year": "2002",
+    "journal-title": "Real Estate Economics"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0026",
+    "doi-asserted-by": "crossref",
+    "first-page": "177",
+    "DOI": "10.1007/BF01099271",
+    "article-title": "List price signaling and buyer behavior in the housing market",
+    "volume": "9",
+    "author": "Knight",
+    "year": "1994",
+    "journal-title": "The Journal of Real Estate Finance and Economics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0027",
+    "doi-asserted-by": "crossref",
+    "first-page": "69",
+    "DOI": "10.1080/02673039608720846",
+    "article-title": "The impact of rent control on housing maintenance: A dynamic analysis incorporating European and North American rent regulations",
+    "volume": "11",
+    "author": "Kutty",
+    "year": "1996",
+    "journal-title": "Housing Studies"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0028",
+    "doi-asserted-by": "crossref",
+    "first-page": "88",
+    "DOI": "10.1162/rest.89.1.88",
+    "article-title": "Pharmaceutical Price Controls and Entry Strategies",
+    "volume": "89",
+    "author": "Kyle",
+    "year": "2007",
+    "journal-title": "The Review of Economics and Statistics"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2022.103513_bib0029",
+    "doi-asserted-by": "crossref",
+    "first-page": "1371",
+    "DOI": "10.1257/aer.20111662",
+    "article-title": "The Housing Market(s) of San Diego",
+    "volume": "105",
+    "author": "Landvoigt",
+    "year": "2015",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "14",
+    "DOI": "10.1016/0094-1190(87)90047-7",
+    "article-title": "The effect of rent control on the distribution of income among New York City renters",
+    "volume": "22",
+    "author": "Linneman",
+    "year": "1987",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0031",
+    "series-title": "Housing Economics: Essays in Honour of Duncan Maclennan",
+    "article-title": "Hedonic pricing models: A selective and applied review",
+    "author": "Malpezzi",
+    "year": "2003"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0032",
+    "doi-asserted-by": "crossref",
+    "first-page": "81",
+    "DOI": "10.2307/3146095",
+    "article-title": "The effect of rent control on the price of rental housing: an hedonic approach",
+    "volume": "60",
+    "author": "Marks",
+    "year": "1984",
+    "journal-title": "Land Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0033",
+    "series-title": "Urban economics and real estate: theory and policy",
+    "author": "McDonald",
+    "year": "2010"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0034",
+    "doi-asserted-by": "crossref",
+    "first-page": "305",
+    "DOI": "10.1016/S0166-0462(02)00031-5",
+    "article-title": "Rent stabilization and the long-run supply of housing",
+    "volume": "33",
+    "author": "McFarlane",
+    "year": "2003",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0035",
+    "article-title": "The effects of second-generation rent control on land values",
+    "volume": "109",
+    "author": "Mense",
+    "year": "2019",
+    "journal-title": "American Economic Association Papers and Proceedings"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0036",
+    "doi-asserted-by": "crossref",
+    "first-page": "192",
+    "DOI": "10.1016/j.jue.2004.05.004",
+    "article-title": "Bargaining over residential real estate: evidence from England",
+    "volume": "56",
+    "author": "Merlo",
+    "year": "2004",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0037",
+    "doi-asserted-by": "crossref",
+    "first-page": "853",
+    "DOI": "10.1086/702650",
+    "article-title": "Minimum Wages and SpatialEquilibrium: Theory and Evidence",
+    "volume": "37",
+    "author": "Monras",
+    "year": "2019",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0038",
+    "doi-asserted-by": "crossref",
+    "first-page": "1114",
+    "DOI": "10.1086/261917",
+    "article-title": "The effect of rent control on housing quality change: A longitudinal analysis",
+    "author": "Moon",
+    "year": "1993",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2022.103513_bib0039",
+    "doi-asserted-by": "crossref",
+    "first-page": "64",
+    "DOI": "10.1006/juec.1996.2014",
+    "article-title": "Do vacancy decontrol provisions undo rent control?",
+    "volume": "42",
+    "author": "Nagy",
+    "year": "1997",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0040",
+    "first-page": "673",
+    "article-title": "Economics of rent control",
+    "volume": "28",
+    "author": "Olsen",
+    "year": "1988",
+    "journal-title": "Journal of Real Estate Finance and Economics"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2022.103513_bib0041",
+    "doi-asserted-by": "crossref",
+    "first-page": "295",
+    "DOI": "10.1007/BF00658922",
+    "article-title": "What do economists know about the effect of rent control on housing maintenance?",
+    "volume": "1",
+    "author": "Olsen",
+    "year": "1988",
+    "journal-title": "The Journal of Real Estate Finance and Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0042",
+    "series-title": "Urban Economics",
+    "author": "O’Sullivan",
+    "year": "2007"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0043",
+    "doi-asserted-by": "crossref",
+    "first-page": "687",
+    "DOI": "10.1257/aer.104.2.687",
+    "article-title": "Are Private Markets and Filtering a Viable Source of Low-Income Housing? Estimates from a “Repeat Income” Model",
+    "volume": "104",
+    "author": "Rosenthal",
+    "year": "2014",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0044",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Schmidheiny, K., Siegloch, S., 2020. On event studies and distributed-lags in two-way fixed effects models: Identification, equivalence, and generalization. ZEW Discussion Paper 20-017.",
+    "DOI": "10.2139/ssrn.3571164"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1016/j.jue.2006.06.004",
+    "article-title": "Out of control: What can we learn from the end of Massachusetts rent control?",
+    "volume": "61",
+    "author": "Sims",
+    "year": "2007",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.jue.2022.103513_bib0046",
+    "doi-asserted-by": "crossref",
+    "first-page": "1988",
+    "DOI": "10.1177/0042098012470390",
+    "article-title": "Rent control and misallocation",
+    "volume": "50",
+    "author": "Skak",
+    "year": "2013",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0047",
+    "doi-asserted-by": "crossref",
+    "first-page": "217",
+    "DOI": "10.1007/BF00658918",
+    "article-title": "An economic assessment of rent controls: The Ontario experience",
+    "volume": "1",
+    "author": "Smith",
+    "year": "1988",
+    "journal-title": "Journal of Real Estate Finance and Economics"
+   },
+   {
+    "issue": "494",
+    "key": "10.1016/j.jue.2022.103513_bib0048",
+    "doi-asserted-by": "crossref",
+    "first-page": "C110",
+    "DOI": "10.1111/j.0013-0133.2003.00200.x",
+    "article-title": "The employment effects of the national minimum wage",
+    "volume": "114",
+    "author": "Stewart",
+    "year": "2004",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0049",
+    "first-page": "11",
+    "article-title": "A review of empirical evidence on the costs and benefits of rent control",
+    "volume": "10",
+    "author": "Turner",
+    "year": "2003",
+    "journal-title": "Swedish Economic Policy Review"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2022.103513_bib0050",
+    "doi-asserted-by": "crossref",
+    "first-page": "299",
+    "DOI": "10.1080/10511482.2000.9521370",
+    "article-title": "A study in contradictions: The origins and legacy of the housing act of 1949",
+    "volume": "11",
+    "author": "Von Hoffman",
+    "year": "2000",
+    "journal-title": "Housing policy debate"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jue.2022.103513_bib0051",
+    "doi-asserted-by": "crossref",
+    "first-page": "2081",
+    "DOI": "10.1257/aer.101.5.2081",
+    "article-title": "State Misallocation and Housing Prices: Theory and Evidence from China",
+    "volume": "101",
+    "author": "Wang",
+    "year": "2011",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jue.2022.103513_bib0052",
+    "series-title": "Technical Report",
+    "article-title": "Private rented housing: the rent control debate",
+    "author": "Wilson",
+    "year": "2017"
+   }
+  ],
+  "container-title": [
+   "Journal of Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119022000894?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119022000894?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     25
+    ]
+   ],
+   "date-time": "2025-09-25T14:22:06Z",
+   "timestamp": 1758810126000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094119022000894"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     3
+    ]
+   ]
+  },
+  "references-count": 51,
+  "alternative-id": [
+   "S0094119022000894"
+  ],
+  "URL": "https://doi.org/10.1016/j.jue.2022.103513",
+  "relation": {},
+  "ISSN": [
+   "0094-1190"
+  ],
+  "issn-type": [
+   {
+    "value": "0094-1190",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Rent Control, Market Segmentation, and Misallocation: Causal Evidence from a Large-Scale Policy Intervention",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jue.2022.103513",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2022 Elsevier Inc. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103513"
+ }
+}

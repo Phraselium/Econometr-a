@@ -1,0 +1,281 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     21
+    ]
+   ],
+   "date-time": "2026-10-21T21:06:56Z",
+   "timestamp": 1792616816839,
+   "version": "4.5.0"
+  },
+  "reference-count": 13,
+  "publisher": "Elsevier BV",
+  "issue": "4-5",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2006,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2006-05-01T00:00:00Z",
+     "timestamp": 1146441600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Public Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2006,
+     5
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jpubeco.2005.01.002",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2005,
+     7,
+     2
+    ]
+   ],
+   "date-time": "2005-07-02T10:48:06Z",
+   "timestamp": 1120301286000
+  },
+  "page": "799-822",
+  "source": "Crossref",
+  "is-referenced-by-count": 58,
+  "title": [
+   "The incidence of UK housing benefit: Evidence from the 1990s reforms"
+  ],
+  "prefix": "10.1016",
+  "volume": "90",
+  "author": [
+   {
+    "given": "Stephen",
+    "family": "Gibbons",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alan",
+    "family": "Manning",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "86",
+    "DOI": "10.1111/1468-0297.00621",
+    "article-title": "Rents and work: the implications of housing costs and housing benefits for work incentives in the UK",
+    "volume": "111",
+    "author": "Bingley",
+    "year": "2001",
+    "journal-title": "Economic Journal"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib3",
+    "first-page": "380",
+    "article-title": "On the West German tenants' protection legislation",
+    "volume": "142",
+    "author": "Börsch-Supan",
+    "year": "1986",
+    "journal-title": "Journal of Institutional and Theoretical Economics (Zeitschrift für die gesamte Staatswissenschaft)"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib4",
+    "series-title": "Quality and Choice: A Decent Home for All, April 2000",
+    "author": "DETR",
+    "year": "2000"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib5",
+    "series-title": "Building Choice and Responsibility: a Radical Agenda for Housing Benefit, October 2002",
+    "author": "DWP",
+    "year": "2002"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib6",
+    "series-title": "Housing Benefit and Council Tax Benefit, Quarterly Summary Statistics, May 2002",
+    "author": "DWP",
+    "year": "2002"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib7",
+    "unstructured": "Fack, Gabrielle, 2004. Pourquoi les ménages pauvres paient-ils des loyers de plus en plus élevés? L'incidence des aides au logement en France, 1973–2002 (Why do poor households pay higher and higher rents? Evidence from French housing benefit reforms 1973–2002) working paper. Federation Paris-Jourdan, Paris."
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib8",
+    "article-title": "The incidence of UK Housing Benefit: Evidence from the 1990s reforms",
+    "volume": "vol. 597",
+    "author": "Gibbons",
+    "year": "2003"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib9",
+    "series-title": "Shopping Incentives and Housing Benefit Reform",
+    "author": "Kemp",
+    "year": "2000"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib11",
+    "series-title": "Means-Tested Transfer Programs in the United States",
+    "article-title": "Housing programs for low-income households",
+    "author": "Olsen",
+    "year": "2003"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib12",
+    "article-title": "Do low-income housing subsidies increase housing consumption?",
+    "volume": "vol. 879",
+    "author": "Sinai",
+    "year": "2002"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1016/S0047-2727(01)00081-0",
+    "article-title": "Rent vouchers and the price of low-income housing",
+    "volume": "83",
+    "author": "Susin",
+    "year": "2002",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "1270",
+    "DOI": "10.1086/261734",
+    "article-title": "Vacancy, search, and prices in a housing market matching model",
+    "volume": "98",
+    "author": "Wheaton",
+    "year": "1990",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.jpubeco.2005.01.002_bib15",
+    "unstructured": "Wilcox, S., 2001, Findings April 2001, from the Housing Finance Review 2001/2 update, http://www.jrf.org.uk/knowledge/findings/housing/451.asp. Joseph Rowntree Foundation, York."
+   }
+  ],
+  "container-title": [
+   "Journal of Public Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0047272705000484?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0047272705000484?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     1,
+     24
+    ]
+   ],
+   "date-time": "2019-01-24T16:29:19Z",
+   "timestamp": 1548347359000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0047272705000484"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     5
+    ]
+   ]
+  },
+  "references-count": 13,
+  "journal-issue": {
+   "issue": "4-5",
+   "published-print": {
+    "date-parts": [
+     [
+      2006,
+      5
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0047272705000484"
+  ],
+  "URL": "https://doi.org/10.1016/j.jpubeco.2005.01.002",
+  "relation": {},
+  "ISSN": [
+   "0047-2727"
+  ],
+  "issn-type": [
+   {
+    "value": "0047-2727",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2006,
+     5
+    ]
+   ]
+  }
+ }
+}

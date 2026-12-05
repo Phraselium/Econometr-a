@@ -1,0 +1,1912 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     27
+    ]
+   ],
+   "date-time": "2026-11-27T11:42:37Z",
+   "timestamp": 1795779757983,
+   "version": "4.11.3"
+  },
+  "reference-count": 187,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2024-03-01T00:00:00Z",
+     "timestamp": 1709251200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2024-03-01T00:00:00Z",
+     "timestamp": 1709251200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       19
+      ]
+     ],
+     "date-time": "2024-02-19T00:00:00Z",
+     "timestamp": 1708300800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100018693",
+    "name": "Horizon Europe",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100018693",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Housing Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jhe.2024.101983",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     19
+    ]
+   ],
+   "date-time": "2024-02-19T21:49:28Z",
+   "timestamp": 1708379368000
+  },
+  "page": "101983",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 69,
+  "special_numbering": "C",
+  "title": [
+   "Rent control effects through the lens of empirical research: An almost complete review of the literature"
+  ],
+  "prefix": "10.1016",
+  "volume": "63",
+  "author": [
+   {
+    "given": "Konstantin A.",
+    "family": "Kholodilin",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0001",
+    "series-title": "Housing Urban America",
+    "first-page": "459",
+    "article-title": "The Social Utility of Rent Control",
+    "author": "Achtenberg",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0002",
+    "article-title": "Robbing Peter to Pay Paul? The Redistribution of Wealth Caused by Rent Control",
+    "author": "Ahern",
+    "year": "2022",
+    "journal-title": "National Bureau of Economic Research"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0003",
+    "unstructured": "Ahrens, Achim, Maria Martinez-Cillero, and Conor O'Toole. 2019. “Trends in Rental Price Inflation and the Introduction of Rent Pressure Zones in Ireland.” Economic and Social Research Institute Dublin."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "303",
+    "DOI": "10.1111/j.1475-4932.1978.tb01632.x",
+    "article-title": "Rent Control, a Costly Redistributive Device? The Case of Canberra",
+    "volume": "54",
+    "author": "Albon",
+    "year": "1978",
+    "journal-title": "Economic Record"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "121",
+    "DOI": "10.1016/j.cities.2015.08.001",
+    "article-title": "Forty Years of Rent Control: reexamining New Jersey's Moderate Local Policies After the Great Recession",
+    "volume": "49",
+    "author": "Ambrosius",
+    "year": "2015",
+    "journal-title": "Cities."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0007",
+    "doi-asserted-by": "crossref",
+    "first-page": "153",
+    "DOI": "10.1080/01944369108975484",
+    "article-title": "Scapegoating Rent Control: masking the Causes of Homelessness",
+    "volume": "57",
+    "author": "Appelbaum",
+    "year": "1991",
+    "journal-title": "Journal of the American Planning Association"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0008",
+    "doi-asserted-by": "crossref",
+    "first-page": "99",
+    "DOI": "10.1257/jep.9.1.99",
+    "article-title": "Time for Revisionism on Rent Control?",
+    "volume": "9",
+    "author": "Arnott",
+    "year": "1995",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0009",
+    "series-title": "AEA Papers and Proceedings",
+    "first-page": "393",
+    "article-title": "Housing Supply Dynamics Under Rent Control: what Can Evictions Tell Us?",
+    "volume": "109",
+    "author": "Asquith",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0010",
+    "first-page": "1",
+    "article-title": "Evaluating the Impact of Housing Market Liberalization on the Timing of Marriage: evidence from Egypt",
+    "author": "Assaad",
+    "year": "2021",
+    "journal-title": "Popul. Stud. (Camb)"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0011",
+    "unstructured": "Attia, Shereen E. 2016. “Rent Control Dilemma Comeback in Egypt's Governance: a Hedonic Approach.” British University in Egypt Working Paper 979."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0012",
+    "doi-asserted-by": "crossref",
+    "first-page": "140",
+    "DOI": "10.1006/juec.1994.1009",
+    "article-title": "The Effect of Long-Term Rent Control on Tenant Mobility",
+    "volume": "35",
+    "author": "Ault",
+    "year": "1994",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "25",
+    "DOI": "10.1007/BF00153704",
+    "article-title": "The Economic Effects of Long-Term Rent Control: the Case of New York City",
+    "volume": "3",
+    "author": "Ault",
+    "year": "1990",
+    "journal-title": "The J. Real Estate Finance and Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0014",
+    "doi-asserted-by": "crossref",
+    "first-page": "661",
+    "DOI": "10.1086/675536",
+    "article-title": "Housing Market Spillovers: evidence from the End of Rent Control in Cambridge, Massachusetts",
+    "volume": "122",
+    "author": "Autor",
+    "year": "2014",
+    "journal-title": "J. Political Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0015",
+    "series-title": "AEA Papers and Proceedings",
+    "first-page": "381",
+    "article-title": "Ending Rent Control Reduced Crime in Cambridge",
+    "volume": "109",
+    "author": "Autor",
+    "year": "2019"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "363",
+    "DOI": "10.1007/BF02496763",
+    "article-title": "Deregulated Private Renting: a Decade of Change in Scotland",
+    "volume": "14",
+    "author": "Bailey",
+    "year": "1999",
+    "journal-title": "Netherlands J. Housing Built Environ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0017",
+    "unstructured": "Ballesteros, Marife M. 2001. “Benefits (and Losses) from Rent Control in the Philippines: an Empirical Study of Metro Manila.” PIDS Discussion Paper Series no. 2001-23."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0018",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ballesteros, Marife M., Tatum P. Ramos, and Jenica A. Ancheta. 2022. “Measuring Housing Affordability in the Philippines.” Philippine Institute for Development Studies Discussion paper series No. 2022-22.",
+    "DOI": "10.62986/dp2022.22"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0019",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ballesteros, Marife M., Tatum P. Ramos, and Jasmine E. Magtibay. 2016. “Rent Control in the Philippines: an Update.” PIDS Discussion Paper Series no. 2016-40.",
+    "DOI": "10.62986/dp2016.40"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0020",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Barton, Stephen E. 2020. “The Success and Failure of Strong Rent Control in the City of Berkeley, 1978 to 1995.” In Rent Control, edited by Dennis Keating, Michael B. Teitz, and Andrejs Skaburskis, 88–109. Routledge.",
+    "DOI": "10.4324/9780429338465-7"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0021",
+    "unstructured": "Baye, Vera, and Valeriya Dinger. 2021. “Investment Incentives of Rent Controls and Gentrification — Evidence from German Micro Data.” NBP Working Paper."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0022",
+    "unstructured": "Baye, Vera, and Valeriya Dinger. 2022. “Rising Rent Burdens Following Distorting Investment Incentives — The Effects of Rent Controls in Germany.” SUERF Policy Brief No 303."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0023",
+    "doi-asserted-by": "crossref",
+    "first-page": "27",
+    "DOI": "10.1080/09599919408724100",
+    "article-title": "Apartment Rent: rent Control and Other Determinants",
+    "volume": "11",
+    "author": "Benjamin",
+    "year": "1994",
+    "journal-title": "J. Property Res."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0024",
+    "doi-asserted-by": "crossref",
+    "first-page": "654",
+    "DOI": "10.1017/S0022050700113403",
+    "article-title": "Rent Control and Virtual Prices: a Case Study for Interwar Belgium",
+    "volume": "57",
+    "author": "Bettendorf",
+    "year": "1997",
+    "journal-title": "J. Econ. Hist."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.jhe.2024.101983_bib0025",
+    "first-page": "85",
+    "article-title": "Rent Control: a Tale of Two Canadian Cities",
+    "volume": "25",
+    "author": "Block",
+    "year": "1989",
+    "journal-title": "Mid Atlantic J. Bus."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0026",
+    "article-title": "The Impact of Rent Control: investigations on Historical Data in the City of Lyon",
+    "author": "Bonneval",
+    "year": "2021",
+    "journal-title": "Growth Change"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0027",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Borck, Rainald, and Niklas Gohl. 2021. “Gentrification and Affordable Housing Policies.” CESifo Working Paper No. 9454.",
+    "DOI": "10.2139/ssrn.3980336"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0028",
+    "doi-asserted-by": "crossref",
+    "first-page": "286",
+    "DOI": "10.1007/s11146-008-9140-4",
+    "article-title": "Why Do the Swiss Rent?",
+    "volume": "40",
+    "author": "Bourassa",
+    "year": "2010",
+    "journal-title": "The J. Real Estate Finance Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0029",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2021.103737",
+    "article-title": "Temporal Dynamics of Rent Regulations — The Case of the German Rent Control",
+    "volume": "92",
+    "author": "Breidenbach",
+    "year": "2022",
+    "journal-title": "Reg. Sci. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "727",
+    "DOI": "10.2307/2110030",
+    "article-title": "Estimating the Costs of Partial-Coverage Rent Controls: a Stochastic Frontier Approach",
+    "author": "Caudill",
+    "year": "1993",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0031",
+    "unstructured": "Causa, Orsetta, and Jacob Pichelmann. 2020. “Should I Stay or Should I Go? Housing and Residential Mobility Across OECD Countries.” OECD Economics Department Working Papers No. 1626."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0032",
+    "doi-asserted-by": "crossref",
+    "first-page": "97",
+    "DOI": "10.1093/jeg/lbaa006",
+    "article-title": "An Urban Labor Market with Frictional Housing Markets: theory and an Application to the Paris Urban Area",
+    "volume": "21",
+    "author": "Chapelle",
+    "year": "2021",
+    "journal-title": "J. Econ. Geography"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0033",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2023.103948",
+    "article-title": "Measuring the Value of Rent Stabilization and Understanding Its Implications for Racial Inequality: evidence from New York City",
+    "author": "Chen",
+    "year": "2023",
+    "journal-title": "Reg. Sci. Urban. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0034",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.2307/3146080",
+    "article-title": "The Impact of Rent Control on Tenure Discounts and Residential Mobility",
+    "volume": "58",
+    "author": "Clark",
+    "year": "1982",
+    "journal-title": "Land. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0035",
+    "unstructured": "Coffey, Cathal, Paul J Hogan, Kieran McQuinn, Conor O'Toole, and Rachel Slaymaker. 2022. “Rental Inflation and Stabilisation Policies: international Evidence and the Irish Experience”."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0036",
+    "unstructured": "Cuerpo, Carlos, Sona Kalantaryan, and Peter Pontuch. 2014. “Rental Market Regulation in the European Union.” European Economy — Economic Papers 515."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0037",
+    "unstructured": "Del Pero, Angelica Salvi, Willem Adema, Valeria Ferraro, and Valérie Frey. 2016. “Policies to Promote Access to Good-Quality Affordable Housing in OECD Countries.” OECD Social, Employment and Migration Working Papers No. 176."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0038",
+    "doi-asserted-by": "crossref",
+    "unstructured": "DeSalvo, Joseph S. 1971. “Reforming Rent Control in New York City: analysis of Housing Expenditures and Market Rentals” 27 (1): 195–227.",
+    "DOI": "10.1111/j.1435-5597.1971.tb01512.x"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.jhe.2024.101983_bib0039",
+    "doi-asserted-by": "crossref",
+    "first-page": "3365",
+    "DOI": "10.1257/aer.20181289",
+    "article-title": "The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: evidence from San Francisco",
+    "volume": "109",
+    "author": "Diamond",
+    "year": "2019",
+    "journal-title": "American Econ. Rev."
+   },
+   {
+    "issue": "03",
+    "key": "10.1016/j.jhe.2024.101983_bib0040",
+    "first-page": "26",
+    "article-title": "Ein Jahr Mietendeckel: wie hat sich der Berliner Immobilienmarkt entwickelt?",
+    "volume": "74",
+    "author": "Dolls",
+    "year": "2021",
+    "journal-title": "Ifo Schnelldienst"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0041",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Donner, Herman, and Fredrik Kopsch. 2021. “Who Benefits from Rent Control? Socio-Economic Determinants of the Rent Subsidy.” Unpublished manuscript.",
+    "DOI": "10.2139/ssrn.4022531"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0043",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dutta, Arnab, Sahil Gandhi, and Richard K. Green. 2022. “Do Urban Regulations Exacerbate Rural-Urban Inequality? Evidence from Rent Control in India”.",
+    "DOI": "10.2139/ssrn.4092501"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2024.101983_bib0044",
+    "doi-asserted-by": "crossref",
+    "first-page": "797",
+    "DOI": "10.1016/S0166-0462(98)00034-9",
+    "article-title": "Rent Control and Homelessness",
+    "volume": "28",
+    "author": "Early",
+    "year": "1998",
+    "journal-title": "Reg. Sci. Urban. Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1080/10835547.1999.12091948",
+    "article-title": "Rent Regulations’ Pricing Effect in the Uncontrolled Sector: an Empirical Investigation",
+    "volume": "10",
+    "author": "Early",
+    "year": "1999",
+    "journal-title": "J. Housing Res."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0046",
+    "series-title": "PhD thesis",
+    "author": "Eckert",
+    "year": "1977"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0047",
+    "unstructured": "Eichholtz, Piet, Matthijs Korevaar, and Thies Lindenthal. 2022. “The Housing Affordability Revolution”."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0048",
+    "unstructured": "Ejarque, João Miguel, and Joachim Kristensen. 2015. “Rent Control and the Housing Expenditure Share.” Unpublished manuscript."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0049",
+    "series-title": "European Real Estate Society (ERES)",
+    "article-title": "How Does Abolishment of Rent Control Affect Returns on Residential Investments in the Long Run?",
+    "author": "Engerstam",
+    "year": "2017"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0050",
+    "first-page": "652",
+    "article-title": "Price Effects of Rent Control on Controlled and Uncontrolled Rental Housing in Toronto: a Hedonic Index Approach",
+    "volume": "18",
+    "author": "Fallis",
+    "year": "1985",
+    "journal-title": "The Canadian J. Econ. /Revue Canadienne d'Economique"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0051",
+    "doi-asserted-by": "crossref",
+    "first-page": "543",
+    "DOI": "10.2307/3550508",
+    "article-title": "Rent Control in Toronto: tenant Rationing and Tenant Benefits",
+    "volume": "11",
+    "author": "Fallis",
+    "year": "1985",
+    "journal-title": "Canadian Public Policy/Analyse de Politiques"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0052",
+    "doi-asserted-by": "crossref",
+    "first-page": "1001",
+    "DOI": "10.1017/S0022050716001017",
+    "article-title": "The Home Front: rent Control and the Rapid Wartime Increase in Home Ownership",
+    "volume": "76",
+    "author": "Fetter",
+    "year": "2016",
+    "journal-title": "J. Econ. Hist."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0053",
+    "doi-asserted-by": "crossref",
+    "first-page": "505",
+    "DOI": "10.1257/aer.98.2.505",
+    "article-title": "Segregation, Rent Control, and Riots: the Economics of Religious Conflict in an Indian City",
+    "volume": "98",
+    "author": "Field",
+    "year": "2008",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0054",
+    "article-title": "The Effect of Mild Rent Control on Multifamily Housing Prices and the Implications for Rental Supply",
+    "author": "Fisher",
+    "year": "2022",
+    "journal-title": "Manuscript"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0055",
+    "doi-asserted-by": "crossref",
+    "first-page": "212",
+    "DOI": "10.1111/geer.12093",
+    "article-title": "The Residency Discount for Rents in Germany and the Tenancy Law Reform Act 2001: evidence from Quantile Regressions",
+    "volume": "18",
+    "author": "Fitzenberger",
+    "year": "2017",
+    "journal-title": "Ger. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0056",
+    "article-title": "Rent Control and Tenants’ Benefits: stability or Affordability? Evidence from New York City",
+    "author": "Forouzandeh",
+    "year": "2023",
+    "journal-title": "Manuscript"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0057",
+    "unstructured": "Gaffney, Kathleen F. 2021. “Rent Control and Its Effect on the Availability of Rental Units.” UC Santa Barbara Econ 196 Honors Thesis."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0058",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2022.103490",
+    "article-title": "Insecure Property Rights and the Housing Market: explaining India's Housing Vacancy Paradox",
+    "author": "Gandhi",
+    "year": "2022",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0059",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1080/10511482.2022.2099932",
+    "article-title": "The Effect of Rent Control Status on Eviction Filing Rates: causal Evidence from San Francisco",
+    "author": "Gardner",
+    "year": "2022",
+    "journal-title": "Hous. Policy. Debate"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0060",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Geddes, Eilidh, and Nicole Holz. 2022. “Rational Eviction: how Landlords Use Evictions in Response to Rent Control”.",
+    "DOI": "10.2139/ssrn.4131396"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0061",
+    "series-title": "The Economic Problems of Housing",
+    "first-page": "85",
+    "article-title": "On the Economic Effects of Rent Control in Denmark",
+    "author": "Gelting",
+    "year": "1967"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.jhe.2024.101983_bib0062",
+    "doi-asserted-by": "crossref",
+    "first-page": "1481",
+    "DOI": "10.1080/00420989420081381",
+    "article-title": "Before and After Deregulation: market Renting in Glasgow and Edinburgh",
+    "volume": "31",
+    "author": "Gibb",
+    "year": "1994",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0063",
+    "series-title": "UK Collaborative Centre For Housing Evidence",
+    "article-title": "Rent Control: a Review of the Evidence Base",
+    "author": "Gibb",
+    "year": "2022"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0064",
+    "first-page": "11",
+    "article-title": "The Impact of Rent Control on Rent in New Jersey Communities",
+    "volume": "71",
+    "author": "Gilderbloom",
+    "year": "1986",
+    "journal-title": "Sociol. Soc. Res."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0065",
+    "series-title": "Rethinking Rental Housing",
+    "author": "Gilderbloom",
+    "year": "1988"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0066",
+    "doi-asserted-by": "crossref",
+    "first-page": "409",
+    "DOI": "10.1111/j.1467-9906.1996.tb00388.x",
+    "article-title": "Moderate Rent Control: sixty Cities over 20 Years",
+    "volume": "18",
+    "author": "Gilderbloom",
+    "year": "1996",
+    "journal-title": "J. Urban. Aff."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0067",
+    "doi-asserted-by": "crossref",
+    "first-page": "207",
+    "DOI": "10.1111/j.1467-9906.2007.00334.x",
+    "article-title": "Thirty Years of Rent Control: a Survey of New Jersey Cities",
+    "volume": "29",
+    "author": "Gilderbloom",
+    "year": "2007",
+    "journal-title": "J. Urban. Aff."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0068",
+    "doi-asserted-by": "crossref",
+    "first-page": "113",
+    "DOI": "10.1007/BF02295005",
+    "article-title": "Rent Controls and Homeless Rates",
+    "volume": "3",
+    "author": "Gissy",
+    "year": "1997",
+    "journal-title": "Int. Adv. Econ. Res."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0069",
+    "first-page": "179",
+    "article-title": "Does Rent Control Reduce Segregation?",
+    "volume": "10",
+    "author": "Glaeser",
+    "year": "2003",
+    "journal-title": "Swedish Econ. Policy Rev."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "1027",
+    "DOI": "10.1257/000282803769206188",
+    "article-title": "The Misallocation of Housing Under Rent Control",
+    "volume": "93",
+    "author": "Glaeser",
+    "year": "2003",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0071",
+    "doi-asserted-by": "crossref",
+    "first-page": "604",
+    "DOI": "10.1177/107808749503000408",
+    "article-title": "A Little Pregnant: the Impact of Rent Control in San Francisco",
+    "volume": "30",
+    "author": "Goetz",
+    "year": "1995",
+    "journal-title": "Urban. Aff. Q."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0072",
+    "doi-asserted-by": "crossref",
+    "first-page": "23",
+    "DOI": "10.1006/juec.1996.1085",
+    "article-title": "Assessing the Effect of Rent Control on Homelessness",
+    "volume": "41",
+    "author": "Grimes",
+    "year": "1997",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0073",
+    "series-title": "PhD thesis",
+    "author": "Gross",
+    "year": "2021"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0074",
+    "doi-asserted-by": "crossref",
+    "first-page": "54",
+    "DOI": "10.1016/0094-1190(89)90027-2",
+    "article-title": "Equity and Efficiency Aspects of Rent Control: an Empirical Study of New York City",
+    "volume": "26",
+    "author": "Gyourko",
+    "year": "1989",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "398",
+    "DOI": "10.1016/0094-1190(90)90009-C",
+    "article-title": "Rent Controls and Rental Housing Quality: a Note on the Effects of New York City's Old Controls",
+    "volume": "27",
+    "author": "Gyourko",
+    "year": "1990",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0076",
+    "unstructured": "Hacamo, Isaac, Geraldo Cerqueiro, and Pedro Raposo. 2023. “Priced-Out: housing Affordability and Labor Markets.” Unpublished manuscript."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0077",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hager, Anselm, Hanno Hilbig, and Robert Vief. 2022. “Does Rent Control Turn Tenants into NIMBYs?” OSF Preprints.",
+    "DOI": "10.31219/osf.io/kwjem"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0078",
+    "article-title": "Forward to the Past: short-Term Effects of the Rent Freeze in Berlin",
+    "author": "Hahn",
+    "year": "2022",
+    "journal-title": "Manag. Sci."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0079",
+    "unstructured": "Heffley, Dennis, and Rex Santerre. 1985. “Rent Control as an Expenditure Constraint: some Empirical Results.” In Paper Presented at Annual Meetings of Eastern Economic Association, Pittsburgh, Pa. Vol. 23."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0080",
+    "doi-asserted-by": "crossref",
+    "first-page": "162",
+    "DOI": "10.1080/01944360008976096",
+    "article-title": "The Effects of Vacancy Control: a Spatial Analysis of Four California Cities",
+    "volume": "66",
+    "author": "Heskin",
+    "year": "2000",
+    "journal-title": "J. American Planning Assoc."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0081",
+    "unstructured": "Hilbig, Hanno, and Robert Vief. 2022. “Does Rent Control Turn Tenants into NIMBYs?” OSF Preprints."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0082",
+    "unstructured": "Hirsch, Werner Z. 1988. “Rent Control and the Value of Rental Income Property.” UCLA Department of Economics Working Paper No. 475."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0083",
+    "article-title": "The Exception That Became the Rule: a History of First-Generation Rent Control in Italy (1915–1978)",
+    "author": "Iannello",
+    "year": "2022",
+    "journal-title": "J. Urban. Hist."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0084",
+    "doi-asserted-by": "crossref",
+    "first-page": "467",
+    "DOI": "10.1111/j.1536-7150.1993.tb02571.x",
+    "article-title": "Rent Control and the Supply of Housing Services: the Brookline Massachusetts Experience",
+    "volume": "52",
+    "author": "Jackson",
+    "year": "1993",
+    "journal-title": "Am. J. Econ. Sociol."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0085",
+    "article-title": "One Hundred Years of Rent Control in Argentina: much Ado about Nothing",
+    "author": "Ostapchuk",
+    "year": "2022",
+    "journal-title": "J. Housing and the Built Environ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0086",
+    "series-title": "PhD thesis",
+    "author": "Jacobs",
+    "year": "1994"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0087",
+    "unstructured": "Jarosiewicz, Ann M. 1984. “Rent Control in Cambridge: who Really Benefits.” Massachusetts Institute of Technology."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0088",
+    "first-page": "73",
+    "article-title": "Rent Control: do Economists Agree?",
+    "volume": "6",
+    "author": "Jenkins",
+    "year": "2009",
+    "journal-title": "Econ. J. Watch"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0089",
+    "first-page": "43",
+    "article-title": "Weaknesses of Housing Affordability Indices Used by Practitioners",
+    "volume": "21",
+    "author": "Jewkes",
+    "year": "2010",
+    "journal-title": "J. Financ. Counseling and Planning"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0090",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Jiang, Hanchen, Luis Quintero, and Xi Yang. 2022. “Does Rent Regulation Affect Tenant Unemployment? Evidence from New York City.” Johns Hopkins Carey Business School Research Paper 22-04.",
+    "DOI": "10.2139/ssrn.4034964"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0091",
+    "article-title": "Effectiveness and Supply Effects of High-Coverage Rent Control Policies",
+    "author": "Monseny",
+    "year": "2023",
+    "journal-title": "Reg. Sci. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0092",
+    "article-title": "Area Income, Construction Year and Mobility of Renters in Sweden: two Hypotheses about the Impact of Rent Control",
+    "author": "Karpestam",
+    "year": "2022",
+    "journal-title": "Int. J. Housing Markets and Anal."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0093",
+    "doi-asserted-by": "crossref",
+    "first-page": "43",
+    "DOI": "10.1007/s10645-016-9286-z",
+    "article-title": "Who Moves Out of Social Housing? The Effect of Rent Control on Housing Tenure Choice",
+    "volume": "165",
+    "author": "Kattenberg",
+    "year": "2017",
+    "journal-title": "Economist. (Leiden)"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.jhe.2024.101983_bib0094",
+    "doi-asserted-by": "crossref",
+    "first-page": "1446",
+    "DOI": "10.1080/02673037.2020.1769564",
+    "article-title": "Rent Regulation in 21st Century Europe. Comparative Perspectives",
+    "volume": "36",
+    "author": "Kettunen",
+    "year": "2021",
+    "journal-title": "Hous. Stud."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0095",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1080/17535069.2016.1212251",
+    "article-title": "Quantifying a Century of State Intervention in Rental Housing in Germany",
+    "volume": "10",
+    "author": "Kholodilin",
+    "year": "2017",
+    "journal-title": "Urban Res. Practice"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2024.101983_bib0096",
+    "doi-asserted-by": "crossref",
+    "first-page": "994",
+    "DOI": "10.1080/10511482.2020.1789889",
+    "article-title": "Long-Term, Multicountry Perspective on Rental Market Regulations",
+    "volume": "30",
+    "author": "Kholodilin",
+    "year": "2020",
+    "journal-title": "Hous. Policy. Debate"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0097",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kholodilin, Konstantin A., and Sebastian Kohl. 2021a. “Rent Price Control — Yet Another Great Equalizer of Economic Inequalities? Evidence from a Century of Historical Data.” DIW Berlin Discussion Paper 1927.",
+    "DOI": "10.2139/ssrn.3778550"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0098",
+    "first-page": "1",
+    "article-title": "Social Policy or Crowding-Out? Tenant Protection in Comparative Long-Run Perspective",
+    "author": "Kholodilin",
+    "year": "2021",
+    "journal-title": "Hous. Stud."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0099",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kholodilin, Konstantin A., Sebastian Kohl, Artem Korzhenevych, and Linus Pfeiffer. 2021. “The Hidden Homeownership Welfare State: an International Long-Term Perspective on the Tax Treatment of Homeowners.” DIW Berlin Discussion Paper 1972.",
+    "DOI": "10.2139/ssrn.3924791"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0100",
+    "article-title": "Do Rent Controls and Other Tenancy Regulations Affect New Construction? Some Answers from Long-Run Historical Evidence",
+    "author": "Kholodilin",
+    "year": "2022",
+    "journal-title": "Int. J. Housing Policy"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0101",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.eeh.2021.101398",
+    "article-title": "Housing Rent Dynamics and Rent Regulation in St. Petersburg (1880–1917)",
+    "volume": "81",
+    "author": "Kholodilin",
+    "year": "2021",
+    "journal-title": "Explor. Econ. Hist."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0102",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kholodilin, Konstantin A., Fernando A. López, David Rey Blanco, and Pelayo González Arbués. 2022. “Lessons from an Aborted Second-Generation Rent Control in Catalonia.” DIW Berlin Discussion Paper No. 2008.",
+    "DOI": "10.2139/ssrn.4159469"
+   },
+   {
+    "issue": "14",
+    "key": "10.1016/j.jhe.2024.101983_bib0103",
+    "doi-asserted-by": "crossref",
+    "first-page": "3218",
+    "DOI": "10.1177/0042098016669464",
+    "article-title": "The Market Value of Energy Efficiency in Buildings and the Mode of Tenure",
+    "volume": "54",
+    "author": "Kholodilin",
+    "year": "2017",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0104",
+    "doi-asserted-by": "crossref",
+    "first-page": "421",
+    "DOI": "10.1016/j.jue.2005.03.002",
+    "article-title": "The Effect of Rent Control on Commute Times",
+    "volume": "58",
+    "author": "Krol",
+    "year": "2005",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0105",
+    "first-page": "79",
+    "article-title": "Effects of Vacancy Decontrol on Berkeley Rental Housing",
+    "volume": "21",
+    "author": "Lambie-Hanson",
+    "year": "2008",
+    "journal-title": "Berkeley Planning Journal"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0106",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1007/s10901-008-9127-8",
+    "article-title": "Geographic and Dynamic Heterogeneity of Home Ownership",
+    "volume": "24",
+    "author": "Lauridsen",
+    "year": "2009",
+    "journal-title": "J. Housing and the Built Environ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0107",
+    "article-title": "Rent Control and Rent Decontrol in British Columbia: a Case Study of the Vancouver Rental Market, 1974 to 1989",
+    "author": "Lazzarin",
+    "year": "1990",
+    "journal-title": "University of British Columbia"
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.jhe.2024.101983_bib0108",
+    "doi-asserted-by": "crossref",
+    "first-page": "2047",
+    "DOI": "10.1080/0042098992539",
+    "article-title": "The Effects of Local Growth Controls on Regional Housing Production and Population Redistribution in California",
+    "volume": "36",
+    "author": "Levine",
+    "year": "1999",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0109",
+    "doi-asserted-by": "crossref",
+    "first-page": "140",
+    "DOI": "10.1080/01944369008975755",
+    "article-title": "Who Benefits from Rent Control? Effects on Tenants in Santa Monica, California",
+    "volume": "56",
+    "author": "Levine",
+    "year": "1990",
+    "journal-title": "J. American Planning Assoc."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0110",
+    "first-page": "135",
+    "article-title": "Rent Regulation and New Construction: with a Focus on Sweden 1995–2001",
+    "volume": "10",
+    "author": "Lind",
+    "year": "2003",
+    "journal-title": "Swedish Econ. Policy Rev."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0111",
+    "doi-asserted-by": "crossref",
+    "first-page": "389",
+    "DOI": "10.1080/14036096.2015.1053981",
+    "article-title": "The Effect of Rent Regulations and Contract Structure on Renovation: a Theoretical Analysis of the Swedish System",
+    "volume": "32",
+    "author": "Lind",
+    "year": "2015",
+    "journal-title": "Housing, Theory and Society"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0112",
+    "doi-asserted-by": "crossref",
+    "first-page": "167",
+    "DOI": "10.1080/14616710600787718",
+    "article-title": "Market Rents and Economic Segregation: evidence from a Natural Experiment",
+    "volume": "6",
+    "author": "Lind",
+    "year": "2006",
+    "journal-title": "European J. Housing Policy"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0113",
+    "doi-asserted-by": "crossref",
+    "first-page": "14",
+    "DOI": "10.1016/0094-1190(87)90047-7",
+    "article-title": "The Effect of Rent Control on the Distribution of Income Among New York City Renters",
+    "volume": "22",
+    "author": "Linneman",
+    "year": "1987",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0114",
+    "series-title": "PhD thesis",
+    "author": "Lyytikäinen",
+    "year": "2008"
+   },
+   {
+    "issue": "350",
+    "key": "10.1016/j.jhe.2024.101983_bib0115",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.2307/2232134",
+    "article-title": "The 1974 Rent Act — Some Short Run Supply Effects",
+    "volume": "88",
+    "author": "MacLennan",
+    "year": "1978",
+    "journal-title": "The Econ. J."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0116",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.3406/ecop.2020.8270",
+    "article-title": "Encadrement Des Loyers à Paris: les Logements à Petites Pièces Plus Contraints Que Les Autres",
+    "volume": "217",
+    "author": "Malard",
+    "year": "2020",
+    "journal-title": "Economie Prevision"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0117",
+    "first-page": "209",
+    "article-title": "Housing Prices, Externalities, and Regulation in US Metropolitan Areas",
+    "volume": "7",
+    "author": "Malpezzi",
+    "year": "1996",
+    "journal-title": "J. Housing Res."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2024.101983_bib0118",
+    "doi-asserted-by": "crossref",
+    "first-page": "773",
+    "DOI": "10.1016/S0166-0462(98)00021-0",
+    "article-title": "Welfare Analysis of Rent Control with Side Payments: a Natural Experiment in Cairo, Egypt",
+    "volume": "28",
+    "author": "Malpezzi",
+    "year": "1998",
+    "journal-title": "Reg. Sci. Urban. Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0119",
+    "doi-asserted-by": "crossref",
+    "first-page": "39",
+    "DOI": "10.1016/0197-3975(93)90003-U",
+    "article-title": "Measuring the Urban Policy Environment: an Exploratory Analysis Using Rent Controls",
+    "volume": "17",
+    "author": "Malpezzi",
+    "year": "1993",
+    "journal-title": "Habitat. Int."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0120",
+    "unstructured": "Malpezzi, Stephen, and Vinod Tewari. 1991. “Costs and Benefits of Rent Regulation in Bangalore, India.” World Bank, Infrastructure and Urban Development Department Discussion paper 82."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0122",
+    "doi-asserted-by": "crossref",
+    "first-page": "81",
+    "DOI": "10.2307/3146095",
+    "article-title": "The Effect of Rent Control on the Price of Rental Housing: an Hedonic Approach",
+    "volume": "60",
+    "author": "Marks",
+    "year": "1984",
+    "journal-title": "Land. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0123",
+    "series-title": "Master's thesis",
+    "author": "McClure",
+    "year": "1978"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0124",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Mengle, David L. 1985. “Logit analysis of the effect of rent control on housing quality.” Working Paper 85-06. Federal Reserve Bank of Richmond.",
+    "DOI": "10.2139/ssrn.2123480"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0125",
+    "series-title": "VfS Annual Conference 2018 (Freiburg, Breisgau): Digital Economy",
+    "article-title": "Empirics on the Causal Effects of Rent Control in Germany",
+    "author": "Mense",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0126",
+    "article-title": "Rent Control, Market Segmentation, and Misallocation: causal Evidence from a Large-Scale Policy Intervention",
+    "author": "Mense",
+    "year": "2022",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0127",
+    "unstructured": "Mildner, Gerard C.S. 1991. “An Economic Analysis of Rent Regulation in New York City: a Sample Selection Approach.” PhD thesis, New York University."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0128",
+    "article-title": "Estimating the Cost of First-Generation Rent Control in Italy: the Case of Florence, 1950–1963",
+    "author": "Mixon",
+    "year": "2023",
+    "journal-title": "Manuscript"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0129",
+    "unstructured": "Monràs, Joan, and José Garcia Montalvo. 2022. “The Effect of Second Generation Rent Controls: new Evidence from Catalonia.” Universitat Pompeu Fabra Economics Working Papers 1836."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2024.101983_bib0130",
+    "doi-asserted-by": "crossref",
+    "first-page": "1114",
+    "DOI": "10.1086/261917",
+    "article-title": "The Effect of Rent Control on Housing Quality Change: a Longitudinal Analysis",
+    "volume": "101",
+    "author": "Moon",
+    "year": "1993",
+    "journal-title": "J. Political Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0131",
+    "series-title": "PhD thesis",
+    "author": "Moorhouse",
+    "year": "1969"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0132",
+    "doi-asserted-by": "crossref",
+    "first-page": "93",
+    "DOI": "10.2307/1056228",
+    "article-title": "Optimal Housing Maintenance Under Rent Control",
+    "volume": "39",
+    "author": "Moorhouse",
+    "year": "1972",
+    "journal-title": "South. Econ. J."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0133",
+    "article-title": "Rent Control and Neighborhood Income. Evidence from Vienna, Austria",
+    "author": "Morawetz",
+    "year": "2023",
+    "journal-title": "Manuscript"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0134",
+    "series-title": "29th Annual European Real Estate Society Conference",
+    "article-title": "PARIS2019: the Impact of Rent Control on the Parisian Rental Market",
+    "author": "Morin",
+    "year": "2023"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0135",
+    "doi-asserted-by": "crossref",
+    "first-page": "542",
+    "DOI": "10.1016/S0094-1190(02)00502-8",
+    "article-title": "Rent Control and Tenancy Duration",
+    "volume": "52",
+    "author": "Munch",
+    "year": "2002",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0136",
+    "doi-asserted-by": "crossref",
+    "first-page": "601",
+    "DOI": "10.1111/j.1465-7295.1991.tb00850.x",
+    "article-title": "Analyzing Rent Control: the Case of Los Angeles",
+    "volume": "29",
+    "author": "Murray",
+    "year": "1991",
+    "journal-title": "Econ. Inq."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0137",
+    "doi-asserted-by": "crossref",
+    "first-page": "127",
+    "DOI": "10.1006/juec.1995.1025",
+    "article-title": "Increased Duration and Sample Attrition in New York City's Rent Controlled Sector",
+    "volume": "38",
+    "author": "Nagy",
+    "year": "1995",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0138",
+    "doi-asserted-by": "crossref",
+    "first-page": "64",
+    "DOI": "10.1006/juec.1996.2014",
+    "article-title": "Do Vacancy Decontrol Provisions Undo Rent Control?",
+    "volume": "42",
+    "author": "Nagy",
+    "year": "1997",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0139",
+    "first-page": "805",
+    "article-title": "Impact of Rent Control on Property Tax Base in India: an Empirical Analysis",
+    "volume": "19",
+    "author": "Nath",
+    "year": "1984",
+    "journal-title": "Econ. Polit. Wkly."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0140",
+    "first-page": "1",
+    "article-title": "Exploring Rent Pressure Zones: ireland's Recent Rent Control Regime",
+    "author": "O'Toole",
+    "year": "2022",
+    "journal-title": "Int. J. Housing Policy"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0141",
+    "article-title": "Price Regulation, Inflation, and Nominal Rigidity in Housing Rents",
+    "volume": "52",
+    "author": "O'Toole",
+    "year": "2021",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2024.101983_bib0142",
+    "doi-asserted-by": "crossref",
+    "first-page": "1081",
+    "DOI": "10.1086/259959",
+    "article-title": "An Econometric Analysis of Rent Control",
+    "volume": "80",
+    "author": "Olsen",
+    "year": "1972",
+    "journal-title": "J. Political Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0143",
+    "first-page": "20",
+    "article-title": "An Empirical Study of the Lagos State Rent Edict of 1997",
+    "volume": "31",
+    "author": "Oni",
+    "year": "2008",
+    "journal-title": "J. Nigerian Institution of Estate Surveyors and Valuers"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0144",
+    "article-title": "The Consequences of the Swedish Rent Control System on Labor Income: evidence from a Randomized Apartment Lottery",
+    "volume": "221",
+    "author": "Öst",
+    "year": "2023",
+    "journal-title": "J. Public Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0145",
+    "doi-asserted-by": "crossref",
+    "first-page": "353",
+    "DOI": "10.1016/j.jpolmod.2014.01.002",
+    "article-title": "Household Allocation and Spatial Distribution in a Market Under (\"Soft\") Rent Control",
+    "volume": "36",
+    "author": "Öst",
+    "year": "2014",
+    "journal-title": "J. Policy. Model."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0146",
+    "first-page": "443",
+    "article-title": "The End of Oslo's Rent Control: impact on Rent Level",
+    "volume": "38",
+    "author": "Oust",
+    "year": "2018",
+    "journal-title": "Econ. Bulletin"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0147",
+    "doi-asserted-by": "crossref",
+    "first-page": "433",
+    "DOI": "10.1080/19491247.2017.1336876",
+    "article-title": "The Removal of Rent Control and Its Impact on Search and Mismatching Costs: evidence from Oslo",
+    "volume": "18",
+    "author": "Oust",
+    "year": "2018",
+    "journal-title": "Int. J. Housing Policy"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0148",
+    "series-title": "Los Angeles: USC Dornsife Program For Environmental and Regional Equity",
+    "article-title": "Rent Matters: what Are the Impacts of Rent Stabilization Measures?",
+    "author": "Pastor",
+    "year": "2018"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0149",
+    "doi-asserted-by": "crossref",
+    "first-page": "350",
+    "DOI": "10.1016/0094-1190(84)90008-1",
+    "article-title": "Distributional Aspects of Public Rental Housing and Rent Control Policies in Spain",
+    "volume": "15",
+    "author": "Peña",
+    "year": "1984",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0150",
+    "unstructured": "Pollakowski, Henry O. 1997. “The Effects of Rent Deregulation in New York City.” MIT Center for Real Estate Working Paper."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0151",
+    "series-title": "Rent Control and Housing Investment: Evidence from Deregulation in Cambridge, Massachusetts",
+    "author": "Pollakowski",
+    "year": "2003"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0152",
+    "doi-asserted-by": "crossref",
+    "first-page": "89",
+    "DOI": "10.2307/3325115",
+    "article-title": "Does Rent Control Cause Homelessness? Taking the Claim Seriously",
+    "volume": "9",
+    "author": "Quigley",
+    "year": "1990",
+    "journal-title": "J. Policy Anal. Manag."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0153",
+    "first-page": "446",
+    "article-title": "Rent Regulation and Housing-Market Dynamics",
+    "volume": "82",
+    "author": "Rapaport",
+    "year": "1992",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0154",
+    "doi-asserted-by": "crossref",
+    "first-page": "107",
+    "DOI": "10.1016/1051-1377(92)90011-E",
+    "article-title": "Rent Regulation in New York City: simulating Decontrol Options",
+    "volume": "2",
+    "author": "Roistacher",
+    "year": "1992",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0155",
+    "unstructured": "Rubaszek, Michał, David Stenvall, and Gazi Salah Uddin. 2023. “Rental Market Structure and Housing Dynamics: an IPVAR Investigation.” Unpublished manuscript."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0156",
+    "series-title": "The Rent Control Debate",
+    "article-title": "Direct Effects of Undermaintenance and Deterioration",
+    "author": "Rydell",
+    "year": "1985"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0157",
+    "first-page": "1",
+    "article-title": "Supply Side Effects of the Berlin Rent Freeze",
+    "author": "Sagner",
+    "year": "2022",
+    "journal-title": "Int. J. Housing Policy"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0158",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1787/eco_studies-v2011-1-en",
+    "article-title": "Residential Mobility and Public Policy in OECD Countries",
+    "volume": "2011",
+    "author": "Sánchez",
+    "year": "2011",
+    "journal-title": "OECD J.: Econ. Studies"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0159",
+    "first-page": "1",
+    "article-title": "An Analysis of the Impact of Rent Control on New York City Housing",
+    "author": "Schweitzer",
+    "year": "2023",
+    "journal-title": "Comput. Stat."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0160",
+    "series-title": "Housing Markets and Household Behavior in Japan",
+    "first-page": "77",
+    "article-title": "Effects of Systems and Regulations on Residential Mobility",
+    "author": "Seko",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0161",
+    "first-page": "38",
+    "article-title": "Real Estate Valuation Under Rent Control: the Case of Santa Monica",
+    "volume": "9",
+    "author": "Shulman",
+    "year": "1981",
+    "journal-title": "J. American Real Estate and Urban Econ. Assoc."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0162",
+    "unstructured": "Silveira, Ricardo, and Stephen Malpezzi. 1991. “Welfare Analysis of Rent Control in Brazil the Case of Rio de Janeiro.” World Bank Report INU 83."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0163",
+    "doi-asserted-by": "crossref",
+    "first-page": "38",
+    "DOI": "10.1016/j.jhe.2005.09.004",
+    "article-title": "Household Mobility in New York City's Regulated Rental Housing Market",
+    "volume": "15",
+    "author": "Simmons-Mosley",
+    "year": "2006",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0164",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1016/j.jue.2006.06.004",
+    "article-title": "Out of Control: what Can We Learn from the End of Massachusetts Rent Control?",
+    "volume": "61",
+    "author": "Sims",
+    "year": "2007",
+    "journal-title": "J. Urban. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0165",
+    "article-title": "Rent Control Rationing and Community Composition: evidence from Massachusetts",
+    "volume": "11",
+    "author": "Sims",
+    "year": "2011",
+    "journal-title": "B e J. Econom. Anal. Policy."
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.jhe.2024.101983_bib0166",
+    "doi-asserted-by": "crossref",
+    "first-page": "1988",
+    "DOI": "10.1177/0042098012470390",
+    "article-title": "Rent Control and Misallocation",
+    "volume": "50",
+    "author": "Skak",
+    "year": "2013",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0167",
+    "doi-asserted-by": "crossref",
+    "first-page": "217",
+    "DOI": "10.1007/BF00658918",
+    "article-title": "An Economic Assessment of Rent Controls: the Ontario Experience",
+    "volume": "1",
+    "author": "Smith",
+    "year": "1988",
+    "journal-title": "The J. Real Estate Finance and Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0168",
+    "doi-asserted-by": "crossref",
+    "first-page": "93",
+    "DOI": "10.1111/1540-6229.00234",
+    "article-title": "Rent Controls in Ontario: roofs or Ceilings?",
+    "volume": "9",
+    "author": "Smith",
+    "year": "1981",
+    "journal-title": "Real Estate Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0169",
+    "unstructured": "St. John, Michael. 1990. “The Impact of Rent Controls on Property Value.” UC Berkeley Fisher Center Working Papers."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.101983_bib0171",
+    "first-page": "41",
+    "article-title": "Rent Control's Impact on the Community Tax Base",
+    "volume": "45",
+    "author": "Sternlieb",
+    "year": "1980",
+    "journal-title": "J. Property Manag."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0172",
+    "doi-asserted-by": "crossref",
+    "first-page": "125",
+    "DOI": "10.2307/3146818",
+    "article-title": "The Distribution of Tenant Benefits from Rent Control in Urban Jordan",
+    "volume": "64",
+    "author": "Struyk",
+    "year": "1988",
+    "journal-title": "Land. Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0173",
+    "first-page": "111",
+    "article-title": "Distribution Impact of Rent Control on Seoul Market Rents During the COVID-19",
+    "volume": "21",
+    "author": "Sung",
+    "year": "2023",
+    "journal-title": "유통과학연구 (JDS)"
+   },
+   {
+    "issue": "11–12",
+    "key": "10.1016/j.jhe.2024.101983_bib0174",
+    "doi-asserted-by": "crossref",
+    "first-page": "2165",
+    "DOI": "10.1016/j.jpubeco.2004.11.003",
+    "article-title": "Rent Control and Unemployment Duration",
+    "volume": "89",
+    "author": "Svarer",
+    "year": "2005",
+    "journal-title": "J. Public Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0175",
+    "unstructured": "Tan, Ruoyun. 2021. “Effects of Rent Regulation on Housing Quality: evidence from Manhattan.” University of Chicago Master of Arts Thesis."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0176",
+    "unstructured": "Teitz, Michael B. 1994. “Strict Rent Control in Small California Cities: an Analysis of 1990 Census Data.” UC Berkeley Fisher Center Working Papers."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0177",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Thomschke, Lorenz. 2016. “Distributional Price Effects of Rent Controls in Berlin: when Expectation Meets Reality.” CAWM discussion paper No. 89.",
+    "DOI": "10.15396/eres2016_32"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0178",
+    "doi-asserted-by": "crossref",
+    "first-page": "e892",
+    "DOI": "10.1111/geer.12195",
+    "article-title": "Regional Impact of the German Rent Brake",
+    "volume": "20",
+    "author": "Thomschke",
+    "year": "2019",
+    "journal-title": "Ger. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0179",
+    "article-title": "An Analysis of Rent Control Ordinances in California",
+    "author": "Thornberg",
+    "year": "2016",
+    "journal-title": "Beacon Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0180",
+    "doi-asserted-by": "crossref",
+    "first-page": "485",
+    "DOI": "10.1080/01944369108975522",
+    "article-title": "Scapegoating Rent Control a Reply",
+    "volume": "57",
+    "author": "Tucker",
+    "year": "1991",
+    "journal-title": "J. American Planning Assoc."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0181",
+    "first-page": "11",
+    "article-title": "A Review of Empirical Evidence on the Costs and Benefits of Rent Control",
+    "volume": "10",
+    "author": "Turner",
+    "year": "2003",
+    "journal-title": "Swedish Econ. Policy Rev."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0182",
+    "series-title": "Housing Market Impacts of Rent Control: The Washington, DC Experience",
+    "author": "Turner",
+    "year": "1990"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0183",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Vandrei, Lars. 2018. “Does Regulation Discourage Investors? Sales Price Effects of Rent Controls in Germany.” Ifo Working Paper No. 262.",
+    "DOI": "10.15396/eres2018_321"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2024.101983_bib0184",
+    "doi-asserted-by": "crossref",
+    "first-page": "535",
+    "DOI": "10.1080/00420988520080891",
+    "article-title": "The Short-Run Supply of Housing Services Under Rent Control",
+    "volume": "22",
+    "author": "Vitaliano",
+    "year": "1985",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.101983_bib0185",
+    "doi-asserted-by": "crossref",
+    "first-page": "635",
+    "DOI": "10.1108/IJHMA-12-2019-0118",
+    "article-title": "A New Measure of Private Rental Market Regulation Index and Its Effects on Housing Rents",
+    "volume": "13",
+    "author": "Weber",
+    "year": "2020",
+    "journal-title": "Int. J. Housing Markets and Anal."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0186",
+    "doi-asserted-by": "crossref",
+    "first-page": "277",
+    "DOI": "10.1007/BF00658921",
+    "article-title": "The Experience with Rent Control in Israel: from Rental Housing to Condominiums",
+    "volume": "1",
+    "author": "Werczberger",
+    "year": "1988",
+    "journal-title": "The J. Real Estate Finance and Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.101983_bib0187",
+    "doi-asserted-by": "crossref",
+    "first-page": "337",
+    "DOI": "10.1080/02673039708720900",
+    "article-title": "Home Ownership and Rent Control in Switzerland",
+    "volume": "12",
+    "author": "Werczberger",
+    "year": "1997",
+    "journal-title": "Hous. Stud."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0188",
+    "doi-asserted-by": "crossref",
+    "first-page": "105",
+    "DOI": "10.1108/17538271111137903",
+    "article-title": "Rent Control and Vacancies in Sweden",
+    "volume": "4",
+    "author": "Wilhelmsson",
+    "year": "2011",
+    "journal-title": "Int. J. Housing Markets and Anal."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.101983_bib0189",
+    "doi-asserted-by": "crossref",
+    "first-page": "241",
+    "DOI": "10.1080/00420989020080201",
+    "article-title": "An Econometric and Cultural Analysis of Rent Control in Kumasi, Ghana",
+    "volume": "27",
+    "author": "Willis",
+    "year": "1990",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0190",
+    "series-title": "Invisible City: Poverty, Housing, and New Urbanism",
+    "article-title": "Pros and Cons of Rent Control",
+    "author": "Ye",
+    "year": "2008"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.101983_bib0191",
+    "article-title": "Affordable Regulation: new York City Rent Stabilization as Housing Affordability Policy",
+    "author": "Zapatka",
+    "year": "2022",
+    "journal-title": "City and Community"
+   }
+  ],
+  "container-title": [
+   "Journal of Housing Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1051137724000020?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1051137724000020?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     20
+    ]
+   ],
+   "date-time": "2025-10-20T06:15:33Z",
+   "timestamp": 1760940933000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1051137724000020"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "references-count": 187,
+  "alternative-id": [
+   "S1051137724000020"
+  ],
+  "URL": "https://doi.org/10.1016/j.jhe.2024.101983",
+  "relation": {},
+  "ISSN": [
+   "1051-1377"
+  ],
+  "issn-type": [
+   {
+    "value": "1051-1377",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Rent control effects through the lens of empirical research: An almost complete review of the literature",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Housing Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jhe.2024.101983",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2024 The Author(s). Published by Elsevier Inc.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "101983"
+ }
+}

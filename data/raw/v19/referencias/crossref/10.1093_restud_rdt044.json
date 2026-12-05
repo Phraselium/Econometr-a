@@ -1,0 +1,606 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T08:02:48Z",
+   "timestamp": 1796371368877,
+   "version": "4.11.3"
+  },
+  "reference-count": 44,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "The Review of Economic Studies"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     4,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1093/restud/rdt044",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2013,
+     11,
+     25
+    ]
+   ],
+   "date-time": "2013-11-25T21:48:52Z",
+   "timestamp": 1385416132000
+  },
+  "page": "608-650",
+  "source": "Crossref",
+  "is-referenced-by-count": 1296,
+  "title": [
+   "Inference on Treatment Effects after Selection among High-Dimensional Controls"
+  ],
+  "prefix": "10.1093",
+  "volume": "81",
+  "author": [
+   {
+    "given": "A.",
+    "family": "Belloni",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "V.",
+    "family": "Chernozhukov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.",
+    "family": "Hansen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "286",
+  "published-online": {
+   "date-parts": [
+    [
+     2013,
+     11,
+     24
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "1_47348885",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1198/jbes.2009.07333",
+    "volume": "29",
+    "year": "2011",
+    "journal-title": "JOURNAL OF BUSINESS ECONOM STATIST"
+   },
+   {
+    "key": "5_47348886",
+    "doi-asserted-by": "crossref",
+    "first-page": "384",
+    "DOI": "10.1214/09-EJS521",
+    "volume": "4",
+    "year": "2010",
+    "journal-title": "ELECTRONIC JOURNAL OF STATISTICS"
+   },
+   {
+    "key": "6_39422061",
+    "doi-asserted-by": "crossref",
+    "first-page": "253",
+    "DOI": "10.1007/s00365-007-9003-x",
+    "volume": "28",
+    "year": "2008",
+    "journal-title": "CONSTRUCTIVE APPROXIMATION"
+   },
+   {
+    "key": "7_47348887",
+    "doi-asserted-by": "crossref",
+    "first-page": "2369",
+    "DOI": "10.3982/ECTA9626",
+    "volume": "80",
+    "year": "2012",
+    "ISSN": "https://id.crossref.org/issn/0012-9682",
+    "issn-type": "print"
+   },
+   {
+    "key": "8_41306560",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.1214/10-AOS827",
+    "volume": "39",
+    "year": "2011",
+    "journal-title": "ANN STATIST"
+   },
+   {
+    "key": "10_47348888",
+    "doi-asserted-by": "crossref",
+    "first-page": "521",
+    "DOI": "10.3150/11-BEJ410",
+    "volume": "19",
+    "year": "2013",
+    "journal-title": "BERNOULLI"
+   },
+   {
+    "issue": "4",
+    "key": "16_41306552",
+    "doi-asserted-by": "publisher",
+    "first-page": "791",
+    "DOI": "10.1093/biomet/asr043",
+    "volume": "98",
+    "year": "2011",
+    "journal-title": "Biometrika",
+    "ISSN": "https://id.crossref.org/issn/0006-3444",
+    "issn-type": "print"
+   },
+   {
+    "key": "18_47348889",
+    "doi-asserted-by": "crossref",
+    "first-page": "1705",
+    "DOI": "10.1214/08-AOS620",
+    "volume": "37",
+    "year": "2009",
+    "journal-title": "ANNALS OF STATISTICS"
+   },
+   {
+    "key": "19_35426005",
+    "doi-asserted-by": "crossref",
+    "first-page": "2313",
+    "DOI": "10.1214/009053606000001523",
+    "volume": "35",
+    "year": "2007",
+    "journal-title": "ANN STATIST"
+   },
+   {
+    "key": "21_37514870",
+    "doi-asserted-by": "crossref",
+    "first-page": "138",
+    "DOI": "10.1016/j.jeconom.2009.09.023",
+    "volume": "155",
+    "year": "2010",
+    "ISSN": "https://id.crossref.org/issn/0304-4076",
+    "issn-type": "print"
+   },
+   {
+    "key": "22_47348890",
+    "first-page": "5559",
+    "volume": "6",
+    "year": "2007",
+    "journal-title": "HANDBOOK OF ECONOMETRICS"
+   },
+   {
+    "key": "23_47348891",
+    "doi-asserted-by": "crossref",
+    "first-page": "46",
+    "DOI": "10.1016/j.jeconom.2009.02.002",
+    "volume": "152",
+    "year": "2009",
+    "ISSN": "https://id.crossref.org/issn/0304-4076",
+    "issn-type": "print"
+   },
+   {
+    "key": "24_47348892",
+    "doi-asserted-by": "crossref",
+    "first-page": "277",
+    "DOI": "10.3982/ECTA7888",
+    "volume": "80",
+    "year": "2012",
+    "ISSN": "https://id.crossref.org/issn/0012-9682",
+    "issn-type": "print"
+   },
+   {
+    "key": "26_47348893",
+    "doi-asserted-by": "crossref",
+    "first-page": "30",
+    "DOI": "10.1006/jmva.1994.1032",
+    "volume": "50",
+    "year": "1994",
+    "journal-title": "J MULTIVARIATE ANAL"
+   },
+   {
+    "issue": "2",
+    "key": "27_38387079",
+    "doi-asserted-by": "publisher",
+    "first-page": "379",
+    "DOI": "10.1162/00335530151144050",
+    "volume": "116",
+    "year": "2001",
+    "journal-title": "The Quarterly Journal of Economics",
+    "ISSN": "https://id.crossref.org/issn/0033-5533",
+    "issn-type": "print"
+   },
+   {
+    "issue": "1",
+    "key": "28_38386368",
+    "doi-asserted-by": "publisher",
+    "first-page": "425",
+    "DOI": "10.1162/qjec.2008.123.1.425",
+    "volume": "123",
+    "year": "2008",
+    "journal-title": "The Quarterly Journal of Economics",
+    "ISSN": "https://id.crossref.org/issn/0033-5533",
+    "issn-type": "print"
+   },
+   {
+    "key": "30_41451787",
+    "doi-asserted-by": "crossref",
+    "first-page": "1348",
+    "DOI": "10.1198/016214501753382273",
+    "volume": "96",
+    "year": "2001",
+    "journal-title": "JOURNAL OF AMERICAN STATISTICAL ASSOCIATION"
+   },
+   {
+    "issue": "1",
+    "key": "32_38386366",
+    "doi-asserted-by": "publisher",
+    "first-page": "407",
+    "DOI": "10.1162/qjec.2008.123.1.407",
+    "volume": "123",
+    "year": "2008",
+    "journal-title": "The Quarterly Journal of Economics",
+    "ISSN": "https://id.crossref.org/issn/0033-5533",
+    "issn-type": "print"
+   },
+   {
+    "key": "33_25109387",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1080/00401706.1993.10485033",
+    "volume": "35",
+    "year": "1993",
+    "journal-title": "Technometrics",
+    "ISSN": "https://id.crossref.org/issn/0040-1706",
+    "issn-type": "print"
+   },
+   {
+    "key": "35_26858265",
+    "doi-asserted-by": "crossref",
+    "first-page": "315",
+    "DOI": "10.2307/2998560",
+    "volume": "66",
+    "year": "1998",
+    "ISSN": "https://id.crossref.org/issn/0012-9682",
+    "issn-type": "print"
+   },
+   {
+    "key": "36_47348894",
+    "first-page": "60",
+    "volume": "21",
+    "year": "2005",
+    "journal-title": "ECONOMETRIC THEORY"
+   },
+   {
+    "key": "38_30483691",
+    "doi-asserted-by": "crossref",
+    "first-page": "1865",
+    "DOI": "10.1016/S1573-4463(99)03012-6",
+    "volume": "3",
+    "year": "1999",
+    "journal-title": "HANDBOOK OF LABOR ECONOMICS"
+   },
+   {
+    "key": "39_35077643",
+    "doi-asserted-by": "crossref",
+    "first-page": "261",
+    "DOI": "10.1111/1467-937X.00044",
+    "volume": "65",
+    "year": "1998",
+    "journal-title": "REV ECONOM STUD"
+   },
+   {
+    "key": "40_26136475",
+    "doi-asserted-by": "crossref",
+    "first-page": "1161",
+    "DOI": "10.1111/1468-0262.00442",
+    "volume": "71",
+    "year": "2003",
+    "ISSN": "https://id.crossref.org/issn/0012-9682",
+    "issn-type": "print"
+   },
+   {
+    "key": "41_47348895",
+    "doi-asserted-by": "crossref",
+    "first-page": "587",
+    "DOI": "10.1214/009053607000000875",
+    "volume": "36",
+    "year": "2008",
+    "journal-title": "THE ANNALS OF STATISTICS"
+   },
+   {
+    "key": "42_47348896",
+    "doi-asserted-by": "crossref",
+    "first-page": "2282",
+    "DOI": "10.1214/09-AOS781",
+    "volume": "38",
+    "year": "2010",
+    "journal-title": "ANN STATIST"
+   },
+   {
+    "key": "43_26031975",
+    "doi-asserted-by": "crossref",
+    "first-page": "4",
+    "DOI": "10.1162/003465304323023651",
+    "volume": "86",
+    "year": "2004",
+    "journal-title": "The review of economics and statistics",
+    "ISSN": "https://id.crossref.org/issn/0034-6535",
+    "issn-type": "print"
+   },
+   {
+    "key": "44_47348897",
+    "doi-asserted-by": "crossref",
+    "first-page": "2167",
+    "DOI": "10.1214/aop/1068646382",
+    "volume": "31",
+    "year": "2003",
+    "journal-title": "ANN PROBAB"
+   },
+   {
+    "key": "45_47348898",
+    "doi-asserted-by": "crossref",
+    "first-page": "15",
+    "DOI": "10.1016/0167-7152(92)90231-S",
+    "volume": "13",
+    "year": "1992",
+    "journal-title": "STATIST PROBAB LETT"
+   },
+   {
+    "key": "46_47348899",
+    "doi-asserted-by": "crossref",
+    "first-page": "139",
+    "DOI": "10.1002/jae.3950030205",
+    "volume": "3",
+    "year": "1988",
+    "journal-title": "JOURNAL OF APLPIED ECONOMETRICS"
+   },
+   {
+    "key": "48_47348900",
+    "first-page": "338",
+    "volume": "24",
+    "year": "2008",
+    "journal-title": "ECONOMETRIC THEORY"
+   },
+   {
+    "key": "49_47348901",
+    "first-page": "319",
+    "volume": "24",
+    "year": "2008",
+    "journal-title": "ECONOMETRIC THEORY"
+   },
+   {
+    "key": "50_26836918",
+    "doi-asserted-by": "crossref",
+    "first-page": "305",
+    "DOI": "10.1016/0304-4076(85)90158-7",
+    "volume": "29",
+    "year": "1985",
+    "ISSN": "https://id.crossref.org/issn/0304-4076",
+    "issn-type": "print"
+   },
+   {
+    "key": "51_47348902",
+    "first-page": "2246",
+    "volume": "37",
+    "year": "2009",
+    "journal-title": "ANNALS OF STATISTICS"
+   },
+   {
+    "key": "52_47348903",
+    "doi-asserted-by": "crossref",
+    "first-page": "1411",
+    "DOI": "10.1111/j.1468-0262.2007.00798.x",
+    "volume": "75",
+    "year": "2007",
+    "ISSN": "https://id.crossref.org/issn/0012-9682",
+    "issn-type": "print"
+   },
+   {
+    "key": "53_39023768",
+    "doi-asserted-by": "crossref",
+    "first-page": "147",
+    "DOI": "10.1016/S0304-4076(97)00011-0",
+    "volume": "79",
+    "year": "1997",
+    "ISSN": "https://id.crossref.org/issn/0304-4076",
+    "issn-type": "print"
+   },
+   {
+    "key": "54_47348904",
+    "first-page": "1",
+    "volume": "41",
+    "year": "1979",
+    "journal-title": "SANKHYA"
+   },
+   {
+    "key": "55_47786819",
+    "first-page": "1",
+    "volume": "71",
+    "year": "2009",
+    "journal-title": "SANKHYX"
+   },
+   {
+    "key": "56_27213106",
+    "doi-asserted-by": "crossref",
+    "first-page": "931",
+    "DOI": "10.2307/1912705",
+    "volume": "56",
+    "year": "1988",
+    "ISSN": "https://id.crossref.org/issn/0012-9682",
+    "issn-type": "print"
+   },
+   {
+    "key": "57_47348906",
+    "doi-asserted-by": "crossref",
+    "first-page": "122",
+    "DOI": "10.1080/01621459.1995.10476494",
+    "volume": "90",
+    "year": "1995",
+    "journal-title": "J AMER STATIST ASSOC"
+   },
+   {
+    "key": "58_47348907",
+    "doi-asserted-by": "crossref",
+    "first-page": "567",
+    "DOI": "10.1111/j.1467-9469.2004.00407.x",
+    "volume": "31",
+    "year": "2004",
+    "journal-title": "SCAND J STATIST"
+   },
+   {
+    "key": "61_40449059",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1111/j.2517-6161.1996.tb02080.x",
+    "volume": "58",
+    "year": "1996",
+    "journal-title": "J ROY STATIST SOC SER B"
+   },
+   {
+    "key": "62_47348908",
+    "doi-asserted-by": "crossref",
+    "first-page": "614",
+    "DOI": "10.1214/009053607000000929",
+    "volume": "36",
+    "year": "2008",
+    "journal-title": "ANNALS OF STATISTICS"
+   },
+   {
+    "key": "63_41306569",
+    "doi-asserted-by": "crossref",
+    "first-page": "299",
+    "DOI": "10.1214/aoms/1177700291",
+    "volume": "36",
+    "year": "1965",
+    "journal-title": "ANN MATH STATIST"
+   }
+  ],
+  "container-title": [
+   "The Review of Economic Studies"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://academic.oup.com/restud/article-pdf/81/2/608/18394034/rdt044.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     20
+    ]
+   ],
+   "date-time": "2024-05-20T06:46:53Z",
+   "timestamp": 1716187613000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://academic.oup.com/restud/article-lookup/doi/10.1093/restud/rdt044"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     11,
+     24
+    ]
+   ]
+  },
+  "references-count": 44,
+  "journal-issue": {
+   "issue": "2",
+   "published-online": {
+    "date-parts": [
+     [
+      2014,
+      4,
+      24
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2014,
+      4,
+      1
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1093/restud/rdt044",
+  "relation": {},
+  "ISSN": [
+   "0034-6527",
+   "1467-937X"
+  ],
+  "issn-type": [
+   {
+    "value": "0034-6527",
+    "type": "print"
+   },
+   {
+    "value": "1467-937X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     11,
+     24
+    ]
+   ]
+  }
+ }
+}

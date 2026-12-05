@@ -1,0 +1,714 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2026-11-19T14:03:06Z",
+   "timestamp": 1795096986943,
+   "version": "4.10.3"
+  },
+  "reference-count": 100,
+  "publisher": "Wiley",
+  "issue": "5",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       7,
+       8
+      ]
+     ],
+     "date-time": "2025-07-08T00:00:00Z",
+     "timestamp": 1751932800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Regional Science"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    We study the impact of the 2015 mass arrival of refugees in Germany on housing rents. Using data on county‐level refugee populations and offers of flats for rent from Germany's leading online property broker\n                    <jats:italic>ImmobilienScout24</jats:italic>\n                    , we find strong and robust evidence in DiD and IV regressions that refugee immigration adversely affected rental price growth. Additional explorations into native (German) mobility responses, related housing market metrics, and regional effect heterogeneity by prevalence of anti‐refugee crimes, crimes against natives involving refugee suspects, neighborhood (1 km grid) characteristics, and local exposure to different types of refugee housing suggest that perceptions of refugee immigration as a (source of) disamenity are major drivers of our findings.\n                  </jats:p>",
+  "DOI": "10.1111/jors.70002",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     8
+    ]
+   ],
+   "date-time": "2025-07-08T06:19:23Z",
+   "timestamp": 1751955563000
+  },
+  "page": "1269-1302",
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+   "Immigration and Housing Rents: Short‐Run Effects of the 2015 Refugee Crisis in Germany"
+  ],
+  "prefix": "10.1111",
+  "volume": "65",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-6033-9442",
+    "authenticated-orcid": false,
+    "given": "Kathleen Kürschner",
+    "family": "Rauck",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of St. Gallen and Swiss Finance Institute (SFI) St. Gallen Switzerland"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9943-0662",
+    "authenticated-orcid": false,
+    "given": "Michael",
+    "family": "Kvasnicka",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Otto von Guericke University Magdeburg, Magdeburg, RWI ‐ Leibniz Institute for Economic Research, Essen, IZA Bonn Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     8
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_9_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.regsciurbeco.2014.01.001"
+   },
+   {
+    "key": "e_1_2_9_3_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Adams Z. andK.Blickle.2018. “Immigration and the Displacement of Incumbent Households.” Working Papers of Finance no. 2018/8 University of St. Gallen.",
+    "DOI": "10.2139/ssrn.3131519"
+   },
+   {
+    "key": "e_1_2_9_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/00036846.2010.548788"
+   },
+   {
+    "key": "e_1_2_9_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.worlddev.2023.106228"
+   },
+   {
+    "key": "e_1_2_9_6_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhe.2021.101761"
+   },
+   {
+    "key": "e_1_2_9_7_1",
+    "volume-title": "The Nature of Prejudice",
+    "author": "Allport G.",
+    "year": "1954"
+   },
+   {
+    "key": "e_1_2_9_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2020.103296"
+   },
+   {
+    "key": "e_1_2_9_9_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Balkan B. E. O.Tok H.Torun andS.Tumen.2018. “Immigration Housing Rents and Residential Segregation: Evidence From Syrian Refugees in Turkey.” IZA Discussion Paper Series No. 11611.",
+    "DOI": "10.2139/ssrn.3205899"
+   },
+   {
+    "key": "e_1_2_9_10_1",
+    "unstructured": "BAMF.2015. “Bundesamt in Zahlen 2014.” Bundesamt für Migration und Flüchtlinge Referat 124 Nürnberg."
+   },
+   {
+    "key": "e_1_2_9_11_1",
+    "unstructured": "BAMF.2016a. “Bundesamt in Zahlen 2015.” Bundesamt für Migration und Flüchtlinge Referat 119‐Statistik Nürnberg."
+   },
+   {
+    "key": "e_1_2_9_12_1",
+    "unstructured": "BAMF.2016b. “FAQ: Ankunftsnachweis für Asylsuchende.” Bundesamt für Migration und Flüchtlinge:http://www.bamf.de/DE/Infothek/FragenAntworten/AnkunftsnachweisAsylsuchende/ankunftsnachweis-asylsuchende-node.html."
+   },
+   {
+    "key": "e_1_2_9_13_1",
+    "unstructured": "BAMF.2016c. “The stages of the German Asylum Procedure.” Bundesamt für Migration und Flüchtlinge Nürnberg."
+   },
+   {
+    "key": "e_1_2_9_14_1",
+    "unstructured": "BAMF.2017. “Bundesamt in Zahlen 2016.” Bundesamt für Migration und Flüchtlinge Referat 02‐Statistik Nürnberg."
+   },
+   {
+    "key": "e_1_2_9_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2017.02.002"
+   },
+   {
+    "key": "e_1_2_9_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11943-012-0125-7"
+   },
+   {
+    "key": "e_1_2_9_17_1",
+    "unstructured": "BBC.2007. “Migrant Boat Missing off Malta.” BBC NEWS.https://www.bbc.co.uk/2/hi/europe6692547.stm."
+   },
+   {
+    "key": "e_1_2_9_18_1",
+    "unstructured": "BBC.2009. “Hundreds Feared Drowned off Libya.” BBC NEWS.https://www.bbc.co.uk/2/hi/africa/7973322.stm."
+   },
+   {
+    "key": "e_1_2_9_19_1",
+    "unstructured": "BBC.2011. “Scores of Migrants Missing as Boat Capsizes off Italy.” BBC NEWS:https://www.bbc.com/news/world-europe-12982923."
+   },
+   {
+    "key": "e_1_2_9_20_1",
+    "unstructured": "BBC.2015a. “Abandoned Migrant Ship Ezadeen Reaches Italy.” BBC NEWS.https://www.bbc.com/news/world-europe-30653742."
+   },
+   {
+    "key": "e_1_2_9_21_1",
+    "unstructured": "BBC.2015b. “Hundreds of Migrants Killed in New Mediterranean Tragedy Says UN.” BBC NEWS.https://www.bbc.com/news/world-europe-31414009."
+   },
+   {
+    "key": "e_1_2_9_22_1",
+    "unstructured": "BBC.2015c. “Mediterranean Migrants: Hundreds Feared Dead After Boat Capsizes.” BBC NEWS.https://www.bbc.com/news/world-europe-12982923."
+   },
+   {
+    "key": "e_1_2_9_23_1",
+    "unstructured": "Blume G. M.Brost T.Hildebrandt et al.2016. “The Night Germany Lost Control.” Zeit Online:https://www.zeit.de/gesellschaft/2016-08/refugees-open-border-policy-september-2015-angela-merkel."
+   },
+   {
+    "key": "e_1_2_9_24_1",
+    "unstructured": "BMI.2015. “Bundesregierung beschließt Ankunftsnachweis.” Press Release.https://www.bmi.bund.de/SharedDocs/pressemitteilungen/DE/2015/12/kabinett-beschliesst-gesetzentwurf-zum-datenaustauschverbesserungsgesetz.html."
+   },
+   {
+    "key": "e_1_2_9_25_1",
+    "unstructured": "BMI.2016a. “26.438 Asylanträge im Monat November: Die Zahl der Asylanträge sinkt weiter.” Press Release.https://www.bmi.bund.de/SharedDocs/pressemitteilungen/DE/2016/12/asylantraege-november-2016.html."
+   },
+   {
+    "key": "e_1_2_9_26_1",
+    "unstructured": "BMI.2016b. “890.000 Asylsuchende im Jahr 2015.” Press Release.https://www.bmi.bund.de/SharedDocs/pressemitteilungen/DE/2016/09/asylsuchende-2015.html."
+   },
+   {
+    "key": "e_1_2_9_27_1",
+    "unstructured": "BMI.2017. “280.000 Asylsuchende im Jahr 2016.” Press Release.https://www.bmi.bund.de/SharedDocs/pressemitteilungen/DE/2017/01/asylantraege-2016.html."
+   },
+   {
+    "key": "e_1_2_9_28_1",
+    "unstructured": "bpb.2018. “Zahlen zu Asyl in Deutschland.” Bundeszentrale für politische Bildung.https://www.bpb.de/gesellschaft/migration/flucht/218788/zahlen-zu-asyl-in-deutschland."
+   },
+   {
+    "key": "e_1_2_9_29_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1540-6229.12151"
+   },
+   {
+    "issue": "6",
+    "key": "e_1_2_9_30_1",
+    "first-page": "609",
+    "article-title": "Rwi‐Geo‐Grid: Socio‐Economic Data on Grid Level",
+    "volume": "238",
+    "author": "Breidenbach P.",
+    "year": "2018",
+    "journal-title": "Journal of Economics and Statistics"
+   },
+   {
+    "key": "e_1_2_9_31_1",
+    "unstructured": "Bundestag.2015a. “Proteste gegen und Übergriffe auf Flüchtlingsunterkünfte.” Drucksache: 18/3964 18/4821."
+   },
+   {
+    "key": "e_1_2_9_32_1",
+    "unstructured": "Bundestag.2015b. “Rechtliche und praktische Folgen der Verzögerung bei der Registrierung neu eingereister Asylbewerberinnen und Asylbewerber.” Drucksache 18/4581."
+   },
+   {
+    "key": "e_1_2_9_33_1",
+    "unstructured": "Bundestag.2016a. “Proteste gegen und Übergriffe auf Flüchtlingsunterkünfte.” Drucksache: 18/7465 18/8379."
+   },
+   {
+    "key": "e_1_2_9_34_1",
+    "unstructured": "Bundestag.2016b. “Unklare Rechtslage infolge verzögerter Asylantragstellungen.” Drucksache 18/7834."
+   },
+   {
+    "key": "e_1_2_9_35_1",
+    "unstructured": "Burger R. andR.Stoldt.2015. “Registrierung von Flüchtlingen: Behörden im Handbetrieb.” FAZ.http://www.faz.net/aktuell/politik/fluechtlingskrise/registrierung-von-fluechtlingen-behoerden-im-handbetrieb-13848196.html."
+   },
+   {
+    "key": "e_1_2_9_36_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/209979"
+   },
+   {
+    "key": "e_1_2_9_37_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhe.2019.101658"
+   },
+   {
+    "key": "e_1_2_9_38_1",
+    "unstructured": "Daldrup T.2016. “Flüchtlingskrise: Das Jahr das Deutschland veränderte.” Zeit Online:https://www.zeit.de/politik/ausland/2016-03/fluechtlingskrise-deutschland-bilanz-fluechtlingspolitik-zaesur."
+   },
+   {
+    "key": "e_1_2_9_39_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/01944369208975808"
+   },
+   {
+    "key": "e_1_2_9_40_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/BF03399433"
+   },
+   {
+    "key": "e_1_2_9_41_1",
+    "unstructured": "Destatis.2015. “Households in Owner‐Occupied Property and Rented Dwellings in Germany in 2014.”https://www.destatis.de/EN/FactsFigures/SocietyState/IncomeConsumptionLivingConditions/Housing/Tables/Tables_HouseholdsInOwnerOccupiedPropertyFormer.html."
+   },
+   {
+    "key": "e_1_2_9_42_1",
+    "unstructured": "Destatis.2016. “Sozialleistungen: Leistungen an Asylbewerber.” Fachserie 13/Reihe 7 Wiesbaden."
+   },
+   {
+    "key": "e_1_2_9_43_1",
+    "unstructured": "Destatis.2018. “FAQ: Erlaubt die Datenqualität des Ausländerzentralregisters verlässliche Zahlen zu Schutzsuchenden?”https://www.destatis.de/DE/ZahlenFakten/GesellschaftStaat/Bevoelkerung/MigrationIntegration/FAQ/DatenqualitaetSchutzsuchende.html."
+   },
+   {
+    "key": "e_1_2_9_44_1",
+    "unstructured": "Dewast L. andA.Chaturvedi.2015. “Refugee Crisis: Innovative Ways Germans are Welcoming Them.” abc NEWS.https://abcnews.go.com/International/refugee-crisis-germans-welcoming/story?id=33589179."
+   },
+   {
+    "key": "e_1_2_9_45_1",
+    "unstructured": "Die Zeit.2015. “Bundesamt für Migration und Flüchtlinge: Bamf vermutet 290.000 unregistrierte Flüchtlinge in Deutschland.” Zeit Online.https://www.zeit.de/gesellschaft/zeitgeschehen/2015-09/fluechtlinge-bamf-zahlen-nicht-registrierte-fluechtlinge."
+   },
+   {
+    "key": "e_1_2_9_46_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/jeg/lbac005"
+   },
+   {
+    "key": "e_1_2_9_47_1",
+    "unstructured": "ECHO.2015. “Echo Factsheet: Syria Crisis.” Humanitarian Aid and Civil Protection European Commision.https://reliefweb.int/report/syrian-arab-republic/echo-factsheet-syria-crisis-march-2015."
+   },
+   {
+    "key": "e_1_2_9_48_1",
+    "unstructured": "ECRE.2015. “Germany: Halt on Dublin Procedures for Syrians.” European Council on Refugees and Exiles.https://www.asylumineurope.org/news/24-08-2015/germany-halt-dublin-procedures-syrians."
+   },
+   {
+    "key": "e_1_2_9_49_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/sjpe.12273"
+   },
+   {
+    "key": "e_1_2_9_50_1",
+    "unstructured": "Erhardt A.2015. “Die Rolle der (sozialen) Medien in der Flüchtlingsdebatte.” FAZ.https://www.traineesinsights.maisberger.de/die-rolle-der-sozialen-medien-in-der-fluechtlingsdebatte.html."
+   },
+   {
+    "key": "e_1_2_9_51_1",
+    "unstructured": "European Council.2016. “EU‐Turkey Statement 18 March 2016.” Press Release 144/16.https://www.consortium.europa.eu/en/press/press-releases/2016/03/18/eu-turkey-statement/."
+   },
+   {
+    "key": "e_1_2_9_52_1",
+    "unstructured": "Fabricius M.2016. “Das Müssen Sie über die Mietpreisbremse Wissen.” Die Welt.https://www.welt.de/finanzen/immobilien/article138840347/Das-muessen-Sie-ueber-die-Mietpreisbremse-wissen.html."
+   },
+   {
+    "key": "e_1_2_9_53_1",
+    "unstructured": "Faigle P. L.Frehse J.Stahnke P.Blickle andS.Venohr.2016. “Refugee Routes: The New Deadly Paths to Europe.” Zeit Online.https://www.zeit.de/politik/ausland/2016-04/refugees-routes-europe-mediterranean-sea."
+   },
+   {
+    "key": "e_1_2_9_54_1",
+    "unstructured": "Federal Government.2015a. “Fragen und Antworten zu Flucht und Asyl.”http://www.bundesregierung.de/Content/DE/_Anlagen/2015/09/2015-10-01-faq-flucht-und-asyl.pdf?_blob=publicationFile&v=3."
+   },
+   {
+    "key": "e_1_2_9_55_1",
+    "unstructured": "Federal Government.2015b. “Sommerpressekonferenz von Bundeskanzlerin Merkel.” Thema: Aktuelle Themen der Innen‐ und Außenpolitik. Press Conference Transcript From 31.08.2015.https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/sommerpressekonferenz-von-bundeskanzlerin-merkel-848300."
+   },
+   {
+    "key": "e_1_2_9_56_1",
+    "unstructured": "Federal Government.2016. “EASY und Asylantrag ‐ Das ist der Unterschied.”https://www.bundesregierung.de/Content/DE/Artikel/2016/05/2016-05-24-easy-asylantrag-unterschied.html."
+   },
+   {
+    "key": "e_1_2_9_57_1",
+    "unstructured": "FOCUS.2015a. “Bundesländer Prüfen Rechtslage: Enteignung Erlaubt! Wann der Staat Vermietern Flüchtlinge Aufzwingen darf.” FOCUS Online.https://www.focus.de/immobilien/mieten/zwangsvermietung-enteignung-wann-der-staat-vermietern-fluechtlingen-aufzwingen-darf_id_4951598.html."
+   },
+   {
+    "key": "e_1_2_9_58_1",
+    "unstructured": "FOCUS.2015b. “Wertminderung bei Immobilien: Anwalt fordert: Entschädigt die Anwohner rund um Flüchtlingswohnheime!” FOCUS Online.https://www.focus.de/immobilien/bauen/fluechtlingsunterkuenfte-in-hamburg-anwalt-fordert-entschaedigt-die-anwohner-an-fluechtlingsheimen_id_5056216.html."
+   },
+   {
+    "key": "e_1_2_9_59_1",
+    "unstructured": "Frondel M. G.Kussel S.Sommer andC.Vance.2019. “Local Cost for Global Benefit: The Case of Wind Turbines.” Ruhr Economic Papers No. 791 RWI ‐ Leibniz Institute for Economic Research."
+   },
+   {
+    "key": "e_1_2_9_60_1",
+    "unstructured": "Georgi S. andP.Barkow.2010. “Wohnimmobilien‐Indizes: Vergleich Deutschland ‐ Großbritannien.” ZIA Project Report."
+   },
+   {
+    "key": "e_1_2_9_61_1",
+    "unstructured": "German Federal Social Insurance Authority.2016. “Königsteiner Schlüssel.” German Federal Social Insurance Authority.https://www.bundesversicherungsamt.de/fileadmin/redaktion/Ausgleichfonds/Koenigsteiner_Schluessel_2015.pdf."
+   },
+   {
+    "key": "e_1_2_9_62_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/02673037.2024.2334822"
+   },
+   {
+    "key": "e_1_2_9_63_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/jors.12010"
+   },
+   {
+    "key": "e_1_2_9_64_1",
+    "unstructured": "GWK.2017. “Finanzierung von Wissenschaft und Forschung: Königsteiner Schlüssel.”https://www.gwk-bonn.de/themen/finanzierung-von-wissenschaft-und-forschung/koenigsteiner-schluessel/."
+   },
+   {
+    "key": "e_1_2_9_65_1",
+    "unstructured": "Haller M.2017. “Die ‘Flüchtlingskrise’ in den Medien: Tagesaktueller Journalismus zwischen Meinung und Information.” OBS‐arbeitsheft 93 Otto Brenner Stiftung."
+   },
+   {
+    "key": "e_1_2_9_66_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2657496"
+   },
+   {
+    "key": "e_1_2_9_67_1",
+    "unstructured": "Haufe.2016. “Kappungsgrenze für Wohnraum in Bayern neu geregelt.”https://www.haufe.de/immobilien/verwalterpraxis/kappungsgrenze-fuer-wohnraum-in-bayern-neu-geregelt_idesk_PI9865_HI9163652.html."
+   },
+   {
+    "key": "e_1_2_9_68_1",
+    "unstructured": "Heising P.2015. “Umdenken angesichts der Flüchtlingswelle! Neue Standards und mehr soziale Effizienz ‐ auch bei der Angemessenheit von Unterkunftskosten.” empirica paper no. 229."
+   },
+   {
+    "key": "e_1_2_9_69_1",
+    "unstructured": "Hewitt G.2016. “Cologne Attacks' Profound Impact on Europe.” BBC NEWS.https://www.bbc.com/news/world-europe-35261988."
+   },
+   {
+    "key": "e_1_2_9_70_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-658-09736-3"
+   },
+   {
+    "key": "e_1_2_9_71_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Huang Y. andM.Kvasnicka.2019. “Immigration and Crimes Against Natives: The 2015 Refugee Crisis in Germany.” IZA Discussion Paper No. 12469.",
+    "DOI": "10.2139/ssrn.3427607"
+   },
+   {
+    "key": "e_1_2_9_72_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/1536867X1601600209"
+   },
+   {
+    "key": "e_1_2_9_73_1",
+    "unstructured": "ImmobilienScout24.2017. “Deutschlands größter Immobilienmarkt.” Scout24 Media.https://www.immobilienscout24.de/werbung/scout24media/plattformen/immobilienscout24.html."
+   },
+   {
+    "key": "e_1_2_9_74_1",
+    "unstructured": "Kather T.2015. “‘Das Duell’ Buschkowsky will Flüchtlinge in Wohngebieten.” n‐tv.http://www.n-tv.de/politik/Buschkowsky-will-Fluechtlinge-in-Wohngebieten-article16519256.html."
+   },
+   {
+    "key": "e_1_2_9_75_1",
+    "unstructured": "Keijzer N. andB.Schraven.2015. “Europa sollte sich nicht beschweren.” Zeit Online.https://www.zeit.de/politik/2015-11/migration-fluechtlinge-deutschland-europa."
+   },
+   {
+    "key": "e_1_2_9_76_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-658-12061-0"
+   },
+   {
+    "key": "e_1_2_9_77_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhe.2020.101712"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_2_9_78_1",
+    "first-page": "91",
+    "article-title": "Immigration and Housing Rents in Canada: A Panel Data Analysis",
+    "volume": "20",
+    "author": "Latif E.",
+    "year": "2015",
+    "journal-title": "Economic Issues"
+   },
+   {
+    "key": "e_1_2_9_79_1",
+    "unstructured": "Laufer B.2015. “Flüchtlinge: Hamburgs Gut Betuchte Viertel Bekommen Heime.” Zeit Online.https://www.zeit.de/hamburg/stadtleben/2015-06/fluechtlinge-zahlen-unterkuenfte-buergerproteste."
+   },
+   {
+    "key": "e_1_2_9_80_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pone.0199923"
+   },
+   {
+    "key": "e_1_2_9_81_1",
+    "unstructured": "Microm Consumer Marketing.2016. “Datenhandbuch: Arbeitsunterlagen für Microm MARKET & GEO.” microm GmbH Neuss."
+   },
+   {
+    "key": "e_1_2_9_82_1",
+    "unstructured": "Middelhoff P.2015. “Flüchtlingsprognose: Sechs Gründe für die steigenden Flüchtlingszahlen.” Zeit Online.https://www.zeit.de/politik/deutschland/2015-08/fluechtlinge-prognose-deutschland-europa/komplettansicht."
+   },
+   {
+    "key": "e_1_2_9_83_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhe.2017.01.002"
+   },
+   {
+    "key": "e_1_2_9_84_1",
+    "unstructured": "Ottaviano G. I. andG.Peri.2007. “The Effects of Immigration on U.S. Wages and Rents: A General Equilibrium Approach.” InMigration Impact Assessment: New Horizons edited byP.Nijkamp J.Poot andM.Sahin 107–146.Edward Elgar Publishing Ltd."
+   },
+   {
+    "key": "e_1_2_9_85_1",
+    "unstructured": "PRO ASYL and AAF.2018. “Chronik Flüchtlingsfeindlicher Vorfälle.”https://www.mut-gegen-rechte-gewalt.de/service/chronik-vorfaelle?field_bundesland_tid."
+   },
+   {
+    "key": "e_1_2_9_86_1",
+    "unstructured": "Psotta M.2015. “Flüchtlingskrise Verschärft den Wohnungsmangel.” FAZ:http://www.faz.net/aktuell/wirtschaft/immobilien-fluechtlingskrise-verschaerft-den-wohnungsmangel-13967867.html."
+   },
+   {
+    "key": "e_1_2_9_87_1",
+    "unstructured": "RWI and microm.2017a. “Socio‐Economic Data on Grid Level (Wave 5).” House Type. RWI‐GEO‐GRID. Version: 1. RWI ‐ Leibniz Institute for Economic Research.http://fdz.rwi-essen.de/doi-detail/id-107807micromhaustypv5.html."
+   },
+   {
+    "key": "e_1_2_9_88_1",
+    "unstructured": "RWI and microm.2017b. “Socio‐Economic Data on Grid Level (Wave 5).” Share of Foreigners. RWI‐GEO‐GRID. Version: 1. RWI ‐ Leibniz Institute for Economic Research.http://fdz.rwi-essen.de/doi-detail/id-107807micromauslaenderv5.html."
+   },
+   {
+    "key": "e_1_2_9_89_1",
+    "unstructured": "RWI and microm.2017c. “Socio‐Economic Data on Grid Level (Wave 5).” Unemployment Rate. RWI‐GEO‐GRID. Version: 1. RWI ‐ Leibniz Institute for Economic Research.http://fdz.rwi-essen.de/doi-detail/id-107807micromalqv5.html."
+   },
+   {
+    "key": "e_1_2_9_90_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "1393",
+    "DOI": "10.1111/ecoj.12158",
+    "article-title": "Immigration and House Prices in the UK",
+    "volume": "125",
+    "author": "Sá F.",
+    "year": "2014",
+    "journal-title": "Economic Journal"
+   },
+   {
+    "key": "e_1_2_9_91_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/003465303322369687"
+   },
+   {
+    "key": "e_1_2_9_92_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2006.07.004"
+   },
+   {
+    "issue": "2",
+    "key": "e_1_2_9_93_1",
+    "first-page": "169",
+    "article-title": "Immigration and the Neighborhood",
+    "volume": "3",
+    "author": "Saiz A.",
+    "year": "2011",
+    "journal-title": "Economic Policy"
+   },
+   {
+    "key": "e_1_2_9_94_1",
+    "unstructured": "Scheer U.2017. “Wie Medien über die Flüchtlingskrise berichteten.” FAZ.https://www.faz.net/aktuell/feuilleton/debatten/fluechtlingskrise-so-berichten-die-medien-15115172-p2.html."
+   },
+   {
+    "key": "e_1_2_9_95_1",
+    "unstructured": "Stoldt T.‐R.2014. “Wenn die Asylbewerber ins Villenviertel ziehen.” Die Welt.http://www.welt.de/regionales/nrw/article132660320/Wenn-die-Asylbewerber-ins-Villenviertel-ziehen.html."
+   },
+   {
+    "key": "e_1_2_9_96_1",
+    "unstructured": "Sueddeutsche Zeitung.2015. “Reaktionen zur Flüchtlingsaufnahme: Deutschland verdient Nachahmung.” Süddeutsche Zeitung.https://www.sueddeutsche.de/politik/reaktionen-zur-fluechtlingsaufnamhme-deutschland-verdient-nachahmung-1.2637250."
+   },
+   {
+    "key": "e_1_2_9_97_1",
+    "unstructured": "The Irish Times.2015. Germany Will Not Stop Anyone From Seeking Asylum Says Merkel.https://www.irishtimes.com/news/world/europe/germany-will-not-stop-anyone-from-seeking-asylum-says-merkel-1.2341629."
+   },
+   {
+    "key": "e_1_2_9_98_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.p20161065"
+   },
+   {
+    "key": "e_1_2_9_99_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11146-024-09988-x"
+   },
+   {
+    "issue": "10",
+    "key": "e_1_2_9_100_1",
+    "first-page": "653",
+    "article-title": "Wohnraum für Flüchtlinge: Nicht Vorschnell Handeln!",
+    "volume": "95",
+    "author": "Suntum U.",
+    "year": "2015",
+    "journal-title": "Wirtschaftsdienst"
+   },
+   {
+    "key": "e_1_2_9_101_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.regsciurbeco.2019.02.003"
+   }
+  ],
+  "container-title": [
+   "Journal of Regional Science"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jors.70002",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     11
+    ]
+   ],
+   "date-time": "2025-11-11T05:52:44Z",
+   "timestamp": 1762840364000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jors.70002"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     8
+    ]
+   ]
+  },
+  "references-count": 100,
+  "journal-issue": {
+   "issue": "5",
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      11
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1111/jors.70002"
+  ],
+  "URL": "https://doi.org/10.1111/jors.70002",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0022-4146",
+   "1467-9787"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-4146",
+    "type": "print"
+   },
+   {
+    "value": "1467-9787",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     8
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2025-03-02",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-06-20",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-07-08",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

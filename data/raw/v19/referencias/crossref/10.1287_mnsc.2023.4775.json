@@ -1,0 +1,352 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2026-10-12T03:08:12Z",
+   "timestamp": 1791774492048,
+   "version": "4.3.4"
+  },
+  "reference-count": 23,
+  "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
+  "issue": "3",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Management Science"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "abstract": "<jats:p> In 2020, Berlin introduced a rigorous rent-control policy responding to soaring prices by capping rents: the Mietendeckel (rent freeze). The German Constitutional Court revoked the policy only one year later. Although successful in lowering rents during its duration, the consequences for Berlin’s rental market and close-by markets are per se not clear. This article evaluates the short-term causal supply-side effects in terms of prices, quantities, and landlords’ strategic behavior. We develop a theoretical framework capturing the key features of first-generation rent control policies and Berlin-specific aspects. Using a rich pool of detailed rent advertisements, predictions are tested, and further empirical causal inference techniques are applied for comparing price trajectories of dwellings inside and outside the policy’s scope. Mechanically, advertised rents drop significantly upon the policy’s enactment. A substantial rent gap along Berlin’s administrative border emerges, and rapidly growing rents in Berlin’s (unregulated) adjacent municipalities are observed. Landlords started adopting a hedging strategy insuring themselves against the risk of contractually long-term fixed low rents following a potentially unconstitutional law. Whereas this hedge was beneficial for landlords, the risk was completely borne by tenants. Moreover, the number of available properties for rent dropped significantly, a share of which appears to be permanently lost for the rental sector. This hampers a successful housing search for first-time renters and people moving within the city. Overall, negative consequences for renters appear to outweigh positive ones. </jats:p><jats:p> This paper was accepted by Victoria Ivashina, finance. </jats:p><jats:p> Funding: This research benefits from funding by the FNR Luxembourg National Research Fund [CORE Grant 3886] (ASSESS) and the OeNB Anniversary Fund [Grant 18767] (LocHouse). M. Fongoni further thanks the Department of Economics at the University of Strathclyde for support and acknowledges funding from the French government under the “France 2030” investment plan managed by the French National Research Agency [Reference ANR-17-EURE-0020] and from the Excellence Initiative of Aix-Marseille University - A*MIDEX. </jats:p><jats:p> Supplemental Material: The online appendix and data are available at https://doi.org/10.1287/mnsc.2023.4775 . </jats:p>",
+  "DOI": "10.1287/mnsc.2023.4775",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     22
+    ]
+   ],
+   "date-time": "2023-05-22T10:13:25Z",
+   "timestamp": 1684750405000
+  },
+  "page": "1901-1923",
+  "source": "Crossref",
+  "is-referenced-by-count": 17,
+  "title": [
+   "Forward to the Past: Short-Term Effects of the Rent Freeze in Berlin"
+  ],
+  "prefix": "10.1287",
+  "volume": "70",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-7322-2072",
+    "authenticated-orcid": false,
+    "given": "Anja M.",
+    "family": "Hahn",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Vienna University of Economics and Business, 1020 Vienna, Austria;"
+     },
+     {
+      "name": "DataScience Service GmbH, 1070 Vienna, Austria;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7165-0228",
+    "authenticated-orcid": false,
+    "given": "Konstantin A.",
+    "family": "Kholodilin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "DIW Berlin, 10117 Berlin, Germany;"
+     },
+     {
+      "name": "National Research University Higher School of Economics, St. Petersburg 190121, Russia;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2526-3838",
+    "authenticated-orcid": false,
+    "given": "Sofie R.",
+    "family": "Waltl",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Vienna University of Economics and Business, 1020 Vienna, Austria;"
+     },
+     {
+      "name": "Luxembourg Institute of Socio-Economic Research, 4366 Esch-Belval Esch-sur-Alzette, Luxembourg;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7096-2107",
+    "authenticated-orcid": false,
+    "given": "Marco",
+    "family": "Fongoni",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Aix Marseille Univ, CNRS, AMSE, 13001 Marseille, France"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "109",
+  "reference": [
+   {
+    "key": "B1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.21799/frbp.wp.2019.28"
+   },
+   {
+    "key": "B2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/jep.9.1.99"
+   },
+   {
+    "issue": "1",
+    "key": "B3",
+    "first-page": "89",
+    "volume": "10",
+    "author": "Arnott R",
+    "year": "2003",
+    "journal-title": "Swedish Econom. Policy Rev."
+   },
+   {
+    "key": "B5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1287/mnsc.21.8.883"
+   },
+   {
+    "key": "B6",
+    "volume-title": "Handbook on Residential Property Prices Indices (RPPIs).",
+    "author": "de Haan J",
+    "year": "2013"
+   },
+   {
+    "key": "B8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.20181289"
+   },
+   {
+    "key": "B9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1006/juec.1999.2163"
+   },
+   {
+    "key": "B10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/pol.20130064"
+   },
+   {
+    "key": "B11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2021.103333"
+   },
+   {
+    "key": "B12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/000282803769206188"
+   },
+   {
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/app.20150076"
+   },
+   {
+    "issue": "2",
+    "key": "B14",
+    "first-page": "117",
+    "volume": "8",
+    "author": "Hahn AM",
+    "year": "2021",
+    "journal-title": "DIW Wochenbericht"
+   },
+   {
+    "key": "B16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdr043"
+   },
+   {
+    "key": "B17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/17535069.2016.1212251"
+   },
+   {
+    "key": "B18",
+    "first-page": "45",
+    "volume": "1",
+    "author": "Kholodilin KA",
+    "year": "2017",
+    "journal-title": "Der Landkreis"
+   },
+   {
+    "key": "B20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/10511482.2020.1789889"
+   },
+   {
+    "key": "B22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.eeh.2021.101398"
+   },
+   {
+    "key": "B26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1540-6229.12255"
+   },
+   {
+    "key": "B27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7208/chicago/9780226533575.003.0007"
+   },
+   {
+    "key": "B29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/260169"
+   },
+   {
+    "key": "B30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jpubeco.2019.104079"
+   },
+   {
+    "key": "B31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/3001913"
+   },
+   {
+    "key": "B32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1108/IJHMA-10-2015-0066"
+   }
+  ],
+  "container-title": [
+   "Management Science"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.2023.4775",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     12
+    ]
+   ],
+   "date-time": "2024-03-12T08:10:53Z",
+   "timestamp": 1710231053000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4775"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "references-count": 23,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1287/mnsc.2023.4775"
+  ],
+  "URL": "https://doi.org/10.1287/mnsc.2023.4775",
+  "relation": {},
+  "ISSN": [
+   "0025-1909",
+   "1526-5501"
+  ],
+  "issn-type": [
+   {
+    "value": "0025-1909",
+    "type": "print"
+   },
+   {
+    "value": "1526-5501",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  }
+ }
+}

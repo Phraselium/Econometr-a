@@ -1,0 +1,136 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T22:59:45Z",
+   "timestamp": 1796425185786,
+   "version": "4.11.3"
+  },
+  "reference-count": 0,
+  "publisher": "JSTOR",
+  "issue": "4",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Econometrica"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1982,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.2307/1912775",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     7,
+     5
+    ]
+   ],
+   "date-time": "2006-07-05T13:16:28Z",
+   "timestamp": 1152105388000
+  },
+  "page": "1029",
+  "source": "Crossref",
+  "is-referenced-by-count": 9975,
+  "title": [
+   "Large Sample Properties of Generalized Method of Moments Estimators"
+  ],
+  "prefix": "10.2307",
+  "volume": "50",
+  "author": [
+   {
+    "given": "Lars Peter",
+    "family": "Hansen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1121",
+  "container-title": [
+   "Econometrica"
+  ],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     17
+    ]
+   ],
+   "date-time": "2018-04-17T18:33:31Z",
+   "timestamp": 1523990011000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.jstor.org/stable/1912775?origin=crossref"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1982,
+     7
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "4",
+   "published-print": {
+    "date-parts": [
+     [
+      1982,
+      7
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.2307/1912775",
+  "relation": {},
+  "ISSN": [
+   "0012-9682"
+  ],
+  "issn-type": [
+   {
+    "value": "0012-9682",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1982,
+     7
+    ]
+   ]
+  }
+ }
+}

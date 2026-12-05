@@ -1,0 +1,480 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     22
+    ]
+   ],
+   "date-time": "2026-11-22T17:48:31Z",
+   "timestamp": 1795369711875,
+   "version": "4.10.3"
+  },
+  "posted": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "group-title": "SSRN",
+  "reference-count": 39,
+  "publisher": "Elsevier BV",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "abstract": "<jats:p>Residency by Investment programs have become integral to contemporary migration policies, providing a distinct pathway for individuals to acquire a new legal status through financial investments. In this paper, we study the extent to which \"golden visas\" impact real estate housing markets. Using the population of transactions records from 2007 to 2019, we analyse the introduction of the Golden Visa Program in Portugal in 2012. We first present descriptive bunching evidence around the 500,000 threshold, revealing potential price distortions. Merging the transaction data to property tax records, we then conduct a difference-in-differences analysis assessing the golden visa impact on the discrepancy between transaction prices and fiscal values. This analysis uncovers a \"Golden Visa Premium,\" where transaction prices exceed fiscal values by an average of around 38,000 at the investment threshold, indicating a more than 10% price increase in high-end housing prices. Finally, survey data from the Portuguese population indicates widespread support for ending the program, particularly among the elderly, educated residents in Lisbon.</jats:p>",
+  "DOI": "10.2139/ssrn.4761334",
+  "type": "posted-content",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     18
+    ]
+   ],
+   "date-time": "2024-03-18T07:07:44Z",
+   "timestamp": 1710745664000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+   "All that Glitters? Golden Visas and Real Estate"
+  ],
+  "prefix": "10.2139",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-3291-554X",
+    "authenticated-orcid": true,
+    "given": "João",
+    "family": "Pereira dos Santos",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kristina",
+    "family": "Strohmaier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "crossref",
+    "first-page": "45",
+    "DOI": "10.1016/j.regsciurbeco.2014.01.001",
+    "article-title": "Don't stand so close to me: the urban impact of immigration",
+    "volume": "45",
+    "author": "A Accetturo",
+    "year": "2014",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "ref2",
+    "author": "A Alstadsaeter",
+    "year": "2022",
+    "journal-title": "Increasing cross-border ownership of real estate: Evidence from Norway"
+   },
+   {
+    "key": "ref3",
+    "author": "A Alstadsaeter",
+    "year": "2022",
+    "journal-title": "Who owns o?shore real estate? evidence from Dubai"
+   },
+   {
+    "key": "ref4",
+    "author": "A B Azevedo",
+    "year": "2023",
+    "journal-title": "Bar�metro da habita��o"
+   },
+   {
+    "issue": "3",
+    "key": "ref5",
+    "doi-asserted-by": "crossref",
+    "first-page": "532",
+    "DOI": "10.1016/j.jfineco.2018.07.010",
+    "article-title": "Home away from home? Foreign demand and London house prices",
+    "volume": "130",
+    "author": "C Badarinza",
+    "year": "2018",
+    "journal-title": "Journal of Financial Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref6",
+    "doi-asserted-by": "crossref",
+    "first-page": "23",
+    "DOI": "10.1287/mksc.2020.1227",
+    "article-title": "The e?ect of home-sharing on house prices and rents: Evidence from airbnb",
+    "volume": "40",
+    "author": "K Barron",
+    "year": "2021",
+    "journal-title": "Marketing Science"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2022.103774",
+    "article-title": "The virus that devastated tourism: The impact of covid-19 on the housing market",
+    "volume": "95",
+    "author": "M Batalha",
+    "year": "2022",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "ref8",
+    "doi-asserted-by": "crossref",
+    "first-page": "157",
+    "DOI": "10.1093/restud/rdx032",
+    "article-title": "Housing market responses to transaction taxes: Evidence from notches and stimulus in the UK",
+    "volume": "85",
+    "author": "M C Best",
+    "year": "2018",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "key": "ref9",
+    "author": "J Bomare",
+    "year": "2022",
+    "journal-title": "Will we ever be able to track o?shore wealth? Evidence from the o?shore real estate market in the UK"
+   },
+   {
+    "key": "ref10",
+    "author": "L Brillaud",
+    "year": "2018",
+    "journal-title": "Europen Gateway: Inside the murky world of Golden Visas"
+   },
+   {
+    "issue": "3",
+    "key": "ref11",
+    "doi-asserted-by": "crossref",
+    "first-page": "757",
+    "DOI": "10.1111/jors.12575",
+    "article-title": "Regional and sectorial impacts of the covid-19 crisis: Evidence from electronic payments",
+    "volume": "62",
+    "author": "B P Carvalho",
+    "year": "2022",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "issue": "2",
+    "key": "ref12",
+    "doi-asserted-by": "crossref",
+    "first-page": "749",
+    "DOI": "10.1093/qje/qjr013",
+    "article-title": "Adjustment costs, firm responses, and micro vs. macro labor supply elasticities: Evidence from Danish tax records",
+    "volume": "126",
+    "author": "R Chetty",
+    "year": "2011",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "issue": "2",
+    "key": "ref13",
+    "doi-asserted-by": "crossref",
+    "first-page": "486",
+    "DOI": "10.1093/rfs/hhv061",
+    "article-title": "Misinformed speculators and mispricing in the housing market",
+    "volume": "29",
+    "author": "A Chinco",
+    "year": "2016",
+    "journal-title": "The Review of Financial Studies"
+   },
+   {
+    "issue": "7",
+    "key": "ref14",
+    "doi-asserted-by": "crossref",
+    "first-page": "4120",
+    "DOI": "10.1287/mnsc.2020.3686",
+    "article-title": "We'll always have Paris\": Out-of-country buyers in the housing market",
+    "volume": "67",
+    "author": "D Cvijanovi?",
+    "year": "2021",
+    "journal-title": "Management Science"
+   },
+   {
+    "key": "ref15",
+    "author": "T Economist",
+    "year": "2014",
+    "journal-title": "All that glitters"
+   },
+   {
+    "issue": "5",
+    "key": "ref16",
+    "doi-asserted-by": "crossref",
+    "first-page": "2577",
+    "DOI": "10.1111/jofi.13057",
+    "article-title": "Out-of-town home buyers and city welfare",
+    "volume": "76",
+    "author": "J Favilukis",
+    "year": "2021",
+    "journal-title": "The Journal of Finance"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2021.103667",
+    "article-title": "The impact of Airbnb on residential property values and rents: Evidence from Portugal",
+    "volume": "88",
+    "author": "S F Franco",
+    "year": "2021",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "ref18",
+    "article-title": "Do short-term rental platforms a?ect housing markets? Evidence from Airbnb in Barcelona",
+    "volume": "119",
+    "author": "M Garcia-L�pez",
+    "year": "2020",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "3",
+    "key": "ref19",
+    "doi-asserted-by": "crossref",
+    "first-page": "58",
+    "DOI": "10.1111/imig.12621",
+    "article-title": "Buying citizenship? Chinese golden visa migrants in Portugal",
+    "volume": "58",
+    "author": "S Gaspar",
+    "year": "2020",
+    "journal-title": "International Migration"
+   },
+   {
+    "key": "ref20",
+    "author": "D Gon�alves",
+    "year": "2022",
+    "journal-title": "Short-Term Rental Bans and Housing Prices: Quasi-Experimental Evidence from Lisbon"
+   },
+   {
+    "issue": "1",
+    "key": "ref21",
+    "doi-asserted-by": "crossref",
+    "first-page": "37",
+    "DOI": "10.1111/jors.12010",
+    "article-title": "Immigration and housing booms: Evidence from Spain",
+    "volume": "53",
+    "author": "L Gonzalez",
+    "year": "2013",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "key": "ref22",
+    "author": "K Greenwald",
+    "year": "2023",
+    "journal-title": "Is Portugal's Golden Visa Scheme Worth It?"
+   },
+   {
+    "key": "ref23",
+    "first-page": "20",
+    "author": "T Guardian",
+    "year": "2017",
+    "journal-title": "Corrupt Brazilian tycoon among applicants for Portugal's golden visas"
+   },
+   {
+    "key": "ref24",
+    "author": "N Johannesen",
+    "year": "2022",
+    "journal-title": "Homes Incorporated: O?shore Ownership of Real Estate in the UK"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "crossref",
+    "first-page": "435",
+    "DOI": "10.1146/annurev-economics-080315-015234",
+    "volume": "8",
+    "author": "H J Kleven",
+    "year": "2016",
+    "journal-title": "Bunching. Annual Review of Economics"
+   },
+   {
+    "issue": "2",
+    "key": "ref26",
+    "first-page": "214",
+    "article-title": "Mansion tax: The e?ect of transfer taxes on the residential real estate market",
+    "volume": "7",
+    "author": "W Kopczuk",
+    "year": "2015",
+    "journal-title": "American Economic Journal: Economic Policy"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2021.103356",
+    "article-title": "Short-term rentals and the housing market: Quasi-experimental evidence from Airbnb in Los Angeles",
+    "volume": "124",
+    "author": "H R Koster",
+    "year": "2021",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "issue": "8",
+    "key": "ref28",
+    "doi-asserted-by": "crossref",
+    "first-page": "2429",
+    "DOI": "10.1093/rfs/hhv028",
+    "article-title": "Testing for information asymmetries in real estate markets",
+    "volume": "28",
+    "author": "P Kurlat",
+    "year": "2015",
+    "journal-title": "The Review of Financial Studies"
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jpubeco.2023.104865",
+    "article-title": "Escaping the exchange of information: Tax evasion via citizenship-by-investment",
+    "volume": "221",
+    "author": "D Langenmayr",
+    "year": "2023",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "ref30",
+    "author": "S R Lee",
+    "year": "2023",
+    "journal-title": "The E?ect of Immigration Policy on Founding Location Choice: Evidence from Canada's Start-up Visa Program"
+   },
+   {
+    "issue": "2",
+    "key": "ref31",
+    "doi-asserted-by": "crossref",
+    "first-page": "214",
+    "DOI": "10.1080/14616688.2018.1470196",
+    "article-title": "What motivates international homebuyers? Investor to lifestyle 'migrants' in a tourist city",
+    "volume": "21",
+    "author": "J Montezuma",
+    "year": "2019",
+    "journal-title": "Tourism Geographies"
+   },
+   {
+    "key": "ref32",
+    "author": "F Nobre",
+    "year": "2023",
+    "journal-title": "Short-term rentals and housing market: Evidence from portuguese metropolitan areas"
+   },
+   {
+    "issue": "2",
+    "key": "ref33",
+    "doi-asserted-by": "crossref",
+    "first-page": "349",
+    "DOI": "10.1515/bejeap-2022-0316",
+    "article-title": "Failing young and temporary workers? the impact of a disruptive crisis on a dual labour market",
+    "volume": "23",
+    "author": "C Nunes",
+    "year": "2023",
+    "journal-title": "The BE Journal of Economic Analysis & Policy"
+   },
+   {
+    "key": "ref34",
+    "first-page": "20",
+    "author": "P�blico",
+    "year": "2015",
+    "journal-title": "Maioria PSD/CDS-PP e PS aprovam altera��es aos vistos gold"
+   },
+   {
+    "key": "ref35",
+    "year": "2022",
+    "journal-title": "The real estate market in Portugal: prices, rents, tourism and accessibility"
+   },
+   {
+    "key": "ref36",
+    "article-title": "What's trending in di?erence-in-di?erences? a synthesis of the recent econometrics literature",
+    "author": "J Roth",
+    "year": "2023",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "issue": "587",
+    "key": "ref37",
+    "doi-asserted-by": "crossref",
+    "first-page": "1393",
+    "DOI": "10.1111/ecoj.12158",
+    "article-title": "Immigration and House Prices in the UK",
+    "volume": "125",
+    "author": "F S�",
+    "year": "2015",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "key": "ref38",
+    "author": "F S�",
+    "year": "2016",
+    "journal-title": "The e?ect of foreign investors on local housing markets: Evidence from the UK"
+   },
+   {
+    "issue": "3",
+    "key": "ref39",
+    "first-page": "180",
+    "article-title": "Do taxpayers bunch at kink points?",
+    "volume": "2",
+    "author": "E Saez",
+    "year": "2010",
+    "journal-title": "American Economic Journal: Economic Policy"
+   }
+  ],
+  "container-title": [],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     14
+    ]
+   ],
+   "date-time": "2026-08-14T13:17:19Z",
+   "timestamp": 1786713439000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.ssrn.com/abstract=4761334"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "references-count": 39,
+  "URL": "https://doi.org/10.2139/ssrn.4761334",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "subtype": "preprint"
+ }
+}

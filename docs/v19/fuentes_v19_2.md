@@ -1,0 +1,132 @@
+# V19.2 · Fuentes descargadas en el PC del autor (suelo y demanda por áreas urbanas)
+
+Fecha de descarga: 2026-12-05. Descarga hecha en el PC del autor porque el proxy del entorno en la nube bloquea
+mivau.gob.es, ine.es, ec.europa.eu, miteco.gob.es, datos.gob.es y crossref.org. Solo fuentes oficiales, sin
+registro y sin saltarse condiciones de uso ni protecciones frente a accesos automáticos.
+
+- Ficheros: `data/raw/v19/<familia>/`. Manifiesto con URL exacta, edición, fecha, licencia y sha256 de cada
+  fichero: `data/raw/v19/_manifest.csv`. Scripts de descarga y cálculo: `data/raw/v19/_scripts/`
+  (`_comun.py` registra cada fichero en el manifiesto).
+- Originales de más de 50 MB (o capas SIG intermedias): en `data/raw/v19/<familia>/_originales/`, ignorados por git;
+  su sha256 está en el manifiesto y en `data/CHECKSUMS.sha256`. Se reconstruyen con los scripts.
+- Capa de todo lo de V19.2: dato descargado o derivado mecánicamente, sin estimación (sirve a análisis C1/C4 de V19).
+
+Entorno de ejecución: Python 3.12 en un entorno virtual temporal con pandas 3.1.2, geopandas 1.2.1, pyogrio,
+shapely 2, openpyxl, xlrd, requests y truststore (www.ine.es no sirve la cadena de certificados intermedia completa
+y se usa el almacén de certificados del sistema). No se ejecutó `make`.
+
+## a. areas_urbanas — HECHO
+
+| Fichero | Fuente y edición | Contenido |
+|---|---|---|
+| `listado_municipios_categoria_urbana_2026.xlsx` | MIVAU, Atlas Digital de las Áreas Urbanas de España, edición 2026 (padrón 1-1-2025). https://atlasau.mitma.gob.es/documentos/listado_municipios_categoria_urbana_2026.xlsx (enlazado desde https://atlasau.mivau.gob.es) | 8.132 municipios: código INE, código urbano (0 no urbano; 1 Gran Área Urbana; 2 urbano de 20.000-50.000 hab. fuera de GAU; 3 urbano de 5.000-20.000 hab. fuera de GAU), código de GAU e interacción funcional (AUF) |
+| `listado_2026.xlsx` | ídem, `listado_2026.xlsx` | Municipios de las Grandes Áreas Urbanas con superficie y población 2025 |
+| `Metodologia_delimitacion_AU_2026.pdf`, `variables_estadisticas_AU_2026.xlsx` | ídem | Metodología (7 p.) y contenidos estadísticos del Atlas |
+| `EU-27-LAU-2025-NUTS-2024.xlsx` | Eurostat, tabla LAU 2025 - NUTS 2024 (https://ec.europa.eu/eurostat/web/nuts/local-administrative-units) | Todas las LAU de la UE con DEGURBA, CITY ID y FUA ID (hoja ES: 8.132 LAU, periodo 2024) |
+| `FUA-LAU-2021.xlsx` | Eurostat, FUA - LAU 2021 validada | Composición de las FUA EU-OCDE |
+| `areas_urbanas_municipio_2026.csv` (derivado) | de los dos listados del MIVAU | codigo_ine, municipio, codigo_provincia, codigo_urbano, tipo, codigo_gau, nombre_gau, interaccion_funcional. 87 GAU con 759 municipios; 131 municipios de categoría 2 y 247 de categoría 3; 6.995 no urbanos. Todos los municipios de GAU reciben nombre de su área |
+| `lau_fua_ES.csv` (derivado) | de las dos tablas de Eurostat | codigo_ine → nuts3, población, superficie, DEGURBA, ciudad y FUA de la tabla LAU 2025 (68 FUA, 1.996 LAU) y FUA de la tabla FUA-LAU 2021 (81 FUA, 1.262 LAU) |
+
+Advertencias:
+- «AUDES» es el nombre de un proyecto académico de la UCLM (Áreas Urbanas de España); la delimitación oficial es la
+  del Atlas del MIVAU, que es la que se descarga.
+- La edición 2026 del Atlas ya no delimita «pequeñas áreas urbanas» como conjuntos de municipios: clasifica los
+  municipios urbanos que no están en una GAU en las categorías 2 y 3. El campo `tipo` recoge esa clasificación.
+- Las FUA de la tabla LAU 2025 y las de la tabla FUA-LAU 2021 no coinciden (68 frente a 81 FUA; 776 LAU solo en
+  2025 y 42 solo en 2021). Se guardan ambas; cualquier uso debe declarar cuál emplea.
+
+## b. siu — HECHO
+
+| Fichero | Fuente y edición | Contenido |
+|---|---|---|
+| `SIU_datos_alfanumericos_excel_20261126.zip` | MIVAU, Sistema de Información Urbana, datos alfanuméricos en Excel (fichero fechado 26-11-2026), https://www.mivau.gob.es/urbanismo-y-suelo/sistema-de-informacion-urbana | 25 tablas: áreas de desarrollo, clases de suelo, planeamiento y sectores, por municipio, provincia, CCAA, área urbana y total nacional, con sus metadatos |
+| `_originales/SECTORES_20261019.zip`, `RECINTOS_20261019.zip`, `CLASES_SUELO_20261019.zip` (no versionados) | MIVAU, SIU, datos gráficos (19-10-2026) | Shapefiles (45, 48 y 303 MB). No hacen falta para los agregados municipales |
+| `siu_municipio.csv` (derivado) | `areas_desarrollo_mun.xlsx` + `clases_suelo_mun.xlsx` | Por municipio (código INE): superficie de las áreas de suelo de desarrollo (m2s), % que no ha iniciado la urbanización y % urbanizado o en edificación (fase), viviendas previstas y pendientes de materializar, densidad, edificabilidad residencial, de actividades e industrial (total y pendiente) y % del término en cada clase de suelo. Nombres de columna del SIU; significado en `siu_diccionario.csv` |
+| `siu_sectores_clase_municipio.csv` (derivado) | `tabla_sectores.xlsx` (68.670 sectores) | Por municipio, clase de suelo (urbanizable delimitado; urbano no consolidado) y uso predominante: número de sectores, superficie (m2s) y edificabilidad (m2t) |
+| `siu_diccionario.csv` | hojas de metadatos del SIU | Significado de cada columna |
+
+Advertencias:
+- Cobertura parcial: 5.951 municipios en `siu_municipio.csv` (4.374 con áreas de desarrollo); faltan sobre todo
+  municipios pequeños de algunas provincias. Total de viviendas previstas en las áreas de desarrollo: 9.637.845;
+  pendientes de materializar: 7.152.405 (suma simple de la tabla municipal; fechas de planeamiento y de imagen
+  distintas por municipio: columnas `Planeamiento`, `fechaimafo`, `FechaAct`).
+- El enlace del catálogo de datos.gob.es (e05233601-siu-datos-graficos) apunta a una URL antigua de
+  mitma.gob.es que hoy da 404; los ficheros están en la página del SIU del MIVAU citada arriba.
+
+## c. restricciones — PARCIAL (Red Natura 2000 hecho; SNCZI no descargable de forma automática)
+
+| Fichero | Fuente y edición | Contenido |
+|---|---|---|
+| `_originales/rn2000-shp.zip` (no versionado, 118 MB) | MITECO, Banco de Datos de la Naturaleza, Red Natura 2000 (capas `Es_Lic_SCI_Zepa_SPA_*_202412`, diciembre de 2024), https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/3-rn2000/rn2000-shp.zip | LIC/ZEC y ZEPA, regiones mediterránea-alpina-atlántica y macaronésica |
+| `_originales/ign_au/au_*.gml` (no versionados, 17 páginas, 217 MB) | IGN, servicio WFS INSPIRE de Unidades Administrativas (https://www.ign.es/wfs-inspire/unidades-administrativas), estado del 05-12-2026 | Recintos municipales oficiales (ETRS89) |
+| `restricciones_municipio.csv` (derivado) | `_scripts/c2_restricciones_calculo.py` | codigo_ine, municipio_ign, sup_km2, pct_natura2000, pct_inundable_t100, pct_flujo_preferente |
+
+Método: áreas en ETRS89-LAEA (EPSG:3035, proyección equivalente); para cada municipio se une la parte de la capa que
+cae dentro del término antes de medir (los LIC y las ZEPA se solapan y no se cuentan dos veces); la parte marina de
+la Red Natura queda fuera porque solo se mide dentro del término municipal. Se excluyen los códigos 54xxx del IGN
+(territorios que no son municipios del INE). Los límites se tomaron del WFS del IGN porque el Centro de Descargas del
+CNIG pide superar un captcha.
+
+**SNCZI (zonas inundables T100 y zona de flujo preferente): NO DISPONIBLE en esta descarga.** Las páginas oficiales
+(https://www.miteco.gob.es/es/cartografia-y-sig/ide/descargas/agua/zi-lamina.html y
+https://www.miteco.gob.es/es/cartografia-y-sig/ide/descargas/agua/laminas-zona-flujo-preferente.html) enlazan a
+`https://gis.miteco.gob.es/descargas/app/DescargaFichero?f=laminasPB-q100.zip`, `laminasCanarias-q100.zip`,
+`laminas-zfp-PB.zip` y `laminas-zfp-can.zip`; ese servicio responde con un formulario protegido por un desafío
+ALTCHA (prueba frente a accesos automáticos), que no se elude. El servicio de la capa en
+wms.mapama.gob.es es solo WMS (imagen), no WFS, y el servicio OGC API Features de MAPAMA no publica estas capas.
+Columnas `pct_inundable_t100` y `pct_flujo_preferente`: vacías. Para completarlas basta con que el autor descargue a
+mano esos cuatro zip en `data/raw/v19/restricciones/_originales/snczi/` y vuelva a ejecutar
+`_scripts/c2_restricciones_calculo.py` (los usa si existen).
+
+## d. obra_nueva — HECHO (con corte de antigüedad de cinco años, no de dos)
+
+| Fichero | Fuente y edición | Contenido |
+|---|---|---|
+| `35101000.xls` | MIVAU, Boletín Estadístico, https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35101000.xls (fichero guardado el 15-09-2026; hasta 2026T2) | Tabla 1. Valor tasado medio de vivienda libre, CCAA y provincias, 1995T1-2026T2 |
+| `35101500.xls` | ídem | Tabla 1.1. Vivienda libre hasta cinco años de antigüedad, 2010T1-2026T2 |
+| `35102000.xls` | ídem | Tabla 1.2. Vivienda libre con más de cinco años, 2010T1-2026T2 |
+| `35102500.xls`, `35103000.xls` | ídem | Tabla 2 (vivienda protegida) y tabla 3 (número de tasaciones), 2005T1-2026T2 |
+| `35103500.xls` | ídem | Tabla 4. Vivienda libre, municipios de más de 25.000 hab.: total desde 2005T1; hasta cinco años y más de cinco desde 2010T1 (2005-2009: total y número de tasaciones) |
+| `VDP006_01.csv` | MIVAU, datos abiertos (datos.gob.es e05233601-valor-tasado-de-la-vivienda, modificado 17-09-2026), https://cdn.mivau.gob.es/portal-web-mivau/Datos_MIVAU/CSV/VDP006_01.csv | Valor tasado por provincia y régimen (libre, protegida), sin corte por antigüedad |
+| `valor_tasado_largo.csv` (derivado) | de los seis XLS | periodo, territorio, nivel (nacional, ccaa, ccaa_uniprovincial, provincia, municipio), codigo_ine, serie, valor. 82.458 filas; todas las provincias y todos los municipios con código INE (34 nombres del boletín casados a mano y comprobados contra el diccionario de municipios del INE 2026; las CCAA pluriprovinciales quedan sin código) |
+
+Advertencias:
+- El Boletín Online antiguo (`apps.fomento.gob.es/BoletinOnline2/sedal`) responde 503; los mismos ficheros se
+  sirven hoy desde `cdn.transportes.gob.es/estadistica/BoletinOnline2/`, enlazados desde
+  https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=35000000 y desde la página de valor tasado del MIVAU.
+- **La fuente vigente no publica el corte «hasta dos años / más de dos años»**: publica «hasta cinco años / más de
+  cinco años» desde 2010. Las series se guardan tal cual con su nombre (`vt_libre_hasta_5_anios`,
+  `vt_libre_mas_5_anios`); no son comparables con un corte de dos años.
+- `n.r` (no representativo) en el original queda como celda vacía y la fila se omite del CSV largo.
+- El repositorio ya tenía `data/raw/mivau_valor_tasado_municipios.csv` (total municipal, 24.861 filas); el total
+  municipal del nuevo CSV tiene las mismas 24.861 observaciones.
+
+## e. escenarios_poblacion — HECHO
+
+| Fichero | Fuente y edición | Contenido |
+|---|---|---|
+| `eurostat_proj_23np_ES_total.csv` | Eurostat EUROPOP2023, proj_23np, SDMX-CSV, https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/proj_23np/A..T.TOTAL..ES?format=SDMX-CSV | Población total a 1 de enero, 2022-2100, seis variantes: BSL (base), LMIGR y HMIGR (migración baja y alta), NMIGR (sin migración), LFRT (fecundidad baja) y LMRT (mortalidad baja) |
+| `eurostat_proj_23np_ES_sexo_edad.csv` | ídem, `A.....ES` | Las seis variantes por sexo y edad simple |
+| `europop2023_ES_total_variantes_2022_2050.csv` (derivado) | ídem | variante, anio, poblacion, hasta 2050 |
+| `ine_36652_escenarios_sensibilidad.csv` | INE, Proyecciones de Población 2026-2075, tabla 36652 «Análisis de sensibilidad», https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36652.csv | Ocho escenarios (central; fecundidad alta y baja; saldo migratorio alto, bajo y nulo; fecundidad y saldo altos; fecundidad y saldo bajos) por sexo, edad y año, solo nacional |
+| `ine_36642_poblacion_lugar_nacimiento.csv` | INE, tabla 36642 | Escenario central por lugar de nacimiento |
+| `ine_54562_hogares_tamano.csv` | INE, Proyección de Hogares, tabla 54562 | Hogares a 1 de enero por tamaño: España, CCAA y provincias |
+| `ine_prop_2026_2075_total_escenarios_hasta_2050.csv` (derivado) | de la tabla 36652 | escenario, anio, poblacion total, hasta 2050 |
+
+Advertencia: la edición vigente del INE es la de 2026-2075 (la nota de prensa y el anexo de 2024-2074 siguen en la
+web, pero sus hojas de escenarios son gráficos sin datos). Población en 2050: EUROPOP2023 entre 42,5 M (NMIGR) y
+54,0 M (HMIGR); INE 2026 entre 44,0 M (saldo migratorio nulo) y 58,6 M (fecundidad y saldo altos), central 54,6 M.
+
+## f. referencias — HECHO (cuartil no verificado)
+
+`docs/v19/verificacion_referencias.csv`: doi, existe, titulo_crossref, revista, anio, issn, cuartil_sjr, documentos,
+notas. Se leen los DOI de `docs/v19/bibliografia_autoridad.md`, `docs/literatura.md` y
+`docs/documento_final/plantilla/95_anexo_f_bibliografia.md` (164 DOI distintos) y se consulta
+`https://api.crossref.org/works/<DOI>`; las respuestas JSON quedan en `data/raw/v19/referencias/crossref/`
+(metadatos de Crossref, CC0).
+
+- 162 DOI existen en Crossref. No existen: `10.2307/4615733` (Holm 1979, número JSTOR, sin DOI registrado en
+  Crossref; ya anotado así en `docs/literatura.md`) y `10.12842/mesval_dt2022_05` (Crossref 404).
+- Cuartil de Scimago: **cuartil no verificado** en todas las filas. scimagojr.com responde 403 a las consultas
+  automáticas (protección del sitio), que no se eluden. Puede completarse a mano desde el navegador.
+- No se ha cambiado ningún otro documento.

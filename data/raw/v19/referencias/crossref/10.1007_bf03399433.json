@@ -1,0 +1,563 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     19
+    ]
+   ],
+   "date-time": "2026-10-19T23:42:36Z",
+   "timestamp": 1792453356707,
+   "version": "4.5.0"
+  },
+  "reference-count": 33,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2017,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2017-01-01T00:00:00Z",
+     "timestamp": 1483228800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2017,
+       1,
+       11
+      ]
+     ],
+     "date-time": "2017-01-11T00:00:00Z",
+     "timestamp": 1484092800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 10,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Swiss J Economics Statistics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2017,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Summary</jats:title>\n          <jats:p>This study examines the behavior of Swiss house prices in relation to immigration flows for 85 regions from 2001 to 2006. The results show that the nexus between immigration and house prices holds even in an environment of low house price inflation and modest immigration flows. An immigration inflow equal to 1 % of an area’s population is coincident with an increase in prices for single-family homes of about 2.7 %, a result consistent with previous studies. The overall immigration effect for single-family houses captures almost two-thirds of the total price increase.</jats:p>",
+  "DOI": "10.1007/bf03399433",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     11
+    ]
+   ],
+   "date-time": "2018-01-11T09:05:48Z",
+   "timestamp": 1515661548000
+  },
+  "page": "15-36",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 61,
+  "title": [
+   "Immigration and Swiss House Prices"
+  ],
+  "prefix": "10.1007",
+  "volume": "153",
+  "author": [
+   {
+    "given": "Kathrin",
+    "family": "Degen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas M.",
+    "family": "Fischer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2017,
+     1,
+     11
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "BF03399433_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "45",
+    "DOI": "10.1016/j.regsciurbeco.2014.01.001",
+    "volume": "45",
+    "author": "A Accetturo",
+    "year": "2014",
+    "unstructured": "Accetturo, Antonio, Francesco Manaresi, Sauro Mocetti, and Elisabetta Olivieri (2014), “Don’t Stand so Close to Me: The Urban Impact of Immigration”, Regional Science and Urban Economics, 45, pp.45–56.",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "issue": "13",
+    "key": "BF03399433_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1645",
+    "DOI": "10.1080/00036846.2010.548788",
+    "volume": "44",
+    "author": "A H Akbari",
+    "year": "2012",
+    "unstructured": "Akbari, Ather H., and Yigit Aydede (2012), “Effects of Immigration on House Prices in Canada”, Applied Economics, 44(13), pp.1645–1658.",
+    "journal-title": "Applied Economics"
+   },
+   {
+    "issue": "1",
+    "key": "BF03399433_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "69",
+    "DOI": "10.1086/656360",
+    "volume": "29",
+    "author": "A Aydemir",
+    "year": "2011",
+    "unstructured": "Aydemir, Abdurrahman, and George J. Borjas (2011), “Attenuation Bias in Measuring the Wage Impact of Immigration”, Journal of Labor Economics, 29(1), pp.69–113.",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "issue": "4",
+    "key": "BF03399433_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "371",
+    "DOI": "10.1086/298213",
+    "volume": "7",
+    "author": "A P Bartel",
+    "year": "1989",
+    "unstructured": "Bartel, Ann P. (1989), “Where Do the New U.?S. Immigrants Live?”, Journal of Labor Economics, 7(4), pp.371–391.",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "BF03399433_CR5",
+    "volume-title": "Higher Bank Capital Requirements and Mortgage Pricing: Evidence from the Countercyclical Capital Buffer (CCB)",
+    "author": "C Basten",
+    "year": "2015",
+    "unstructured": "Basten, Christoph, and Cathérine Koch (2015a), “Higher Bank Capital Requirements and Mortgage Pricing: Evidence from the Countercyclical Capital Buffer (CCB)”, BIS Working Papers No.?511, Bank of International Settlements."
+   },
+   {
+    "key": "BF03399433_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1016/j.jhe.2015.07.001",
+    "volume": "30",
+    "author": "C Basten",
+    "year": "2015",
+    "unstructured": "Basten, Christoph, and Cathérine Koch (2015b), “The Causal Effect of House Prices on Mortgage Demand and Mortgage Supply: Evidence from Switzerland”, Journal of Housing Economics, 30, pp.1–22.",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "BF03399433_CR7",
+    "volume-title": "Do Immigrants Take or Create Residents’ Jobs? Quasi-Experimental Evidence from Switzerland",
+    "author": "C Basten",
+    "year": "2013",
+    "unstructured": "Basten, Christoph, and Michael Siegenthaler (2013), “Do Immigrants Take or Create Residents’ Jobs? Quasi-Experimental Evidence from Switzerland”, KOF Working Papers, ETH Zurich."
+   },
+   {
+    "issue": "4",
+    "key": "BF03399433_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "1335",
+    "DOI": "10.1162/003355303322552810",
+    "volume": "118",
+    "author": "G J Borjas",
+    "year": "2003",
+    "unstructured": "Borjas, George J. (2003), “The Labor Demand Curve is Downward Sloping: Reexamining the Impact of Immigration on the Labor Market”, Quarterly Journal of Economics, 118(4), pp.1335–1374.",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "issue": "2",
+    "key": "BF03399433_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "221",
+    "DOI": "10.3368/jhr.XLI.2.221",
+    "volume": "41",
+    "author": "G J Borjas",
+    "year": "2006",
+    "unstructured": "Borjas, George J. (2006), “Native Internal Migration and the Labor Market Impact of Immigration”, Journal of Human Resources, 41(2), pp.221–258.",
+    "journal-title": "Journal of Human Resources"
+   },
+   {
+    "issue": "14",
+    "key": "BF03399433_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "3195",
+    "DOI": "10.1177/0042098011435278",
+    "volume": "49",
+    "author": "K J Borowiecki",
+    "year": "2012",
+    "unstructured": "Borowiecki, Karol J. (2012), “Dynamics of a Protected Housing Market: The Case of Switzerland”, Urban Studies, 49(14), pp.3195–3210.",
+    "journal-title": "Urban Studies"
+   },
+   {
+    "issue": "1",
+    "key": "BF03399433_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "22",
+    "DOI": "10.1086/209979",
+    "volume": "19",
+    "author": "D Card",
+    "year": "2001",
+    "unstructured": "Card, David (2001), “Immigrant Inflows, Native Outflows, and the Local Labor Market Impacts of Higher Immigration”, Journal of Labor Economics, 19(1), pp.22–64.",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "BF03399433_CR12",
+    "volume-title": "Housing Cycles in Switzerland: A Time-Varying Approach",
+    "author": "D Drechsel",
+    "year": "2015",
+    "unstructured": "Drechsel, Dirk (2015), “Housing Cycles in Switzerland: A Time-Varying Approach”, KOF Working Paper, ETH Zurich."
+   },
+   {
+    "issue": "3",
+    "key": "BF03399433_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "389",
+    "DOI": "10.1016/j.regsciurbeco.2011.11.003",
+    "volume": "42",
+    "author": "A M Fischer",
+    "year": "2012",
+    "unstructured": "Fischer, Andreas M. (2012), “Immigrant Language Barriers and House Prices”, Regional Science and Urban Economics, 42(3), pp.389–395.",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "issue": "04",
+    "key": "BF03399433_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "899",
+    "DOI": "10.1017/S1365100512000673",
+    "volume": "18",
+    "author": "A M Fischer",
+    "year": "2014",
+    "unstructured": "Fischer, Andreas M. (2014), “Immigration and Large Banknotes”, Macroeconomic Dynamics, 18(04), pp.899–919.",
+    "journal-title": "Macroeconomic Dynamics"
+   },
+   {
+    "issue": "1",
+    "key": "BF03399433_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "175",
+    "DOI": "10.1086/662143",
+    "volume": "30",
+    "author": "A Glitz",
+    "year": "2012",
+    "unstructured": "Glitz, Albrecht (2012), “The Labor Market Impact of Immigration: A Quasi-Experiment Exploiting Immigrant Location Rules in Germany”, Journal of Labor Economics, 30(1), pp.175–213.",
+    "journal-title": "Journal of Labor Economics"
+   },
+   {
+    "key": "BF03399433_CR16",
+    "volume-title": "The Access of Immigrants to the Homeownership Market",
+    "author": "L Gobillon",
+    "year": "2016",
+    "unstructured": "Gobillon, Laurent, and Matthieu Solignac (2016), “The Access of Immigrants to the Homeownership Market”, Tech. Rep. January 16, 2016."
+   },
+   {
+    "issue": "1",
+    "key": "BF03399433_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "37",
+    "DOI": "10.1111/jors.12010",
+    "volume": "53",
+    "author": "L Gonzalez",
+    "year": "2013",
+    "unstructured": "Gonzalez, Libertad and Francesc Ortega (2013), “Immigration and Housing Booms: Evidence from Spain”, Journal of Regional Science, 53(1), pp.37–59.",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "key": "BF03399433_CR18",
+    "volume-title": "Personenfreizügigkeit und Wohnungsmarkt",
+    "author": "S Graf",
+    "year": "2007",
+    "unstructured": "Graf, Silvio, Armin Jans, and Daniel Sager (2007), „Personenfreizügigkeit und Wohnungsmarkt“, Studie im Auftrag des Bundesamtes für Wohnungwesen, Zürcher Hochschule Winterthur."
+   },
+   {
+    "key": "BF03399433_CR19",
+    "first-page": "149",
+    "volume-title": "Brookings-Wharton Papers on Urban Affairs",
+    "author": "E Greulich",
+    "year": "2004",
+    "unstructured": "Greulich, Erica, John M. Quigley, Steven Raphael, Joseph Tracy, and Guillermina Jasso (2004), “The Anatomy of Rent Burdens: Immigration, Growth, and Rental Housing”, Brookings-Wharton Papers on Urban Affairs, pp.149–205."
+   },
+   {
+    "issue": "2",
+    "key": "BF03399433_CR20",
+    "first-page": "3",
+    "volume": "151",
+    "author": "B S Guin",
+    "year": "2015",
+    "unstructured": "Guin, Benjamin S., and Martin Brown (2015), “Individual Mortgage Choice and Aggregate Mortgage Risk-Evidence from Switzerland”, Swiss Journal of Economics and Statistics, 151(2), pp.3–37.",
+    "journal-title": "Swiss Journal of Economics and Statistics"
+   },
+   {
+    "key": "BF03399433_CR21",
+    "volume-title": "Einwanderung und der Schweizer Immobilienmarkt",
+    "author": "D Häcki",
+    "year": "2015",
+    "unstructured": "Häcki, Daniela (2015), „Einwanderung und der Schweizer Immobilienmarkt“, Master thesis, University of Lucerne."
+   },
+   {
+    "issue": "2",
+    "key": "BF03399433_CR22",
+    "first-page": "31",
+    "volume": "2",
+    "author": "J Hunt",
+    "year": "2010",
+    "unstructured": "Hunt, Jennifer, and Marjolaine Gauthier-Loiselle (2010), “How Much Does Immigration Boost Innovation?”, American Economic Journal: Macroeconomics, 2(2), pp.31–56.",
+    "journal-title": "American Economic Journal: Macroeconomics"
+   },
+   {
+    "key": "BF03399433_CR23",
+    "volume-title": "A Crosscountry Quarterly Database of Real House Prices: A Methodological Note",
+    "author": "A Mack",
+    "year": "2011",
+    "unstructured": "Mack, Adrienne, and Enrique Martinez-Garcia (2011), “A Crosscountry Quarterly Database of Real House Prices: A Methodological Note”, Globalization and Monetary Policy Institute Working Paper No.?99, Federal Reserve Bank of Dallas."
+   },
+   {
+    "issue": "2",
+    "key": "BF03399433_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "549",
+    "DOI": "10.1162/003355303321675455",
+    "volume": "188",
+    "author": "K Munshi",
+    "year": "2003",
+    "unstructured": "Munshi, Kaivan (2003), “Networks in the Modern Economy: Mexican Migrants in the US Labor Market”, Quarterly Journal of Economics, 188(2), pp.549–599.",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "BF03399433_CR25",
+    "volume-title": "Migration, Labor Markets, and Integration of Migrants: An Overview for Europe",
+    "author": "R Münz",
+    "year": "2007",
+    "unstructured": "Münz, Rainer (2007), “Migration, Labor Markets, and Integration of Migrants: An Overview for Europe”, HWWI Policy Paper, Hamburgisches WeltWirtschafts Institut."
+   },
+   {
+    "issue": "5",
+    "key": "BF03399433_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "757",
+    "DOI": "10.1016/j.labeco.2006.09.006",
+    "volume": "14",
+    "author": "P M Orrenius",
+    "year": "2007",
+    "unstructured": "Orrenius, Pia M., and Madeline Zavodny (2007), “Does Immigration affect wages? A look at Occupation-Level Evidence”, Labour, 14(5), pp.757–773.",
+    "journal-title": "Labour"
+   },
+   {
+    "key": "BF03399433_CR27",
+    "volume-title": "The Effects of Immigration on US Wages and Rents: A General Equilibrium Approach",
+    "author": "G IP Ottaviano",
+    "year": "2012",
+    "unstructured": "Ottaviano, Gianmarco I.P. and Giovanni Peri (2012), The Effects of Immigration on US Wages and Rents: A General Equilibrium Approach, Edward Elgar Publishing Limited."
+   },
+   {
+    "issue": "2",
+    "key": "BF03399433_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "345",
+    "DOI": "10.1016/j.jue.2006.07.004",
+    "volume": "61",
+    "author": "A Saiz",
+    "year": "2007",
+    "unstructured": "Saiz, A (2007), “Immigration and Housing Rents in American Cities”, Journal of Urban Economics, 61(2), pp.345–371.",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "BF03399433_CR29",
+    "first-page": "44",
+    "volume": "3",
+    "author": "P Stalder",
+    "year": "2003",
+    "unstructured": "Stalder, Peter (2003), „Entkoppelung der Mieten vom Hypozins: Implikationen der Mietrechtsrevision für die Geldpolitik“, SNB Quartalsheft, 3, pp.44–57.",
+    "journal-title": "SNB Quartalsheft"
+   },
+   {
+    "issue": "3",
+    "key": "BF03399433_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "601",
+    "DOI": "10.1007/BF03399329",
+    "volume": "146",
+    "author": "E Steiner",
+    "year": "2010",
+    "unstructured": "Steiner, Elizabeth (2010), “Estimating a Stock-Flow Model for the Swiss Housing Market”, Swiss Journal of Economics and Statistics, 146(3), pp.601–627.",
+    "journal-title": "Swiss Journal of Economics and Statistics"
+   },
+   {
+    "key": "BF03399433_CR31",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.29310/wp.2008.06",
+    "volume-title": "Housing Markets and Migration: Evidence from New Zealand",
+    "author": "S Stillman",
+    "year": "2008",
+    "unstructured": "Stillman, Steven, and David C Maré (2008), “Housing Markets and Migration: Evidence from New Zealand”, Motu Working Paper 08–06, Motu Economic and Public Policy Research."
+   },
+   {
+    "issue": "3",
+    "key": "BF03399433_CR32",
+    "doi-asserted-by": "publisher",
+    "first-page": "337",
+    "DOI": "10.1080/02673039708720900",
+    "volume": "12",
+    "author": "E Werczberger",
+    "year": "1997",
+    "unstructured": "Werczberger, Elia (1997), “Home Ownership and Rent Control in Switzerland”, Housing Studies, 12(3), pp.337–353.",
+    "journal-title": "Housing Studies"
+   },
+   {
+    "key": "BF03399433_CR33",
+    "volume-title": "Analysen und Prognosen Fokus Wohnungsmarkt",
+    "author": "WüestPartner",
+    "year": "2004",
+    "unstructured": "Wüest & Partner (2004), „Analysen und Prognosen Fokus Wohnungsmarkt“, Immo-Monitoring."
+   }
+  ],
+  "container-title": [
+   "Swiss Journal of Economics and Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/BF03399433.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1007/BF03399433/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/BF03399433.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2021,
+     9,
+     2
+    ]
+   ],
+   "date-time": "2021-09-02T22:18:11Z",
+   "timestamp": 1630621091000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://sjes.springeropen.com/articles/10.1007/BF03399433"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     1
+    ]
+   ]
+  },
+  "references-count": 33,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      2017,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "BF03399433"
+  ],
+  "URL": "https://doi.org/10.1007/bf03399433",
+  "relation": {},
+  "ISSN": [
+   "2235-6282"
+  ],
+  "issn-type": [
+   {
+    "value": "2235-6282",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2017,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "11 January 2017",
+    "order": 1,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     3
+    ]
+   ],
+   "date-time": "2026-12-03T00:13:35Z",
+   "timestamp": 1796256815430,
+   "version": "4.11.3"
+  },
+  "reference-count": 12,
+  "publisher": "Wiley",
+  "issue": "31",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2008,
+       6,
+       28
+      ]
+     ],
+     "date-time": "2008-06-28T00:00:00Z",
+     "timestamp": 1214611200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 10802,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Australian Economic Papers"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1978,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1467-8454.1978.tb00635.x",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2008,
+     3,
+     19
+    ]
+   ],
+   "date-time": "2008-03-19T06:16:47Z",
+   "timestamp": 1205907407000
+  },
+  "page": "334-355",
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1066,
+  "title": [
+   "TESTING FOR AUTOCORRELATION IN DYNAMIC LINEAR MODELS*"
+  ],
+  "prefix": "10.1111",
+  "volume": "17",
+  "author": [
+   {
+    "given": "T. S.",
+    "family": "BREUSCH",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2008,
+     6,
+     28
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_1_2_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aoms/1177706538"
+   },
+   {
+    "key": "e_1_2_1_3_2",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1111/j.2517-6161.1960.tb00362.x",
+    "article-title": "Maximum‐likelihood estimation procedures and associated tests of significance",
+    "volume": "22",
+    "author": "Aitchison J.",
+    "year": "1960",
+    "journal-title": "Journal of the Royal Statistical Society (B)"
+   },
+   {
+    "key": "e_1_2_1_4_2",
+    "article-title": "Distribution of residual autocorrelations in autoregressive‐integrated moving average time series models",
+    "volume": "65",
+    "author": "Box G. E. P.",
+    "year": "1970",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "e_1_2_1_5_2",
+    "article-title": "Testing for serial correlation in least‐squares regression, I and II",
+    "volume": "37",
+    "author": "Durbin J.",
+    "year": "1950",
+    "journal-title": "Biometrika."
+   },
+   {
+    "key": "e_1_2_1_6_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1909547"
+   },
+   {
+    "key": "e_1_2_1_7_2",
+    "article-title": "Testing for autocorrelation in the autoregressive moving average error model",
+    "volume": "1",
+    "author": "John Fitts",
+    "year": "1973",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "e_1_2_1_8_2",
+    "volume-title": "An Introduction to Linear Statistical Models, Volume 1",
+    "author": "Graybill F. A.",
+    "year": "1961"
+   },
+   {
+    "key": "e_1_2_1_9_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4076(74)90001-3"
+   },
+   {
+    "key": "e_1_2_1_10_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/9780470316436"
+   },
+   {
+    "key": "e_1_2_1_11_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1467-8454.1972.tb00203.x"
+   },
+   {
+    "key": "e_1_2_1_12_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aoms/1177706259"
+   },
+   {
+    "key": "e_1_2_1_13_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1912957"
+   }
+  ],
+  "container-title": [
+   "Australian Economic Papers"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1467-8454.1978.tb00635.x",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1467-8454.1978.tb00635.x",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     28
+    ]
+   ],
+   "date-time": "2025-01-28T23:40:25Z",
+   "timestamp": 1738107625000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-8454.1978.tb00635.x"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1978,
+     12
+    ]
+   ]
+  },
+  "references-count": 12,
+  "journal-issue": {
+   "issue": "31",
+   "published-print": {
+    "date-parts": [
+     [
+      1978,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1111/j.1467-8454.1978.tb00635.x"
+  ],
+  "URL": "https://doi.org/10.1111/j.1467-8454.1978.tb00635.x",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0004-900X",
+   "1467-8454"
+  ],
+  "issn-type": [
+   {
+    "value": "0004-900X",
+    "type": "print"
+   },
+   {
+    "value": "1467-8454",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1978,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2008-06-28",
+    "order": 2,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

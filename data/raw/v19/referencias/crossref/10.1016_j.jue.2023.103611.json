@@ -1,0 +1,669 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     11
+    ]
+   ],
+   "date-time": "2026-11-11T11:14:27Z",
+   "timestamp": 1794395667412,
+   "version": "4.9.0"
+  },
+  "reference-count": 40,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2024-01-01T00:00:00Z",
+     "timestamp": 1704067200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2024-01-01T00:00:00Z",
+     "timestamp": 1704067200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       11,
+       16
+      ]
+     ],
+     "date-time": "2023-11-16T00:00:00Z",
+     "timestamp": 1700092800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jue.2023.103611",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     2
+    ]
+   ],
+   "date-time": "2023-12-02T19:19:18Z",
+   "timestamp": 1701544758000
+  },
+  "page": "103611",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 25,
+  "special_numbering": "C",
+  "title": [
+   "On the economic impacts of mortgage credit expansion policies: Evidence from help to buy"
+  ],
+  "prefix": "10.1016",
+  "volume": "139",
+  "author": [
+   {
+    "given": "Felipe",
+    "family": "Carozzi",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christian A.L.",
+    "family": "Hilber",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaolun",
+    "family": "Yu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0001",
+    "series-title": "Who Gains From Housing Market Stimulus? Evidence From Homeowner Grants with Threshold Prices",
+    "author": "Agarwal",
+    "year": "2020"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103611_bib0002",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1146/annurev-economics-080218-025643",
+    "article-title": "Weak instruments in instrumental variables regression: theory and practice",
+    "volume": "11",
+    "author": "Andrews",
+    "year": "2019",
+    "journal-title": "Annu. Rev. Econ."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jue.2023.103611_bib0003",
+    "doi-asserted-by": "crossref",
+    "first-page": "865",
+    "DOI": "10.1002/jae.2720",
+    "article-title": "Measuring mortgage credit availability: a frontier estimation approach",
+    "volume": "34",
+    "author": "Anenberg",
+    "year": "2019",
+    "journal-title": "J. Appl. Econ."
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.jue.2023.103611_bib0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "3525",
+    "DOI": "10.1093/rfs/hhab119",
+    "article-title": "Housing consumption and investment: evidence from shared equity mortgages",
+    "volume": "35",
+    "author": "Benetton",
+    "year": "2022",
+    "journal-title": "Rev. Financ. Stud."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0005",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Benetton, M., Bracke P. & Garbarino, N. (2018). Down payment and mortgage rates: evidence from equity loans. Bank of England Working Paper No. 713, February.",
+    "DOI": "10.2139/ssrn.3130061"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103611_bib0006",
+    "doi-asserted-by": "crossref",
+    "first-page": "277",
+    "DOI": "10.1111/jofi.12847",
+    "article-title": "Stimulating housing markets",
+    "volume": "75",
+    "author": "Berger",
+    "year": "2020",
+    "journal-title": "J. Financ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103611_bib0007",
+    "doi-asserted-by": "crossref",
+    "first-page": "157",
+    "DOI": "10.1093/restud/rdx032",
+    "article-title": "Housing market responses to transaction taxes: evidence from notches and stimulus in the UK",
+    "volume": "85",
+    "author": "Best",
+    "year": "2017",
+    "journal-title": "Rev. Econ. Stud."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0008",
+    "doi-asserted-by": "crossref",
+    "first-page": "458",
+    "DOI": "10.1016/j.jue.2005.12.004",
+    "article-title": "Do the GSEs matter to low-income housing markets? An assessment of the effects of the GSE loan purchase goals on California housing outcomes",
+    "volume": "59",
+    "author": "Bostic",
+    "year": "2006",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0009",
+    "doi-asserted-by": "crossref",
+    "first-page": "1196",
+    "DOI": "10.1093/jeea/jvz017",
+    "article-title": "Credit constraints and the composition of housing sales. Farewell to first-time buyers?",
+    "volume": "18",
+    "author": "Carozzi",
+    "year": "2020",
+    "journal-title": "J. Eur. Econ. Assoc."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103611_bib0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "749",
+    "DOI": "10.1093/qje/qjr013",
+    "article-title": "Adjustment costs, firm responses, and micro vs. macro labor supply elasticities: evidence from Danish tax records",
+    "volume": "126",
+    "author": "Chetty",
+    "year": "2011",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "issue": "552",
+    "key": "10.1016/j.jue.2023.103611_bib0011",
+    "doi-asserted-by": "crossref",
+    "first-page": "533",
+    "DOI": "10.1111/j.1468-0297.2011.02424.x",
+    "article-title": "House prices and credit constraints: making sense of the US experience",
+    "volume": "121",
+    "author": "Duca",
+    "year": "2011",
+    "journal-title": "Econ. J."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0012",
+    "doi-asserted-by": "crossref",
+    "first-page": "958",
+    "DOI": "10.1257/aer.20121416",
+    "article-title": "Credit supply and the price of housing",
+    "volume": "105",
+    "author": "Favara",
+    "year": "2015",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103611_bib0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "111",
+    "DOI": "10.1257/pol.5.2.111",
+    "article-title": "How do mortgage subsidies affect home ownership? Evidence from the mid-century GI bills",
+    "volume": "5",
+    "author": "Fetter",
+    "year": "2013",
+    "journal-title": "Am. Econ. J. Econ. Policy"
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0014",
+    "unstructured": "Finlay, S., Williams, P., & Whitehead, C. (2016). Evaluation of the help to buy equity loan scheme. Department for Communities and Local Government."
+   },
+   {
+    "issue": "11-12",
+    "key": "10.1016/j.jue.2023.103611_bib0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "975",
+    "DOI": "10.1016/j.jpubeco.2010.06.014",
+    "article-title": "Do the GSEs expand the supply of mortgage credit? New evidence of crowd out in the secondary mortgage market",
+    "volume": "94",
+    "author": "Gabriel",
+    "year": "2010",
+    "journal-title": "J. Public Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103611_bib0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1016/j.jhe.2007.06.003",
+    "article-title": "Economic effects of upfront subsidies to ownership: the case of the Prêt à Taux Zéro in France",
+    "volume": "17",
+    "author": "Gobillon",
+    "year": "2008",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0017",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.regsciurbeco.2021.103759",
+    "article-title": "Spillover effects from new housing supply",
+    "volume": "92",
+    "author": "González-Pampillón",
+    "year": "2022",
+    "journal-title": "Reg. Sci. Urban. Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0018",
+    "series-title": "Handbook of Regional and Urban Economics (Vol. 5, pp. 1289-1337)",
+    "article-title": "Regulation and housing supply",
+    "author": "Gyourko",
+    "year": "2015"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0019",
+    "first-page": "474",
+    "article-title": "The interpretation of dummy variables in semilogarithmic equations",
+    "volume": "70",
+    "author": "Halvorsen",
+    "year": "1980",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "29",
+    "DOI": "10.1016/j.jue.2012.10.002",
+    "article-title": "On the origins of land use regulations: theory and evidence from US metro areas",
+    "volume": "75",
+    "author": "Hilber",
+    "year": "2013",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0021",
+    "first-page": "291",
+    "article-title": "Housing policies in the United Kingdom, Switzerland, and the United States: lessons learned",
+    "volume": "18",
+    "author": "Hilber",
+    "year": "2016",
+    "journal-title": "Cityscape"
+   },
+   {
+    "issue": "591",
+    "key": "10.1016/j.jue.2023.103611_bib0022",
+    "doi-asserted-by": "crossref",
+    "first-page": "358",
+    "DOI": "10.1111/ecoj.12213",
+    "article-title": "The impact of supply constraints on house prices in England",
+    "volume": "126",
+    "author": "Hilber",
+    "year": "2016",
+    "journal-title": "Econ. J."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2023.103611_bib0023",
+    "doi-asserted-by": "crossref",
+    "first-page": "618",
+    "DOI": "10.1162/REST_a_00427",
+    "article-title": "The mortgage interest deduction and its impact on homeownership decisions",
+    "volume": "96",
+    "author": "Hilber",
+    "year": "2014",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103611_bib0024",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.1016/j.jmoneco.2012.10.020",
+    "article-title": "Housing and debt over the life cycle and over the business cycle",
+    "volume": "60",
+    "author": "Iacoviello",
+    "year": "2013",
+    "journal-title": "J. Monet. Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "1317",
+    "DOI": "10.1086/701440",
+    "article-title": "Credit supply and the housing boom",
+    "volume": "127",
+    "author": "Justiniano",
+    "year": "2019",
+    "journal-title": "J. Polit. Econ."
+   },
+   {
+    "issue": "2-3",
+    "key": "10.1016/j.jue.2023.103611_bib0026",
+    "doi-asserted-by": "crossref",
+    "first-page": "255",
+    "DOI": "10.1111/j.1538-4616.2011.00374.x",
+    "article-title": "Winners and losers in housing markets",
+    "volume": "43",
+    "author": "Kiyotaki",
+    "year": "2011",
+    "journal-title": "J. Money, Credit Bank."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0027",
+    "doi-asserted-by": "crossref",
+    "first-page": "435",
+    "DOI": "10.1146/annurev-economics-080315-015234",
+    "article-title": "Bunching",
+    "volume": "8",
+    "author": "Kleven",
+    "year": "2016",
+    "journal-title": "Annu. Rev. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103611_bib0028",
+    "doi-asserted-by": "crossref",
+    "first-page": "207",
+    "DOI": "10.1257/pol.20200443",
+    "article-title": "How do households value the future? Evidence from property taxes",
+    "volume": "14",
+    "author": "Koster",
+    "year": "2022",
+    "journal-title": "Am. Econ. J. Econ. Policy"
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0029",
+    "series-title": "Help to Buy (Equity Loan scheme) Data to 30 December 2019",
+    "year": "2020"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2023.103611_bib0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "1449",
+    "DOI": "10.1162/qjec.2009.124.4.1449",
+    "article-title": "The consequences of mortgage credit expansion: evidence from the US mortgage default crisis",
+    "volume": "124",
+    "author": "Mian",
+    "year": "2009",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0031",
+    "series-title": "Affordable Housing Database. PH.2.1 Public Spending on Financial Support to Homebuyers",
+    "year": "2019"
+   },
+   {
+    "issue": "4-6",
+    "key": "10.1016/j.jue.2023.103611_bib0032",
+    "doi-asserted-by": "crossref",
+    "first-page": "755",
+    "DOI": "10.1016/S0014-2921(98)00091-9",
+    "article-title": "Boom in, bust out: young households and the housing price cycle",
+    "volume": "43",
+    "author": "Ortalo-Magne",
+    "year": "1999",
+    "journal-title": "Eur. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0033",
+    "series-title": "Handbook of Regional and Urban Economics, Vol. 5, 887-986",
+    "article-title": "US housing policy",
+    "author": "Olsen",
+    "year": "2015"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0034",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "The geographic determinants of housing supply",
+    "volume": "125",
+    "author": "Saiz",
+    "year": "2010",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103611_bib0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "241",
+    "DOI": "10.1257/aer.20141751",
+    "article-title": "Implications of US tax policy for house prices, rents, and homeownership",
+    "volume": "108",
+    "author": "Sommer",
+    "year": "2018",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0036",
+    "unstructured": "StatsWales (2020). Help to buy – wales (Shared equity loan scheme): October to December 2019. https://gov.wales/help-buy-wales-shared-equity-loan-scheme-october-december-2019."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2023.103611_bib0037",
+    "doi-asserted-by": "crossref",
+    "first-page": "803",
+    "DOI": "10.1177/1536867X1801800404",
+    "article-title": "Implementing valid two-step identification-robust confidence sets for linear instrumental-variables models",
+    "volume": "18",
+    "author": "Sun",
+    "year": "2018",
+    "journal-title": "Stata J."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103611_bib0038",
+    "doi-asserted-by": "crossref",
+    "first-page": "968",
+    "DOI": "10.1111/1540-6229.12261",
+    "article-title": "Are government and bank loans substitutes or complements? Evidence from spatial discontinuity in equity loans",
+    "volume": "49",
+    "author": "Szumilo",
+    "year": "2018",
+    "journal-title": "Real Estate Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103611_bib0039",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Tracey, B., and N. van Horen (2021). The consumption response to borrowing constraints in the mortgage market. Bank of England Staff Working Paper, No. 919, May.",
+    "DOI": "10.2139/ssrn.3845390"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2023.103611_bib0040",
+    "doi-asserted-by": "crossref",
+    "first-page": "1341",
+    "DOI": "10.3982/ECTA9823",
+    "article-title": "Land use regulation and welfare",
+    "volume": "82",
+    "author": "Turner",
+    "year": "2014",
+    "journal-title": "Econometrica"
+   }
+  ],
+  "container-title": [
+   "Journal of Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119023000815?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119023000815?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     25
+    ]
+   ],
+   "date-time": "2025-09-25T14:22:02Z",
+   "timestamp": 1758810122000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094119023000815"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "references-count": 40,
+  "alternative-id": [
+   "S0094119023000815"
+  ],
+  "URL": "https://doi.org/10.1016/j.jue.2023.103611",
+  "relation": {},
+  "ISSN": [
+   "0094-1190"
+  ],
+  "issn-type": [
+   {
+    "value": "0094-1190",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "On the economic impacts of mortgage credit expansion policies: Evidence from help to buy",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jue.2023.103611",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2023 The Authors. Published by Elsevier Inc.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103611"
+ }
+}

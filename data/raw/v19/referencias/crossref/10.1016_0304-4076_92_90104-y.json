@@ -1,0 +1,547 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T09:37:27Z",
+   "timestamp": 1796463447448,
+   "version": "4.11.3"
+  },
+  "reference-count": 36,
+  "publisher": "Elsevier BV",
+  "issue": "1-3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1992,
+       10,
+       1
+      ]
+     ],
+     "date-time": "1992-10-01T00:00:00Z",
+     "timestamp": 717897600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Econometrics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1992,
+     10
+    ]
+   ]
+  },
+  "DOI": "10.1016/0304-4076(92)90104-y",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2002,
+     7,
+     26
+    ]
+   ],
+   "date-time": "2002-07-26T00:13:27Z",
+   "timestamp": 1027642407000
+  },
+  "page": "159-178",
+  "source": "Crossref",
+  "is-referenced-by-count": 9129,
+  "title": [
+   "Testing the null hypothesis of stationarity against the alternative of a unit root"
+  ],
+  "prefix": "10.1016",
+  "volume": "54",
+  "author": [
+   {
+    "given": "Denis",
+    "family": "Kwiatkowski",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter C.B.",
+    "family": "Phillips",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Schmidt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yongcheol",
+    "family": "Shin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB1",
+    "doi-asserted-by": "crossref",
+    "first-page": "817",
+    "DOI": "10.2307/2938229",
+    "article-title": "Heteroskedasticity and autocorrelation consistent covariance matrix estimation",
+    "volume": "59",
+    "author": "Andrews",
+    "year": "1991",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB2",
+    "series-title": "Most of the US economic time series do not have unit roots: Nelson and Plosser's results reconsidered",
+    "author": "Choi",
+    "year": "1990"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB3",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.1016/0304-3932(91)90051-O",
+    "article-title": "Reconsidering ‘Trends and random walks in macroeconomic time series’",
+    "volume": "28",
+    "author": "DeJong",
+    "year": "1991",
+    "journal-title": "Journal of Monetary Economics"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB4",
+    "series-title": "Working paper no. 89–99",
+    "article-title": "Integration versus trend stationarity in macroeconomic time series",
+    "author": "DeJong",
+    "year": "1989"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB5",
+    "series-title": "Ph.D. dissertation",
+    "article-title": "Estimation and hypothesis testing in nonstationary time series",
+    "author": "Dickey",
+    "year": "1976"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB6",
+    "doi-asserted-by": "crossref",
+    "first-page": "427",
+    "DOI": "10.2307/2286348",
+    "article-title": "Distribution of the estimators for autoregressive time series with a unit root",
+    "volume": "74",
+    "author": "Dickey",
+    "year": "1979",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB7",
+    "doi-asserted-by": "crossref",
+    "first-page": "155",
+    "DOI": "10.1016/0165-1765(91)90163-F",
+    "article-title": "On the power of Dickey-Fuller tests against fractional alternatives",
+    "volume": "35",
+    "author": "Diebold",
+    "year": "1991",
+    "journal-title": "Economics Letters"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB8",
+    "doi-asserted-by": "crossref",
+    "first-page": "673",
+    "DOI": "10.1093/biomet/70.3.673",
+    "article-title": "Testing for deterministic trend and seasonal components in time series models",
+    "volume": "70",
+    "author": "Franzini",
+    "year": "1983",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB9",
+    "series-title": "Introduction to statistical time series",
+    "author": "Fuller",
+    "year": "1976"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB10",
+    "series-title": "Forecasting, structural time series models and the Kalman filter",
+    "author": "Harvey",
+    "year": "1989"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB11",
+    "doi-asserted-by": "crossref",
+    "first-page": "169",
+    "DOI": "10.1093/biomet/76.1.169",
+    "article-title": "On the distribution of some test statistics for parameter constancy",
+    "volume": "76",
+    "author": "Leybourne",
+    "year": "1989",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB12",
+    "doi-asserted-by": "crossref",
+    "first-page": "422",
+    "DOI": "10.1214/aos/1176344133",
+    "article-title": "Properties of sequences of partial sums of polynomial regression residuals with applications to tests for change of regression at unknown times",
+    "volume": "6",
+    "author": "MacNeill",
+    "year": "1978",
+    "journal-title": "Annals of Statistics"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB13",
+    "series-title": "Testing for variation in multivariate random coefficient regression models",
+    "author": "McCabe",
+    "year": "1988"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB14",
+    "doi-asserted-by": "crossref",
+    "first-page": "218",
+    "DOI": "10.1214/aos/1176350701",
+    "article-title": "Asymptotic theory of a test for the constancy of regression coefficients against the random walk alternative",
+    "volume": "16",
+    "author": "Nabeya",
+    "year": "1988",
+    "journal-title": "Annals of Statistics"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB15",
+    "doi-asserted-by": "crossref",
+    "first-page": "139",
+    "DOI": "10.1016/0304-3932(82)90012-5",
+    "article-title": "Trends versus random walks in macroeconomic time series: Some evidence and implications",
+    "volume": "10",
+    "author": "Nelson",
+    "year": "1982",
+    "journal-title": "Journal of Monetary Economics"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB16",
+    "doi-asserted-by": "crossref",
+    "first-page": "703",
+    "DOI": "10.2307/1913610",
+    "article-title": "A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix",
+    "volume": "55",
+    "author": "Newey",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB17",
+    "doi-asserted-by": "crossref",
+    "first-page": "545",
+    "DOI": "10.2307/2289247",
+    "article-title": "Testing for deterministic linear trend in time series",
+    "volume": "81",
+    "author": "Nyblom",
+    "year": "1986",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB18",
+    "doi-asserted-by": "crossref",
+    "first-page": "856",
+    "DOI": "10.2307/2288196",
+    "article-title": "Comparisons of tests for the presence of random walk coefficients in a simple linear model",
+    "volume": "78",
+    "author": "Nyblom",
+    "year": "1983",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB19",
+    "series-title": "Working paper no. 88-23",
+    "article-title": "A new approach to testing for a unit root",
+    "author": "Park",
+    "year": "1988"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB20",
+    "doi-asserted-by": "crossref",
+    "first-page": "468",
+    "DOI": "10.1017/S0266466600013402",
+    "article-title": "Statistical inference in regressions with integrated processes: Part I",
+    "volume": "4",
+    "author": "Park",
+    "year": "1988",
+    "journal-title": "Econometric Theory"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB21",
+    "doi-asserted-by": "crossref",
+    "first-page": "297",
+    "DOI": "10.1016/0165-1889(88)90043-7",
+    "article-title": "Trends and random walks in macroeconomic time series: Further evidence from a new approach",
+    "volume": "12",
+    "author": "Perron",
+    "year": "1988",
+    "journal-title": "Journal of Economic Dynamics and Control"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB22",
+    "doi-asserted-by": "crossref",
+    "first-page": "277",
+    "DOI": "10.2307/1913237",
+    "article-title": "Time series regression with unit roots",
+    "volume": "55",
+    "author": "Phillips",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB23",
+    "doi-asserted-by": "crossref",
+    "first-page": "333",
+    "DOI": "10.1002/jae.3950060402",
+    "article-title": "To criticize the critics: An objective Bayesian analysis of stochastic trends",
+    "volume": "6",
+    "author": "Phillips",
+    "year": "1991",
+    "journal-title": "Journal of Applied Econometrics"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB24",
+    "series-title": "Nonparametric and semiparametric methods in economics and statistics",
+    "article-title": "Spectral regression for cointegrated time series",
+    "author": "Phillips",
+    "year": "1991"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB25",
+    "doi-asserted-by": "crossref",
+    "first-page": "335",
+    "DOI": "10.1093/biomet/75.2.335",
+    "article-title": "Testing for a unit root in time series regression",
+    "volume": "75",
+    "author": "Phillips",
+    "year": "1988",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB26",
+    "series-title": "Discussion paper no. 932",
+    "article-title": "Asymptotics for linear processes",
+    "author": "Phillips",
+    "year": "1989"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB27",
+    "series-title": "Numerical recipes: The art of scientific computing",
+    "author": "Press",
+    "year": "1986"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB28",
+    "doi-asserted-by": "crossref",
+    "first-page": "341",
+    "DOI": "10.1016/0304-4076(86)90065-5",
+    "article-title": "Modified Lagrange multiplier tests for problems with one-sided alternatives",
+    "volume": "31",
+    "author": "Rogers",
+    "year": "1986",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB29",
+    "series-title": "Working paper no. 105",
+    "article-title": "Trends and random walks in macroeconomic time series: A reexamination",
+    "author": "Rudebusch",
+    "year": "1990"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB30",
+    "doi-asserted-by": "crossref",
+    "first-page": "599",
+    "DOI": "10.1093/biomet/71.3.599",
+    "article-title": "Testing for unit roots in autoregressive-moving average models of unknown order",
+    "volume": "71",
+    "author": "Said",
+    "year": "1984",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB31",
+    "series-title": "Testing for a moving average unit root",
+    "author": "Saikkonen",
+    "year": "1990"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB32",
+    "series-title": "Testing for a unit root in the presence of deterministic trends",
+    "author": "Schmidt",
+    "year": "1989"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB33",
+    "doi-asserted-by": "crossref",
+    "first-page": "147",
+    "DOI": "10.2307/1391432",
+    "article-title": "Tests for unit roots: A Monte Carlo investigation",
+    "volume": "7",
+    "author": "Schwert",
+    "year": "1989",
+    "journal-title": "Journal of Business and Economic Statistics"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB34",
+    "doi-asserted-by": "crossref",
+    "first-page": "1577",
+    "DOI": "10.2307/1912291",
+    "article-title": "Non-normality of the Lagrange multiplier statistic for testing the constancy of regression coefficients",
+    "volume": "51",
+    "author": "Tanaka",
+    "year": "1983",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB35",
+    "doi-asserted-by": "crossref",
+    "first-page": "433",
+    "DOI": "10.1017/S0266466600005442",
+    "article-title": "The Fredholm approach to asymptotic inference on nonstationary and noninvertible time series models",
+    "volume": "6",
+    "author": "Tanaka",
+    "year": "1990",
+    "journal-title": "Econometric Theory"
+   },
+   {
+    "key": "10.1016/0304-4076(92)90104-Y_BIB36",
+    "doi-asserted-by": "crossref",
+    "first-page": "445",
+    "DOI": "10.1017/S0266466600005442",
+    "article-title": "Testing for a moving average unit root",
+    "volume": "6",
+    "author": "Tanaka",
+    "year": "1990",
+    "journal-title": "Econometric Theory"
+   }
+  ],
+  "container-title": [
+   "Journal of Econometrics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:030440769290104Y?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:030440769290104Y?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     12
+    ]
+   ],
+   "date-time": "2019-04-12T11:32:53Z",
+   "timestamp": 1555068773000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/030440769290104Y"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1992,
+     10
+    ]
+   ]
+  },
+  "references-count": 36,
+  "journal-issue": {
+   "issue": "1-3",
+   "published-print": {
+    "date-parts": [
+     [
+      1992,
+      10
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "030440769290104Y"
+  ],
+  "URL": "https://doi.org/10.1016/0304-4076(92)90104-y",
+  "relation": {},
+  "ISSN": [
+   "0304-4076"
+  ],
+  "issn-type": [
+   {
+    "value": "0304-4076",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1992,
+     10
+    ]
+   ]
+  }
+ }
+}

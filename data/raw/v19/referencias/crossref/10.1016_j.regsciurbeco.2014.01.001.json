@@ -1,0 +1,473 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     19
+    ]
+   ],
+   "date-time": "2026-10-19T23:42:59Z",
+   "timestamp": 1792453379323,
+   "version": "4.5.0"
+  },
+  "reference-count": 26,
+  "publisher": "Elsevier BV",
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.regsciurbeco.2014.01.001",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2014,
+     1,
+     18
+    ]
+   ],
+   "date-time": "2014-01-18T15:31:56Z",
+   "timestamp": 1390059116000
+  },
+  "page": "45-56",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 130,
+  "special_numbering": "C",
+  "title": [
+   "Don't stand so close to me: The urban impact of immigration"
+  ],
+  "prefix": "10.1016",
+  "volume": "45",
+  "author": [
+   {
+    "given": "Antonio",
+    "family": "Accetturo",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Francesco",
+    "family": "Manaresi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sauro",
+    "family": "Mocetti",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elisabetta",
+    "family": "Olivieri",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "1645",
+    "DOI": "10.1080/00036846.2010.548788",
+    "article-title": "Effects of immigration on house prices in Canada",
+    "volume": "44",
+    "author": "Akbari",
+    "year": "2012",
+    "journal-title": "Appl. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "8",
+    "DOI": "10.1111/jors.12012",
+    "article-title": "Economic impacts of cultural diversity in the Netherlands: productivity, utility, and sorting",
+    "volume": "53",
+    "author": "Bakens",
+    "year": "2013",
+    "journal-title": "J. Reg. Sci."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "F52",
+    "DOI": "10.1111/j.1468-0297.2009.02337.x",
+    "article-title": "Oppositional identities and employment for ethnic minorities: evidence from England",
+    "volume": "120",
+    "author": "Battu",
+    "year": "2010",
+    "journal-title": "Econ. J."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "514",
+    "DOI": "10.1016/j.jue.2004.06.002",
+    "article-title": "What drives racial segregation? New evidence using Census microdata",
+    "volume": "56",
+    "author": "Bayer",
+    "year": "2004",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "1318",
+    "DOI": "10.1111/j.1542-4774.2012.01085.x",
+    "article-title": "Do immigrants cause crime?",
+    "volume": "10",
+    "author": "Bianchi",
+    "year": "2012",
+    "journal-title": "J. Eur. Econ. Assoc."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0030",
+    "series-title": "IZA discussion paper 6834",
+    "article-title": "Moving to segregation: evidence from 8 Italian cities",
+    "author": "Boeri",
+    "year": "2012"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.3368/jhr.XLI.2.221",
+    "article-title": "Native internal migration and the labour market impact of immigration",
+    "volume": "41",
+    "author": "Borjas",
+    "year": "2006",
+    "journal-title": "J. Hum. Resour."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0040",
+    "doi-asserted-by": "crossref",
+    "first-page": "22",
+    "DOI": "10.1086/209979",
+    "article-title": "Immigrant inflows, native outflows, and the local labor market impacts of higher immigration",
+    "volume": "19",
+    "author": "Card",
+    "year": "2001",
+    "journal-title": "J. Labor Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "177",
+    "DOI": "10.1162/qjec.2008.123.1.177",
+    "article-title": "Tipping and the dynamics of segregation",
+    "volume": "123",
+    "author": "Card",
+    "year": "2008",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0050",
+    "doi-asserted-by": "crossref",
+    "first-page": "214",
+    "DOI": "10.1016/j.regsciurbeco.2011.01.006",
+    "article-title": "Neighborhood diversity and the appreciation of native- and immigrant-owned homes",
+    "volume": "41",
+    "author": "Cobb-Clark",
+    "year": "2011",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0055",
+    "doi-asserted-by": "crossref",
+    "first-page": "455",
+    "DOI": "10.1086/250069",
+    "article-title": "The rise and decline of the American ghetto",
+    "volume": "107",
+    "author": "Cutler",
+    "year": "1999",
+    "journal-title": "J. Polit. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0060",
+    "unstructured": "De Blasio, G., D'Ignazio, A., 2010. The impact of immigration on productivity: evidence from the Italian real estate market, mimeo."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0065",
+    "series-title": "CEPR Discussion Paper 7583",
+    "article-title": "Immigration and Swiss house prices",
+    "author": "Degen",
+    "year": "2009"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "389",
+    "DOI": "10.1016/j.regsciurbeco.2011.11.003",
+    "article-title": "Immigrant language barriers and house prices",
+    "volume": "42",
+    "author": "Fischer",
+    "year": "2012",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "37",
+    "DOI": "10.1111/jors.12010",
+    "article-title": "Immigration and housing booms: evidence from Spain",
+    "volume": "53",
+    "author": "Gonzales",
+    "year": "2012",
+    "journal-title": "J. Reg. Sci."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0080",
+    "doi-asserted-by": "crossref",
+    "first-page": "510",
+    "DOI": "10.1162/rest.88.3.510",
+    "article-title": "Who is against immigration? A cross-country investigation of individual attitudes toward immigrants",
+    "volume": "88",
+    "author": "Mayda",
+    "year": "2006",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0085",
+    "doi-asserted-by": "crossref",
+    "first-page": "427",
+    "DOI": "10.1016/j.regsciurbeco.2010.05.004",
+    "article-title": "How does immigration affect native internal mobility? New evidence from Italy",
+    "volume": "40",
+    "author": "Mocetti",
+    "year": "2010",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0090",
+    "article-title": "Local labor markets",
+    "volume": "vol. 4b",
+    "author": "Moretti",
+    "year": "2011",
+    "journal-title": "Handb. Labor Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0095",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1111/j.1467-6419.2007.00533.x",
+    "article-title": "How to measure labor market effects of immigration: a review",
+    "volume": "22",
+    "author": "Okkerse",
+    "year": "2008",
+    "journal-title": "J. Econ. Surv."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0100",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1093/jeg/lbi002",
+    "article-title": "The economic value of cultural diversity: evidence from US cities",
+    "volume": "6",
+    "author": "Ottaviano",
+    "year": "2006",
+    "journal-title": "J. Econ. Geogr."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0105",
+    "series-title": "IZA discussion paper 5893",
+    "article-title": "Immigration and house prices in the UK",
+    "author": "Sá",
+    "year": "2011"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0110",
+    "doi-asserted-by": "crossref",
+    "first-page": "502",
+    "DOI": "10.1162/003465303322369687",
+    "article-title": "Room in the kitchen for the melting pot: immigration and rental prices",
+    "volume": "85",
+    "author": "Saiz",
+    "year": "2003",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0115",
+    "doi-asserted-by": "crossref",
+    "first-page": "345",
+    "DOI": "10.1016/j.jue.2006.07.004",
+    "article-title": "Immigration and housing rents in American cities",
+    "volume": "61",
+    "author": "Saiz",
+    "year": "2007",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0120",
+    "doi-asserted-by": "crossref",
+    "first-page": "169",
+    "DOI": "10.1257/pol.3.2.169",
+    "article-title": "Immigration and the neighborhood",
+    "volume": "3",
+    "author": "Saiz",
+    "year": "2011",
+    "journal-title": "Am. Econ. J. Econ. Pol."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0125",
+    "series-title": "Working paper 08_06, Motu Economic and Public Policy Research",
+    "article-title": "Housing markets and migration: evidence from New Zealand",
+    "author": "Stillman",
+    "year": "2008"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2014.01.001_bb0130",
+    "series-title": "Identification and Inference for Econometric Models: Essays in Honour of Thomas Rothenberg, Cambridge University Press",
+    "article-title": "Testing for weak instruments in linear IV regression",
+    "author": "Stock",
+    "year": "2005"
+   }
+  ],
+  "container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046214000039?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046214000039?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     10,
+     7
+    ]
+   ],
+   "date-time": "2018-10-07T03:24:02Z",
+   "timestamp": 1538882642000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0166046214000039"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     3
+    ]
+   ]
+  },
+  "references-count": 26,
+  "alternative-id": [
+   "S0166046214000039"
+  ],
+  "URL": "https://doi.org/10.1016/j.regsciurbeco.2014.01.001",
+  "relation": {},
+  "ISSN": [
+   "0166-0462"
+  ],
+  "issn-type": [
+   {
+    "value": "0166-0462",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Don't stand so close to me: The urban impact of immigration",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Regional Science and Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.regsciurbeco.2014.01.001",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "Copyright © 2014 Elsevier B.V. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ }
+}

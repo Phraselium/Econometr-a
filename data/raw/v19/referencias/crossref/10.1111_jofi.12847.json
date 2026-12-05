@@ -1,0 +1,563 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     7
+    ]
+   ],
+   "date-time": "2026-10-07T08:44:24Z",
+   "timestamp": 1791362664689,
+   "version": "4.3.1"
+  },
+  "reference-count": 59,
+  "publisher": "Wiley",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2019,
+       11,
+       12
+      ]
+     ],
+     "date-time": "2019-11-12T00:00:00Z",
+     "timestamp": 1573516800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "The Journal of Finance"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     2
+    ]
+   ]
+  },
+  "abstract": "<jats:title>ABSTRACT</jats:title><jats:p>We study temporary fiscal stimulus designed to support distressed housing markets by inducing demand from buyers in the private market. Using difference‐in‐differences and regression kink research designs, we find that the First‐Time Homebuyer Credit increased home sales by 490,000 (9.8%), median home prices by $2,400 (1.1%) per standard deviation increase in program exposure, and the transition rate into homeownership by 53%. The policy response did not reverse immediately. Instead, demand comes from several years in the future: induced buyers were three years younger in 2009 than typical first‐time buyers. The program's market‐stabilizing benefits likely exceeded its direct stimulus effects.</jats:p>",
+  "DOI": "10.1111/jofi.12847",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2019-10-16T06:44:16Z",
+   "timestamp": 1571208256000
+  },
+  "page": "277-321",
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 89,
+  "title": [
+   "Stimulating Housing Markets"
+  ],
+  "prefix": "10.1111",
+  "volume": "75",
+  "author": [
+   {
+    "given": "DAVID",
+    "family": "BERGER",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "NICHOLAS",
+    "family": "TURNER",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "ERIC",
+    "family": "ZWICK",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     11,
+     12
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_11_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/316096"
+   },
+   {
+    "key": "e_1_2_11_3_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/691701"
+   },
+   {
+    "key": "e_1_2_11_4_1",
+    "unstructured": "Agarwal Sumit GeneAmromin SouphalaChomsisengphet TomaszPiskorski AmitSeru andVincentYao 2017b Mortgage refinancing consumer spending and competition: Evidence from the home affordable refinancing program NBER Working Paper No. 21512."
+   },
+   {
+    "key": "e_1_2_11_5_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Benmelech Efraim AdamGuren andBrian T.Melzer 2017 Making the house a home: The stimulative effect of home purchases on consumption and investment NBER Working Paper No. 23570.",
+    "DOI": "10.3386/w23570"
+   },
+   {
+    "key": "e_1_2_11_6_1",
+    "unstructured": "Berger David TianfangCui NicholasTurner andEricZwick 2018 Stimulating durable purchases: Theory and evidence University of Chicago Working paper."
+   },
+   {
+    "key": "e_1_2_11_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdx060"
+   },
+   {
+    "key": "e_1_2_11_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA11254"
+   },
+   {
+    "key": "e_1_2_11_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/003355304772839588"
+   },
+   {
+    "key": "e_1_2_11_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdx032"
+   },
+   {
+    "key": "e_1_2_11_11_1",
+    "unstructured": "Bogin Alexander N. William M.Doerner andWilliam D.Larson 2016 Local house price dynamics: New indices and stylized facts FHFA Working Paper No. 16‐01."
+   },
+   {
+    "key": "e_1_2_11_12_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Brogaard Jonathan andKevinRoshak 2011 The effectiveness of the 2008‐2010 housing tax credit SSRN Working Paper No. 1882599.",
+    "DOI": "10.2139/ssrn.1882599"
+   },
+   {
+    "key": "e_1_2_11_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.101.5.2108"
+   },
+   {
+    "key": "e_1_2_11_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA11224"
+   },
+   {
+    "key": "e_1_2_11_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1538-4616.2010.00365.x"
+   },
+   {
+    "key": "e_1_2_11_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/pol.4.3.118"
+   },
+   {
+    "key": "e_1_2_11_17_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2015.01.001"
+   },
+   {
+    "key": "e_1_2_11_18_1",
+    "unstructured": "Department of Housing and Urban Development 2011 Annual Report to Congress Regarding the Financial Status of the FHA Mutual Mortgage Insurance Fund Fiscal Year 2011 http://portal.hud.gov/hudportal/documents/huddoc?id=FHAMMIFundAnnRptFY11No2.pdf. Accessed June 15 2016."
+   },
+   {
+    "key": "e_1_2_11_19_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjr012"
+   },
+   {
+    "key": "e_1_2_11_20_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0169-7218(11)00411-4"
+   },
+   {
+    "key": "e_1_2_11_21_1",
+    "volume-title": "An Evaluation of Federal and State Homebuyer Tax Incentives",
+    "author": "Dynan Karen",
+    "year": "2013"
+   },
+   {
+    "key": "e_1_2_11_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1353/eca.2014.0013"
+   },
+   {
+    "key": "e_1_2_11_23_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjs023"
+   },
+   {
+    "key": "e_1_2_11_24_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jmoneco.2005.04.006"
+   },
+   {
+    "key": "e_1_2_11_25_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2012.09.003"
+   },
+   {
+    "key": "e_1_2_11_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1907327"
+   },
+   {
+    "key": "e_1_2_11_27_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1515/9781400835805"
+   },
+   {
+    "key": "e_1_2_11_28_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ganong Peter andPascalNoel 2018 Liquidity vs. wealth in household debt obligations: Evidence from housing policy in the Great Recession NBER Working Paper No. 24964.",
+    "DOI": "10.3386/w24964"
+   },
+   {
+    "key": "e_1_2_11_29_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2015.02.004"
+   },
+   {
+    "key": "e_1_2_11_30_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/tpe.17.20140504"
+   },
+   {
+    "key": "e_1_2_11_31_1",
+    "volume-title": "FHA Loan Limits: What Areas are the Most Affected?",
+    "author": "Goodman Laurie",
+    "year": "2014"
+   },
+   {
+    "key": "e_1_2_11_32_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Green Daniel Brian T.Melzer Jonathan A.Parker andArcenisRojas 2016 Accelerator or brake?Cash for Clunkers household liquidity and aggregate demand NBER Working Paper No. 22878.",
+    "DOI": "10.3386/w22878"
+   },
+   {
+    "key": "e_1_2_11_33_1",
+    "unstructured": "Guren Adam M. andTimothy J.McQuade 2015 How do foreclosures exacerbate housing downturns?Working paper Harvard."
+   },
+   {
+    "key": "e_1_2_11_34_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/jep.25.1.3"
+   },
+   {
+    "key": "e_1_2_11_35_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2547921"
+   },
+   {
+    "key": "e_1_2_11_36_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.regsciurbeco.2018.10.002"
+   },
+   {
+    "key": "e_1_2_11_37_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.98.3.737"
+   },
+   {
+    "key": "e_1_2_11_38_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/0002828054201477"
+   },
+   {
+    "key": "e_1_2_11_39_1",
+    "volume-title": "The General Theory of Employment, Interest, and Money",
+    "author": "Maynard Keynes John",
+    "year": "1936"
+   },
+   {
+    "key": "e_1_2_11_40_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jmoneco.2016.04.005"
+   },
+   {
+    "key": "e_1_2_11_41_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/262072"
+   },
+   {
+    "key": "e_1_2_11_42_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.20111662"
+   },
+   {
+    "key": "e_1_2_11_43_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1467-937X.2008.00494.x"
+   },
+   {
+    "key": "e_1_2_11_44_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/pol.20160298"
+   },
+   {
+    "key": "e_1_2_11_45_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/qjec.2009.124.4.1449"
+   },
+   {
+    "key": "e_1_2_11_46_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.101.5.2132"
+   },
+   {
+    "key": "e_1_2_11_47_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjs024"
+   },
+   {
+    "key": "e_1_2_11_48_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA10451"
+   },
+   {
+    "key": "e_1_2_11_49_1",
+    "volume-title": "House of Debt: How They (and You) Caused the Great Recession, and How We Can Prevent it from Happening Again",
+    "author": "Mian Atif",
+    "year": "2015"
+   },
+   {
+    "key": "e_1_2_11_50_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/jofi.12310"
+   },
+   {
+    "key": "e_1_2_11_51_1",
+    "unstructured": "National Association of Realtors 2017 Copyright ©2016 Profile of Home Buyers and Sellers Technical report.https://www.nar.realtor/reports/highlights-from-the-profile-of-home-buyers-and-sellers."
+   },
+   {
+    "key": "e_1_2_11_52_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/pol.2.2.185"
+   },
+   {
+    "key": "e_1_2_11_53_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Palmer Christopher 2015 Why did so many subprime borrowers default during the crisis: Loose credit or plummeting prices?Working paper MIT.",
+    "DOI": "10.2139/ssrn.2665762"
+   },
+   {
+    "key": "e_1_2_11_54_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/322828"
+   },
+   {
+    "key": "e_1_2_11_55_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/mac.20160211"
+   },
+   {
+    "key": "e_1_2_11_56_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1540-6261.1992.tb04661.x"
+   },
+   {
+    "key": "e_1_2_11_57_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.100.2.46"
+   },
+   {
+    "key": "e_1_2_11_58_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jfineco.2009.10.007"
+   },
+   {
+    "key": "e_1_2_11_59_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhe.2013.04.001"
+   },
+   {
+    "key": "e_1_2_11_60_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.20140855"
+   }
+  ],
+  "container-title": [
+   "The Journal of Finance"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fjofi.12847",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jofi.12847",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1111/jofi.12847",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jofi.12847",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     7
+    ]
+   ],
+   "date-time": "2023-09-07T16:01:45Z",
+   "timestamp": 1694102505000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.12847"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     11,
+     12
+    ]
+   ]
+  },
+  "references-count": 59,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      2020,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1111/jofi.12847"
+  ],
+  "URL": "https://doi.org/10.1111/jofi.12847",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0022-1082",
+   "1540-6261"
+  ],
+  "issn-type": [
+   {
+    "value": "0022-1082",
+    "type": "print"
+   },
+   {
+    "value": "1540-6261",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     11,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2018-03-14",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2019-03-17",
+    "order": 1,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2019-11-12",
+    "order": 2,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

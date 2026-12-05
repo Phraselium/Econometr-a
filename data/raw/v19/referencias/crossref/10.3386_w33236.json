@@ -1,0 +1,145 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "institution": [
+   {
+    "name": "National Bureau of Economic Research",
+    "acronym": [
+     "NBER"
+    ],
+    "place": [
+     "Cambridge, MA"
+    ]
+   }
+  ],
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2026-11-19T17:54:32Z",
+   "timestamp": 1795110872418,
+   "version": "4.10.3"
+  },
+  "publisher-location": "Cambridge, MA",
+  "reference-count": 0,
+  "publisher": "National Bureau of Economic Research",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "DOI": "10.3386/w33236",
+  "type": "report",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     9
+    ]
+   ],
+   "date-time": "2024-12-09T19:37:34Z",
+   "timestamp": 1733773054000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 15,
+  "title": [
+   "A Practical Guide to Shift-Share Instruments"
+  ],
+  "prefix": "10.3386",
+  "author": [
+   {
+    "given": "Kirill",
+    "family": "Borusyak",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Hull",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xavier",
+    "family": "Jaravel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1960",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "container-title": [],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     19
+    ]
+   ],
+   "date-time": "2026-10-19T13:39:30Z",
+   "timestamp": 1792417170000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.nber.org/papers/w33236.pdf"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.3386/w33236",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  }
+ }
+}

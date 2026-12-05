@@ -1,0 +1,556 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     3
+    ]
+   ],
+   "date-time": "2026-12-03T23:56:20Z",
+   "timestamp": 1796342180830,
+   "version": "4.11.3"
+  },
+  "reference-count": 26,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T00:00:00Z",
+     "timestamp": 1619827200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T00:00:00Z",
+     "timestamp": 1619827200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T00:00:00Z",
+     "timestamp": 1619827200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T00:00:00Z",
+     "timestamp": 1619827200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T00:00:00Z",
+     "timestamp": 1619827200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T00:00:00Z",
+     "timestamp": 1619827200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T00:00:00Z",
+     "timestamp": 1619827200000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001871",
+    "name": "Fundação para a Ciência e a Tecnologia",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100001871",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     5
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.regsciurbeco.2021.103667",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     6
+    ]
+   ],
+   "date-time": "2021-03-06T22:26:22Z",
+   "timestamp": 1615069582000
+  },
+  "page": "103667",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 97,
+  "special_numbering": "C",
+  "title": [
+   "The impact of Airbnb on residential property values and rents: Evidence from Portugal"
+  ],
+  "prefix": "10.1016",
+  "volume": "88",
+  "author": [
+   {
+    "given": "Sofia F.",
+    "family": "Franco",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carlos Daniel",
+    "family": "Santos",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib3",
+    "series-title": "The Sharing Economy and Housing Affordability: Evidence from Airbnb",
+    "author": "Barron",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib28",
+    "series-title": "Handbook of Regional and Urban Economics",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1016/B978-0-444-59517-1.00001-5",
+    "article-title": "Chapter 1 - Causal Inference in Urban and Regional Economics",
+    "volume": "5",
+    "author": "Baum-Snow",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib4",
+    "first-page": "1",
+    "article-title": "Airbnb, buy-to-let investment and tourism-driven displacement: a case study in Lisbon",
+    "author": "Cocola-Gant",
+    "year": "2019",
+    "journal-title": "Environ. Plann.: Econ. Space"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib5",
+    "series-title": "Housing Financialization in Lisbon’s Historical Center",
+    "author": "Dominguez",
+    "year": "2019"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1257/app.20160213",
+    "article-title": "Racial discrimination in the sharing economy: evidence from a field experiment",
+    "volume": "9",
+    "author": "Edelman",
+    "year": "2017",
+    "journal-title": "Am. Econ. J. Appl. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib7",
+    "series-title": "The Tragedy of Your Upstairs Neighbors: when Is the Home-Sharing Externality Internalized?",
+    "author": "Filippas",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "156",
+    "DOI": "10.1016/j.regsciurbeco.2017.03.002",
+    "article-title": "Measurement and valuation of urban greenness: remote sensing and hedonic applications to Lisbon, Portugal",
+    "volume": "72",
+    "author": "Franco",
+    "year": "2018",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "35",
+    "DOI": "10.1016/j.regsciurbeco.2018.02.001",
+    "article-title": "The effects of cultural heritage on property values: evidence from Lisbon, Portugal",
+    "volume": "70",
+    "author": "Franco",
+    "year": "2018",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "4",
+    "DOI": "10.1080/15480755.2013.766496",
+    "article-title": "“Residential short-term rentals: should local governments regulate the “industry”?",
+    "volume": "65",
+    "author": "Gottlieb",
+    "year": "2013",
+    "journal-title": "Plann. Environ. Law"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "80",
+    "DOI": "10.1080/01944363.2016.1249011",
+    "article-title": "When tourists move in: how should urban planners respond to Airbnb?",
+    "volume": "83",
+    "author": "Gurran",
+    "year": "2017",
+    "journal-title": "J. Am. Plann. Assoc."
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1192",
+    "DOI": "10.1080/13683500.2013.827159",
+    "article-title": "Airbnb: disruptive innovation and the rise of an informal tourism accommodation sector",
+    "volume": "18",
+    "author": "Guttentag",
+    "year": "2015",
+    "journal-title": "Curr. Issues Tourism"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib13",
+    "first-page": "14",
+    "article-title": "Is home sharing driving up rents? Evidence from Airbnb in Boston",
+    "volume": "38",
+    "author": "Horn",
+    "year": "2017",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib14",
+    "first-page": "420",
+    "article-title": "The effect of land use regulation on housing and land prices",
+    "volume": "61",
+    "author": "Ihlanfeldt",
+    "year": "2007",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib15",
+    "first-page": "103",
+    "volume": "vol. 82",
+    "author": "Kaplan",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib16",
+    "series-title": "Short-term Rentals and the Housing Market: Quasi-Experimental Evidence from Airbnb in Los Angeles",
+    "author": "Koster",
+    "year": "2019"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib17",
+    "first-page": "229",
+    "article-title": "How Airbnb short-term rentals exacerbate Los angeles’s affordable housing crisis: analysis and policy recommendations",
+    "volume": "10",
+    "author": "Lee",
+    "year": "2016",
+    "journal-title": "Harvard Law Policy Rev."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib18",
+    "series-title": "New Worry for Home Buyers: A Party House Next Door",
+    "author": "Lieber",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib19",
+    "series-title": "Tourism and Real Estate Markets",
+    "author": "Longo",
+    "year": "2017"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib20",
+    "doi-asserted-by": "crossref",
+    "first-page": "556",
+    "DOI": "10.1111/j.1467-6478.2015.00725.x",
+    "article-title": "Radical transactionalism: legal consciousness, diverse economies, and the sharing economy",
+    "volume": "42",
+    "author": "Morgan",
+    "year": "2015",
+    "journal-title": "J. Law Soc."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib21",
+    "first-page": "287",
+    "article-title": "A tale of two cities: the regulatory battle to incorporate short-term residential rentals into modern law",
+    "volume": "4",
+    "author": "Palombo",
+    "year": "2015",
+    "journal-title": "Am. Bus. Law Rev."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "323",
+    "DOI": "10.1257/000282805774670293",
+    "article-title": "Regulation and the high cost of housing in California",
+    "volume": "95",
+    "author": "Quigley",
+    "year": "2005",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib23",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "The geographic determinants of housing supply",
+    "volume": "125",
+    "author": "Saiz",
+    "year": "2010",
+    "journal-title": "Q. J. Econ."
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib24",
+    "series-title": "Do Short-Term Rent Platforms Affect Rents? Evidence from Airbnb in Barcelona",
+    "author": "Segu",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib25",
+    "series-title": "Do Airbnb Properties Affect House Prices?",
+    "author": "Sheppard",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib26",
+    "series-title": "The High Cost of Short-Term Rentals in New York City. Urban Politics and Governance Research Group",
+    "author": "Wachsmuth",
+    "year": "2018"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.regsciurbeco.2021.103667_bib27",
+    "doi-asserted-by": "crossref",
+    "first-page": "687",
+    "DOI": "10.1509/jmr.15.0204",
+    "article-title": "The rise of the sharing economy: estimating the impact of Airbnb on the hotel industry",
+    "volume": "54",
+    "author": "Zervas",
+    "year": "2017",
+    "journal-title": "J. Market. Res."
+   }
+  ],
+  "container-title": [
+   "Regional Science and Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046221000272?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0166046221000272?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     28
+    ]
+   ],
+   "date-time": "2025-09-28T10:44:37Z",
+   "timestamp": 1759056277000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0166046221000272"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     5
+    ]
+   ]
+  },
+  "references-count": 26,
+  "alternative-id": [
+   "S0166046221000272"
+  ],
+  "URL": "https://doi.org/10.1016/j.regsciurbeco.2021.103667",
+  "relation": {},
+  "ISSN": [
+   "0166-0462"
+  ],
+  "issn-type": [
+   {
+    "value": "0166-0462",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     5
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "The impact of Airbnb on residential property values and rents: Evidence from Portugal",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Regional Science and Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.regsciurbeco.2021.103667",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2021 Elsevier B.V. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103667"
+ }
+}

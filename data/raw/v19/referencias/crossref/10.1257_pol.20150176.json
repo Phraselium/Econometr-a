@@ -1,0 +1,246 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     27
+    ]
+   ],
+   "date-time": "2026-09-27T22:40:03Z",
+   "timestamp": 1790548803304,
+   "version": "4.1.0"
+  },
+  "reference-count": 12,
+  "publisher": "American Economic Association",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "American Economic Journal: Economic Policy"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:p> US housing voucher holders pay their landlord a fraction of household income and the government pays the rest, up to a rent ceiling. We study how two types of changes to the rent ceiling affect landlords and tenants. A policy that makes vouchers more generous across a metro area benefits landlords through increased rents, with minimal impact on neighborhood and unit quality. A second policy that indexes rent ceilings to neighborhood rents leads voucher holders to move into higher quality neighborhoods with lower crime, poverty, and unemployment. (JEL I38, R23, R31, R38) </jats:p>",
+  "DOI": "10.1257/pol.20150176",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     26
+    ]
+   ],
+   "date-time": "2018-04-26T12:37:54Z",
+   "timestamp": 1524746274000
+  },
+  "page": "62-89",
+  "source": "Crossref",
+  "is-referenced-by-count": 56,
+  "title": [
+   "How Do Changes in Housing Voucher Design Affect Rent and Neighborhood Quality?"
+  ],
+  "prefix": "10.1257",
+  "volume": "10",
+  "author": [
+   {
+    "given": "Robert",
+    "family": "Collinson",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Wagner School of Public Service, New York University, 295 Lafayette Street, New York, NY 10012 (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Ganong",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Harris School of Public Policy, 1155 E 60th Street, Chicago, IL 60637 (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "11",
+  "reference": [
+   {
+    "key": "p_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhe.2012.04.004"
+   },
+   {
+    "key": "p_4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.20150572"
+   },
+   {
+    "key": "p_7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/cico.12180"
+   },
+   {
+    "key": "p_8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1540-6229.2012.00342.x"
+   },
+   {
+    "key": "p_12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jpubeco.2003.09.002"
+   },
+   {
+    "key": "p_14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhe.2013.11.005"
+   },
+   {
+    "key": "p_16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.102.1.272"
+   },
+   {
+    "key": "p_17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jhealeco.2012.10.008"
+   },
+   {
+    "key": "p_18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/qjec.2005.120.1.87"
+   },
+   {
+    "key": "p_22",
+    "first-page": "2008",
+    "author": "Olsen Edgar O",
+    "year": "2008",
+    "journal-title": "Hamilton Project Discussion Paper"
+   },
+   {
+    "key": "p_25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0047-2727(01)00081-0"
+   },
+   {
+    "issue": "247",
+    "key": "p_26",
+    "first-page": "8123",
+    "volume": "65",
+    "author": "US Department of Housing and Urban Development.",
+    "year": "2000",
+    "journal-title": "Federal Register"
+   }
+  ],
+  "container-title": [
+   "American Economic Journal: Economic Policy"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://pubs.aeaweb.org/doi/pdf/10.1257/pol.20150176",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     17
+    ]
+   ],
+   "date-time": "2020-06-17T19:49:35Z",
+   "timestamp": 1592423375000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://pubs.aeaweb.org/doi/10.1257/pol.20150176"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     1
+    ]
+   ]
+  },
+  "references-count": 12,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2018,
+      5,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1257/pol.20150176"
+  ],
+  "URL": "https://doi.org/10.1257/pol.20150176",
+  "relation": {},
+  "ISSN": [
+   "1945-7731",
+   "1945-774X"
+  ],
+  "issn-type": [
+   {
+    "value": "1945-7731",
+    "type": "print"
+   },
+   {
+    "value": "1945-774X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     1
+    ]
+   ]
+  }
+ }
+}

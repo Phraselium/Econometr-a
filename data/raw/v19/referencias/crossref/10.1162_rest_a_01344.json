@@ -1,0 +1,457 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     6
+    ]
+   ],
+   "date-time": "2026-10-06T05:51:15Z",
+   "timestamp": 1791265875007,
+   "version": "4.1.0"
+  },
+  "reference-count": 25,
+  "publisher": "MIT Press",
+  "issue": "5",
+  "content-domain": {
+   "domain": [
+    "direct.mit.edu"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     11
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n               <jats:p>This paper provides the first evidence from a randomized controlled trial isolating the impact of financial assistance to prevent homelessness. In this study, individuals and families at imminent risk of homelessness were offered temporary financial assistance, averaging nearly $2,000 for those assigned to treatment. Our results show that this assistance significantly reduces homelessness by 3.8 percentage points from a base rate of 4.1%. The effects are larger for people with a history of homelessness and no children. Despite concerns about cost-effectiveness due to difficulty targeting, our estimates suggest that the benefits to homelessness prevention exceed costs.</jats:p>",
+  "DOI": "10.1162/rest_a_01344",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     1
+    ]
+   ],
+   "date-time": "2023-06-01T19:14:33Z",
+   "timestamp": 1685646873000
+  },
+  "page": "1187-1196",
+  "update-policy": "https://doi.org/10.1162/mitpressjournals.corrections.policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 15,
+  "title": [
+   "Do Homelessness Prevention Programs Prevent Homelessness? Evidence from a Randomized Controlled Trial"
+  ],
+  "prefix": "10.1162",
+  "volume": "107",
+  "author": [
+   {
+    "given": "David C.",
+    "family": "Phillips",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of Notre Dame"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "James X.",
+    "family": "Sullivan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Notre Dame"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "281",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     11
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2025091120110120400_bib1",
+    "article-title": "Find Your Local 2-1-1 Service",
+    "author": "211.org",
+    "year": "2015"
+   },
+   {
+    "issue": "1 Pt. 2",
+    "key": "2025091120110120400_bib2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1475-6773.2011.01350.x",
+    "article-title": "Comparative Cost Analysis of Housing and Case Management Program for Chronically Ill Homeless Adults Compared to Usual Care",
+    "volume": "47",
+    "author": "Basu",
+    "year": "2012",
+    "journal-title": "Health Services Research"
+   },
+   {
+    "key": "2025091120110120400_bib3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jpubeco.2023.104844",
+    "article-title": "The Effects of Legal Representation on Tenant Outcomes in Housing Court: Evidence from New York City’s Universal Access Program",
+    "volume": "222",
+    "author": "Cassidy",
+    "year": "2023",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "issue": "1",
+    "key": "2025091120110120400_bib4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjad042",
+    "article-title": "Eviction and Poverty in American Cities",
+    "volume": "139",
+    "author": "Collinson",
+    "year": "2024",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "key": "2025091120110120400_bib5",
+    "volume-title": "Evicted: Poverty and Profit in the American City",
+    "author": "Desmond",
+    "year": "2016"
+   },
+   {
+    "key": "2025091120110120400_bib6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jpubeco.2022.104626",
+    "article-title": "The Effect of Emergency Financial Assistance on Healthcare Use",
+    "volume": "208",
+    "author": "Downes",
+    "year": "2022",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "issue": "3",
+    "key": "2025091120110120400_bib7",
+    "doi-asserted-by": "publisher",
+    "first-page": "914",
+    "DOI": "10.1002/pam.22283",
+    "article-title": "Policies to Reduce and Prevent Homelessness: What We Know and Gaps in the Research",
+    "volume": "40",
+    "author": "Evans",
+    "year": "2021",
+    "journal-title": "Journal of Policy Analysis and Management"
+   },
+   {
+    "issue": "6300",
+    "key": "2025091120110120400_bib8",
+    "doi-asserted-by": "publisher",
+    "first-page": "694",
+    "DOI": "10.1126/science.aag0833",
+    "article-title": "The Impact of Homelessness Prevention Programs on Homelessness",
+    "volume": "353",
+    "author": "Evans",
+    "year": "2016",
+    "journal-title": "Science"
+   },
+   {
+    "issue": "2",
+    "key": "2025091120110120400_bib9",
+    "doi-asserted-by": "publisher",
+    "first-page": "638",
+    "DOI": "10.1111/cico.12387",
+    "article-title": "Serial Filing: How Landlords Use the Threat of Eviction",
+    "volume": "18",
+    "author": "Garboden",
+    "year": "2019",
+    "journal-title": "City and Community"
+   },
+   {
+    "key": "2025091120110120400_bib10",
+    "doi-asserted-by": "publisher",
+    "first-page": "14",
+    "DOI": "10.1016/j.jhe.2015.12.001",
+    "article-title": "Homelessness Prevention in New York City: On Average, It Works",
+    "volume": "31",
+    "author": "Goodman",
+    "year": "2016",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "issue": "1",
+    "key": "2025091120110120400_bib11",
+    "doi-asserted-by": "publisher",
+    "first-page": "130",
+    "DOI": "10.1086/686466",
+    "article-title": "Targeting Services to Individuals Most Likely to Enter Shelter: Evaluating the Efficiency of Homelessness Prevention",
+    "volume": "90",
+    "author": "Greer",
+    "year": "2016",
+    "journal-title": "Social Service Review"
+   },
+   {
+    "key": "2025091120110120400_bib12",
+    "article-title": "The Limits of Unbundled Legal Assistance: A Randomized Study in a Massachusetts District Court and Prospects for the Future",
+    "volume": "126",
+    "author": "Greiner",
+    "year": "2012",
+    "journal-title": "Harvard Law Review"
+   },
+   {
+    "issue": "1",
+    "key": "2025091120110120400_bib13",
+    "article-title": "The Consumption Smoothing Benefits of Unemployment Insurance",
+    "volume": "87",
+    "author": "Gruber",
+    "year": "1997",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "issue": "4",
+    "key": "2025091120110120400_bib14",
+    "doi-asserted-by": "publisher",
+    "first-page": "835",
+    "DOI": "10.1002/pam.22071",
+    "article-title": "What Interventions Work Best for Families Who Experience Homelessness? Impact Estimates from the Family Options Study",
+    "volume": "37",
+    "author": "Gubits",
+    "year": "2018",
+    "journal-title": "Journal of Policy Analysis and Management"
+   },
+   {
+    "issue": "3",
+    "key": "2025091120110120400_bib15",
+    "doi-asserted-by": "publisher",
+    "first-page": "1209",
+    "DOI": "10.1093/qje/qjaa006",
+    "article-title": "A Unified Welfare Analysis of Government Policies",
+    "volume": "135",
+    "author": "Hendren",
+    "year": "2020",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "issue": "7",
+    "key": "2025091120110120400_bib16",
+    "doi-asserted-by": "publisher",
+    "first-page": "713",
+    "DOI": "10.1176/ps.62.7.pss6207_0713",
+    "article-title": "Randomized Trial of Critical Time Intervention to Prevent Homelessness after Hospital Discharge",
+    "volume": "62",
+    "author": "Herman",
+    "year": "2011",
+    "journal-title": "Psychiatric Services"
+   },
+   {
+    "key": "2025091120110120400_bib17",
+    "article-title": "Use ESG-CV to Help Those Currently Experiencing Homelessness First",
+    "author": "National Alliance to End Homelessness",
+    "year": "2020"
+   },
+   {
+    "key": "2025091120110120400_bib18",
+    "doi-asserted-by": "publisher",
+    "first-page": "34",
+    "DOI": "10.1016/j.jpubeco.2018.10.012",
+    "article-title": "Does Emergency Financial Assistance Reduce Crime?",
+    "volume": "169",
+    "author": "Palmer",
+    "year": "2019",
+    "journal-title": "Journal of Public Economics"
+   },
+   {
+    "key": "2025091120110120400_bib19",
+    "article-title": "Evaluation of the Homebase Community Prevention Program",
+    "author": "Rolston",
+    "year": "2013"
+   },
+   {
+    "issue": "4",
+    "key": "2025091120110120400_bib20",
+    "doi-asserted-by": "publisher",
+    "first-page": "515",
+    "DOI": "10.1086/684122",
+    "article-title": "Time-Limited Case Management for Homeless Mothers with Mental Health Problems: Effects on Maternal Mental Health",
+    "volume": "6",
+    "author": "Samuels",
+    "year": "2015",
+    "journal-title": "Journal of the Society for Social Work and Research"
+   },
+   {
+    "issue": "2",
+    "key": "2025091120110120400_bib21",
+    "doi-asserted-by": "publisher",
+    "first-page": "419",
+    "DOI": "10.2307/3185408",
+    "article-title": "The Impact of Legal Counsel on Outcomes for Poor Tenants in New York City’s Housing Court: Results of a Randomized Experiment",
+    "volume": "35",
+    "author": "Seron",
+    "year": "2001",
+    "journal-title": "Law and Society Review"
+   },
+   {
+    "issue": "S2",
+    "key": "2025091120110120400_bib22",
+    "doi-asserted-by": "publisher",
+    "first-page": "S324",
+    "DOI": "10.2105/AJPH.2013.301468",
+    "article-title": "Efficient Targeting of Homelessness Prevention Services for Families",
+    "volume": "103",
+    "author": "Shinn",
+    "year": "2013",
+    "journal-title": "American Journal of Public Health"
+   },
+   {
+    "issue": "3",
+    "key": "2025091120110120400_bib23",
+    "doi-asserted-by": "publisher",
+    "first-page": "205",
+    "DOI": "10.1007/s10464-015-9742-y",
+    "article-title": "Longitudinal Impact of a Family Critical Time Intervention on Children in High-Risk Families Experiencing Homelessness: A Randomized Trial",
+    "volume": "56",
+    "author": "Shinn",
+    "year": "2015",
+    "journal-title": "American Journal of Community Psychology"
+   },
+   {
+    "key": "2025091120110120400_bib24",
+    "article-title": "American Housing Survey",
+    "author": "U.S. Census Bureau",
+    "year": "2022"
+   },
+   {
+    "key": "2025091120110120400_bib25",
+    "article-title": "Predicting and Preventing Homelessness in Los Angeles",
+    "author": "Von Wachter",
+    "year": "2019"
+   }
+  ],
+  "container-title": [
+   "Review of Economics and Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://direct.mit.edu/rest/article-pdf/107/5/1187/2112664/rest_a_01344.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "https://direct.mit.edu/rest/article-pdf/107/5/1187/2112664/rest_a_01344.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     12
+    ]
+   ],
+   "date-time": "2025-09-12T00:11:10Z",
+   "timestamp": 1757635870000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://direct.mit.edu/rest/article/107/5/1187/116185/Do-Homelessness-Prevention-Programs-Prevent"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     9
+    ]
+   ]
+  },
+  "references-count": 25,
+  "journal-issue": {
+   "issue": "5",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      11
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      11
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1162/rest_a_01344",
+  "relation": {},
+  "ISSN": [
+   "0034-6535",
+   "1530-9142"
+  ],
+  "issn-type": [
+   {
+    "value": "0034-6535",
+    "type": "print"
+   },
+   {
+    "value": "1530-9142",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published-other": {
+   "date-parts": [
+    [
+     2025,
+     9
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     9
+    ]
+   ]
+  }
+ }
+}

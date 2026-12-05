@@ -1,0 +1,742 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2026-12-05T11:21:00Z",
+   "timestamp": 1796469660374,
+   "version": "4.11.3"
+  },
+  "reference-count": 63,
+  "publisher": "Oxford University Press (OUP)",
+  "issue": "3",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2005,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1467-937x.2005.00353.x",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2005,
+     7,
+     4
+    ]
+   ],
+   "date-time": "2005-07-04T12:34:58Z",
+   "timestamp": 1120480498000
+  },
+  "page": "821-852",
+  "source": "Crossref",
+  "is-referenced-by-count": 2604,
+  "title": [
+   "Time Varying Structural Vector Autoregressions and Monetary Policy"
+  ],
+  "prefix": "10.1093",
+  "volume": "72",
+  "author": [
+   {
+    "given": "Giorgio E.",
+    "family": "Primiceri",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "286",
+  "published-online": {
+   "date-parts": [
+    [
+     2005,
+     7
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "key\n\t\t\t\t20170710082840_R1",
+    "doi-asserted-by": "crossref",
+    "first-page": "869",
+    "DOI": "10.1162/003355398555775",
+    "article-title": "Measuring Monetary Policy",
+    "volume": "113",
+    "author": "Bernanke",
+    "year": "1998",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R2",
+    "first-page": "135",
+    "article-title": "The Long and Large Decline in U.S. Output Volatility",
+    "volume-title": "Brookings Papers on Economic Activity 1",
+    "author": "Blanchard",
+    "year": "2001"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R3",
+    "volume-title": "The Fed's Conduct of Monetary Policy: Has It Changed and Does It Matter?",
+    "author": "Boivin",
+    "year": "2001"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R4",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3386/w9459",
+    "volume-title": "Has Monetary Policy Become More Effective?",
+    "author": "Boivin",
+    "year": "2003"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R5",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.20955/wp.2000.030",
+    "volume-title": "Determinacy, Learnability, and Monetary Policy Inertia",
+    "author": "Bullard",
+    "year": "2000"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R6",
+    "doi-asserted-by": "crossref",
+    "first-page": "233",
+    "DOI": "10.1016/S0165-1889(06)80011-4",
+    "article-title": "Modelling and Forecasting Exchange Rates with a Bayesian Time-Varying Coefficient Model",
+    "volume": "17",
+    "author": "Canova",
+    "year": "1993",
+    "journal-title": "Journal of Economic Dynamics and Control"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R7",
+    "doi-asserted-by": "crossref",
+    "first-page": "473",
+    "DOI": "10.1111/j.2517-6161.1995.tb02042.x",
+    "article-title": "Bayesian Model Choice via Markov Chain Monte Carlo Methods",
+    "volume": "157",
+    "author": "Carlin",
+    "year": "1995",
+    "journal-title": "Journal of Royal Statistical Society B"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R8",
+    "doi-asserted-by": "crossref",
+    "first-page": "541",
+    "DOI": "10.1093/biomet/81.3.541",
+    "article-title": "On Gibbs Sampling for State Space Models",
+    "volume": "81",
+    "author": "Carter",
+    "year": "1994",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R9",
+    "volume-title": "Analysis of High Dimensional Multivariate Stochastic Volatility Models",
+    "author": "Chib",
+    "year": "2002"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R10",
+    "doi-asserted-by": "crossref",
+    "first-page": "65",
+    "DOI": "10.1016/S1574-0048(99)01005-8",
+    "article-title": "Monetary Shocks: What Have We Learned and To What End?",
+    "volume-title": "Handbook of Macroeconomics",
+    "author": "Christiano",
+    "year": "1999"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.2139/ssrn.457531",
+    "volume-title": "Measuring Contagion with a Bayesian Time-Varying Coefficient Model",
+    "author": "Ciccarelli",
+    "year": "2003"
+   },
+   {
+    "issue": "1",
+    "key": "key\n\t\t\t\t20170710082840_R12",
+    "doi-asserted-by": "crossref",
+    "first-page": "147",
+    "DOI": "10.1162/003355300554692",
+    "article-title": "Monetary Policy Rules and Macroeconomic Stability: Evidence and Some Theory",
+    "volume": "115",
+    "author": "Clarida",
+    "year": "2000",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R13",
+    "volume-title": "How Fast Can the New Economy Grow? A Bayesian Analysis of the Evolution of Trend Growth",
+    "author": "Cogley",
+    "year": "2003"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R14",
+    "first-page": "331",
+    "article-title": "Evolving Post-World War II U.S. Inflation Dynamics",
+    "volume-title": "NBER Macroeconomics Annual",
+    "author": "Cogley",
+    "year": "2001"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R15",
+    "volume-title": "Drifts and Volatilities: Monetary Policies and Outcomes in the Post WWII U.S.",
+    "author": "Cogley",
+    "year": "2003"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R16",
+    "volume-title": "Multivariate Dependencies—Models, Analysis and Interpretation",
+    "author": "Cox",
+    "year": "1996"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R17",
+    "doi-asserted-by": "crossref",
+    "first-page": "27",
+    "DOI": "10.1023/A:1013164120801",
+    "article-title": "On Bayesian Model and Variable Selection Using MCMC",
+    "volume": "12",
+    "author": "Dellaportas",
+    "year": "2002",
+    "journal-title": "Statistics and Computing"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R18",
+    "doi-asserted-by": "crossref",
+    "first-page": "157",
+    "DOI": "10.2307/2528966",
+    "article-title": "Covariance Selection",
+    "volume": "28",
+    "author": "Dempster",
+    "year": "1972",
+    "journal-title": "Biometrics"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R19",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1007/978-1-4757-3437-9",
+    "volume-title": "Sequential Monte Carlo Methods in Practice",
+    "author": "Doucet",
+    "year": "2001"
+   },
+   {
+    "issue": "4",
+    "key": "key\n\t\t\t\t20170710082840_R20",
+    "doi-asserted-by": "crossref",
+    "first-page": "545",
+    "DOI": "10.1353/mcb.2003.0028",
+    "article-title": "Macroeconomic Stability and the Preferences of the Fed. A Formal Analysis 1961–1998",
+    "volume": "35",
+    "author": "Favero",
+    "year": "2003",
+    "journal-title": "Journal of Money, Credit and Banking"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R21",
+    "doi-asserted-by": "crossref",
+    "first-page": "183",
+    "DOI": "10.1111/j.1467-9892.1994.tb00184.x",
+    "article-title": "Data Augmentation and Dynamic Linear Models",
+    "volume": "15",
+    "author": "Fruhwirth-Schnatter",
+    "year": "1994",
+    "journal-title": "Journal of Time Series Analysis"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R22",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1201/9780429258411",
+    "volume-title": "Bayesian Data Analysis",
+    "author": "Gelman",
+    "year": "1995"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R23",
+    "doi-asserted-by": "crossref",
+    "first-page": "169",
+    "DOI": "10.1093/oso/9780198522669.003.0010",
+    "article-title": "Evaluating the Accuracy of Sampling-Based Approaches to the Calculation of Posterior Moments",
+    "volume-title": "Bayesian Statistics",
+    "author": "Geweke",
+    "year": "1992"
+   },
+   {
+    "issue": "2",
+    "key": "key\n\t\t\t\t20170710082840_R24",
+    "doi-asserted-by": "crossref",
+    "first-page": "357",
+    "DOI": "10.2307/1912559",
+    "article-title": "A New Approach to the Economic Analysis of Nonstationary Time Series and the Business Cycle",
+    "volume": "57",
+    "author": "Hamilton",
+    "year": "1989",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R25",
+    "volume-title": "Varying Monetary Policy Regimes: A Vector Autoregressive Investigation",
+    "author": "Hanson",
+    "year": "2003"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R26",
+    "doi-asserted-by": "crossref",
+    "first-page": "247",
+    "DOI": "10.2307/2297980",
+    "article-title": "Multivariate Stochastic Variance Models",
+    "volume": "61",
+    "author": "Harvey",
+    "year": "1994",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R27",
+    "doi-asserted-by": "crossref",
+    "first-page": "371",
+    "DOI": "10.1080/07350015.1994.10524553",
+    "article-title": "Bayesian Analysis of Stochastic Volatility Models",
+    "volume": "12",
+    "author": "Jacquier",
+    "year": "1994",
+    "journal-title": "Journal of Business and Economic Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R28",
+    "volume-title": "Models and Priors for Multivariate Stochastic Volatility",
+    "author": "Jacquier",
+    "year": "1995"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R29",
+    "first-page": "3",
+    "article-title": "Taylor's Rule and the Fed: 1970–1997",
+    "volume-title": "Economic Review",
+    "author": "Judd",
+    "year": "1998"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R30",
+    "volume-title": "Estimation and Model Selection in Dynamic Factor Analysis",
+    "author": "Justiniano",
+    "year": "2004"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R31",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.7551/mitpress/6444.001.0001",
+    "volume-title": "State-Space Models with Regime Switching",
+    "author": "Kim",
+    "year": "1999"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R32",
+    "doi-asserted-by": "crossref",
+    "first-page": "361",
+    "DOI": "10.1111/1467-937X.00050",
+    "article-title": "Stochastic Volatility: Likelihood Inference and Comparison with ARCH Models",
+    "volume": "65",
+    "author": "Kim",
+    "year": "1998",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R33",
+    "first-page": "1",
+    "article-title": "What Does Monetary Policy Do?",
+    "volume-title": "Brookings Papers on Economic Activity 2",
+    "author": "Leeper",
+    "year": "1996"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R34",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3386/w9192",
+    "volume-title": "Modest Policy Intervention",
+    "author": "Leeper",
+    "year": "2002"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R35",
+    "volume-title": "Model Uncertainty in Factor Analysis",
+    "author": "Lopes",
+    "year": "2000"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R36",
+    "doi-asserted-by": "crossref",
+    "first-page": "190",
+    "DOI": "10.1257/000282804322970760",
+    "article-title": "Testing for Indeterminacy: An Application to U.S. Monetary Policy",
+    "volume": "94 (1)",
+    "author": "Lubik",
+    "year": "2004",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R37",
+    "first-page": "19",
+    "article-title": "Econometric Policy Evaluation: A Critique",
+    "volume-title": "The Phillips Curve and Labor Markets",
+    "author": "Lucas",
+    "year": "1976"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R38",
+    "doi-asserted-by": "crossref",
+    "first-page": "289",
+    "DOI": "10.1007/BF00140873",
+    "article-title": "Unconstrained Parametrizations for Variance-Covariance Matrices",
+    "volume": "11",
+    "author": "Pinheiro",
+    "year": "1996",
+    "journal-title": "Statistics and Computing"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R39",
+    "doi-asserted-by": "crossref",
+    "first-page": "677",
+    "DOI": "10.1093/biomet/86.3.677",
+    "article-title": "Joint Mean-Covariance Models with Applications to Longitudinal Data: Unconstrained Parameterizations",
+    "volume": "86",
+    "author": "Pourahmadi",
+    "year": "1999",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R40",
+    "doi-asserted-by": "crossref",
+    "first-page": "425",
+    "DOI": "10.1093/biomet/87.2.425",
+    "article-title": "Maximum Likelihood Estimation for Generalized Linear Models for Multivariate Normal Covariance Matrices",
+    "volume": "87",
+    "author": "Pourahmadi",
+    "year": "2000",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R41",
+    "doi-asserted-by": "crossref",
+    "first-page": "763",
+    "DOI": "10.1093/oso/9780198522669.003.0053",
+    "article-title": "How Many Iterations in the Gibbs Sampler?",
+    "volume-title": "Bayesian Statistics",
+    "author": "Raftery",
+    "year": "1992"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R42",
+    "first-page": "297",
+    "article-title": "An Optimization-Based Econometric Framework for the Evaluation of Monetary Policy",
+    "volume-title": "NBER Macroeconomics Annual",
+    "author": "Rotemberg",
+    "year": "1997"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R43",
+    "doi-asserted-by": "crossref",
+    "first-page": "799",
+    "DOI": "10.2307/1912159",
+    "article-title": "Maximum Likelihood Estimation of Regression Models with First Order Moving Average Errors when the Root Lies on the Unit Circle",
+    "volume": "51",
+    "author": "Sargan",
+    "year": "1983",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R44",
+    "doi-asserted-by": "crossref",
+    "first-page": "181",
+    "DOI": "10.1016/0304-4076(94)90043-4",
+    "article-title": "Local Scale Models: State Space Alternatives to Integrated GARCH Processes",
+    "volume": "60",
+    "author": "Shephard",
+    "year": "1994",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R45",
+    "doi-asserted-by": "crossref",
+    "first-page": "115",
+    "DOI": "10.1093/biomet/81.1.115",
+    "article-title": "Partial Non-Gaussian State Space",
+    "volume": "81",
+    "author": "Shephard",
+    "year": "1994",
+    "journal-title": "Biometrika"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R46",
+    "first-page": "1",
+    "article-title": "Statistical Aspects of ARCH and Stochastic Volatility",
+    "volume-title": "Time Series Models in Econometrics, Finance and Other Fields",
+    "author": "Shephard",
+    "year": "1996"
+   },
+   {
+    "issue": "4",
+    "key": "key\n\t\t\t\t20170710082840_R47",
+    "doi-asserted-by": "crossref",
+    "first-page": "339",
+    "DOI": "10.1111/j.1467-9892.1990.tb00062.x",
+    "article-title": "On the Probability of Estimating a Deterministic Component in the Local Level Model",
+    "volume": "11",
+    "author": "Shephard",
+    "year": "1990",
+    "journal-title": "Journal of Time Series Analysis"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R48",
+    "first-page": "179",
+    "article-title": "A 9 Variable Probabilistic Macroeconomic Forecasting Model",
+    "volume": "28",
+    "author": "Sims",
+    "year": "1993",
+    "journal-title": "Business Cycles, Indicators and Forecasting, NBER Studies in Business Cycles"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R49",
+    "volume-title": "Drift and Breaks in Monetary Policy",
+    "author": "Sims",
+    "year": "1999"
+   },
+   {
+    "issue": "2",
+    "key": "key\n\t\t\t\t20170710082840_R50",
+    "doi-asserted-by": "crossref",
+    "first-page": "443",
+    "DOI": "10.1016/S0304-4076(99)00046-9",
+    "article-title": "Using a Likelihood Perspective to Sharpen Econometric Discourse: Three Examples",
+    "volume": "95",
+    "author": "Sims",
+    "year": "2000",
+    "journal-title": "Journal of Econometrics"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R51",
+    "volume-title": "Stability and Instability in US Monetary Policy Behavior",
+    "author": "Sims",
+    "year": "2001"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R52",
+    "first-page": "373",
+    "article-title": "Comment on Sargent and Cogley's: Èvolving Post World War II U.S. Inflation Dynamics'",
+    "volume-title": "NBER Macroeconomics Annual",
+    "author": "Sims",
+    "year": "2001"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R53",
+    "doi-asserted-by": "crossref",
+    "first-page": "949",
+    "DOI": "10.2307/2527347",
+    "article-title": "Bayesian Methods for Dynamics Multivariate Models",
+    "volume": "39",
+    "author": "Sims",
+    "year": "1998",
+    "journal-title": "International Economic Review"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R54",
+    "volume-title": "Were There Regime Switches in US Monetary Policy?",
+    "author": "Sims",
+    "year": "2004"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R55",
+    "doi-asserted-by": "crossref",
+    "first-page": "1141",
+    "DOI": "10.1198/016214502388618942",
+    "article-title": "Parsimonious Covariance Matrix Estimation for Longitudinal Data",
+    "volume": "97",
+    "author": "Smith",
+    "year": "2002",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R56",
+    "doi-asserted-by": "crossref",
+    "first-page": "11",
+    "DOI": "10.1080/07350015.1996.10524626",
+    "article-title": "Evidence on Structural Instability in Macroeconomic Time Series Relations",
+    "volume": "14",
+    "author": "Stock",
+    "year": "1996",
+    "journal-title": "Journal of Business and Economic Statistics"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R57",
+    "doi-asserted-by": "crossref",
+    "first-page": "349",
+    "DOI": "10.1080/01621459.1998.10474116",
+    "article-title": "Asymptotically Median Unbiased Estimation of Coefficient Variance in a Time Varying Parameter Model",
+    "volume": "93",
+    "author": "Stock",
+    "year": "1998",
+    "journal-title": "Journal of the American Statistical Association"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R58",
+    "doi-asserted-by": "crossref",
+    "first-page": "101",
+    "DOI": "10.1257/jep.15.4.101",
+    "article-title": "Vector Autoregressions",
+    "volume": "15",
+    "author": "Stock",
+    "year": "2001",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R59",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3386/w9127",
+    "volume-title": "Has the Business Cycle Changed and Why?",
+    "author": "Stock",
+    "year": "2002"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R60",
+    "doi-asserted-by": "crossref",
+    "first-page": "59",
+    "DOI": "10.2307/2171813",
+    "article-title": "Bayesian Vector Autoregressions with Stochastic Volatility",
+    "volume": "65",
+    "author": "Uhlig",
+    "year": "1997",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R61",
+    "volume-title": "What Are the Effects of Monetary Policy on Output? Results from an Agnostic Identification Procedure",
+    "author": "Uhlig",
+    "year": "2001"
+   },
+   {
+    "issue": "2",
+    "key": "key\n\t\t\t\t20170710082840_R62",
+    "doi-asserted-by": "crossref",
+    "first-page": "232",
+    "DOI": "10.1257/aer.91.2.232",
+    "article-title": "The Taylor Rule and Optimal Monetary Policy",
+    "volume": "91",
+    "author": "Woodford",
+    "year": "2001",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "key\n\t\t\t\t20170710082840_R63",
+    "volume-title": "Interest and Prices: Foundations of a Theory of Monetary Policy",
+    "author": "Woodford",
+    "year": "2003"
+   }
+  ],
+  "container-title": [
+   "The Review of Economic Studies"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://academic.oup.com/restud/article-pdf/72/3/821/18344172/72-3-821.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     2
+    ]
+   ],
+   "date-time": "2025-01-02T03:48:27Z",
+   "timestamp": 1735789707000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://academic.oup.com/restud/article-lookup/doi/10.1111/j.1467-937X.2005.00353.x"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     7
+    ]
+   ]
+  },
+  "references-count": 63,
+  "journal-issue": {
+   "issue": "3",
+   "published-online": {
+    "date-parts": [
+     [
+      2005,
+      7
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2005,
+      7
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1111/j.1467-937x.2005.00353.x",
+  "relation": {},
+  "ISSN": [
+   "1467-937X",
+   "0034-6527"
+  ],
+  "issn-type": [
+   {
+    "value": "1467-937X",
+    "type": "electronic"
+   },
+   {
+    "value": "0034-6527",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2005,
+     7
+    ]
+   ]
+  }
+ }
+}

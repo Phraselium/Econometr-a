@@ -1,0 +1,473 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ],
+   "date-time": "2026-11-30T11:28:47Z",
+   "timestamp": 1796038127979,
+   "version": "4.11.3"
+  },
+  "reference-count": 47,
+  "publisher": "Wiley",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2011,
+       1,
+       20
+      ]
+     ],
+     "date-time": "2011-01-20T00:00:00Z",
+     "timestamp": 1295481600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 6746,
+    "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Oxf Bull Econ Stat"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1992,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1468-0084.1992.tb00005.x",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2011,
+     1,
+     20
+    ]
+   ],
+   "date-time": "2011-01-20T16:49:20Z",
+   "timestamp": 1295542160000
+  },
+  "page": "325-348",
+  "source": "Crossref",
+  "is-referenced-by-count": 761,
+  "title": [
+   "THE POWER OF COINTEGRATION TESTS"
+  ],
+  "prefix": "10.1111",
+  "volume": "54",
+  "author": [
+   {
+    "given": "Jeroen J. M.",
+    "family": "Kremers",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Neil R.",
+    "family": "Ericsson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juan J.",
+    "family": "Dolado",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2011,
+     1,
+     20
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_1_2_1",
+    "volume-title": "Co‐integration, Error‐Correction and the Econometric Analysis of Non‐stationary Data",
+    "author": "Banerjee A.",
+    "year": "1992"
+   },
+   {
+    "key": "e_1_2_1_3_1",
+    "first-page": "253",
+    "article-title": "Exploring Equilibrium Relationships in Econometrics Through Static Models: Some Monte Carlo Evidence",
+    "volume": "48",
+    "author": "Banerjee A.",
+    "year": "1986",
+    "journal-title": "BULLETIN"
+   },
+   {
+    "key": "e_1_2_1_4_1",
+    "volume-title": "Convergence of Probability Measures",
+    "author": "Billingsley P.",
+    "year": "1968"
+   },
+   {
+    "key": "e_1_2_1_5_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Campos J.andEricsson N. R.(1988). ‘Econometric Modeling of Consumers' Expenditure in Venezuela’ International Finance Discussion Paper No. 325 Board of Governors of the Federal Reserve System Washington DC.",
+    "DOI": "10.17016/IFDP.1988.325"
+   },
+   {
+    "key": "e_1_2_1_6_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2231972"
+   },
+   {
+    "key": "e_1_2_1_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2286348"
+   },
+   {
+    "key": "e_1_2_1_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1912517"
+   },
+   {
+    "key": "e_1_2_1_9_1",
+    "unstructured": "Dolado J. J. Ericsson N. R.andKremers J. J. M.(1989). ‘Inference in Conditional Dynamic Models with Integrated Variables’ Paper presented at the European Meeting of the Econometric Society Munich Germany September."
+   },
+   {
+    "key": "e_1_2_1_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1913236"
+   },
+   {
+    "key": "e_1_2_1_11_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1911990"
+   },
+   {
+    "key": "e_1_2_1_12_1",
+    "volume-title": "International Finance Discussion Paper No. 406, Board of Governors of the Federal Reserve System",
+    "author": "Ericsson N. R.",
+    "year": "1991"
+   },
+   {
+    "key": "e_1_2_1_13_1",
+    "volume-title": "Introduction to Statistical Time Series",
+    "author": "Fuller W. A.",
+    "year": "1976"
+   },
+   {
+    "key": "e_1_2_1_14_1",
+    "volume-title": "Applied Time Series Analysis of Economic Data",
+    "author": "Granger C. W. J.",
+    "year": "1983"
+   },
+   {
+    "key": "e_1_2_1_15_1",
+    "volume-title": "PC‐GIVE: An Interactive Econometric Modelling System",
+    "author": "Hendry D. F.",
+    "year": "1989"
+   },
+   {
+    "key": "e_1_2_1_16_1",
+    "first-page": "8",
+    "article-title": "An Econometric Analysis of U.K. Money Demand in Monetary Trends in the United States and the United Kingdom by Milton Friedman and Anna J. Schwartz",
+    "volume": "81",
+    "author": "Hendry D. F.",
+    "year": "1991",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "e_1_2_1_17_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0014-2921(91)90039-L"
+   },
+   {
+    "key": "e_1_2_1_18_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2232053"
+   },
+   {
+    "key": "e_1_2_1_19_1",
+    "volume-title": "A Century of Economics: 100 Years of the Royal Economic Society and the Economic Journal",
+    "author": "Hendry D. F.",
+    "year": "1990"
+   },
+   {
+    "key": "e_1_2_1_20_1",
+    "volume-title": "PC‐NAIVE: An Interactive Program for Monte Carlo Experimentation in Econometrics",
+    "author": "Hendry D. F.",
+    "year": "1990"
+   },
+   {
+    "key": "e_1_2_1_21_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4076(82)90101-4"
+   },
+   {
+    "key": "e_1_2_1_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0165-1889(88)90041-3"
+   },
+   {
+    "key": "e_1_2_1_23_1",
+    "unstructured": "Johansen S.(1989). ‘The Power Function of the Likelihood Ratio Test for Cointegration’ Preprint No. 1989:8 Institute of Mathematical Statistics University of Copenhagen Copenhagen Denmark."
+   },
+   {
+    "key": "e_1_2_1_24_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2938278"
+   },
+   {
+    "key": "e_1_2_1_25_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4076(92)90019-N"
+   },
+   {
+    "key": "e_1_2_1_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0161-8938(92)90003-U"
+   },
+   {
+    "key": "e_1_2_1_27_1",
+    "first-page": "169",
+    "article-title": "Maximum Likelihood Estimation and Inference on Cointegration — With Applications to the Demand for Money",
+    "volume": "52",
+    "author": "Johansen S.",
+    "year": "1990",
+    "journal-title": "BULLETIN"
+   },
+   {
+    "key": "e_1_2_1_28_1",
+    "unstructured": "Johansen S.andJuselius K.(1990b). ‘Some Structural Hypotheses in a Multivariate Cointegration Analysis of the Purchasing Power Parity and the Uncovered Interest Parity for UK’ Preprint No. 1990:1 Institute of Mathematical Statistics University of Copenhagen Copenhagen Denmark;Journal of Econometrics forthcoming."
+   },
+   {
+    "key": "e_1_2_1_29_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2283585"
+   },
+   {
+    "key": "e_1_2_1_30_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1909575"
+   },
+   {
+    "key": "e_1_2_1_31_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0165-1765(88)90127-9"
+   },
+   {
+    "key": "e_1_2_1_32_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-3932(89)90049-4"
+   },
+   {
+    "key": "e_1_2_1_33_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kremers J. J. M. Ericsson N. R.andDolado J. J.(1992). ‘The Power of Cointegration Tests’ International Finance Discussion Paper No. 431 Board of Governors of the Federal Reserve System Washington DC.",
+    "DOI": "10.17016/IFDP.1992.431"
+   },
+   {
+    "key": "e_1_2_1_34_1",
+    "volume-title": "Long‐Run Economic Relationships: Readings in Cointegration",
+    "author": "MacKinnon J. G.",
+    "year": "1991"
+   },
+   {
+    "key": "e_1_2_1_35_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1214/aoms/1177731415"
+   },
+   {
+    "key": "e_1_2_1_36_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0161-8938(92)90015-5"
+   },
+   {
+    "key": "e_1_2_1_37_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0304-4076(86)90001-1"
+   },
+   {
+    "key": "e_1_2_1_38_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1913237"
+   },
+   {
+    "key": "e_1_2_1_39_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/biomet/74.3.535"
+   },
+   {
+    "key": "e_1_2_1_40_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1911357"
+   },
+   {
+    "key": "e_1_2_1_41_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2297602"
+   },
+   {
+    "key": "e_1_2_1_42_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2288927"
+   },
+   {
+    "key": "e_1_2_1_43_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/biomet/75.2.335"
+   },
+   {
+    "key": "e_1_2_1_44_1",
+    "first-page": "25",
+    "volume-title": "Econometric Analysis for National Economic Planning",
+    "author": "Sargan J. D.",
+    "year": "1964"
+   },
+   {
+    "key": "e_1_2_1_45_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1912938"
+   },
+   {
+    "key": "e_1_2_1_46_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1912252"
+   },
+   {
+    "key": "e_1_2_1_47_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/01621459.1988.10478707"
+   },
+   {
+    "key": "e_1_2_1_48_1",
+    "volume-title": "Asymptotic Theory for Econometricians",
+    "author": "White H.",
+    "year": "1984"
+   }
+  ],
+  "container-title": [
+   "Oxford Bulletin of Economics and Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Fj.1468-0084.1992.tb00005.x",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/j.1468-0084.1992.tb00005.x",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2023-10-23T19:56:33Z",
+   "timestamp": 1698090993000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0084.1992.tb00005.x"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1992,
+     8
+    ]
+   ]
+  },
+  "references-count": 47,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      1992,
+      8
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1111/j.1468-0084.1992.tb00005.x"
+  ],
+  "URL": "https://doi.org/10.1111/j.1468-0084.1992.tb00005.x",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "0305-9049",
+   "1468-0084"
+  ],
+  "issn-type": [
+   {
+    "value": "0305-9049",
+    "type": "print"
+   },
+   {
+    "value": "1468-0084",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1992,
+     8
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "institution": [
+   {
+    "name": "National Bureau of Economic Research",
+    "acronym": [
+     "NBER"
+    ],
+    "place": [
+     "Cambridge, MA"
+    ]
+   }
+  ],
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     20
+    ]
+   ],
+   "date-time": "2026-11-20T15:56:37Z",
+   "timestamp": 1795190197027,
+   "version": "4.10.3"
+  },
+  "publisher-location": "Cambridge, MA",
+  "reference-count": 0,
+  "publisher": "National Bureau of Economic Research",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "DOI": "10.3386/w24285",
+  "type": "report",
+  "created": {
+   "date-parts": [
+    [
+     2018,
+     2,
+     5
+    ]
+   ],
+   "date-time": "2018-02-05T22:06:42Z",
+   "timestamp": 1517868402000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 246,
+  "title": [
+   "Shift-Share Instruments and the Impact of Immigration"
+  ],
+  "prefix": "10.3386",
+  "author": [
+   {
+    "given": "David",
+    "family": "Jaeger",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joakim",
+    "family": "Ruist",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jan",
+    "family": "Stuhler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1960",
+  "published-online": {
+   "date-parts": [
+    [
+     2018,
+     2
+    ]
+   ]
+  },
+  "container-title": [],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     19
+    ]
+   ],
+   "date-time": "2026-10-19T12:23:31Z",
+   "timestamp": 1792412611000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.nber.org/papers/w24285.pdf"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     2
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.3386/w24285",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     2
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,587 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     18
+    ]
+   ],
+   "date-time": "2026-08-18T22:47:29Z",
+   "timestamp": 1787093249960,
+   "version": "build-2736575974"
+  },
+  "reference-count": 59,
+  "publisher": "SAGE Publications",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       6,
+       28
+      ]
+     ],
+     "date-time": "2010-06-28T00:00:00Z",
+     "timestamp": 1277683200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "journals.sagepub.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Urban Studies"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     2
+    ]
+   ]
+  },
+  "abstract": "<jats:p>Many local governments are adopting inclusionary zoning (IZ) as a means of producing affordable housing without direct public subsidies. In this paper, panel data on IZ in the San Francisco metropolitan area and suburban Boston are used to analyse how much affordable housing the programmes produce and how IZ affects the prices and production of market-rate housing. The amount of affordable housing produced under IZ has been modest and depends primarily on how long IZ has been in place. Results from suburban Boston suggest that IZ has contributed to increased housing prices and lower rates of production during periods of regional house price appreciation. In the San Francisco area, IZ also appears to increase housing prices in times of regional price appreciation, but to decrease prices during cooler regional markets. There is no evidence of a statistically significant effect of IZ on new housing development in the Bay Area.</jats:p>",
+  "DOI": "10.1177/0042098009360683",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2010,
+     6,
+     28
+    ]
+   ],
+   "date-time": "2010-06-28T23:45:42Z",
+   "timestamp": 1277768742000
+  },
+  "page": "297-329",
+  "update-policy": "https://doi.org/10.1177/sage-journals-update-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 80,
+  "title": [
+   "Silver Bullet or Trojan Horse? The Effects of Inclusionary Zoning on Local Housing Markets in the United States"
+  ],
+  "prefix": "10.1177",
+  "volume": "48",
+  "author": [
+   {
+    "given": "Jenny",
+    "family": "Schuetz",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Jenny Schuetz is in the School of Policy, Planning and Development, University of Southern California, 650 Childs Way, RGL 224, Los Angeles, California, 90089, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rachel",
+    "family": "Meltzer",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Rachel Meltzer is in the Milano School for Management and Urban Policy, The New School, 72 Fifth Avenue, New York, NY 10011, USA,"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Vicki",
+    "family": "Been",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Vicki Been is in the School of Law, New York University, New York, USA,"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "179",
+  "published-online": {
+   "date-parts": [
+    [
+     2010,
+     6,
+     28
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "99",
+    "key": "atypb1",
+    "author": "Baden, B.M.",
+    "year": "1999",
+    "journal-title": "Working Paper"
+   },
+   {
+    "key": "atypb2",
+    "volume-title": "Policy claims with weak evidence: a critique of the Reason Foundation Study on inclusionary housing in the San Francisco Bay area",
+    "author": "Basolo, V.",
+    "year": "2004"
+   },
+   {
+    "key": "atypb3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1122797"
+   },
+   {
+    "issue": "1",
+    "key": "atypb4",
+    "first-page": "139",
+    "volume": "8",
+    "author": "Been, V.",
+    "year": "2005",
+    "journal-title": "Cityscape"
+   },
+   {
+    "key": "atypb5",
+    "author": "Boston Redevelopment Authority",
+    "year": "2006",
+    "journal-title": "Press release"
+   },
+   {
+    "key": "atypb6",
+    "volume-title": "Expanding affordable housing through inclusionary zoning: lessons from the Washington metropolitan area",
+    "author": "Brown, K.D.",
+    "year": "2001"
+   },
+   {
+    "key": "atypb7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0047-2727(97)00036-4"
+   },
+   {
+    "key": "atypb8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2006.03.002"
+   },
+   {
+    "key": "atypb9",
+    "volume-title": "Presentation made to National Inclusionary Housing Conference",
+    "author": "Calavita, N."
+   },
+   {
+    "key": "atypb10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/01944369808975973"
+   },
+   {
+    "key": "atypb11",
+    "volume-title": "California inclusionary housing database",
+    "author": "California Coalition for Rural Housing",
+    "year": "2007"
+   },
+   {
+    "key": "atypb12",
+    "volume-title": "Inclusionary housing in California: 30 years of innovation",
+    "author": "California Coalition for Rural Housing and Non-profit Housing Association of Northern California",
+    "year": "2003"
+   },
+   {
+    "key": "atypb13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1540-6229.00253"
+   },
+   {
+    "key": "atypb14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1469-9906.2006.00293.x"
+   },
+   {
+    "key": "atypb15",
+    "volume-title": "Planning gain and affordable housing: making it count",
+    "author": "Crook, T.",
+    "year": "2002"
+   },
+   {
+    "key": "atypb16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1540-6229.00472"
+   },
+   {
+    "key": "atypb17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-2257.1989.tb00499.x"
+   },
+   {
+    "issue": "23",
+    "key": "atypb18",
+    "first-page": "23",
+    "volume": "24",
+    "author": "Dietderich, A.G.",
+    "year": "1997",
+    "journal-title": "Fordham Urban Law Journal"
+   },
+   {
+    "key": "atypb19",
+    "volume-title": "Urban Economics and Real Estate Markets",
+    "author": "DiPasquale, D.",
+    "year": "1996"
+   },
+   {
+    "issue": "6",
+    "key": "atypb20",
+    "first-page": "1167",
+    "volume": "54",
+    "author": "Ellickson, R.C.",
+    "year": "1980",
+    "journal-title": "Southern California Law Review"
+   },
+   {
+    "key": "atypb21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/0885412202239137"
+   },
+   {
+    "key": "atypb22",
+    "volume-title": "Do Growth Controls Matter? A Review of the Empirical Evidence on the Effectiveness and Efficiency of Local Government Land Use Regulation",
+    "author": "Fischel, W.",
+    "year": "1990"
+   },
+   {
+    "key": "atypb23",
+    "volume-title": "Expanding housing opportunity in",
+    "author": "Fox, R.",
+    "year": "2003"
+   },
+   {
+    "key": "atypb24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/000282805774669961"
+   },
+   {
+    "key": "atypb25",
+    "author": "Glaeser, E.",
+    "year": "2006",
+    "journal-title": "Pioneer"
+   },
+   {
+    "key": "atypb26",
+    "volume-title": "A new measure of the local regulatory environment for housing markets: the Wharton residential land use regulatory index",
+    "author": "Gyourko, J.",
+    "year": "2006"
+   },
+   {
+    "key": "atypb27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(91)90015-Y"
+   },
+   {
+    "key": "atypb28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.regsciurbeco.2003.11.002"
+   },
+   {
+    "key": "atypb29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/467133"
+   },
+   {
+    "key": "atypb30",
+    "volume-title": "Housing Market Impacts of Inclusionary Zoning",
+    "author": "Knapp, G.-J.",
+    "year": "2008"
+   },
+   {
+    "issue": "2",
+    "key": "atypb31",
+    "first-page": "209",
+    "volume": "7",
+    "author": "Malpezzi, S.",
+    "year": "1996",
+    "journal-title": "Journal of Housing Research"
+   },
+   {
+    "key": "atypb32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/0042098966385"
+   },
+   {
+    "key": "atypb33",
+    "volume-title": "Eligibility summary chapter 40B subsidized housing inventory",
+    "author": "Massachusetts Department of Housing and Community Development",
+    "year": "2004"
+   },
+   {
+    "key": "atypb34",
+    "volume-title": "Chapter 40R and 40S explained: reaping the benefits of compact development",
+    "author": "Massachusetts Department of Housing and Community Development",
+    "year": "2007"
+   },
+   {
+    "key": "atypb35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/0042098042000214806"
+   },
+   {
+    "key": "atypb36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0166-0462(00)00055-7"
+   },
+   {
+    "key": "atypb37",
+    "volume-title": "Land and finance for affordable housing: the complementary roles of Social Housing Grant and the provision of affordable housing through the planning system",
+    "author": "Monk, S.",
+    "year": "2005"
+   },
+   {
+    "key": "atypb38",
+    "first-page": "1",
+    "volume": "2",
+    "author": "National Housing Council",
+    "year": "2002",
+    "journal-title": "NHC Affordable Housing Policy Review"
+   },
+   {
+    "key": "atypb39",
+    "first-page": "36",
+    "volume": "1305",
+    "author": "Nelson, A.C.",
+    "year": "1992",
+    "journal-title": "Transportation Research Record"
+   },
+   {
+    "key": "atypb40",
+    "volume-title": "Affordable by choice: trends in California inclusionary housing programs",
+    "author": "Non-profit Housing Association of Northern California",
+    "year": "2007"
+   },
+   {
+    "key": "atypb41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/02673030601024598"
+   },
+   {
+    "key": "atypb42",
+    "volume-title": "Local housing regulation database",
+    "author": "Pioneer Institute for Public Policy Research and the Rappaport Institute for Greater Boston",
+    "year": "2005"
+   },
+   {
+    "key": "atypb43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/3146732"
+   },
+   {
+    "issue": "318",
+    "key": "atypb44",
+    "author": "Powell, B.",
+    "year": "2004",
+    "journal-title": "Policy Study"
+   },
+   {
+    "issue": "318",
+    "key": "atypb45",
+    "author": "Powell, B.",
+    "year": "2004",
+    "journal-title": "Policy Study"
+   },
+   {
+    "key": "atypb46",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/089533004773563494"
+   },
+   {
+    "key": "atypb47",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/3146733"
+   },
+   {
+    "key": "atypb48",
+    "volume-title": "Table1: list of IZ laws",
+    "author": "Rusk, D.",
+    "year": "2003"
+   },
+   {
+    "key": "atypb49",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1540-6229.2008.00222.x"
+   },
+   {
+    "key": "atypb50",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/pam.20428"
+   },
+   {
+    "key": "atypb51",
+    "volume-title": "The effects of inclusionary zoning on local housing markets: lessons from the San Francisco",
+    "author": "Schuetz, J.",
+    "year": "2007"
+   },
+   {
+    "issue": "4",
+    "key": "atypb52",
+    "first-page": "1",
+    "volume": "75",
+    "author": "Schuetz, J.",
+    "journal-title": ", Journal of the American Planning Association"
+   },
+   {
+    "key": "atypb53",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1068/b230061"
+   },
+   {
+    "issue": "4",
+    "key": "atypb54",
+    "doi-asserted-by": "crossref",
+    "first-page": "409",
+    "DOI": "10.1016/j.regsciurbeco.2008.12.004",
+    "volume": "39",
+    "author": "Sims, K.R.E.",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "issue": "1",
+    "key": "atypb55",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.2307/3146685",
+    "volume": "66",
+    "author": "Singell, L.D.",
+    "year": "1990",
+    "journal-title": "Land Economics"
+   },
+   {
+    "key": "atypb56",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/00420989220080611"
+   },
+   {
+    "key": "atypb57",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-2257.1998.tb00026.x"
+   },
+   {
+    "key": "atypb58",
+    "volume-title": "Inclusionary zoning: myths and realities. Working paper, Center for Urban Land Economics Research",
+    "author": "Vandell, K.D.",
+    "year": "2003"
+   },
+   {
+    "key": "atypb59",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/02673030601024580"
+   }
+  ],
+  "container-title": [
+   "Urban Studies"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0042098009360683",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/0042098009360683",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     1
+    ]
+   ],
+   "date-time": "2026-05-01T13:20:29Z",
+   "timestamp": 1777641629000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://journals.sagepub.com/doi/10.1177/0042098009360683"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     6,
+     28
+    ]
+   ]
+  },
+  "references-count": 59,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2011,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1177/0042098009360683"
+  ],
+  "URL": "https://doi.org/10.1177/0042098009360683",
+  "relation": {},
+  "ISSN": [
+   "0042-0980",
+   "1360-063X"
+  ],
+  "issn-type": [
+   {
+    "value": "0042-0980",
+    "type": "print"
+   },
+   {
+    "value": "1360-063X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2010,
+     6,
+     28
+    ]
+   ]
+  }
+ }
+}

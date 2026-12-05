@@ -1,0 +1,412 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T05:47:42Z",
+   "timestamp": 1796363262802,
+   "version": "4.11.3"
+  },
+  "reference-count": 44,
+  "publisher": "American Economic Association",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "American Economic Journal: Macroeconomics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:p>We quantify the amount of spatial misallocation of labor across US cities and its aggregate costs. Misallocation arises because high productivity cities like New York and the San Francisco Bay Area have adopted stringent restrictions to new housing supply, effectively limiting the number of workers who have access to such high productivity. Using a spatial equilibrium model and data from 220 metropolitan areas we find that these constraints lowered aggregate US growth by 36 percent from 1964 to 2009. (JEL E23, J24, J31, R23, R31)</jats:p>",
+  "DOI": "10.1257/mac.20170388",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     2
+    ]
+   ],
+   "date-time": "2019-04-02T09:03:09Z",
+   "timestamp": 1554195789000
+  },
+  "page": "1-39",
+  "source": "Crossref",
+  "is-referenced-by-count": 286,
+  "title": [
+   "Housing Constraints and Spatial Misallocation"
+  ],
+  "prefix": "10.1257",
+  "volume": "11",
+  "author": [
+   {
+    "given": "Chang-Tai",
+    "family": "Hsieh",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of Chicago, 5807 S. Woodlawn Avenue, Chicago, IL 60637, and NBER (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Enrico",
+    "family": "Moretti",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of California, Berkeley, 619 Evans Hall, Berkeley, CA 94720, and NBER (email: )"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "11",
+  "reference": [
+   {
+    "key": "p_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA10876"
+   },
+   {
+    "key": "p_3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qju016"
+   },
+   {
+    "key": "p_4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261816"
+   },
+   {
+    "key": "p_5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/262073"
+   },
+   {
+    "key": "p_6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdr022"
+   },
+   {
+    "key": "p_7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/675534"
+   },
+   {
+    "key": "p_8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.101.5.1964"
+   },
+   {
+    "key": "p_10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.103.2.897"
+   },
+   {
+    "issue": "4",
+    "key": "p_11",
+    "first-page": "588",
+    "volume": "24",
+    "author": "Close Frank A",
+    "year": "1971",
+    "journal-title": "ILR Review"
+   },
+   {
+    "key": "p_12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.red.2009.12.003"
+   },
+   {
+    "key": "p_13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/restud/rdw031"
+   },
+   {
+    "key": "p_14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.20131706"
+   },
+   {
+    "key": "p_15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/pol.20150320"
+   },
+   {
+    "key": "p_17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/676141"
+   },
+   {
+    "key": "p_19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2017.07.002"
+   },
+   {
+    "key": "p_20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.20130232"
+   },
+   {
+    "key": "p_21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10887-014-9105-9"
+   },
+   {
+    "issue": "2",
+    "key": "p_23",
+    "first-page": "21",
+    "volume": "9",
+    "author": "Glaeser Edward L",
+    "year": "2003",
+    "journal-title": "Federal Reserve Bank of New York Economic Policy Review"
+   },
+   {
+    "key": "p_24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/427465"
+   },
+   {
+    "key": "p_25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/jeg/lbi003"
+   },
+   {
+    "key": "p_26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/319563"
+   },
+   {
+    "key": "p_27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2008.06.003"
+   },
+   {
+    "key": "p_28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/QE338"
+   },
+   {
+    "key": "p_29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.red.2012.07.003"
+   },
+   {
+    "key": "p_30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.red.2008.01.005"
+   },
+   {
+    "key": "p_31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0166-0462(82)90022-9"
+   },
+   {
+    "key": "p_32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0094-1190(81)90026-7"
+   },
+   {
+    "issue": "7",
+    "key": "p_33",
+    "first-page": "51",
+    "volume": "86",
+    "author": "Hirsch Barry T",
+    "year": "2001",
+    "journal-title": "Monthly Labor Review"
+   },
+   {
+    "key": "p_34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261909"
+   },
+   {
+    "key": "p_36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/qjec.2009.124.4.1403"
+   },
+   {
+    "key": "p_38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/qje/qjt032"
+   },
+   {
+    "key": "p_39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.100.2.383"
+   },
+   {
+    "key": "p_40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev-economics-080213-041024"
+   },
+   {
+    "key": "p_41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261763"
+   },
+   {
+    "key": "p_42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.99.3.827"
+   },
+   {
+    "key": "p_43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0166-0462(00)00055-7"
+   },
+   {
+    "key": "p_44",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.104.2.422"
+   },
+   {
+    "key": "p_45",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.104.10.3186"
+   },
+   {
+    "key": "p_49",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/089533004773563494"
+   },
+   {
+    "key": "p_51",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.red.2012.11.003"
+   },
+   {
+    "key": "p_52",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/jep.31.3.151"
+   },
+   {
+    "key": "p_54",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/qjec.2010.125.3.1253"
+   },
+   {
+    "key": "p_55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2007.12.003"
+   },
+   {
+    "key": "p_56",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.20141702"
+   }
+  ],
+  "container-title": [
+   "American Economic Journal: Macroeconomics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://pubs.aeaweb.org/doi/pdf/10.1257/mac.20170388",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     2
+    ]
+   ],
+   "date-time": "2020-06-02T15:56:07Z",
+   "timestamp": 1591113367000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://pubs.aeaweb.org/doi/10.1257/mac.20170388"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     1
+    ]
+   ]
+  },
+  "references-count": 44,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2019,
+      4,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1257/mac.20170388"
+  ],
+  "URL": "https://doi.org/10.1257/mac.20170388",
+  "relation": {},
+  "ISSN": [
+   "1945-7707",
+   "1945-7715"
+  ],
+  "issn-type": [
+   {
+    "value": "1945-7707",
+    "type": "print"
+   },
+   {
+    "value": "1945-7715",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     4,
+     1
+    ]
+   ]
+  }
+ }
+}

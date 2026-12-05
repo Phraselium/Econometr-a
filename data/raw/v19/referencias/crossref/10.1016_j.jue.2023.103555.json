@@ -1,0 +1,743 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2026-11-19T02:04:01Z",
+   "timestamp": 1795053841029,
+   "version": "4.10.2"
+  },
+  "reference-count": 42,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       30
+      ]
+     ],
+     "date-time": "2024-05-30T00:00:00Z",
+     "timestamp": 1717027200000
+    },
+    "content-version": "am",
+    "delay-in-days": 334,
+    "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2023-07-01T00:00:00Z",
+     "timestamp": 1688169600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jue.2023.103555",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     31
+    ]
+   ],
+   "date-time": "2023-05-31T12:11:00Z",
+   "timestamp": 1685535060000
+  },
+  "page": "103555",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 67,
+  "special_numbering": "C",
+  "title": [
+   "The impact of upzoning on housing construction in Auckland"
+  ],
+  "prefix": "10.1016",
+  "volume": "136",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-2822-9849",
+    "authenticated-orcid": false,
+    "given": "Ryan",
+    "family": "Greenaway-McGrevy",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter C.B.",
+    "family": "Phillips",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0001",
+    "series-title": "NBER Working Paper Series",
+    "article-title": "Estimating the Economic Value of Zoning Reform",
+    "author": "Anagol",
+    "year": "2021"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.jue.2023.103555_bib0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "2409",
+    "DOI": "10.1177/0042098009357963",
+    "article-title": "Comparing the capitalisation benefits of light-rail transit and overlay zoning for single-family houses and condos by neighbourhood type in metropolitan phoenix, Arizona",
+    "volume": "47",
+    "author": "Atkinson-Palombo",
+    "year": "2010",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0003",
+    "unstructured": "Auckland Unitary Plan Independent Hearings Panel, 2016. Report to Auckland Council Overview of recommendations on the proposed Auckland Unitary Plan https://www.aucklandcouncil.govt.nz/plans-projects-policies-reports-bylaws/our-plans-strategies/unitary-plan/history-unitary-plan/ihp-designations-reports-recommendations/Documents/ihpoverviewofrecommendations.pdf."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103555_bib0004",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1016/j.regsciurbeco.2004.02.004",
+    "article-title": "Analyzing building-height restrictions: predicted impacts and welfare costs",
+    "volume": "35",
+    "author": "Bertaud",
+    "year": "2005",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2023.103555_bib0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "663",
+    "DOI": "10.1162/REST_a_00650",
+    "article-title": "Measuring the stringency of land use regulation: the case of China’s building height limits",
+    "volume": "99",
+    "author": "Brueckner",
+    "year": "2017",
+    "journal-title": "Rev. Econ. Stat."
+   },
+   {
+    "issue": "January",
+    "key": "10.1016/j.jue.2023.103555_bib0006",
+    "doi-asserted-by": "crossref",
+    "first-page": "103239",
+    "DOI": "10.1016/j.jue.2020.103239",
+    "article-title": "Stringency of land-use regulation: building heights in US cities",
+    "volume": "116",
+    "author": "Brueckner",
+    "year": "2020",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0007",
+    "unstructured": "Butts, K., 2021. Difference-in-Differences Estimation with Spatial Spillovers. arXiv:2105.03737"
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_sbref0006",
+    "first-page": "81604",
+    "article-title": "Estimating difference-in-differences in the presence of spillovers",
+    "volume": "52",
+    "author": "Clarke",
+    "year": "2017",
+    "journal-title": "Munich Personal RePEc Arch."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103555_bib0009",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1016/j.jue.2005.08.003",
+    "article-title": "House price uncertainty, timing of development, and vacant land prices: evidence for real options in Seattle",
+    "volume": "59",
+    "author": "Cunningham",
+    "year": "2006",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103555_sbref0008",
+    "doi-asserted-by": "crossref",
+    "first-page": "293",
+    "DOI": "10.1093/restud/rdac024",
+    "article-title": "Affordable housing and city welfare",
+    "volume": "90",
+    "author": "Favilukis",
+    "year": "2023",
+    "journal-title": "Rev. Econ. Stud."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0011",
+    "unstructured": "Fredrickson, C., 2014. Measuring Auckland’s Urban Extents: Background and Methodology (August), https://knowledgeauckland.org.nz/media/1922/measur."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0012",
+    "first-page": "217",
+    "article-title": "Producing affordable housing in rising markets: What works?",
+    "volume": "19",
+    "author": "Freeman",
+    "year": "2017",
+    "journal-title": "Cityscape"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103555_bib0013",
+    "doi-asserted-by": "crossref",
+    "first-page": "758",
+    "DOI": "10.1177/1078087418824672",
+    "article-title": "Upzoning chicago: impacts of a zoning reform on property values and housing construction:",
+    "volume": "56",
+    "author": "Freemark",
+    "year": "2019",
+    "journal-title": "Urban Aff. Rev."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103555_bib0014",
+    "doi-asserted-by": "crossref",
+    "first-page": "291",
+    "DOI": "10.1080/19491247.2019.1682233",
+    "article-title": "Doubling housing production in the Paris region: a multi-policy, multi-jurisdictional response",
+    "volume": "21",
+    "author": "Freemark",
+    "year": "2021",
+    "journal-title": "Int. J. Hous. Policy"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103555_bib0015",
+    "first-page": "21",
+    "article-title": "The impact of building restrictions on housing affordability",
+    "volume": "9",
+    "author": "Glaeser",
+    "year": "2003",
+    "journal-title": "Econ. Policy Rev."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103555_bib0016",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.1086/429979",
+    "article-title": "Why is manhattan so expensive? Regulation and the rise in housing prices",
+    "volume": "48",
+    "author": "Glaeser",
+    "year": "2005",
+    "journal-title": "J. Law Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0017",
+    "article-title": "Subdividing the unzoned city: an analysis of the causes and effects of Houston’s 1998 subdivision reform",
+    "author": "Gray",
+    "year": "2020",
+    "journal-title": "J. Plan. Educ. Res."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jue.2023.103555_bib0018",
+    "doi-asserted-by": "crossref",
+    "first-page": "959",
+    "DOI": "10.1177/0042098020940602",
+    "article-title": "The effect of upzoning on house prices and redevelopment premiums in Auckland, New Zealand",
+    "volume": "58",
+    "author": "Greenaway-McGrevy",
+    "year": "2021",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103555_bib0019",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1080/00779954.2021.1878328",
+    "article-title": "House prices and affordability",
+    "volume": "55",
+    "author": "Greenaway-McGrevy",
+    "year": "2021",
+    "journal-title": "New Zealand Econ. Pap."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "1289",
+    "DOI": "10.1016/B978-0-444-59531-7.00019-3",
+    "article-title": "Regulation and housing supply",
+    "volume": "5",
+    "author": "Gyourko",
+    "year": "2015",
+    "journal-title": "Handb. Reg. Urban Econ."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103555_bib0021",
+    "doi-asserted-by": "crossref",
+    "first-page": "422",
+    "DOI": "10.1080/07350015.2019.1668795",
+    "article-title": "A framework for separating individual-level treatment effects from spillover effects",
+    "volume": "39",
+    "author": "Huber",
+    "year": "2021",
+    "journal-title": "J. Bus. Econ. Stat."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103555_bib0022",
+    "doi-asserted-by": "crossref",
+    "first-page": "420",
+    "DOI": "10.1016/j.jue.2006.09.003",
+    "article-title": "The effect of land use regulation on housing and land prices",
+    "volume": "61",
+    "author": "Ihlanfeldt",
+    "year": "2007",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2023.103555_bib0023",
+    "doi-asserted-by": "crossref",
+    "first-page": "269",
+    "DOI": "10.1016/j.jhe.2010.09.001",
+    "article-title": "The housing market effects of discrete land use regulations: evidence from the California coastal boundary zone",
+    "volume": "19",
+    "author": "Kahn",
+    "year": "2010",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2023.103555_bib0024",
+    "doi-asserted-by": "crossref",
+    "first-page": "613",
+    "DOI": "10.1080/07350015.2018.1546591",
+    "article-title": "The promise and pitfalls of differences-in-differences: reflections on 16 and pregnant and other applications",
+    "volume": "38",
+    "author": "Kahn-Lang",
+    "year": "2020",
+    "journal-title": "J. Bus. Econ. Stat."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_sbref0022",
+    "article-title": "We zoned for density and got higher house prices: supply and price effects of upzoning over 20 years",
+    "author": "Limb",
+    "year": "2022",
+    "journal-title": "Urban Policy Res."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103555_bib0026",
+    "doi-asserted-by": "crossref",
+    "first-page": "106",
+    "DOI": "10.1080/01944363.2019.1651216",
+    "article-title": "It’s time to end single-family zoning",
+    "volume": "86",
+    "author": "Manville",
+    "year": "2019",
+    "journal-title": "J. Am. Plan. Assoc."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0027",
+    "unstructured": "National Public Radio, 2019. Across America: How U.S. Cities Are Tackling The Affordable Housing Crisis. https://www.npr.org/2019/08/28/755113175/1a-across-america-how-u-s-cities-are-tackling-the-affordable-housing-crisis."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0028",
+    "series-title": "Place-Based Policies",
+    "volume": "vol. 5",
+    "author": "Neumark",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0029",
+    "unstructured": "Peng, X. E., 2023. The Dynamics of Urban Development : Evidence From Zoning Reform in New York. Working Paper, https://www.dropbox.com/s/3ojjh5vs8q9vchg/Peng_JMP."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103555_bib0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "323",
+    "DOI": "10.1257/000282805774670293",
+    "article-title": "Regulation and the high cost of housing in California",
+    "volume": "95",
+    "author": "Quigley",
+    "year": "2005",
+    "journal-title": "Am. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0031",
+    "series-title": "Technical Report",
+    "article-title": "The Effects of Land Use Regulation on the Price of Housing: What Do We Know? What Can We Learn? The Effects of Land Use Regulation on the Price of Housing: What Do We Know? What Can We Learn? Cityscape 69",
+    "author": "Quigley",
+    "year": "2005"
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_sbref0027",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1093/restud/rdad018",
+    "article-title": "A more credible approach to parallel trends",
+    "author": "Rambachan",
+    "year": "2023",
+    "journal-title": "Rev. Econ. Stud"
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0033",
+    "series-title": "Transportation Costs and the Spatial Organization of Economic Activity",
+    "volume": "vol. 5",
+    "author": "Redding",
+    "year": "2015"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2023.103555_bib0034",
+    "doi-asserted-by": "crossref",
+    "first-page": "223",
+    "DOI": "10.1177/0042098019859458",
+    "article-title": "Housing, urban growth and inequalities: the limits to deregulation and upzoning in reducing economic and spatial inequality",
+    "volume": "57",
+    "author": "Rodríguez-Pose",
+    "year": "2020",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103555_bib0035",
+    "first-page": "5",
+    "article-title": "Regulations and housing development: what we know",
+    "volume": "8",
+    "author": "Schill",
+    "year": "2005",
+    "journal-title": "Cityscape"
+   },
+   {
+    "issue": "October 2019",
+    "key": "10.1016/j.jue.2023.103555_bib0036",
+    "doi-asserted-by": "crossref",
+    "first-page": "103199",
+    "DOI": "10.1016/j.jue.2019.103199",
+    "article-title": "Land-use regulation and the intensive margin of housing supply",
+    "volume": "115",
+    "author": "Tan",
+    "year": "2020",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jue.2023.103555_bib0037",
+    "doi-asserted-by": "crossref",
+    "first-page": "81",
+    "DOI": "10.1006/jhec.1997.0205",
+    "article-title": "The effect of zoning on housing construction",
+    "volume": "6",
+    "author": "Thorson",
+    "year": "1997",
+    "journal-title": "J. Hous. Econ."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2023.103555_bib0038",
+    "first-page": "1341",
+    "article-title": "Land use regulation and welfare",
+    "volume": "82",
+    "author": "Turner",
+    "year": "2017",
+    "journal-title": "Econometrica"
+   },
+   {
+    "issue": "14",
+    "key": "10.1016/j.jue.2023.103555_bib0039",
+    "doi-asserted-by": "crossref",
+    "first-page": "3159",
+    "DOI": "10.1177/0042098017711649",
+    "article-title": "The global urban housing affordability crisis",
+    "volume": "54",
+    "author": "Wetzstein",
+    "year": "2017",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2023.103555_sbref0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "70",
+    "DOI": "10.1080/19491247.2019.1662639",
+    "article-title": "Assessing post-GFC housing affordability interventions: a qualitative exploration across five international cities",
+    "volume": "21",
+    "author": "Wetzstein",
+    "year": "2021",
+    "journal-title": "Int. J. Hous. Policy"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jue.2023.103555_bib0041",
+    "doi-asserted-by": "crossref",
+    "first-page": "571",
+    "DOI": "10.1016/j.regsciurbeco.2011.06.002",
+    "article-title": "The impact of minimum lot size regulations on house prices in Eastern Massachusetts",
+    "volume": "41",
+    "author": "Zabel",
+    "year": "2011",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.jue.2023.103555_bib0042",
+    "doi-asserted-by": "crossref",
+    "first-page": "1647",
+    "DOI": "10.1177/0042098008091495",
+    "article-title": "Land values and the 1957 comprehensive amendment to the Chicago zoning ordinance",
+    "volume": "45",
+    "author": "Zhou",
+    "year": "2008",
+    "journal-title": "Urban Stud."
+   }
+  ],
+  "container-title": [
+   "Journal of Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119023000244?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0094119023000244?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     25
+    ]
+   ],
+   "date-time": "2025-09-25T14:21:20Z",
+   "timestamp": 1758810080000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0094119023000244"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7
+    ]
+   ]
+  },
+  "references-count": 42,
+  "alternative-id": [
+   "S0094119023000244"
+  ],
+  "URL": "https://doi.org/10.1016/j.jue.2023.103555",
+  "relation": {},
+  "ISSN": [
+   "0094-1190"
+  ],
+  "issn-type": [
+   {
+    "value": "0094-1190",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     7
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "The impact of upzoning on housing construction in Auckland",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Urban Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jue.2023.103555",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2023 Elsevier Inc. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103555"
+ }
+}

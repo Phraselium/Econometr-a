@@ -1,0 +1,136 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T18:53:48Z",
+   "timestamp": 1796410428340,
+   "version": "4.11.3"
+  },
+  "reference-count": 0,
+  "publisher": "JSTOR",
+  "issue": "3",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Econometrica"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     1960,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.2307/1910133",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     7,
+     5
+    ]
+   ],
+   "date-time": "2006-07-05T12:34:46Z",
+   "timestamp": 1152102886000
+  },
+  "page": "591",
+  "source": "Crossref",
+  "is-referenced-by-count": 4607,
+  "title": [
+   "Tests of Equality Between Sets of Coefficients in Two Linear Regressions"
+  ],
+  "prefix": "10.2307",
+  "volume": "28",
+  "author": [
+   {
+    "given": "Gregory C.",
+    "family": "Chow",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1121",
+  "container-title": [
+   "Econometrica"
+  ],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     4,
+     18
+    ]
+   ],
+   "date-time": "2018-04-18T02:53:52Z",
+   "timestamp": 1524020032000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.jstor.org/stable/1910133?origin=crossref"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     1960,
+     7
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      1960,
+      7
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.2307/1910133",
+  "relation": {},
+  "ISSN": [
+   "0012-9682"
+  ],
+  "issn-type": [
+   {
+    "value": "0012-9682",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     1960,
+     7
+    ]
+   ]
+  }
+ }
+}

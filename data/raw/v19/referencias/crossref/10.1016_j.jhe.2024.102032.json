@@ -1,0 +1,570 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     22
+    ]
+   ],
+   "date-time": "2026-07-22T23:32:11Z",
+   "timestamp": 1784763131533,
+   "version": "3.55.0"
+  },
+  "reference-count": 40,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2025-03-01T00:00:00Z",
+     "timestamp": 1740787200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2025-03-01T00:00:00Z",
+     "timestamp": 1740787200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       2
+      ]
+     ],
+     "date-time": "2025-01-02T00:00:00Z",
+     "timestamp": 1735776000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Housing Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jhe.2024.102032",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     18
+    ]
+   ],
+   "date-time": "2024-12-18T17:11:00Z",
+   "timestamp": 1734541860000
+  },
+  "page": "102032",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 8,
+  "special_numbering": "C",
+  "title": [
+   "Going it alone: The impact of upzoning on housing construction in Lower Hutt"
+  ],
+  "prefix": "10.1016",
+  "volume": "67",
+  "author": [
+   {
+    "given": "Matthew",
+    "family": "Maltman",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2822-9849",
+    "authenticated-orcid": false,
+    "given": "Ryan",
+    "family": "Greenaway-McGrevy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.102032_b1",
+    "doi-asserted-by": "crossref",
+    "first-page": "391",
+    "DOI": "10.1257/jel.20191450",
+    "article-title": "Using synthetic controls: Feasibility, data requirements, and methodological aspects",
+    "volume": "59",
+    "author": "Abadie",
+    "year": "2021",
+    "journal-title": "J. Econ. Lit."
+   },
+   {
+    "issue": "490",
+    "key": "10.1016/j.jhe.2024.102032_b2",
+    "doi-asserted-by": "crossref",
+    "first-page": "493",
+    "DOI": "10.1198/jasa.2009.ap08746",
+    "article-title": "Synthetic control methods for comparative case studies: Estimating the effect of California’s tobacco control program",
+    "volume": "105",
+    "author": "Abadie",
+    "year": "2010",
+    "journal-title": "J. Am. Stat. Assoc."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.102032_b3",
+    "doi-asserted-by": "crossref",
+    "first-page": "113",
+    "DOI": "10.1257/000282803321455188",
+    "article-title": "The economic costs of conflict: A case study of the Basque country",
+    "volume": "93",
+    "author": "Abadie",
+    "year": "2003",
+    "journal-title": "Amer. Econ. Rev."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b4",
+    "series-title": "Estimating the economic value of zoning reform",
+    "author": "Anagol",
+    "year": "2023"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.102032_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "25",
+    "DOI": "10.1080/10511482.2018.1476899",
+    "article-title": "Supply skepticism: Housing supply and affordability",
+    "volume": "29",
+    "author": "Been",
+    "year": "2019",
+    "journal-title": "Hous. Policy Debate"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b6",
+    "series-title": "Supply skepticism revisited",
+    "author": "Been",
+    "year": "2023"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.102032_b7",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1016/j.regsciurbeco.2004.02.004",
+    "article-title": "Analyzing building-height restrictions: Predicted impacts and welfare costs",
+    "volume": "35",
+    "author": "Bertaud",
+    "year": "2005",
+    "journal-title": "Reg. Sci. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b8",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2024.103689",
+    "article-title": "Making housing affordable? The local effects of relaxing land-use regulation",
+    "volume": "143",
+    "author": "Büchler",
+    "year": "2024",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.102032_b9",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1177/0739456X21990728",
+    "article-title": "Exploring the impacts of zoning and upzoning on housing development: a quasi-experimental analysis at the parcel level",
+    "volume": "44",
+    "author": "Dong",
+    "year": "2021",
+    "journal-title": "J. Plann. Educ. Res."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b10",
+    "series-title": "Handbook on Residential Property Prices (RPPIs)",
+    "author": "Eurostat",
+    "year": "2013"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2024.102032_b11",
+    "doi-asserted-by": "crossref",
+    "first-page": "1197",
+    "DOI": "10.3982/QE1596",
+    "article-title": "Synthetic controls with imperfect pretreatment fit",
+    "volume": "12",
+    "author": "Ferman",
+    "year": "2021",
+    "journal-title": "Quant. Econ."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.102032_b12",
+    "first-page": "217",
+    "article-title": "Producing affordable housing in rising markets: What works?",
+    "volume": "19",
+    "author": "Freeman",
+    "year": "2017",
+    "journal-title": "Cityscape"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2024.102032_b13",
+    "doi-asserted-by": "crossref",
+    "first-page": "758",
+    "DOI": "10.1177/1078087418824672",
+    "article-title": "Upzoning Chicago: impacts of a zoning reform on property values and housing construction",
+    "volume": "56",
+    "author": "Freemark",
+    "year": "2020",
+    "journal-title": "Urban Aff. Rev."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b14",
+    "first-page": "21",
+    "article-title": "The impact of building restrictions on housing affordability",
+    "author": "Glaeser",
+    "year": "2003",
+    "journal-title": "Econ. Policy Rev."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b15",
+    "series-title": "New Zealand’s bipartisan housing reforms offer a model to other countries",
+    "author": "Greenaway-McGrevy",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b16",
+    "series-title": "Can zoning reform increase housing construction? Evidence from Auckland",
+    "author": "Greenaway-McGrevy",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b17",
+    "article-title": "Can zoning reform change urban development patterns? Evidence from Auckland",
+    "author": "Greenaway-McGrevy",
+    "year": "2023",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jhe.2024.102032_b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "959",
+    "DOI": "10.1177/0042098020940602",
+    "article-title": "The effect of upzoning on house prices and redevelopment premiums in Auckland, New Zealand",
+    "volume": "58",
+    "author": "Greenaway-McGrevy",
+    "year": "2021",
+    "journal-title": "Urban Stud."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b19",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jue.2023.103555",
+    "article-title": "The impact of upzoning on housing construction in Auckland",
+    "volume": "136",
+    "author": "Greenaway-McGrevy",
+    "year": "2023",
+    "journal-title": "J. Urban Econ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b20",
+    "series-title": "Can zoning reform reduce housing costs? Evidence from rents in Auckland",
+    "author": "Greenaway-McGrevy",
+    "year": "2024"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b21",
+    "first-page": "125",
+    "article-title": "The economic consequences of Hugo Chavez: A synthetic control analysis",
+    "author": "Grier",
+    "year": "2016",
+    "journal-title": "J. Econ. Behav. Organ."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b22",
+    "series-title": "Proposed district plan change 39: Transport",
+    "author": "Hutt City Council",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b23",
+    "series-title": "Proposed district plan change 43: Residential and suburban mixed use volume 2",
+    "author": "Hutt City Council",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b24",
+    "series-title": "District plan change 43",
+    "author": "Hutt City Council",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b25",
+    "series-title": "District plan change 56: Enabling intensification in residential and commercial areas",
+    "author": "Hutt City Council",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b26",
+    "series-title": "Removal of minimum car parking rate requirements",
+    "author": "Hutt City Council",
+    "year": "2023"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2024.102032_b27",
+    "first-page": "315",
+    "article-title": "The labor market impacts of universal and permanent cash transfers: Evidence from the Alaska permanent fund",
+    "volume": "14",
+    "author": "Jones",
+    "year": "2022",
+    "journal-title": "Am. Econ. J.: Econ. Policy"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.102032_b28",
+    "doi-asserted-by": "crossref",
+    "first-page": "106",
+    "DOI": "10.1080/01944363.2019.1651216",
+    "article-title": "It’s time to end single-family zoning",
+    "volume": "86",
+    "author": "Manville",
+    "year": "2020",
+    "journal-title": "J. Am. Plan. Assoc."
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b29",
+    "series-title": "Medium density residential standards: A guide for territorial authorities",
+    "author": "Ministry for the Environment",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b30",
+    "series-title": "National policy statement on urban development",
+    "author": "Ministry of Housing and Urban Development",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b31",
+    "series-title": "Preparing for Disaster: Building Household and Community Capacity",
+    "author": "Paton",
+    "year": "2013"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b32",
+    "series-title": "Building up the zoning buffer: Using broad upzones to increase housing capacity without increasing land values",
+    "author": "Phillips",
+    "year": "2022"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2024.102032_b33",
+    "first-page": "5",
+    "article-title": "Regulations and housing development: What we know",
+    "volume": "8",
+    "author": "Schill",
+    "year": "2005",
+    "journal-title": "Cityscape"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b34",
+    "series-title": "Experimental building indicators: 2022 quarter",
+    "author": "Stats NZ",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b35",
+    "series-title": "Subnational population estimates: At 30 June 2023 (provisional)",
+    "author": "Stats NZ",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b36",
+    "series-title": "Lower Hutt ratepayers gift $29 m to developers through waived fees, Stuff NZ",
+    "author": "Tso",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b37",
+    "series-title": "Developers to pay for bigger slice of infrastructure costs in Hutt City, Stuff NZ",
+    "author": "Tso",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b38",
+    "series-title": "District plan review timeline",
+    "author": "Wellington City Council",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b39",
+    "series-title": "Up-zoning New Zealand: The localisation of a globally mobile policy idea, Policy Paper 003",
+    "author": "West",
+    "year": "2024"
+   },
+   {
+    "key": "10.1016/j.jhe.2024.102032_b40",
+    "series-title": "Housing density: National party leader Christopher Luxon will change rules, greenfields development favoured, NZ Herald",
+    "author": "Wilson",
+    "year": "2023"
+   }
+  ],
+  "container-title": [
+   "Journal of Housing Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1051137724000512?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1051137724000512?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     10
+    ]
+   ],
+   "date-time": "2025-03-10T07:45:41Z",
+   "timestamp": 1741592741000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1051137724000512"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3
+    ]
+   ]
+  },
+  "references-count": 40,
+  "alternative-id": [
+   "S1051137724000512"
+  ],
+  "URL": "https://doi.org/10.1016/j.jhe.2024.102032",
+  "relation": {},
+  "ISSN": [
+   "1051-1377"
+  ],
+  "issn-type": [
+   {
+    "value": "1051-1377",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Going it alone: The impact of upzoning on housing construction in Lower Hutt",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Housing Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jhe.2024.102032",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2025 The Authors. Published by Elsevier Inc.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "102032"
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     7
+    ]
+   ],
+   "date-time": "2026-10-07T08:44:25Z",
+   "timestamp": 1791362665061,
+   "version": "4.3.1"
+  },
+  "reference-count": 33,
+  "publisher": "MIT Press - Journals",
+  "issue": "4",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Review of Economics and Statistics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     10
+    ]
+   ]
+  },
+  "DOI": "10.1162/rest_a_00427",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2013,
+     11,
+     12
+    ]
+   ],
+   "date-time": "2013-11-12T17:44:27Z",
+   "timestamp": 1384278267000
+  },
+  "page": "618-637",
+  "source": "Crossref",
+  "is-referenced-by-count": 152,
+  "title": [
+   "The Mortgage Interest Deduction and its Impact on Homeownership Decisions"
+  ],
+  "prefix": "10.1162",
+  "volume": "96",
+  "author": [
+   {
+    "given": "Christian A. L.",
+    "family": "Hilber",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tracy M.",
+    "family": "Turner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "281",
+  "reference": [
+   {
+    "key": "p_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261822"
+   },
+   {
+    "issue": "1",
+    "key": "p_3",
+    "first-page": "25",
+    "volume": "85",
+    "author": "Besley Timothy",
+    "year": "1995",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "p_4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/0042098008089981"
+   },
+   {
+    "key": "p_6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0166-0462(95)02121-3"
+   },
+   {
+    "key": "p_7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/2946683"
+   },
+   {
+    "key": "p_8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0094-1190(03)00080-9"
+   },
+   {
+    "key": "p_9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1006/juec.1998.2098"
+   },
+   {
+    "issue": "2",
+    "key": "p_10",
+    "first-page": "195",
+    "volume": "67",
+    "author": "Dynarski Mark",
+    "year": "1985",
+    "journal-title": "this REVIEW"
+   },
+   {
+    "key": "p_11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/3325474"
+   },
+   {
+    "issue": "2",
+    "key": "p_12",
+    "first-page": "126",
+    "volume": "76",
+    "author": "Feenberg Daniel",
+    "year": "1986",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "p_13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/261482"
+   },
+   {
+    "key": "p_14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.17310/ntj.2001.1.08"
+   },
+   {
+    "key": "p_16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3138/cpp.34.1.001"
+   },
+   {
+    "key": "p_17",
+    "first-page": "16230",
+    "author": "Glaeser Edward",
+    "year": "2010",
+    "journal-title": "NBER working paper"
+   },
+   {
+    "key": "p_19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0166-0462(99)00005-8"
+   },
+   {
+    "key": "p_20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/0042098007087341"
+   },
+   {
+    "key": "p_21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1006/juec.2001.2258"
+   },
+   {
+    "key": "p_24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2004.10.006"
+   },
+   {
+    "key": "p_25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2009.12.001"
+   },
+   {
+    "key": "p_26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jue.2008.09.001"
+   },
+   {
+    "key": "p_27",
+    "author": "Hilber Christian A. L.",
+    "journal-title": "Economic Journal (forthcoming)."
+   },
+   {
+    "key": "p_28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/0002828054825682"
+   },
+   {
+    "issue": "1",
+    "key": "p_30",
+    "first-page": "109",
+    "volume": "78",
+    "author": "Howe Edward T",
+    "year": "1997",
+    "journal-title": "Social Science Quarterly"
+   },
+   {
+    "key": "p_31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1086/376953"
+   },
+   {
+    "key": "p_33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1146/annurev.economics.012809.103822"
+   },
+   {
+    "key": "p_34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.17310/ntj.2011.2S.06"
+   },
+   {
+    "key": "p_36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1883123"
+   },
+   {
+    "issue": "2",
+    "key": "p_37",
+    "first-page": "237",
+    "volume": "82",
+    "author": "Poterba James M",
+    "year": "1992",
+    "journal-title": "American Economic Review: Papers and Proceedings"
+   },
+   {
+    "key": "p_38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/aer.98.2.84"
+   },
+   {
+    "key": "p_39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1257/000282805774670293"
+   },
+   {
+    "key": "p_40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/0047-2727(79)90042-2"
+   },
+   {
+    "issue": "3",
+    "key": "p_41",
+    "first-page": "405",
+    "volume": "66",
+    "author": "Rosen Harvey S",
+    "year": "1984",
+    "journal-title": "this REVIEW"
+   },
+   {
+    "issue": "3",
+    "key": "p_42",
+    "first-page": "1296",
+    "volume": "125",
+    "author": "Saiz Albert",
+    "journal-title": "Quarterly Journal of Economics"
+   }
+  ],
+  "container-title": [
+   "Review of Economics and Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.mitpressjournals.org/doi/pdf/10.1162/REST_a_00427",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     12
+    ]
+   ],
+   "date-time": "2021-03-12T21:34:53Z",
+   "timestamp": 1615584893000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://direct.mit.edu/rest/article/96/4/618-637/58185"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     10
+    ]
+   ]
+  },
+  "references-count": 33,
+  "journal-issue": {
+   "issue": "4",
+   "published-print": {
+    "date-parts": [
+     [
+      2014,
+      10
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1162/REST_a_00427"
+  ],
+  "URL": "https://doi.org/10.1162/rest_a_00427",
+  "relation": {},
+  "ISSN": [
+   "0034-6535",
+   "1530-9142"
+  ],
+  "issn-type": [
+   {
+    "value": "0034-6535",
+    "type": "print"
+   },
+   {
+    "value": "1530-9142",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     10
+    ]
+   ]
+  }
+ }
+}

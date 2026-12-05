@@ -1,0 +1,571 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     12
+    ]
+   ],
+   "date-time": "2026-11-12T19:49:55Z",
+   "timestamp": 1794512995334,
+   "version": "4.9.1"
+  },
+  "reference-count": 43,
+  "publisher": "Elsevier BV",
+  "issue": "3",
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Housing Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     9
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jhe.2013.05.002",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2013,
+     5,
+     24
+    ]
+   ],
+   "date-time": "2013-05-24T20:46:31Z",
+   "timestamp": 1369428391000
+  },
+  "page": "231-249",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 156,
+  "title": [
+   "The price responsiveness of housing supply in OECD countries"
+  ],
+  "prefix": "10.1016",
+  "volume": "22",
+  "author": [
+   {
+    "given": "Aida",
+    "family": "Caldera",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Åsa",
+    "family": "Johansson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0005",
+    "unstructured": "André, C., 2010. A Bird’s Eye View of OECD Housing Markets. OECD Economics Department Working Papers 746, OECD, Paris."
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0010",
+    "unstructured": "Andrews, D., Caldera Sánchez, A., Johansson, A., 2011. Housing markets and structural policies in OECD countries. OECD Economics Department Working Papers, No. 836, OECD, Paris."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2013.05.002_b0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "99",
+    "DOI": "10.1257/jep.9.1.99",
+    "article-title": "Time for revisionism on rent control?",
+    "volume": "9",
+    "author": "Arnott",
+    "year": "1995",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.jhe.2013.05.002_b0020",
+    "first-page": "89",
+    "article-title": "Tenancy rent control",
+    "volume": "10",
+    "author": "Arnott",
+    "year": "2003",
+    "journal-title": "Swedish Economic Policy Review"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0025",
+    "series-title": "Cointegration, Error Correction and the Econometric Analysis of Non-Stationary Data",
+    "author": "Banarjee",
+    "year": "1993"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0030",
+    "series-title": "Review of Housing Supply",
+    "author": "Barker",
+    "year": "2004"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2013.05.002_b0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "34",
+    "DOI": "10.1093/oxrep/grn001",
+    "article-title": "Planning policy, planning practice, and housing supply",
+    "volume": "24",
+    "author": "Barker",
+    "year": "2008",
+    "journal-title": "Oxford Review of Economic Policy"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2013.05.002_b0040",
+    "doi-asserted-by": "crossref",
+    "first-page": "25",
+    "DOI": "10.1023/A:1007781228328",
+    "article-title": "The long-run elasticity of new housing supply in the United States: empirical evidence for 1950–1994",
+    "volume": "18",
+    "author": "Blackley",
+    "year": "1999",
+    "journal-title": "Journal of Real Estate Finance and Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0045",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bouis, R., Klein, C., 2009. “La concurrence favorise-t-elle les gains de productivité ? Une analyse sectorielle dans les pays de l’OCDE” Économie et statistique N° 419–420.",
+    "DOI": "10.3406/estat.2008.7728"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2013.05.002_b0050",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1006/juec.1994.1001",
+    "article-title": "Housing market dynamics and the future of housing prices",
+    "volume": "35",
+    "author": "DiPasquale",
+    "year": "1994",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0055",
+    "first-page": "3",
+    "article-title": "Rent regulation: an introduction",
+    "volume": "10",
+    "author": "Ellingsen",
+    "year": "2003",
+    "journal-title": "Swedish Economic Policy Review"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0060",
+    "doi-asserted-by": "crossref",
+    "first-page": "251",
+    "DOI": "10.2307/1913236",
+    "article-title": "Cointegration and error correction: representation, estimation, and testing",
+    "volume": "55",
+    "author": "Engle",
+    "year": "1987",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0065",
+    "doi-asserted-by": "crossref",
+    "first-page": "190",
+    "DOI": "10.2307/3146061",
+    "article-title": "The price elasticity of the long run supply of new housing construction",
+    "volume": "55",
+    "author": "Follain",
+    "year": "1979",
+    "journal-title": "Land Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0070",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Glaeser, E.L., Gyurko, J., Saiz, A., 2008. “Housing Supply and Housing Bubbles”, NBER Working Paper No. 14193.",
+    "DOI": "10.3386/w14193"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2013.05.002_b0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "334",
+    "DOI": "10.1257/000282805774670077",
+    "article-title": "Metropolitan-specific estimates of the price elasticity of supply of housing, and their sources",
+    "volume": "95",
+    "author": "Green",
+    "year": "2005",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0080",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Grimes, A. and A. Aitken (2006), “Housing Supply and Price Adjustment”, Working Papers 06_01, Motu Economic and Public Policy Research.",
+    "DOI": "10.29310/wp.2006.01"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0085",
+    "unstructured": "Grimes, A., 2007. Impacts of Land Availability, Housing Supply and Planning Infrastructure on New Zealand House Prices, paper presented to Treasury & Reserve Bank of New Zealand conference ‘The Business Cycle, Housing and the Role of Policy’, Wellington, 10–11 December."
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0090",
+    "doi-asserted-by": "crossref",
+    "first-page": "295",
+    "DOI": "10.1146/annurev.economics.050708.142907",
+    "article-title": "Housing supply",
+    "volume": "1",
+    "author": "Gyourko",
+    "year": "2009",
+    "journal-title": "Annual Review of Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0095",
+    "doi-asserted-by": "crossref",
+    "first-page": "661",
+    "DOI": "10.1111/j.1467-9787.2006.00472.x",
+    "article-title": "Construction costs and the supply of housing structure",
+    "volume": "46",
+    "author": "Gyurko",
+    "year": "2006",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2013.05.002_b0100",
+    "doi-asserted-by": "crossref",
+    "first-page": "316",
+    "DOI": "10.1016/j.jue.2003.10.002",
+    "article-title": "Drawing inferences about housing supply elasticity from house price responses to income shocks",
+    "volume": "55",
+    "author": "Harter-Dreiman",
+    "year": "2004",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0105",
+    "unstructured": "Hüfner, F., Lundsgaard J., 2007. “The Swedish Housing Market: Better Allocation via Less Regulation”, OECD Economics Department Working Papers No. 559, OECD, Paris."
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0110",
+    "unstructured": "Johansson, Å., Heady, C., Arnold, J., Brys, B., Vartia, L., 2008. “Taxation and Economic Growth” OECD Economics Department Working Papers, no.620, OECD, Paris."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jhe.2013.05.002_b0115",
+    "first-page": "209",
+    "article-title": "Housing prices, externalities, and regulation in U.S. metropolitan areas",
+    "volume": "7",
+    "author": "Malpezzi",
+    "year": "1996",
+    "journal-title": "Journal of Housing Research"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0120",
+    "doi-asserted-by": "crossref",
+    "first-page": "278",
+    "DOI": "10.1006/jhec.2001.0288",
+    "article-title": "The long-run price elasticity of supply of new residential construction in the United States and the United Kingdom",
+    "volume": "10",
+    "author": "Malpezzi",
+    "year": "2001",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jhe.2013.05.002_b0125",
+    "doi-asserted-by": "crossref",
+    "first-page": "639",
+    "DOI": "10.1016/S0166-0462(00)00055-7",
+    "article-title": "Land use regulation and new construction?",
+    "volume": "30",
+    "author": "Mayer",
+    "year": "2000",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2013.05.002_b0130",
+    "doi-asserted-by": "crossref",
+    "first-page": "274",
+    "DOI": "10.1006/jhec.1996.0014",
+    "article-title": "Housing supply under rapid economic growth and varying regulatory stringency: an international comparison",
+    "volume": "5",
+    "author": "Mayo",
+    "year": "1996",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0135",
+    "doi-asserted-by": "crossref",
+    "first-page": "595",
+    "DOI": "10.1007/s00168-011-0491-z",
+    "article-title": "New housing supply elasticity in Australia: a comparison of dwelling types",
+    "volume": "48",
+    "author": "Mc Laughlin",
+    "year": "2012",
+    "journal-title": "Annals of Regional Science"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2013.05.002_b0140",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1006/jhec.2001.0307",
+    "article-title": "The time-series behavior of house prices: a transatlantic divide?",
+    "volume": "11",
+    "author": "Meen",
+    "year": "2002",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0145",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Molnár, M., Bottini, N., 2010. How Large are Competitive Pressures in Services Markets? – Estimation of Mark-Ups for Selected OECD Countries. OECD Economic Studies, forthcoming.",
+    "DOI": "10.1787/eco_studies-2010-5kmh5x5dbkf8"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0150",
+    "series-title": "The Demand for Non-Durable Goods",
+    "article-title": "The demand for non-farm housing",
+    "author": "Muth",
+    "year": "1960"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0155",
+    "doi-asserted-by": "crossref",
+    "first-page": "1519",
+    "DOI": "10.1111/1468-0262.00256",
+    "article-title": "Lag selection and the construction of unit root tests with good size and power",
+    "volume": "69",
+    "author": "Ng",
+    "year": "2001",
+    "journal-title": "Econometrica"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0160",
+    "series-title": "Annual report on competition policy developments in Austria",
+    "author": "OECD",
+    "year": "2001"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0165",
+    "unstructured": "OECD, 2008. Policy Roundtables, Construction Industry, Paris http://www.oecd.org/dataoecd/32/55/41765075.pdfg."
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0170",
+    "doi-asserted-by": "crossref",
+    "first-page": "729",
+    "DOI": "10.2307/1883123",
+    "article-title": "Tax subsidies to owner occupied housing: an asset market approach",
+    "volume": "99",
+    "author": "Poterba",
+    "year": "1984",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0175",
+    "unstructured": "Rae, D., van den Noord, P., 2006. Ireland’s Housing Boom: What has Driven it and Have Prices Overshot?”, OECD Economics Department Working Papers No. 492, OECD, Paris."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jhe.2013.05.002_b0180",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "The geographic determinants of housing supply",
+    "volume": "125",
+    "author": "Saiz",
+    "year": "2010",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jhe.2013.05.002_b0185",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1016/j.jue.2006.06.004",
+    "article-title": "Out of control: What can we learn from the end of massachusetts rent control?",
+    "volume": "61",
+    "author": "Sims",
+    "year": "2007",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0190",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.1016/0094-1190(86)90023-9",
+    "article-title": "The price elasticity of the supply of single-family detached urban housing",
+    "volume": "20",
+    "author": "Stover",
+    "year": "1986",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0195",
+    "unstructured": "Swank, J., Kanes, J., Tieman, A., 2002. The Housing Ladder, Taxation, and Borrowing Constraints, Netherlands Central Bank, No. 2002-9."
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0200",
+    "unstructured": "Taltavull de la Paz, P., 2008. “The Housing Supply in Spain”, paper presented at the ENHR seminar on Housing Economics (Feb.), Copenhagen."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jhe.2013.05.002_b0205",
+    "doi-asserted-by": "crossref",
+    "first-page": "718",
+    "DOI": "10.1086/261560",
+    "article-title": "Housing investment in the United States",
+    "volume": "96",
+    "author": "Topel",
+    "year": "1988",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0210",
+    "unstructured": "Vermeulen, W., Rouwendal, J., 2007a. “Housing Supply in the Netherlands”, Tinbergen Institute Discussion Papers 87, 5-09-2007, Tinbergen Institute."
+   },
+   {
+    "key": "10.1016/j.jhe.2013.05.002_b0215",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Vermeulen, W., Rouwendal, J., 2007b. “Housing Supply and Land Use Regulation in the Netherlands”, Tinbergen Institute Discussion Papers 07–058/3, Tinbergen Institute.",
+    "DOI": "10.2139/ssrn.1003955"
+   }
+  ],
+  "container-title": [
+   "Journal of Housing Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S105113771300020X?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S105113771300020X?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     14
+    ]
+   ],
+   "date-time": "2019-07-14T00:23:55Z",
+   "timestamp": 1563063835000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S105113771300020X"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     9
+    ]
+   ]
+  },
+  "references-count": 43,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2013,
+      9
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S105113771300020X"
+  ],
+  "URL": "https://doi.org/10.1016/j.jhe.2013.05.002",
+  "relation": {},
+  "ISSN": [
+   "1051-1377"
+  ],
+  "issn-type": [
+   {
+    "value": "1051-1377",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     9
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "The price responsiveness of housing supply in OECD countries",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Housing Economics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jhe.2013.05.002",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "Copyright © 2013 Elsevier Inc. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ }
+}

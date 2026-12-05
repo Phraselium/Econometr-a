@@ -1,0 +1,412 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T20:14:11Z",
+   "timestamp": 1796415251555,
+   "version": "4.11.3"
+  },
+  "reference-count": 33,
+  "publisher": "Informa UK Limited",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       4
+      ]
+     ],
+     "date-time": "2021-05-04T00:00:00Z",
+     "timestamp": 1620086400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Netherlands Organization for Scientific Research"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "www.tandfonline.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Business &amp; Economic Statistics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1080/07350015.2021.1906687",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     23
+    ]
+   ],
+   "date-time": "2021-03-23T15:06:42Z",
+   "timestamp": 1616512002000
+  },
+  "page": "1191-1203",
+  "update-policy": "https://doi.org/10.1080/tandf_crossmark_01",
+  "source": "Crossref",
+  "is-referenced-by-count": 415,
+  "title": [
+   "The Incidental Parameters Problem in Testing for Remaining Cross-Section Correlation"
+  ],
+  "prefix": "10.1080",
+  "volume": "40",
+  "author": [
+   {
+    "given": "Artūras",
+    "family": "Juodis",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Amsterdam School of Economics, University of Amsterdam, Amsterdam, Netherlands;;"
+     },
+     {
+      "name": "Tinbergen Institute, Amsterdam, Netherlands;;"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Simon",
+    "family": "Reese",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Economics, Lund University, Lund, Sweden"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "301",
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     4
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "CIT0001",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2012.12.002"
+   },
+   {
+    "key": "CIT0002",
+    "doi-asserted-by": "crossref",
+    "first-page": "353",
+    "DOI": "10.1080/07350015.1996.10524661",
+    "volume": "14",
+    "author": "Altonji J. G.",
+    "year": "1996",
+    "journal-title": "Journal of Business & Economic Statistics"
+   },
+   {
+    "key": "CIT0003",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.2468"
+   },
+   {
+    "key": "CIT0004",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.2568"
+   },
+   {
+    "key": "CIT0005",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/S0266466612000072"
+   },
+   {
+    "key": "CIT0006",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2020.04.004"
+   },
+   {
+    "key": "CIT0007",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.2496"
+   },
+   {
+    "key": "CIT0008",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1162/REST_a_00272"
+   },
+   {
+    "key": "CIT0009",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jinteco.2015.04.005"
+   },
+   {
+    "key": "CIT0010",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.2338"
+   },
+   {
+    "key": "CIT0011",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA12749"
+   },
+   {
+    "key": "CIT0012",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2015.12.014"
+   },
+   {
+    "key": "CIT0013",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3982/ECTA11069"
+   },
+   {
+    "key": "CIT0014",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1468-0262.00344"
+   },
+   {
+    "key": "CIT0015",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1017/S0266466606060245"
+   },
+   {
+    "key": "CIT0016",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2010.03.040"
+   },
+   {
+    "key": "CIT0017",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-0084.2011.00646.x"
+   },
+   {
+    "key": "CIT0018",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/07350015.2015.1137759"
+   },
+   {
+    "key": "CIT0019",
+    "unstructured": "Juodis, A. (2020), “A Regularization Approach to Common Correlated Effects Estimation,” Mimeo."
+   },
+   {
+    "key": "CIT0020",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2020.06.002"
+   },
+   {
+    "key": "CIT0021",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2016.10.006"
+   },
+   {
+    "key": "CIT0022",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/07474938.2015.1092844"
+   },
+   {
+    "key": "CIT0023",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.2439"
+   },
+   {
+    "key": "CIT0024",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.2307/1914288"
+   },
+   {
+    "key": "CIT0025",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pesaran, M. H. (2004), “General Diagnostic Tests for Cross Section Dependence in Panels,” CESifo Working Paper No. 1229.",
+    "DOI": "10.2139/ssrn.572504"
+   },
+   {
+    "key": "CIT0026",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1468-0262.2006.00692.x"
+   },
+   {
+    "key": "CIT0027",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/07474938.2014.956623"
+   },
+   {
+    "key": "CIT0028",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/acprof:oso/9780198736912.001.0001"
+   },
+   {
+    "key": "CIT0029",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/1468-0262.00070"
+   },
+   {
+    "key": "CIT0030",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2008.10.006"
+   },
+   {
+    "key": "CIT0031",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/jae.2535"
+   },
+   {
+    "key": "CIT0032",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.econlet.2013.03.022"
+   },
+   {
+    "key": "CIT0033",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jeconom.2014.09.014"
+   }
+  ],
+  "container-title": [
+   "Journal of Business &amp; Economic Statistics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.tandfonline.com/doi/pdf/10.1080/07350015.2021.1906687",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     26
+    ]
+   ],
+   "date-time": "2024-08-26T13:42:06Z",
+   "timestamp": 1724679726000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.tandfonline.com/doi/full/10.1080/07350015.2021.1906687"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     4
+    ]
+   ]
+  },
+  "references-count": 33,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1080/07350015.2021.1906687"
+  ],
+  "URL": "https://doi.org/10.1080/07350015.2021.1906687",
+  "relation": {},
+  "ISSN": [
+   "0735-0015",
+   "1537-2707"
+  ],
+  "issn-type": [
+   {
+    "value": "0735-0015",
+    "type": "print"
+   },
+   {
+    "value": "1537-2707",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     5,
+     4
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "The publishing and review policy for this title is described in its Aims & Scope.",
+    "order": 1,
+    "name": "peerreview_statement",
+    "label": "Peer Review Statement"
+   },
+   {
+    "value": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=ubes20",
+    "URL": "http://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode=ubes20",
+    "order": 2,
+    "name": "aims_and_scope_url",
+    "label": "Aim & Scope"
+   },
+   {
+    "value": "2021-05-04",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ }
+}

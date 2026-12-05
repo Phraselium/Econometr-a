@@ -1,0 +1,798 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     16
+    ]
+   ],
+   "date-time": "2026-11-16T05:20:24Z",
+   "timestamp": 1794806424767,
+   "version": "4.9.1"
+  },
+  "reference-count": 59,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2021-06-01T00:00:00Z",
+     "timestamp": 1622505600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2021-06-01T00:00:00Z",
+     "timestamp": 1622505600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2021,
+       11,
+       16
+      ]
+     ],
+     "date-time": "2021-11-16T00:00:00Z",
+     "timestamp": 1637020800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 168,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Expert Systems with Applications"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.eswa.2021.114590",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     14
+    ]
+   ],
+   "date-time": "2021-01-14T02:39:08Z",
+   "timestamp": 1610591948000
+  },
+  "page": "114590",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 133,
+  "special_numbering": "C",
+  "title": [
+   "Machine learning with explainability or spatial hedonics tools? An analysis of the asking prices in the housing market in Alicante, Spain"
+  ],
+  "prefix": "10.1016",
+  "volume": "171",
+  "author": [
+   {
+    "given": "Juan Ramón",
+    "family": "Rico-Juan",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paloma",
+    "family": "Taltavull de La Paz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "341",
+    "DOI": "10.1016/S0304-405X(02)00227-1",
+    "article-title": "Synchronization risk and delayed arbitrage",
+    "volume": "66",
+    "author": "Abreu",
+    "year": "2002",
+    "journal-title": "Journal of Financial Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "67",
+    "DOI": "10.1080/095999196368899",
+    "article-title": "Hedonic modelling, housing submarkets and residential valuation",
+    "volume": "13",
+    "author": "Adair",
+    "year": "1996",
+    "journal-title": "Journal of Property Research"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "1245",
+    "DOI": "10.1111/0022-1082.00052",
+    "article-title": "Optimal financial crises",
+    "volume": "53",
+    "author": "Allen",
+    "year": "1998",
+    "journal-title": "The Journal of Finance"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0020",
+    "volume": "Vol. 4",
+    "author": "Anselin",
+    "year": "2013"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "1535",
+    "DOI": "10.1111/j.1468-5957.2006.00638.x",
+    "article-title": "House prices, fundamentals and bubbles",
+    "volume": "33",
+    "author": "Black",
+    "year": "2006",
+    "journal-title": "Journal of Business Finance & Accounting"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "134",
+    "DOI": "10.1016/j.regsciurbeco.2010.11.002",
+    "article-title": "Land leverage and house prices",
+    "volume": "41",
+    "author": "Bourassa",
+    "year": "2011",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "5",
+    "DOI": "10.1023/A:1010933404324",
+    "article-title": "Random forests",
+    "volume": "45",
+    "author": "Breiman",
+    "year": "2001",
+    "journal-title": "Machine Learning"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0040",
+    "series-title": "Classification and regression trees",
+    "author": "Breiman",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "77",
+    "DOI": "10.1111/j.1540-6229.2006.00160.x",
+    "article-title": "The impact of environmental contamination on condo prices: a hybrid repeat-sale/hedonic approach",
+    "volume": "34",
+    "author": "Case",
+    "year": "2006",
+    "journal-title": "Real Estate Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0050",
+    "unstructured": "Case, B., Wachter, S. & et al. (2005). Residential real estate price indices as financial soundness indicators: Methodological issues. BIS paper (pp. 197–211)."
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0055",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Case, K. E. & Shiller, R. J. (2003). Is there a bubble in the housing market? Brookings papers on economic activity, 2003, 299–362.",
+    "DOI": "10.1353/eca.2004.0004"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0060",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, T. & Guestrin, C. (2016). XGBoost: A scalable tree boosting system. CoRR, abs/1603.02754.",
+    "DOI": "10.1145/2939672.2939785"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0065",
+    "unstructured": "Clapham, E., Englund, P., Quigley, J. M., Redfearn, C. L. & et al. (2004). Revisiting the past: revision in repeat sales and hedonic indexes of house prices. Lusk Center for Real Estate Working Paper."
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1080/10835547.2002.12091087",
+    "article-title": "Evaluating house price forecasts",
+    "volume": "24",
+    "author": "Clapp",
+    "year": "2002",
+    "journal-title": "Journal of Real Estate Research"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "303",
+    "DOI": "10.1023/A:1025838007297",
+    "article-title": "A semiparametric method for valuing residential locations: application to automated valuation",
+    "volume": "27",
+    "author": "Clapp",
+    "year": "2003",
+    "journal-title": "The Journal of Real Estate Finance and Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0080",
+    "series-title": "International encyclopedia of housing and home",
+    "article-title": "House price index methodologies",
+    "author": "Coulson",
+    "year": "2012"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0085",
+    "doi-asserted-by": "crossref",
+    "first-page": "21",
+    "DOI": "10.1109/TIT.1967.1053964",
+    "article-title": "Nearest neighbor pattern classification",
+    "volume": "13",
+    "author": "Cover",
+    "year": "1967",
+    "journal-title": "IEEE Transactions on Information Theory"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0090",
+    "unstructured": "Dorogush, A.V., Ershov, V. & Gulin, A. (2018). Catboost: gradient boosting with categorical features support. arXiv preprint arXiv:1810.11363."
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0095",
+    "first-page": "154",
+    "article-title": "Inflation, housing costs, and the consumer price index",
+    "volume": "72",
+    "author": "Dougherty",
+    "year": "1982",
+    "journal-title": "The American Economic Review"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0100",
+    "doi-asserted-by": "crossref",
+    "first-page": "119",
+    "DOI": "10.1006/jcss.1997.1504",
+    "article-title": "A decision-theoretic generalization of on-line learning and an application to boosting",
+    "volume": "55",
+    "author": "Freund",
+    "year": "1997",
+    "journal-title": "Journal of Computer and System Sciences"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0105",
+    "doi-asserted-by": "crossref",
+    "first-page": "325",
+    "DOI": "10.1080/10835547.1993.12090713",
+    "article-title": "Estimating market values from appraised values without assuming an efficient market",
+    "volume": "8",
+    "author": "Geltner",
+    "year": "1993",
+    "journal-title": "Journal of Real Estate Research"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0110",
+    "series-title": "International conference on sustainable built environment for now and the future (SBE2013)",
+    "article-title": "Challenges of implementing sustainability in malaysian housing industry",
+    "author": "Goh",
+    "year": "2013"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0115",
+    "first-page": "25",
+    "article-title": "Age-related heteroskedasticity in hedonic house price equations",
+    "author": "Goodman",
+    "year": "1995",
+    "journal-title": "Journal of Housing Research"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0120",
+    "doi-asserted-by": "crossref",
+    "first-page": "181",
+    "DOI": "10.1016/S1051-1377(03)00031-7",
+    "article-title": "Housing market segmentation and hedonic prediction accuracy",
+    "volume": "12",
+    "author": "Goodman",
+    "year": "2003",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0125",
+    "doi-asserted-by": "crossref",
+    "first-page": "60",
+    "DOI": "10.1016/S1051-1377(05)80025-7",
+    "article-title": "Income variability, homeownership, and housing demand",
+    "volume": "1",
+    "author": "Haurin",
+    "year": "1991",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0130",
+    "first-page": "555",
+    "article-title": "Connectionist learning procedures",
+    "volume": "Vol. III",
+    "author": "Hinton",
+    "year": "1990"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0135",
+    "doi-asserted-by": "crossref",
+    "first-page": "55",
+    "DOI": "10.1080/00401706.1970.10488634",
+    "article-title": "Ridge regression: Biased estimation for nonorthogonal problems",
+    "volume": "12",
+    "author": "Hoerl",
+    "year": "1970",
+    "journal-title": "Technometrics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0140",
+    "doi-asserted-by": "crossref",
+    "first-page": "657",
+    "DOI": "10.1016/j.landusepol.2018.12.030",
+    "article-title": "Monitoring housing rental prices based on social media: An integrated approach of machine-learning algorithms and hedonic modeling to inform equitable housing policies",
+    "volume": "82",
+    "author": "Hu",
+    "year": "2019",
+    "journal-title": "Land Use Policy"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0145",
+    "doi-asserted-by": "crossref",
+    "first-page": "161",
+    "DOI": "10.1023/B:REAL.0000011152.40485.12",
+    "article-title": "Selectivity, quality adjustment and mean reversion in the measurement of house values",
+    "volume": "28",
+    "author": "Hwang",
+    "year": "2004",
+    "journal-title": "The Journal of Real Estate Finance and Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0150",
+    "doi-asserted-by": "crossref",
+    "first-page": "425",
+    "DOI": "10.1111/j.1467-9787.2006.00480.x",
+    "article-title": "Economic fundamentals in local housing markets: Evidence from us metropolitan regions",
+    "volume": "46",
+    "author": "Hwang",
+    "year": "2006",
+    "journal-title": "Journal of Regional Science"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0155",
+    "doi-asserted-by": "crossref",
+    "first-page": "159",
+    "DOI": "10.1023/A:1023977111302",
+    "article-title": "On current neural network applications involving spatial modelling of property prices",
+    "volume": "18",
+    "author": "Kauko",
+    "year": "2003",
+    "journal-title": "Journal of Housing and the Built Environment"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0160",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kauko, T. & d’Amato, M. (2009). Book review mass appraisal methods: An international perspective for property valuers.",
+    "DOI": "10.1002/9781444301021"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0165",
+    "doi-asserted-by": "crossref",
+    "first-page": "73",
+    "DOI": "10.1007/BF01098429",
+    "article-title": "Speculation and price bubbles in the korean and japanese real estate markets",
+    "volume": "6",
+    "author": "Kim",
+    "year": "1993",
+    "journal-title": "The Journal of Real Estate Finance and Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0170",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.3846/1648715X.2016.1241192",
+    "article-title": "Ripple effect on housing prices. Evidence from tourist markets in alicante, spain",
+    "volume": "21",
+    "author": "Taltavull de La Paz",
+    "year": "2017",
+    "journal-title": "International Journal of Strategic Property Management"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0175",
+    "doi-asserted-by": "crossref",
+    "first-page": "47",
+    "DOI": "10.1016/0094-1190(80)90055-8",
+    "article-title": "Some empirical results on the nature of the hedonic price function for the urban housing market",
+    "volume": "8",
+    "author": "Linneman",
+    "year": "1980",
+    "journal-title": "Journal of Urban Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0180",
+    "unstructured": "Lundberg, S. (2019). Shap (shapley additive explanations). https://github.com/slundberg/shap."
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0185",
+    "series-title": "Consistent feature attribution for tree ensembles",
+    "author": "Lundberg",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0190",
+    "series-title": "Advances in neural information processing systems",
+    "first-page": "4765",
+    "article-title": "A unified approach to interpreting model predictions",
+    "author": "Lundberg",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0195",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1080/09599916.2011.589531",
+    "article-title": "An analysis of factors influencing accuracy in the valuation of residential properties in spain",
+    "volume": "29",
+    "author": "McGreal",
+    "year": "2012",
+    "journal-title": "Journal of Property Research"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0200",
+    "doi-asserted-by": "crossref",
+    "first-page": "733",
+    "DOI": "10.1080/02673039982524",
+    "article-title": "Regional house prices and the ripple effect: A new interpretation",
+    "volume": "14",
+    "author": "Meen",
+    "year": "1999",
+    "journal-title": "Housing Studies"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0205",
+    "volume": "Vol. 2",
+    "author": "Meen",
+    "year": "2012"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0210",
+    "doi-asserted-by": "crossref",
+    "first-page": "727",
+    "DOI": "10.1016/j.regsciurbeco.2003.11.003",
+    "article-title": "On the use of policy to reduce housing market segmentation",
+    "volume": "34",
+    "author": "Meen",
+    "year": "2004",
+    "journal-title": "Regional Science and Urban Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0215",
+    "doi-asserted-by": "crossref",
+    "first-page": "140",
+    "DOI": "10.1016/j.jhe.2009.03.001",
+    "article-title": "Do house prices reflect fundamentals? Aggregate and panel data evidence",
+    "volume": "18",
+    "author": "Mikhed",
+    "year": "2009",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0220",
+    "doi-asserted-by": "crossref",
+    "first-page": "1701",
+    "DOI": "10.1111/j.1468-0297.1997.tb00076.x",
+    "article-title": "Booms and busts in the uk housing market",
+    "volume": "107",
+    "author": "Muellbauer",
+    "year": "1997",
+    "journal-title": "The Economic Journal"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0225",
+    "doi-asserted-by": "crossref",
+    "first-page": "459",
+    "DOI": "10.1111/j.1467-937X.2006.383_1.x",
+    "article-title": "Housing market dynamics: On the contribution of income shocks and credit constraints",
+    "volume": "73",
+    "author": "Ortalo-Magne",
+    "year": "2006",
+    "journal-title": "The Review of Economic Studies"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0230",
+    "doi-asserted-by": "crossref",
+    "first-page": "2928",
+    "DOI": "10.1016/j.eswa.2014.11.040",
+    "article-title": "Using machine learning algorithms for housing price prediction: The case of fairfax county, virginia housing data",
+    "volume": "42",
+    "author": "Park",
+    "year": "2015",
+    "journal-title": "Expert Systems with Applications"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0235",
+    "doi-asserted-by": "crossref",
+    "first-page": "347",
+    "DOI": "10.1016/S1051-1377(05)80017-8",
+    "article-title": "The baby boom, pent-up demand, and future house prices",
+    "volume": "1",
+    "author": "Peek",
+    "year": "1991",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0240",
+    "doi-asserted-by": "crossref",
+    "first-page": "729",
+    "DOI": "10.2307/1883123",
+    "article-title": "Tax subsidies to owner-occupied housing: An asset-market approach",
+    "volume": "99",
+    "author": "Poterba",
+    "year": "1984",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0245",
+    "doi-asserted-by": "crossref",
+    "first-page": "143",
+    "DOI": "10.2307/2534591",
+    "article-title": "House price dynamics: The role of tax policy and demography",
+    "volume": "1991",
+    "author": "Poterba",
+    "year": "1991",
+    "journal-title": "Brookings Ppapers on Economic Activity"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0250",
+    "doi-asserted-by": "crossref",
+    "first-page": "272",
+    "DOI": "10.1006/jhec.1999.0251",
+    "article-title": "Fundamentals, feedback trading, and housing market speculation: Evidence from california",
+    "volume": "8",
+    "author": "Riddel",
+    "year": "1999",
+    "journal-title": "Journal of Housing Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0255",
+    "doi-asserted-by": "crossref",
+    "first-page": "34",
+    "DOI": "10.1086/260169",
+    "article-title": "Hedonic prices and implicit markets: Product differentiation in pure competition",
+    "volume": "82",
+    "author": "Rosen",
+    "year": "1974",
+    "journal-title": "Journal of Political Economy"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0260",
+    "series-title": "The Shapley value: Essays in honor of Lloyd S",
+    "author": "Roth",
+    "year": "1988"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0265",
+    "doi-asserted-by": "crossref",
+    "first-page": "1253",
+    "DOI": "10.1162/qjec.2010.125.3.1253",
+    "article-title": "The geographic determinants of housing supply",
+    "volume": "125",
+    "author": "Saiz",
+    "year": "2010",
+    "journal-title": "The Quarterly Journal of Economics"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0270",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.1093/wber/7.suppl_1.19",
+    "article-title": "The role of the state in financial markets",
+    "volume": "7",
+    "author": "Stiglitz",
+    "year": "1993",
+    "journal-title": "The World Bank Economic Review"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0275",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1111/j.2517-6161.1996.tb02080.x",
+    "article-title": "Regression shrinkage and selection via the lasso",
+    "volume": "58",
+    "author": "Tibshirani",
+    "year": "1996",
+    "journal-title": "Journal of the Royal Statistical Society: Series B (Methodological)"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0280",
+    "volume": "Vol. 528",
+    "author": "Weisberg",
+    "year": "2005"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0285",
+    "doi-asserted-by": "crossref",
+    "first-page": "80",
+    "DOI": "10.2307/3001968",
+    "article-title": "Individual comparisons by ranking methods",
+    "volume": "1",
+    "author": "Wilcoxon",
+    "year": "1945",
+    "journal-title": "Biometrics Bulletin"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0290",
+    "doi-asserted-by": "crossref",
+    "first-page": "293",
+    "DOI": "10.1016/j.landurbplan.2012.06.009",
+    "article-title": "Variable selection for hedonic model using machine learning approaches: A case study in onondaga county, ny",
+    "volume": "107",
+    "author": "Yoo",
+    "year": "2012",
+    "journal-title": "Landscape and Urban Planning"
+   },
+   {
+    "key": "10.1016/j.eswa.2021.114590_b0295",
+    "first-page": "1",
+    "article-title": "Causal interpretations of black-box models",
+    "author": "Zhao",
+    "year": "2019",
+    "journal-title": "Journal of Business & Economic Statistics"
+   }
+  ],
+  "container-title": [
+   "Expert Systems with Applications"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0957417421000312?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0957417421000312?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     17
+    ]
+   ],
+   "date-time": "2025-10-17T05:05:00Z",
+   "timestamp": 1760677500000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0957417421000312"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     6
+    ]
+   ]
+  },
+  "references-count": 59,
+  "alternative-id": [
+   "S0957417421000312"
+  ],
+  "URL": "https://doi.org/10.1016/j.eswa.2021.114590",
+  "relation": {},
+  "ISSN": [
+   "0957-4174"
+  ],
+  "issn-type": [
+   {
+    "value": "0957-4174",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     6
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Machine learning with explainability or spatial hedonics tools? An analysis of the asking prices in the housing market in Alicante, Spain",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Expert Systems with Applications",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.eswa.2021.114590",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "© 2021 The Authors. Published by Elsevier Ltd.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "114590"
+ }
+}

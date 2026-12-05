@@ -1,0 +1,435 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ],
+   "date-time": "2026-11-24T08:39:44Z",
+   "timestamp": 1795509584118,
+   "version": "4.11.0"
+  },
+  "reference-count": 35,
+  "publisher": "Elsevier BV",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2007,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2007-03-01T00:00:00Z",
+     "timestamp": 1172707200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Journal of Urban Economics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2007,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jue.2006.07.004",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2006,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2006-09-15T07:38:49Z",
+   "timestamp": 1158305929000
+  },
+  "page": "345-371",
+  "source": "Crossref",
+  "is-referenced-by-count": 426,
+  "title": [
+   "Immigration and housing rents in American cities"
+  ],
+  "prefix": "10.1016",
+  "volume": "61",
+  "author": [
+   {
+    "given": "Albert",
+    "family": "Saiz",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib001",
+    "series-title": "Immigration, Trade, and the Labor Market",
+    "first-page": "201",
+    "article-title": "The effects of immigration on the labor market outcomes of less-skilled natives",
+    "author": "Altonji",
+    "year": "1991"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib002",
+    "series-title": "The Handbook of Labor Economics, vol. III",
+    "article-title": "Empirical strategies in labor economics",
+    "author": "Angrist",
+    "year": "2000"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib003",
+    "doi-asserted-by": "crossref",
+    "first-page": "277",
+    "DOI": "10.2307/2297968",
+    "article-title": "Some tests of specification for panel data: Monte Carlo evidence and an application to employment equations",
+    "volume": "58",
+    "author": "Arellano",
+    "year": "1991",
+    "journal-title": "Review of Economic Studies"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jue.2006.07.004_bib004",
+    "first-page": "1667",
+    "article-title": "The economics of immigration",
+    "volume": "32",
+    "author": "Borjas",
+    "year": "1994",
+    "journal-title": "Journal of Economic Literature"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib005",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1257/jep.9.2.3",
+    "article-title": "The economic benefits of immigration",
+    "volume": "9",
+    "author": "Borjas",
+    "year": "1994",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib006",
+    "series-title": "Immigration and the Work Force: Economic Consequences for the United States and Source Areas",
+    "article-title": "On the labor market effects of immigration and trade",
+    "author": "Borjas",
+    "year": "1992"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib007",
+    "series-title": "Immigration and Australian Cities",
+    "author": "Burnley",
+    "year": "1997"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib008",
+    "unstructured": "R. Callis, Moving to America—Moving to homeownership, Current Housing Reports, H121/97-2, United States Census Bureau, 1997"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib009",
+    "doi-asserted-by": "crossref",
+    "unstructured": "D. Capozza, P. Hendershott, C. Mack, C. Mayer, The determinants of house price dynamics, Working paper series No. W9262, NBER, 2002",
+    "DOI": "10.3386/w9262"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2006.07.004_bib010",
+    "doi-asserted-by": "crossref",
+    "first-page": "245",
+    "DOI": "10.2307/2523702",
+    "article-title": "The impact of the Mariel Boatlift on the Miami labor market",
+    "volume": "43",
+    "author": "Card",
+    "year": "1990",
+    "journal-title": "Industrial and Labor Relations Review"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jue.2006.07.004_bib011",
+    "first-page": "125",
+    "article-title": "The efficiency of the market for single family homes",
+    "volume": "79",
+    "author": "Case",
+    "year": "1989",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib012",
+    "doi-asserted-by": "crossref",
+    "first-page": "329",
+    "DOI": "10.1162/00335530360535225",
+    "article-title": "Ethnic enclaves and the economic success of immigrants—Evidence from a natural experiment",
+    "author": "Edin",
+    "year": "2003",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib013",
+    "unstructured": "J.P. Ferrie, The impact of immigration on natives in the antebellum US, 1850–60, Working paper No. WP-96-14, Northwestern University Center for Urban Affairs and Policy Research, 1996"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib014",
+    "doi-asserted-by": "crossref",
+    "unstructured": "J.P. Ferrie, Immigrants and natives: Comparative economic performance in the US, 1850–60; and 196580, Working paper No. H0093, NBER, 1996",
+    "DOI": "10.3386/h0093"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib015",
+    "series-title": "Immigration and the Workforce",
+    "article-title": "Immigrant arrivals and the migratory patterns of native workers",
+    "author": "Filer",
+    "year": "1992"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib016",
+    "doi-asserted-by": "crossref",
+    "first-page": "23",
+    "DOI": "10.1257/jep.9.2.23",
+    "article-title": "The impact of immigrants on host country wages, employment and growth",
+    "volume": "9",
+    "author": "Friedberg",
+    "year": "1995",
+    "journal-title": "Journal of Economic Perspectives"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib017",
+    "doi-asserted-by": "crossref",
+    "unstructured": "D. Genesove, The nominal rigidity of apartment rents, Working paper series No. W7137, NBER, 1999",
+    "DOI": "10.3386/w7137"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib018",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1353/urb.2004.0005",
+    "article-title": "The Rise of the Skilled City",
+    "author": "Glaeser",
+    "year": "2004"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib019",
+    "doi-asserted-by": "crossref",
+    "unstructured": "E. Glaeser, J. Shapiro, Is there a new urbanism? The Growth of US cities in the 1990s, Working paper series No. W8357, NBER, 2001",
+    "DOI": "10.3386/w8357"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib020",
+    "series-title": "The Regulated Economy: A Historical Approach to Political Economy",
+    "article-title": "The political economy of immigration restriction in the United States, 1890 to 1921",
+    "author": "Goldin",
+    "year": "1994"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib021",
+    "doi-asserted-by": "crossref",
+    "first-page": "1337",
+    "DOI": "10.1257/aer.89.5.1337",
+    "article-title": "Illegal immigration, border enforcement, and relative wages: Evidence from apprehensions at the US–Mexico border",
+    "volume": "89",
+    "author": "Hanson",
+    "year": "1999",
+    "journal-title": "American Economic Review"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib022",
+    "series-title": "1999 Statistical Yearbook of the Immigration and Naturalization Service",
+    "author": "Immigration and Naturalization Service",
+    "year": "1999"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jue.2006.07.004_bib023",
+    "doi-asserted-by": "crossref",
+    "first-page": "243",
+    "DOI": "10.1080/10835547.1996.12090826",
+    "article-title": "What do we know about apartments and their markets?",
+    "volume": "11",
+    "author": "Jud",
+    "year": "1996",
+    "journal-title": "Journal of Real State Research"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib024",
+    "unstructured": "A. Levin, C.F. Lin, Unit root test in panel data: Asymptotic and finite sample properties, Discussion paper #92-93, University of California at San Diego, 1992"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib025",
+    "doi-asserted-by": "crossref",
+    "unstructured": "E. Lewis, How did the Miami labor market absorb the Mariel immigrants? Working paper 04-3, Federal Reserve Bank of Philadelphia, 2004",
+    "DOI": "10.2139/ssrn.502504"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib026",
+    "unstructured": "D. Ley, J. Tuchener, Immigration and metropolitan house prices in Canada, Research on immigration and integration in the metropolis, Working paper #99-09, Vancouver Center of Excellence, 1999"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib027",
+    "series-title": "The Fourth Wave: California's Newest Immigrants",
+    "author": "Muller",
+    "year": "1985"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib028",
+    "doi-asserted-by": "crossref",
+    "first-page": "549",
+    "DOI": "10.1162/003355303321675455",
+    "article-title": "Networks in the modern economy: Mexican migrants in the US labor market",
+    "author": "Munshi",
+    "year": "2003",
+    "journal-title": "Quarterly Journal of Economics"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib029",
+    "series-title": "The New Americans: Economic, Demographic and Fiscal Effects of Immigration",
+    "author": "National Research Council",
+    "year": "1997"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib030",
+    "unstructured": "J.S. Passel, W. Zimmermann, Are immigrants leaving California? Settlement patterns of immigrants in the late 1990s, The Urban Institute, Washington, 2001"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib031",
+    "series-title": "Immigrant America: A Portrait",
+    "author": "Portes",
+    "year": "1996"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib032",
+    "series-title": "New American Destinies: A Reader in Contemporary Asian and Latino Immigration",
+    "article-title": "Immigration to the United States since World War II",
+    "author": "Rumbaut",
+    "year": "1997"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jue.2006.07.004_bib033",
+    "doi-asserted-by": "crossref",
+    "first-page": "502",
+    "DOI": "10.1162/003465303322369687",
+    "article-title": "Room in the kitchen for the melting pot: Immigration and rental prices",
+    "volume": "85",
+    "author": "Saiz",
+    "year": "2003",
+    "journal-title": "Review of Economics and Statistics"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib034",
+    "doi-asserted-by": "crossref",
+    "unstructured": "A. Saiz, Immigration and housing rents in American cities, Working paper 03-12, Federal Reserve Bank of Philadelphia, 2003",
+    "DOI": "10.21799/frbp.wp.2003.12"
+   },
+   {
+    "key": "10.1016/j.jue.2006.07.004_bib035",
+    "unstructured": "M. Zhou, American becoming: Contemporary immigration and the dynamics of race and ethnicity, Paper for the Conference on Racial Trends in the United States, National Research Council, Washington, 1998"
+   }
+  ],
+  "container-title": [
+   "Journal of Urban Economics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S009411900600074X?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S009411900600074X?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     8
+    ]
+   ],
+   "date-time": "2023-05-08T17:26:35Z",
+   "timestamp": 1683566795000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S009411900600074X"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2007,
+     3
+    ]
+   ]
+  },
+  "references-count": 35,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2007,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S009411900600074X"
+  ],
+  "URL": "https://doi.org/10.1016/j.jue.2006.07.004",
+  "relation": {},
+  "ISSN": [
+   "0094-1190"
+  ],
+  "issn-type": [
+   {
+    "value": "0094-1190",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2007,
+     3
+    ]
+   ]
+  }
+ }
+}

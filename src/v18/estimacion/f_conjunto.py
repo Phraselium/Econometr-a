@@ -26,6 +26,8 @@ from scipy import stats
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import f_datos as D  # noqa: E402
+FIN_T = D.sellado.tope("p_tasado", "nacional", "T")   # 2026T2 en V18; corte nuevo con V19 K31
+FIN_Q = FIN_T.replace("T", "Q")
 import f_nucleo as N  # noqa: E402
 
 RAIZ = N.RAIZ
@@ -43,8 +45,8 @@ NO_APTO = {"driscoll_kraay_T<=30": "NO APTO (tamaño 0,16-0,28 con T = 14-30; V1
            "westerlund_cips": "NO APTO (tamaño 0,09-0,20 y 0,01; V15/V16)",
            "cluster_sin_efectos_de_anio": "NO APTO (tamaño 0,48-0,51 sin efectos de año; V18 montecarlo/driscoll_kraay)"}
 
-FUENTE_NAC = ["base:p_tasado (MIVAU, valor tasado nacional) hasta 2026T2", "base:deflactor hasta 2026T2", "base:renta_hog_real (INE CNT; cálculo propio) hasta 2026T2",
-              "base:tipo_hip_real_bde hasta 2026T2", "base:pob_total (INE ECP; 44 trimestres interpolados 1999-2020)"]
+FUENTE_NAC = [f"base:p_tasado (MIVAU, valor tasado nacional) hasta {FIN_T}", f"base:deflactor hasta {FIN_T}", f"base:renta_hog_real (INE CNT; cálculo propio) hasta {FIN_T}",
+              f"base:tipo_hip_real_bde hasta {FIN_T}", "base:pob_total (INE ECP; 44 trimestres interpolados 1999-2020)"]
 FUENTE_PAN = ["base:valor_tasado provincial anual (MIVAU) hasta 2024", "data/raw/ine_v2_cre.csv (PIB provincial, sustituto de la renta de los hogares)",
               "base:parados_epa y base:ocupados_epa provinciales (INE EPA) hasta 2024", "base:pob_total provincial (INE ECP) hasta 2024",
               "base:tipo_hip_bde nacional", "data/raw/mivau_parque.csv (parque de viviendas provincial)", "base:deflactor nacional"]
@@ -568,7 +570,7 @@ def main(rapido: bool = False, salida: Path | None = None) -> dict:
     # ------------------------------------------------------------ F1 nacional (especificaciones)
     xs0 = ["renta", "tipo_real", "pob"]
     nac: list[dict] = []
-    nac.append(spec_nacional("F1-R1", n, xs0, "principal", "sí (V7.2, V8-M4)", "F1-R1 nacional trimestral 1999T1-2026T2", 2, None, reps, nomx))
+    nac.append(spec_nacional("F1-R1", n, xs0, "principal", "sí (V7.2, V8-M4)", f"F1-R1 nacional trimestral 1999T1-{FIN_T}", 2, None, reps, nomx))
     nac.append(spec_nacional("F1-R1-v2", n, xs0, "variante", "sí", "sin 2008T1-2013T4", 2, EXCL_0813, reps, nomx))
     n3 = n.loc["2007Q1":].copy()
     n3["y"] = n3["ipv_real"]
@@ -636,7 +638,7 @@ def main(rapido: bool = False, salida: Path | None = None) -> dict:
 
     # ------------------------------------------------------------ fuera de muestra y diagnósticos del F1-R1 principal
     e0 = nac[0]
-    fom = fuera_de_muestra(n, xs0, "1999Q1", "2026Q2")
+    fom = fuera_de_muestra(n, xs0, "1999Q1", f"{FIN_Q}")
     per = n.index[2:]
     fechas = [i for i, q in enumerate(per) if str(q) in ("2008Q1", "2015Q1")]
     fijos, supf = sup_f_ruptura(e0["W"], e0["dep"], fechas)
@@ -790,7 +792,7 @@ def escribir(res: dict, salida: Path) -> None:
         "pregunta": "¿Hay una relación de largo plazo (cointegración) del precio real, el alquiler real y las iniciadas con sus fundamentales, a escala nacional y provincial, "
                     "y qué dice la dinámica de corto plazo cuando no la hay? (F1, F2, F3 y F4 del plan de replicación V18)",
         "capa": CAPA,
-        "datos": "base (hechos.parquet, sin filas muestra_sellada_v6) y data/raw filtrados con src/v18/sellado.filtrar: nacional trimestral 1999T1-2026T2 y anual 2001-2025; provincias no selladas (v6, V15, V16) "
+        "datos": f"base (hechos.parquet, sin filas muestra_sellada_v6) y data/raw filtrados con src/v18/sellado.filtrar: nacional trimestral 1999T1-{FIN_T} y anual 2001-2025; provincias no selladas (v6, V15, V16) "
                  "anual hasta 2024; 9 CCAA no selladas para F3-R1",
         "N": {"nacional_trimestral": res["nac"][0]["n"], "nacional_anual": res["nac"][6]["n"],
               "paneles": {e["id"]: (e["info"]["N"], e["T"]) for e in res["pan"] if not e.get("no_estimable")}},

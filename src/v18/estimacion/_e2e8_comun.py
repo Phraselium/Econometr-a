@@ -28,6 +28,10 @@ from herr18 import honest_did as HON  # noqa: E402
 from herr18.conley import nucleo_bartlett  # noqa: E402
 
 ALCANCE_TERRITORIAL = "lectura con sellado.filtrar y holdout.excluir_sellados_v6"
+FIN_VT_T = sellado.tope("valor_tasado", "provincia", "T")              # 2026T2 en V18; corte nuevo con V19 K31
+FIN_CV_M = sellado.tope("compraventas", "provincia", "M")              # 2024-12 en V18
+FIN_TX_T = sellado.tope("trans_total", "municipio", "T")              # 2024T4 en V18 (Anexo C)
+FIN_A = int(sellado.tope("valor_tasado", "provincia", "A"))            # 2024 en V18
 SEMILLA = 20261010
 HECHOS = RAIZ / "data" / "base" / "hechos.parquet"
 GEO = RAIZ / "data" / "base" / "geo" / "municipios.parquet"

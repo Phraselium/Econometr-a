@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -455,7 +456,7 @@ def apertura_corte() -> dict:
     """Apertura del corte temporal de V15/V18 (docs/v19/apertura_corte.json) o {} si no existe. Las hipótesis que lista quedan
     cerradas «sin evaluación» (C4): ningún evaluate_v15 ni evaluate_v18 puede abrirlas, porque sus periodos posteriores al corte
     ya se usan en entrenamiento. Las exclusiones espaciales (v6, V15, V16) no cambian."""
-    if not APERTURA_CORTE.exists():
+    if not APERTURA_CORTE.exists() or os.environ.get("V19_SIN_CORTE") == "1":   # V19_SIN_CORTE=1: reproduce V18 tal cual
         return {}
     return json.loads(APERTURA_CORTE.read_text(encoding="utf-8"))
 

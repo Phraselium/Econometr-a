@@ -29,6 +29,7 @@ R_MDE = 500 if RAPIDO else 2000
 SECTORES = ["A", "B-E", "G-J", "O-U"]
 REF = dict(v=0.87, se=0.125, nombre="Taltavull (2006), panel de CCAA 1990-2004, elasticidad de los inicios", estado="NO VERIFICADA", delta=0.435, unidad="elasticidad")
 PRE = list(range(1996, 2002))
+DESPL_A = D.sellado.desplazamiento("A") if hasattr(D, "sellado") else 0   # V19 K31: ventanas que terminaban en el último dato
 TOPE_Q4 = "tope SUGESTIVO: Bartik en lugar de la Red Natura tras Q4 (adenda 1.6)"
 
 
@@ -147,11 +148,11 @@ def construir_specs() -> list[dict]:
     def add(id_, rol, cfg, padre=None, tope=None, nota="", ne=None, holgura=False):
         S.append(dict(id=id_, rol=rol, cfg=dict(cfg, id=id_), padre=padre, tope=tope, nota=nota, ne=ne, holgura=holgura))
 
-    base = dict(ventana=(2002, 2023), y="dlnq", peso=None)
+    base = dict(ventana=(2002, 2023 + DESPL_A), y="dlnq", peso=None)
     add("E5-R1", "principal", base, tope=TOPE_Q4, nota="repite_visto (elección del instrumento tras Q4); Bartik de 4 ramas; 2002-2023; sin pesos")
     add("E5-R1-v1", "variante", dict(base, ventana=(2002, 2007)), padre="E5-R1", nota="auge 2002-2007")
     add("E5-R1-v2", "variante", dict(base, ventana=(2008, 2013)), padre="E5-R1", nota="caída 2008-2013")
-    add("E5-R1-v3", "variante", dict(base, ventana=(2014, 2023)), padre="E5-R1", nota="2014-2023")
+    add("E5-R1-v3", "variante", dict(base, ventana=(2014, 2023 + DESPL_A)), padre="E5-R1", nota="2014-2023")
     add("E5-R1-v4", "variante", base, padre="E5-R1", ne="los diez sectores A*10: a escala NUTS 3 Eurostat solo da seis ramas")
     add("E5-R1-v5", "variante", dict(base, lag_instr=1), padre="E5-R1", nota="Bartik retardado un año (B_{p,t-1})")
     add("E5-R1-v6", "variante", dict(base, y="dlnter"), padre="E5-R1", nota="terminadas en lugar de iniciadas")
@@ -159,7 +160,7 @@ def construir_specs() -> list[dict]:
     add("E5-R1-v8", "variante", dict(base, excl_prov=["03", "29", "17"]), padre="E5-R1", nota="sin Alicante, Málaga y Girona")
     add("E5-R1-v9", "variante", dict(base, peso="pob2001"), padre="E5-R1", nota="ponderada por la población de 2001")
     add("E5-R1-v10", "variante", base, padre="E5-R1", ne="exposición a cajas de 2007 × año: no está en el repositorio")
-    add("E5-R1-v11", "variante", dict(base, ventana=(2009, 2023)), padre="E5-R1", nota="2009-2023 (la variante de secciones CNAE-2009 con afiliación no existe: se ejecuta como ventana)")
+    add("E5-R1-v11", "variante", dict(base, ventana=(2009, 2023 + DESPL_A)), padre="E5-R1", nota="2009-2023 (la variante de secciones CNAE-2009 con afiliación no existe: se ejecuta como ventana)")
     return S
 
 
@@ -297,7 +298,7 @@ def a1_estimar(dis: K.DisenoIV) -> dict:
 def f_por_ventana(dat: DatosE5, spec: dict) -> dict:
     """F efectivo del Bartik (solo primera etapa: no usa el resultado) por ventana de auge y caída, como información de la NO ESTIMABLE."""
     out = {}
-    for nombre, v in (("2002-2007", (2002, 2007)), ("2008-2013", (2008, 2013)), ("2014-2023", (2014, 2023)), ("2002-2023", (2002, 2023))):
+    for nombre, v in (("2002-2007", (2002, 2007)), ("2008-2013", (2008, 2013)), ("2014-2023", (2014, 2023 + DESPL_A)), ("2002-2023", (2002, 2023 + DESPL_A))):
         pan = dat.panel(dict(spec["cfg"], ventana=v))
         d = K.DisenoIV(pan["y"], pan["x"], pan["z"], pan["prov"], C=pan["C"], w=pan["w"], B=1)
         out[nombre] = {"F_eff": d.f_efectivo(), "n": d.n}

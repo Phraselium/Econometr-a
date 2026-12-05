@@ -55,7 +55,9 @@ def entrada(variable: str, nivel: str, frecuencia: str, manifiesto: dict | str |
 
 def _corte(manifiesto) -> dict:
     """La apertura del corte (V19 K31) solo se aplica con el manifiesto por defecto, nunca a manifiestos de prueba."""
-    if manifiesto is None or (isinstance(manifiesto, dict) and manifiesto is _CACHE.get(str(MANIFIESTO.resolve()))):
+    if manifiesto is None:
+        return holdout.apertura_corte()
+    if isinstance(manifiesto, dict) and manifiesto.get("etiqueta", {}).get("nombre") == "plan-replicacion-v18":   # el real o una copia ampliada
         return holdout.apertura_corte()
     return {}
 
@@ -75,7 +77,7 @@ def tope(variable: str, nivel: str, frecuencia: str, manifiesto: dict | str | Pa
         raise PermissionError(f"{variable}|{nivel}|{frecuencia} está sellada entera (regla {e.get('regla')}): no se usa en V18")
     if not e.get("tope"):
         raise PermissionError(f"{variable}|{nivel}|{frecuencia}: tope pendiente ({e.get('fuente_clave', '')})")
-    corte = _corte(manifiesto)
+    corte = _corte(manifiesto if manifiesto is not None else None)
     if corte and frecuencia != "D":
         return tope_abierto(str(e["tope"]), frecuencia, corte)
     return str(e["tope"])
@@ -131,3 +133,17 @@ def filtrar(df: pd.DataFrame, columna_codigo: str, nivel: str, columna_periodo: 
     if "edicion" in out and ed_max:
         out = out[~(pd.to_datetime(out["edicion"], errors="coerce") > pd.Timestamp(ed_max))]
     return _territorio(out, columna_codigo, nivel, man).copy()
+
+
+def desplazamiento(frecuencia: str) -> int:
+    """V19 K31: periodos que sube el corte (0 sin apertura). Las ventanas de V18 que terminaban en el último dato disponible se
+    amplían exactamente en esto; las ventanas de episodio (auges, leyes, cohortes) no se tocan. Anual: años; trimestral: trimestres."""
+    corte = holdout.apertura_corte()
+    if not corte:
+        return 0
+    if frecuencia == "A":
+        return int(corte["tope_nuevo"]["A"]) - 2025 + 1   # el tope anual de las series de V18 era 2024
+    if frecuencia == "T":
+        a, q = corte["tope_nuevo"]["T"].split("T")
+        return (int(a) * 4 + int(q)) - (2026 * 4 + 2)      # el tope trimestral nacional de V18 era 2026T2
+    raise ValueError(frecuencia)

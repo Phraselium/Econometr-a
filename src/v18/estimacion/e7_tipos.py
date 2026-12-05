@@ -38,6 +38,8 @@ from econ_utils import Registry, holm  # noqa: E402
 from src.v18.herr18 import lp_iv as L  # noqa: E402
 from src.v18.herr18 import svar_proxy as SP  # noqa: E402
 from src.v18.herr18 import webb_twfe as WB  # noqa: E402
+FIN_T = D.sellado.tope("p_tasado", "nacional", "T")   # 2026T2 en V18; corte nuevo con V19 K31
+FIN_Q = FIN_T.replace("T", "Q")
 
 warnings.filterwarnings("ignore")
 SEED = 20261010
@@ -51,7 +53,7 @@ H_MAX = 12
 HS = list(range(0, H_MAX + 1))
 OMIT_1013 = ("2010Q1", "2013Q4")
 FUENTES = ["data/bib/replicacion/jarocinski_karadi2020/shocks_ecb_mpd_me_m.csv (Jarociński y Karadi 2020, actualizado con EA-MPD de Altavilla et al. 2019)",
-           "base:p_tasado (MIVAU) y base:deflactor hasta 2026T2", "base:tipo_hip_bde y base:euribor_1y hasta 2026T2", "base:pib_vol_idx y base:inflacion_ipc_yoy hasta 2026T2"]
+           f"base:p_tasado (MIVAU) y base:deflactor hasta {FIN_T}", f"base:tipo_hip_bde y base:euribor_1y hasta {FIN_T}", f"base:pib_vol_idx y base:inflacion_ipc_yoy hasta {FIN_T}"]
 
 FILAS: list[dict] = []
 HECHOS: list[dict] = []

@@ -291,7 +291,7 @@ caj = "".join(f'<a class="pk" href="#{a_}"><span class="k">{r}. {e(k)}</span><h3
               for r, k, t, v, lb, x, a_ in MENSAJES)
 scr = ('<div class="scr"><div><span>Situación</span><p>El precio de compra está en máximos nominales y uno de cada cuatro inquilinos a precio de mercado dedica más del 40 % de su renta a la vivienda.</p></div>'
        '<div><span>Complicación</span><p>El debate ofrece culpables únicos (inmigración, turísticos, fondos, burbuja) y soluciones únicas. Los datos no sostienen ninguno.</p></div>'
-       '<div><span>Resolución</span><p>Faltan viviendas donde se concentra el empleo. Construir lo resuelve donde el precio cubre el coste, si la producción casi se triplica.</p></div></div>')
+       '<div><span>Resolución</span><p>Faltan viviendas donde se concentra el empleo. Construir a precio de mercado lo resuelve donde el precio cubre el coste; en el resto pesan la vivienda pública, la rehabilitación y el parque existente.</p></div></div>')
 pagina("", "Resumen ejecutivo",
        "Faltan viviendas donde se concentra el empleo: el precio sube con un país que forma tres hogares por cada vivienda que termina, y no hay un culpable único ni una solución única",
        f'{scr}<div class="kl">{caj}</div>',
@@ -313,6 +313,7 @@ escala = ('<div class="esc"><h3>Cómo leer cada cifra</h3><dl>'
           '<dt>Cota</dt><dd>Rango con supuestos explícitos (C2).</dd>'
           '<dt>Calibración</dt><dd>Cuenta con supuestos de fuentes sectoriales o de la literatura (C4).</dd>'
           '<dt>Efecto</dt><dd>Diseño que supera pruebas (C3). <b>Ninguna cifra de este informe es un efecto medido en España.</b></dd></dl>'
+          '<p>pp: puntos porcentuales. Real: descontada la inflación. IC95: intervalo de confianza al 95 %. Las tres páginas de econometría son un anexo técnico: el resto se lee sin ellas.</p>'
           '<p>Los veredictos del debate y de las medidas son los de la auditoría del proyecto: se evalúan afirmaciones e instrumentos, nunca a quien los propone.</p></div>')
 pagina("", "Encuadre",
        "Una pregunta, cinco respuestas encadenadas: qué ha pasado, por qué, dónde, qué funciona y hasta cuándo",
@@ -356,7 +357,7 @@ r = rango([("Crédito para vivienda, tasa interanual", c("V17-B5-CREDITO-TASA"),
            ("Préstamos con LTV > 80 %", c("V17-B5-LTV80"), c("V17-B5-LTV80", "min"), c("V17-B5-LTV80", "max"), " %", 1),
            ("Dudosidad del crédito para vivienda", c("V17-B5-DUDOSIDAD"), c("V17-B5-DUDOSIDAD", "min"), c("V17-B5-DUDOSIDAD", "max"), " %", 2)])
 pagina("I", "I. Qué ha pasado",
-       f"No es 2007: el crédito para vivienda ha bajado del {n(c('V19-P7-CREDITO-PIB-PICO'))} % al {n(c('V17-B5-CREDITO-PIB'))} % del PIB, y el precio sube sin un auge del crédito",
+       f"El crédito para vivienda ha bajado del {n(c('V19-P7-CREDITO-PIB-PICO'))} % al {n(c('V17-B5-CREDITO-PIB'))} % del PIB, y el precio sube sin un auge del crédito",
        f'<div class="two"><div class="ex">{g}<p class="cap">Saldo del crédito a hogares para vivienda sobre el PIB de cuatro trimestres, %</p><div style="margin-top:14px">{r}</div></div>'
        f'<ul class="so"><li>El crédito crece un {n(c("V17-B5-CREDITO-TASA"), 1)} % al año; en 2005-2007, más del 20 %.</li>'
        f'<li>Al menos un {n(c("V17-B5-SIN-HIPOTECA-MIN"))} % de las compras de 2025 fue sin hipoteca: ahorro, no deuda.</li>'
@@ -654,7 +655,7 @@ MED = [
 tb = "".join(f"<tr><td>{e(a_)}</td><td>{chip(v)}</td><td>{e(b_)}</td><td>{e(d_)}</td></tr>" for a_, v, b_, d_ in MED)
 pagina("IV", "IV. Qué funciona · Las medidas",
        "Solo la oferta donde hay presión tiene un mecanismo claro y evidencia internacional; para casi todas las medidas, la evidencia española con diseño es escasa o nula",
-       f'<table class="stack"><thead><tr><th>Medida</th><th>Veredicto</th><th>Evidencia y magnitud</th><th>Dónde encaja</th></tr></thead><tbody>{tb}</tbody></table>'
+       f'<table class="stack"><thead><tr><th>Medida</th><th>Veredicto sobre su eficacia</th><th>Evidencia y magnitud</th><th>Dónde encaja</th></tr></thead><tbody>{tb}</tbody></table>'
        '<p class="note">Veredictos de la auditoría del proyecto (V17, sin cambios en V18) sobre el enunciado de cada medida tal como se defiende en el debate. «Se sostiene con matices» no es una recomendación; '
        '«incorrecta» o «engañosa» es un juicio sobre la afirmación de eficacia, no sobre quien la propone ni sobre su conveniencia social.</p>',
        F(["mense", "khol2024", "jms2023", "mgm2023", "dmq2019", "kang2010", "oecd_ahd", "ine_censo"],
@@ -795,7 +796,7 @@ for fac, dis, k, pv, cl, nota, li in DIS:
     filas_e.append(f'<tr><td><b>{e(fac)}</b><small>{e(dis)}</small></td><td class="fc">{g_}</td><td>{est}<small>{e(nota)}</small></td><td>{pt}</td>'
                    f'<td><span class="cs {CLASE[cl]}">{e(cl.capitalize())}</span></td><td>{e(li)}</td></tr>')
 CUENTA = {k: sum(1 for x in DIS if x[4] == k) for k in CLASE}
-pagina("", "Lo que mide la econometría",
+pagina("", "Anexo técnico · Lo que mide la econometría",
        "Catorce diseños pre-registrados frente a la literatura: ninguno identifica un efecto en España y solo los topes de Cataluña dan una señal sugestiva",
        '<table class="fr"><thead><tr><th>Factor y diseño</th><th>Estimación propia e IC95 (centro = 0)</th><th>Valor [IC95] y unidad</th><th>p ajustado</th><th>Clase</th><th>Literatura (magnitud)</th></tr></thead><tbody>'
        + "".join(filas_e) + "</tbody></table>",
@@ -816,7 +817,7 @@ for mk_, et in (("c", "Compra"), ("a", "Alquiler")):
     votos += "</div>"
 votos = '<div class="vg"><div class="vr vh"><span></span>' + "".join(f"<span>{per_}</span>" for _, per_, _ in CICLOS) + "</div>" + votos + "</div>"
 FJ = json.loads((EST / "f_conjunto" / "resultado.json").read_text(encoding="utf-8"))["p_ajustado"]["valores"]
-pagina("", "Lo que mide la econometría",
+pagina("", "Anexo técnico · Lo que mide la econometría",
        "Los modelos de conjunto no encuentran una relación de largo plazo, ninguno predice mejor que una autorregresión simple y ningún factor se puede designar como el mayor en ningún periodo",
        f'<div class="two"><div class="ex"><h4>Error de predicción fuera de muestra del precio real (RMSE, pp por trimestre; menor es mejor)</h4>{rm}'
        f'<h4 style="margin-top:20px">Votos al factor más votado, de cuatro métodos (la regla pre-registrada exige tres)</h4>{votos}</div>'
@@ -840,7 +841,7 @@ lad = [("Entra en el texto como hecho", "C1 (dos fuentes oficiales) y C2 (cotas 
        ("Se muestra, sin causa", f"ASOCIACIÓN ({CUENTA['ASOCIACIÓN']}) y NO CONCLUYENTE ({CUENTA['NO CONCLUYENTE']})", "Turísticos en Barcelona, grandes tenedores, inmigración"),
        ("Se descarta, con su motivo", f"NO ESTIMABLE ({CUENTA['NO ESTIMABLE']}), instrumentos débiles, SHAP y predicciones como causa, cifras de una sola fuente", f"Shift-share de inmigración (F {n(c('V9-D4-tasado-ampliacion-F'), 1)}); turismo por SHAP; de {int(c('V8-M0-coef'))} coeficientes de V8, {int(c('V8-M0-cumplen'))} cumplen")]
 ld = "".join(f'<div class="ld l{i}"><h3>{e(a_)}</h3><p>{e(b_)}</p><small>{e(c_)}</small></div>' for i, (a_, b_, c_) in enumerate(lad))
-pagina("", "Lo que mide la econometría",
+pagina("", "Anexo técnico · Lo que mide la econometría",
        "Método y criterio de inclusión: solo entra lo que sobrevive al pre-registro, la muestra sellada y la corrección por comparaciones múltiples; lo demás se dice y se explica por qué no entra",
        f'<div class="two"><div class="ex"><h4>Cómo se llega a una cifra</h4>{flow}</div><div><h4>Qué entra en este informe y cómo</h4><div class="lad">{ld}</div></div></div>',
        F(["repo", "docfinal"], "V71-S3-MC-DFE-A-cobertura, V9-D4-tasado-ampliacion-F, V8-M0-coef, V8-M0-cumplen",
@@ -1132,7 +1133,7 @@ def main() -> int:
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>{CSS}</style>{JS}</head><body>
 <header class="cover"><div class="in"><small>Informe ejecutivo · Vivienda en España · diciembre de 2026</small>
-<h1>Faltan viviendas donde se concentra el empleo. Construir lo resuelve donde el precio cubre el coste, y solo si la producción casi se triplica</h1>
+<h1>Faltan viviendas donde se concentra el empleo: hace falta casi triplicar la producción, con mercado donde el precio cubre el coste y con vivienda pública y parque existente donde no</h1>
 <p>Qué ha pasado, por qué, dónde, qué funciona y hasta cuándo: cinco preguntas, una respuesta, y el debate público contrastado con los datos.</p>
 <p>Borja Romero, economista. Versión preliminar. Cada cifra lleva su fuente con enlace y su identificador en el repositorio del proyecto.</p>
 <div class="kpis">{kpis}</div></div></header>

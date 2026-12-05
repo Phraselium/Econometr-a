@@ -1122,5 +1122,28 @@
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Alicante - Elche; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025)"
+ },
+ {
+  "id": "V19-P5-INUNDABLE-6AREAS",
+  "indicador": "Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI)",
+  "valor": 5.5741,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "SNCZI (capas vigentes en 2026)",
+  "cobertura": "seis áreas urbanas (media simple de áreas, cada una ponderada por superficie)",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
+   "MITECO, Sistema Nacional de Cartografía de Zonas Inundables (SNCZI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Alicante - Elche; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025); zona de flujo preferente: 2,4 %; 0 en un municipio significa que no tiene tramos estudiados en el SNCZI, no que no tenga riesgo: es una cota inferior"
  }
 ]

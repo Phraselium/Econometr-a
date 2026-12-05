@@ -85,4 +85,4 @@ Integración de las descargas (V19.2, K20-K24):
 - Capacidad neta del suelo (técnico municipal 3; geógrafo 2; promotor 4): el suelo en desarrollo del SIU da en las seis mayores áreas 1,04 viviendas pendientes por hogar nuevo (0,78 con ejecución parcial; 1,57 con más densidad), sin el atraso. 10 de 65 grandes áreas con cobertura no llegan a 1.
 - Escenarios migratorios (demógrafo 1-3): la producción que cierra a 2041 va de unas 174.000 a 275.000 viviendas al año según el escenario del INE; con saldo bajo, el triple cierra en 2036; con saldo alto, no.
 - Precio de la vivienda reciente (promotor 2; economista urbano 3): con la vivienda de hasta 5 años, 5 provincias superan 1,25 veces el coste (se añade Málaga).
-- Zonas inundables y cuartiles Scimago siguen pendientes del autor (verificación manual).
+- Zonas inundables (agua y territorio 2): 5,6 % de la superficie de las seis mayores áreas a 100 años, cota inferior. Cuartiles Scimago: tabla de 2025 descargada; pendiente de decidir si sirve como aproximación.

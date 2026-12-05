@@ -110,4 +110,4 @@ def test_capacidad_siu_rango():
     assert s["min"] < s["valor"] < s["max"]
     b = h["V19-P5-SIU-AREAS-BAJO-1"]
     assert b["min"] <= b["valor"] <= b["max"]
-    assert sum(k.startswith("V19-P5-") for k in h) == 11
+    assert sum(k.startswith("V19-P5-") for k in h) == 12

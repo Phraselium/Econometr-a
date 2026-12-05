@@ -109,8 +109,8 @@ bloques sellados de V15 y V16; se dice en el texto.
 **K21 (capacidad neta del suelo).** Capacidad = viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU (MIVAU,
 campo munnvivpnd), por hogar nuevo proyectado 2026-2040. Solo áreas con cobertura del SIU de al menos el 80 % de su población. Escenarios
 de densidad y ejecución: ×0,75 (solo se ejecuta el 75 % de lo previsto; el Banco de España da ejecuciones del 28-46 % del suelo previsto
-en las grandes áreas) y ×1,5 (densidad un 50 % mayor). Red Natura 2000: porcentaje de superficie. Zonas inundables: no restadas, porque la
-descarga del SNCZI exige una verificación manual (pendiente del autor). La capacidad no descuenta el atraso ni suma el suelo consolidado.
+en las grandes áreas) y ×1,5 (densidad un 50 % mayor). Red Natura 2000: porcentaje de superficie. Zonas inundables (SNCZI, descarga manual del
+autor): porcentaje de superficie a 100 años y de flujo preferente, cota inferior (solo tramos estudiados); no se restan del SIU, que no localiza los sectores. La capacidad no descuenta el atraso ni suma el suelo consolidado.
 
 **K22 (escenarios migratorios).** Hogares de cada escenario = hogares del escenario central (INE 54562) × población del escenario /
 población central (INE Proyecciones 2026-2075; contraste con EUROPOP2023, variantes BSL, NMIGR, LMIGR y HMIGR, relativas a BSL). Supone

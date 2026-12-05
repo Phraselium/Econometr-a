@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2305,
+ "n": 2306,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -55400,6 +55400,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "44,15 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-INUNDABLE-6AREAS",
+   "enunciado": "Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI)",
+   "cifra": 5.5741,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "SNCZI (capas vigentes en 2026)",
+   "ambito": "seis áreas urbanas (media simple de áreas, cada una ponderada por superficie)",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MITECO, Sistema Nacional de Cartografía de Zonas Inundables (SNCZI)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "5,57 %",
    "min_max": [
     null,
     null,

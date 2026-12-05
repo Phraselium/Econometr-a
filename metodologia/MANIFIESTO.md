@@ -8,7 +8,7 @@ Generado por `make publicacion` (src/v7_1/publicacion.py). Ningún fichero de es
 | capas.md | docs/v7_1/capas.md | `15e70c6bc6553acd487a3f2ad0708ea80b7d9fc7c40061559b22f43b59b39fea` |
 | decisiones_v12.md | docs/v12/decisiones.md | `d3ae3b10840f348d5536811aad44013e84e343bf71fb4e403271f0679003dedb` |
 | decisiones_v16.md | docs/v16/decisiones.md | `e3d9d88d0c25a034922104d8e9aedbfbc874958a7ad4eeb5a5ea04addefe8fba` |
-| decisiones_v19.md | docs/v19/decisiones.md | `5c800be48431c5c0f1efc4f697251a9cfcbd297af5711711e37ad999dd61b6b2` |
+| decisiones_v19.md | docs/v19/decisiones.md | `d415330802f5ab7a7ccf253c3441783f2a601a3997fabbb9a0edc8725e9ff43d` |
 | desviaciones_preregistros.md | docs/preregistros_desviaciones.md | `0a65ae7a892583f52fc4847c0342dc3541cf0a8ad4b094e465a8f69b075dfb03` |
 | desviaciones_v16.md | docs/v16/desviaciones.md | `beaabc1f6a9ce44a5fca8c94975577bbd52e8c279067f3ff10a843cf04239af9` |
 | desviaciones_v8.md | docs/v8/desviaciones.md | `13521b27d87cb37965209e51de5d90dc270fb2732cb967d793ce2c31996ac9ec` |
@@ -21,9 +21,9 @@ Generado por `make publicacion` (src/v7_1/publicacion.py). Ningún fichero de es
 | preregistro_v9_addendum_a1.md | docs/v9/hipotesis_addendum_a1.md | `6d67cf03e5ff8a0d28788ed32b0d466d0c70962abb7c2dc8ddb3855643c62674` |
 | revision_v8_F4.md | docs/v8/revision_F4.md | `f1b06d5f52a70daa1388bc80275ff2d010d84f2c33606df6561d6c5a84039e9f` |
 | revision_v9_F2.md | docs/v9/revision_f2.md | `690800171515b8e9c0c53f2fb0fce5b8d4d827dd20dfd9a70df9a7fb2473277f` |
-| v19_metodologia.md | docs/v19/metodologia.md | `17775cf303602e70e41a7423b3909cdcb644f614988af1397c40de5d9785ac4c` |
-| v19_revision_externa.md | docs/v19/revision_externa_v19.md | `87c8f069b6196bc271edcc0c5a811c5926931cfb1fa7c3827e551d911113d0c3` |
-| v19_sintesis_panel_critico.md | docs/v19/critica/sintesis.md | `2ac62ab2d77de3f6d76c13b2def63f5c9d05fa1db233269375851693ad985781` |
+| v19_metodologia.md | docs/v19/metodologia.md | `b15b1b8bf6b69d5aac21ad6b8b6818c4b4318e1d909702ca2548c0249a4a44c0` |
+| v19_revision_externa.md | docs/v19/revision_externa_v19.md | `9d2fe9337a03b82678c808b7edb08eee9807fffd473851b57e66065a0ba575cb` |
+| v19_sintesis_panel_critico.md | docs/v19/critica/sintesis.md | `d95521f49d2c3135c29a175385fdc1d430e209391f485c3bb6986e1aee79bde3` |
 | validacion_montecarlo.md | docs/v7/validacion_herramientas.md | `6af570c58d993d47c03ee18a07ad05759499c7a24c63aef4ae855ae0be5c7833` |
 | validacion_montecarlo_v15.md | docs/v15/validacion_montecarlo.md | `c65175cb6b6831cc31647e3403b55711bee65599860fbfee83826e3aba291f6e` |
 | validacion_montecarlo_v16.md | docs/v16/validacion_montecarlo.md | `c8e5c82c9c042259a7994d80e63be58f3f5e5fcbc2f42f81f37979a6d8798cb2` |

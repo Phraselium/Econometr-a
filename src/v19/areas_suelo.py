@@ -171,7 +171,7 @@ def main() -> int:
         fuente_area = (f"aproximación propia: núcleos de {U.fmt(UMBRAL_NUCLEO)} habitantes o más, unidos si distan menos de {RADIO_KM:g} km, "
                        f"y municipios a menos de {RADIO_KM:g} km de un núcleo")
     siu = opcional("siu", {"munnumviv": "viviendas_previstas", "munnvivpnd": "viviendas_pendientes"}, "siu_municipio.csv")
-    res = opcional("restricciones", {"pct_natura2000": "pct_natura2000", "pct_inundable_t100": "pct_inundable_t100", "sup_km2": "sup_km2"},
+    res = opcional("restricciones", {"pct_natura2000": "pct_natura2000", "pct_inundable_t100": "pct_inundable_t100", "pct_flujo_preferente": "pct_flujo_preferente", "sup_km2": "sup_km2"},
                    "restricciones_municipio.csv")
     if siu is not None:
         m = m.join(siu)
@@ -205,6 +205,10 @@ def main() -> int:
     if res is not None:
         w = usable.dropna(subset=["pct_natura2000", "sup_km2"])
         a["pct_natura2000"] = w.groupby("area").apply(lambda x: np.average(x.pct_natura2000, weights=x.sup_km2), include_groups=False)
+        for col in ("pct_inundable_t100", "pct_flujo_preferente"):   # SNCZI (descarga manual del autor, V19.2); 0 = sin tramo estudiado
+            w2 = usable.dropna(subset=[col, "sup_km2"])
+            if len(w2):
+                a[col] = w2.groupby("area").apply(lambda x, c=col: np.average(x[c], weights=x.sup_km2), include_groups=False)
     # precio: valor tasado de los municipios de más de 25.000 habitantes, media ponderada por población
     vt = pd.read_csv(OUT / "p1_umbral_municipal.csv", dtype={"cod_mun": str}).set_index("cod_mun")
     j = usable.join(vt[["valor_tasado", "q_central"]], how="inner")
@@ -280,9 +284,15 @@ def main() -> int:
                 np.average(grandes.pct_natura2000.dropna(), weights=None) if grandes.pct_natura2000.notna().any() else None, None, None, "%", "2024",
                 "seis áreas urbanas (media simple de áreas, cada una ponderada por superficie)", fu + ["MITECO, Red Natura 2000 (diciembre de 2024); IGN, límites municipales"],
                 "hecho", "sin rango", "p5", nota)
+    if res is not None and "pct_inundable_t100" in a and grandes.pct_inundable_t100.notna().any():
+        U.hecho("P5-INUNDABLE-6AREAS", "Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI)",
+                grandes.pct_inundable_t100.mean(), None, None, "%", "SNCZI (capas vigentes en 2026)",
+                "seis áreas urbanas (media simple de áreas, cada una ponderada por superficie)", fu + ["MITECO, Sistema Nacional de Cartografía de Zonas Inundables (SNCZI)"],
+                "hecho", "sin rango", "p5", nota + f"; zona de flujo preferente: {grandes.pct_flujo_preferente.mean():.1f} %".replace(".", ",")
+                + "; 0 en un municipio significa que no tiene tramos estudiados en el SNCZI, no que no tenga riesgo: es una cota inferior")
     nuevos = list(U.HECHOS)
     _v = {h["id"]: h["valor"] for h in nuevos}
-    siu6, nat6 = _v.get("V19-P5-SIU-PENDIENTES-6AREAS"), _v.get("V19-P5-NATURA-6AREAS")
+    siu6, nat6, inu6 = _v.get("V19-P5-SIU-PENDIENTES-6AREAS"), _v.get("V19-P5-NATURA-6AREAS"), _v.get("V19-P5-INUNDABLE-6AREAS")
     h = [x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8")) if not x["id"].startswith("V19-P5-")]
     (OUT / "hechos.json").write_text(json.dumps(h + nuevos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
@@ -306,8 +316,9 @@ def main() -> int:
           f"mayores áreas con cobertura: {U.fmt(siu6, 2)} (con ejecución del {100 * DENSIDAD['baja']:.0f} %: {U.fmt(siu6 * DENSIDAD['baja'], 2)}; con densidad un "
           f"{100 * (DENSIDAD['alta'] - 1):.0f} % mayor: {U.fmt(siu6 * DENSIDAD['alta'], 2)}). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares "
           "nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.",
-          f"Red Natura 2000: {U.fmt(nat6, 1)} % de la superficie de las seis mayores áreas (media de áreas). Las zonas inundables (SNCZI) no se han podido "
-          "restar: la descarga del MITECO exige una verificación manual.",
+          f"Red Natura 2000: {U.fmt(nat6, 1)} % de la superficie de las seis mayores áreas (media de áreas). Zona inundable a 100 años (SNCZI): "
+          f"{U.fmt(inu6, 1)} % (cota inferior: el SNCZI solo cubre los tramos estudiados). Las dos capas se solapan en parte y no se restan del SIU, "
+          "que no da la localización de cada sector.",
           "Detalle: p5_areas.csv y p5_municipios_area.csv."]
     inf = (OUT / "informe.md").read_text(encoding="utf-8")
     inf = inf.split('\n<a id="p5"></a>')[0].rstrip("\n").split("\n## Límites")[0]

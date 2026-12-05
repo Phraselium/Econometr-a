@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 54; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2272.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 55; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2273.
 
 ## Versión v4
 
@@ -2281,6 +2281,7 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P5-CUOTA-POB-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, 2015-2025 | 69,47 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-CUOTA-SOLARES-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026) | 8,82 % | C4 | 2026 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-CUOTA-VIV-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territor… | 44,15 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-INUNDABLE-6AREAS` | Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI) | 5,57 % | C4 | SNCZI (capas vigentes en 2026) | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-NATURA-6AREAS` | Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000 | 18,11 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-SIU-AREAS-BAJO-1` | Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-… | 10 áreas (7 a 13) | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-SIU-PENDIENTES-6AREAS` | Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, seis mayores… | 1,04 cociente (0,783 a 1,57) | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |

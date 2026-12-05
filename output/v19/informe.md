@@ -234,7 +234,7 @@ Seis mayores áreas: 69,5 % del aumento de la población, 61,8 % del de los afil
 Lectura: la demanda se concentra en las grandes áreas en mayor proporción que la vivienda nueva. Es una descripción, no un efecto. Fuera de las grandes áreas pesan las segundas residencias y los municipios que pierden población, que inflan las viviendas por habitante nuevo.
 Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2025 sobre la del valor tasado 2015-2024, columna viv_sobre_precio de p5_areas.csv; no es una elasticidad, porque precio y cantidad se mueven a la vez.
 Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis mayores áreas con cobertura: 1,04 (con ejecución del 75 %: 0,78; con densidad un 50 % mayor: 1,57). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.
-Red Natura 2000: 18,1 % de la superficie de las seis mayores áreas (media de áreas). Las zonas inundables (SNCZI) no se han podido restar: la descarga del MITECO exige una verificación manual.
+Red Natura 2000: 18,1 % de la superficie de las seis mayores áreas (media de áreas). Zona inundable a 100 años (SNCZI): 5,6 % (cota inferior: el SNCZI solo cubre los tramos estudiados). Las dos capas se solapan en parte y no se restan del SIU, que no da la localización de cada sector.
 Detalle: p5_areas.csv y p5_municipios_area.csv.
 
 ## Límites

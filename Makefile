@@ -114,6 +114,12 @@ v19:
 	$(PY) src/documento_final/documento_final.py
 	$(PY) src/v19/informe_ejecutivo.py
 
+# V19 K31 (orden del autor del 2026-12-05): base actualizada hasta el corte nuevo (docs/v19/apertura_corte.json) para reestimar V18;
+# la reestimación escribe en output/v19/reestimacion/ (src/v19/reestimacion.py) y no toca output/v18
+actualizacion_v19:
+	$(PY) src/v10/base.py
+	$(PY) src/v19/actualizacion.py
+
 check_final:
 	$(PY) src/documento_final/check_final.py
 

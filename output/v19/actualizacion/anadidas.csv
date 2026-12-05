@@ -1,0 +1,9 @@
+variable,nivel,desagregacion,desde,regla,anios_comprobados,ultimo_antes,anios_nuevos,filas
+ipc_alquiler_indice,provincia,,T,media,23,2024,['2025'],52
+ocupados_epa,provincia,,T,media,23,2024,['2025'],52
+parados_epa,provincia,,T,media,23,2024,['2025'],52
+valor_tasado,provincia,,T,media,23,2024,['2025'],43
+hip_n,provincia,,T,suma,22,2024,['2025'],52
+compraventas,provincia,,T,suma,18,2024,['2025'],52
+iniciadas,provincia,,T,suma,15,2024,['2025'],43
+terminadas,provincia,,T,suma,17,2024,['2025'],43

@@ -97,7 +97,7 @@ def estimar_variante(p: dict, ell: int, mask=None, B: int = B_VAR) -> dict:
 def wald_anual_panel(provs: dict) -> dict:
     """Panel anual de la coprincipal de V16 (Q6-p): log valor tasado provincial 2010-2024 y tipos por año de efecto (calendario de 2011-2024 con t − 1)."""
     s = K.leer_hechos("valor_tasado", "provincia", "A")
-    anios = [str(a) for a in range(2010, 2025)]
+    anios = [str(a) for a in range(2010, K.FIN_A + 1)]
     w = s[s.territorio_codigo.isin(provs)].pivot_table(index="territorio_codigo", columns="periodo", values="valor", aggfunc="first").reindex(columns=anios)
     w = w.dropna(how="all")
     cc = sorted(set(provs[c] for c in w.index))

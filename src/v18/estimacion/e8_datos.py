@@ -138,7 +138,7 @@ def meses(ini: str, fin: str) -> list[str]:
     return [str(p) for p in pd.period_range(ini, fin, freq="M")]
 
 
-def panel_valor_tasado(provs: dict[str, str], ini: str = "2007T1", fin: str = "2026T2") -> dict:
+def panel_valor_tasado(provs: dict[str, str], ini: str = "2007T1", fin: str = K.FIN_VT_T) -> dict:
     s = K.leer_hechos("valor_tasado", "provincia", "T")
     per = trimestres_de(ini, fin)
     w = K.ancho(s[s.territorio_codigo.isin(provs)], per)
@@ -147,7 +147,7 @@ def panel_valor_tasado(provs: dict[str, str], ini: str = "2007T1", fin: str = "2
     return {"cod": np.array(cods), "Y": np.log(w.values), "cols": per, "ccaa": np.array([provs[c] for c in cods])}
 
 
-def panel_compraventas(provs: dict[str, str], desglose: str = "usada", ini: str = "2007-01", fin: str = "2024-12") -> dict:
+def panel_compraventas(provs: dict[str, str], desglose: str = "usada", ini: str = "2007-01", fin: str = K.FIN_CV_M) -> dict:
     """Compraventas provinciales mensuales del INE (ETDP 6150) con el sellado de V18 (clave compraventas|provincia|M, tope 2024-12)."""
     t = pd.read_csv(RAW / "ine_v2_etdp_prov.csv", dtype=str)
     t = t[(t.nivel == "provincia") & (t.desglose == desglose)].copy()
@@ -163,7 +163,7 @@ def panel_compraventas(provs: dict[str, str], desglose: str = "usada", ini: str 
     return {"cod": np.array(cods), "Y": np.log(w.values), "cols": per, "ccaa": np.array([provs[c] for c in cods])}
 
 
-def panel_poblacion(provs: dict[str, str], ini: int = 2007, fin: int = 2024) -> dict:
+def panel_poblacion(provs: dict[str, str], ini: int = 2007, fin: int = K.FIN_A) -> dict:
     s = K.leer_hechos("pob_total", "provincia", "A")
     per = [str(y) for y in range(ini, fin + 1)]
     w = K.ancho(s[s.territorio_codigo.isin(provs)], per).dropna()

@@ -255,14 +255,19 @@ def _protegida_prov() -> pd.DataFrame:
     return D.sellado.filtrar(d[["territorio_codigo", "nivel", "periodo", "valor"]], "territorio_codigo", "provincia", "periodo", "mivau_calificaciones_protegida", "A")
 
 
+def fin_e12() -> int:
+    """Último año del panel E12: 2024 en V18; con la apertura del corte de V19 K31, el tope anual nuevo (2025)."""
+    return int(D.sellado.tope("mivau_obra_libre_iniciadas", "provincia", "A"))
+
+
 def e12_panel() -> dict:
-    """Panel provincial balanceado 2002-2024: libre iniciada / protegida (calificaciones definitivas) por 100 viviendas del parque del año anterior."""
+    """Panel provincial balanceado 2002-fin_e12() (2002-2024 en V18): libre iniciada / protegida (calificaciones definitivas) por 100 viviendas del parque del año anterior."""
     par = D.parque_provincial().pivot(index="territorio_codigo", columns="periodo", values="valor")
     lib = D.iniciadas_libres_provincial().pivot(index="territorio_codigo", columns="periodo", values="valor")
     pro = _protegida_prov().pivot(index="territorio_codigo", columns="periodo", values="valor")
-    anios = [str(a) for a in range(2002, 2025)]
+    anios = [str(a) for a in range(2002, fin_e12() + 1)]
     ok = [p for p in par.index if p in lib.index and p in pro.index
-          and par.loc[p, [str(a - 1) for a in range(2002, 2025)]].notna().all() and lib.loc[p, anios].notna().all() and pro.loc[p, anios].notna().all()
+          and par.loc[p, [str(a - 1) for a in range(2002, fin_e12() + 1)]].notna().all() and lib.loc[p, anios].notna().all() and pro.loc[p, anios].notna().all()
           and lib.loc[p, [str(a) for a in range(1991, 1996)]].notna().all() and pro.loc[p, [str(a) for a in range(1991, 1996)]].notna().all() and pd.notna(par.loc[p, "2001"])]
     ok = sorted(ok)
     par, lib, pro = par.loc[ok], lib.loc[ok], pro.loc[ok]
@@ -437,7 +442,7 @@ def modulo_e12(out: Path, reps: dict) -> Modulo:
     m.no_estimable("E12-A1-v3", "A1 con las viviendas libres terminadas como resultado", "falta la clave de sellado: la serie de viviendas libres terminadas por provincia no figura en sellado_v18.json (solo existe la de iniciadas y la de terminadas totales, que incluye la protegida); "
                    "no se sustituye por otra (adenda 1.8)", "añadir la clave de las libres terminadas (sustituto por la regla f de la adenda 1.4) al manifiesto y regenerarlo con src/v18/f3_sellado.py (orden del orquestador, no del autor)", estado="variante", clase="no se clasifica")
     pre = e12_precio(P)
-    anios_p = [str(a) for a in range(2003, 2025)]
+    anios_p = [str(a) for a in range(2003, fin_e12() + 1)]
     prov_p = [p for p in prov if pre.loc[p, anios_p].notna().all()] if all(p in pre.index for p in prov) else [p for p in prov if p in pre.index and pre.loc[p, anios_p].notna().all()]
     P2 = {**P, "provincias": prov_p}
     ap2 = lambda anios, ex=None: e12_arrays(P2, anios, excluir=ex, outcome="precio", precio=pre)       # noqa: E731

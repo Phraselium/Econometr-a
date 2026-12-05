@@ -23,6 +23,8 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import e7_bvar_lib as B  # noqa: E402
 import f_conjunto as F  # noqa: E402
+FIN_T = F.D.sellado.tope("p_tasado", "nacional", "T")   # 2026T2 en V18; corte nuevo con V19 K31
+FIN_Q = FIN_T.replace("T", "Q")
 import f_datos as D  # noqa: E402
 import f_nucleo as N  # noqa: E402
 
@@ -45,8 +47,8 @@ P_LAGS = 2
 H_MAX = 12
 OMIT_1013 = ("2010Q1", "2013Q4")
 REF = {"precio": -2.0, "compraventas": -3.0, "visados": -11.0}      # San Juan (2023): mediana a 8 trimestres por +100 pb del tipo hipotecario
-FUENTES = ["base:compraventas (INE ETDP) hasta 2026T2", "base:p_tasado nominal (MIVAU) hasta 2026T2", "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
-           "base:pib_vol_idx hasta 2026T2", "base:inflacion_ipc_yoy hasta 2026T2", "base:euribor_1y hasta 2026T2", "base:credito_nuevo (flujo, no saldo) hasta 2026T2"]
+FUENTES = [f"base:compraventas (INE ETDP) hasta {FIN_T}", f"base:p_tasado nominal (MIVAU) hasta {FIN_T}", f"base:visados (Fomento) hasta {FIN_T}: faltan 2016T2 y 2017T2",
+           f"base:pib_vol_idx hasta {FIN_T}", f"base:inflacion_ipc_yoy hasta {FIN_T}", f"base:euribor_1y hasta {FIN_T}", f"base:credito_nuevo (flujo, no saldo) hasta {FIN_T}"]
 FILAS: list[dict] = []
 HECHOS: list[dict] = []
 REG: Registry | None = None
@@ -67,7 +69,7 @@ def datos() -> pd.DataFrame:
     s = lambda v: D.trim_idx(D.base(v, "nacional", "T"))      # noqa: E731
     X = pd.DataFrame({"cv": 100 * np.log(s("compraventas")), "p": 100 * np.log(s("p_tasado")), "vis": 100 * np.log(s("visados")), "pib": 100 * np.log(s("pib_vol_idx")),
                       "ipc": s("inflacion_ipc_yoy"), "eur": s("euribor_1y"), "cred": 100 * np.log(s("credito_nuevo"))})
-    return X.reindex(pd.period_range("2008Q1", "2026Q2", freq="Q"))
+    return X.reindex(pd.period_range("2008Q1", f"{FIN_Q}", freq="Q"))
 
 
 def ajustar_spec(X: pd.DataFrame, ini: str, fin: str, prior: dict, omit=None, orden: list[int] | None = None, D_: int = 10000, seed: int = SEED, h_max: int = H_MAX) -> dict:
@@ -154,7 +156,7 @@ def diagnosticos(X: pd.DataFrame, e_r3: dict, e_a1: dict, D_: int) -> dict:
 
 
 def informe(res: dict, t: pd.DataFrame, apto: str, cond: str, informativa: bool, salida: Path) -> None:
-    L_ = [f"# E7-R3 y E7-A1 · BVAR recursivo (réplica de San Juan, 2023 y ampliación a 2026T2)\n\n*{ROTULO}.*\n"]
+    L_ = [f"# E7-R3 y E7-A1 · BVAR recursivo (réplica de San Juan, 2023 y ampliación a {FIN_T})\n\n*{ROTULO}.*\n"]
     L_.append("## Lectura\n")
     L_.append(f"- **Validación previa de la herramienta.** Monte Carlo de la cobertura de las bandas del BVAR (output/v18/montecarlo/bvar): **{apto}**."
               + (f" Condición en que falla: {cond[:600]}…" if cond else "") + (" Por eso la estimación se publica **solo como informativa**: las bandas no deben leerse como intervalos con cobertura conocida.\n" if informativa else "\n"))
@@ -198,8 +200,8 @@ def main(rapido: bool = False, salida: Path | None = None) -> dict:
     e_r3 = spec(X, "E7-R3", "principal", "BVAR recursivo 2008T1-2022T4 (réplica de San Juan; prior principal)", "2008Q1", "2022Q4", "principal", apto, D_=D_)
     e_v1 = spec(X, "E7-R3-v1", "variante", "E7-R3 con prior más laxa (λ = 0,5, sin suma de coeficientes)", "2008Q1", "2022Q4", "laxa", apto, D_=D_)
     e_v2 = spec(X, "E7-R3-v2", "variante", "E7-R3 con muestra 2008T1-2019T4 (el plan decía 2004-2019)", "2008Q1", "2019Q4", "principal", apto, D_=D_)
-    e_a1 = spec(X, "E7-A1", "principal", "BVAR recursivo ampliado a 2026T2 (prior principal)", "2008Q1", "2026Q2", "principal", apto, D_=D_)
-    e_a1v = spec(X, "E7-A1-v1", "variante", "E7-A1 sin las filas de 2010T1-2013T4", "2008Q1", "2026Q2", "principal", apto, omit=OMIT_1013, D_=D_)
+    e_a1 = spec(X, "E7-A1", "principal", f"BVAR recursivo ampliado a {FIN_T} (prior principal)", "2008Q1", f"{FIN_Q}", "principal", apto, D_=D_)
+    e_a1v = spec(X, "E7-A1-v1", "variante", "E7-A1 sin las filas de 2010T1-2013T4", "2008Q1", f"{FIN_Q}", "principal", apto, omit=OMIT_1013, D_=D_)
     for e in (e_r3, e_v1, e_v2, e_a1, e_a1v):
         publicar(e, apto, informativa)
     diag = diagnosticos(X, e_r3, e_a1, D_)
@@ -220,10 +222,10 @@ def main(rapido: bool = False, salida: Path | None = None) -> dict:
     estim = {r.id: {"mediana_h8": r.mediana, "banda68": [r.lo68, r.hi68], "banda90": [r.lo90, r.hi90], "variable": r.variable, "clasificacion_v18": r.clasificacion_v18} for r in t.itertuples()}
     resultado = {
         "rama": "v18/estimacion/e7_bvar",
-        "pregunta": "¿Qué respuesta del precio, las compraventas y los visados a 8 trimestres de un aumento de 100 pb del euríbor da un BVAR recursivo de siete variables (réplica de San Juan, 2023) y cambia al ampliarlo a 2026T2? "
+        "pregunta": f"¿Qué respuesta del precio, las compraventas y los visados a 8 trimestres de un aumento de 100 pb del euríbor da un BVAR recursivo de siete variables (réplica de San Juan, 2023) y cambia al ampliarlo a {FIN_T}? "
                     "Asociación condicionada al orden de las variables, sin identificación externa (E7-R3 y E7-A1 del plan de replicación V18)",
         "capa": "C4",
-        "datos": "base (hechos.parquet, sin filas muestra_sellada_v6) vía src/v18/sellado.filtrar, series nacionales trimestrales 2008T1-2026T2: compraventas, valor tasado nominal, visados, PIB, IPC, euríbor a 1 año y flujo de crédito nuevo",
+        "datos": f"base (hechos.parquet, sin filas muestra_sellada_v6) vía src/v18/sellado.filtrar, series nacionales trimestrales 2008T1-{FIN_T}: compraventas, valor tasado nominal, visados, PIB, IPC, euríbor a 1 año y flujo de crédito nuevo",
         "N": {"R3_filas": e_r3["filas"], "A1_filas": e_a1["filas"], "T_R3": e_r3["T"], "T_A1": e_a1["T"]},
         "metodo": f"BVAR({P_LAGS}) con prior de Minnesota en observaciones ficticias (normal-Wishart inversa), tres ficticias estacionales, identificación recursiva en el orden de San Juan, "
                   f"{D_} extracciones del posterior, bandas por percentiles 16-84 y 5-95; Monte Carlo previo de la cobertura de las bandas (R = 2.000): {apto}",

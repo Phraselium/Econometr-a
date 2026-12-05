@@ -1,0 +1,29 @@
+[
+ {
+  "script": "e4_e10_e12.py",
+  "exit": 0,
+  "segundos": 10,
+  "ultima_linea": "e4_e10_e12: {'e4': 2, 'e11': 2, 'e12': 9, 'e10': 13}"
+ },
+ {
+  "script": "e5_oferta.py",
+  "exit": 0,
+  "segundos": 9,
+  "ultima_linea": "informe escrito"
+ },
+ {
+  "script": "e7_bvar.py",
+  "exit": 0,
+  "segundos": 5,
+  "ultima_linea": "e7_bvar: 15 filas, 15 cifras; MC: NO APTO"
+ },
+ {
+  "script": "e8_itp.py",
+  "exit": 1,
+  "segundos": 3,
+  "ultima_linea": "estimabilidad registrada: {'E8-R1': False, 'E8-R2': False, 'E8-A1': False, 'E8-A2': False}",
+  "error": [
+   "KeyError: 'E8-R1'"
+  ]
+ }
+]

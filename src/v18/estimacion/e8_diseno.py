@@ -48,7 +48,7 @@ def placebos_dcdh(Y: np.ndarray, Dc: np.ndarray, cl_idx: np.ndarray, ell: int, R
 def panel_a2(provs: dict[str, str]) -> dict:
     """Compraventas municipales trimestrales (MIVAU) de los municipios grandes de las 8 comunidades, 2007T1-2024T4, con código INE por nombre."""
     t = D2.mivau_municipal("mivau_transacciones_municipios.csv", "trans_total")
-    per = K.trimestres("2007T1", "2024T4")
+    per = K.trimestres("2007T1", K.FIN_TX_T)
     w = K.ancho(t, per).dropna()
     w = w[(w > 0).all(axis=1)]
     w = w[w.index.str[:2].isin(provs)]

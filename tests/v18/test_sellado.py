@@ -166,8 +166,24 @@ def test_filtrar_ccaa():
 
 
 # ---------------------------------------------------------------------------------------------- manifiesto real (si existe)
+@pytest.fixture
+def sin_apertura_corte(monkeypatch):
+    """Semántica de V18 tal como se etiquetó: sin la apertura del corte de V19 K31 (docs/v19/apertura_corte.json)."""
+    monkeypatch.setattr(sellado.holdout, "apertura_corte", lambda: {})
+
+
+def test_apertura_corte_v19_sube_los_topes_temporales():
+    """V19 K31: con la apertura registrada, el tope temporal sube al corte nuevo y nunca baja."""
+    if not sellado.holdout.apertura_corte():
+        pytest.skip("sin apertura del corte")
+    assert sellado.tope("p_tasado", "nacional", "T") == "2026T3"
+    assert sellado.tope("valor_tasado", "provincia", "A") == "2025"
+    assert sellado.tope("catastro_solares", "municipio", "A") == "2026"
+    assert sellado.tope("ss_afiliados_cota_inferior", "municipio", "M") == "2026-09"
+
+
 @pytest.mark.skipif(not sellado.MANIFIESTO.exists(), reason="sin docs/v18/sellado_v18.json")
-def test_manifiesto_v18_ejemplos_de_la_adenda():
+def test_manifiesto_v18_ejemplos_de_la_adenda(sin_apertura_corte):
     m = json.loads(sellado.MANIFIESTO.read_text(encoding="utf-8"))
     assert sellado.tope("valor_tasado", "provincia", "A") == "2024"
     assert sellado.tope("valor_tasado", "provincia", "T") == "2026T2"
@@ -184,7 +200,7 @@ def test_manifiesto_v18_ejemplos_de_la_adenda():
 
 
 @pytest.mark.skipif(not sellado.MANIFIESTO.exists(), reason="sin docs/v18/sellado_v18.json")
-def test_claves_añadidas_tras_la_etiqueta_b6():
+def test_claves_añadidas_tras_la_etiqueta_b6(sin_apertura_corte):
     """B6-1: claves añadidas después de la etiqueta con las mismas reglas; el resto del manifiesto no cambia de significado."""
     m = json.loads(sellado.MANIFIESTO.read_text(encoding="utf-8"))
     assert sellado.tope("c21md_hogares_muestra", "municipio", "D") == "2021-01-01"      # (e): Censo 2021, corte único

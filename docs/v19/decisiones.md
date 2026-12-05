@@ -180,3 +180,19 @@ cita en texto, sin cifras propias de ellas (la regla de cifras_clave se mantiene
 2026/065 en concentración; Fedea DT 2026/02 en factores; Pérez García (2026) y Defensor del Pueblo (2026) en medidas. Ninguna cifra de
 cifras_clave cambia. La reestimación con datos posteriores al corte queda pendiente de la decisión del autor sobre la evaluación sellada
 (docs/v18/plan_replicacion_adenda.md, 1.11): los datos mínimos de las 7 hipótesis son de 2027-2028.
+
+## K31 (2026-12-05) · Apertura del corte temporal de V15 y V18 y reestimación con datos hasta 2026T3
+
+Orden del autor en dos tarjetas: «Sí: reestimar con datos a 2026T3» (22:08 UTC) y «Todo ahora» (22:11 UTC), ambas con la consecuencia
+escrita: las 7 hipótesis de la evaluación sellada de V18 (E1-A1, E2-A1, E3-A1, E3-A2, E3-A3, E5-R1, E6-R2) y las 5 de V15 (H1-H5) quedan
+**cerradas sin evaluación, en C4 de forma definitiva**. Ninguna podrá llegar a C3 con estos datos. Registro: docs/v19/apertura_corte.json
+y docs/v2/holdout_accesos.md (src/holdout.py: apertura_corte, registrar_apertura_corte; evaluate_v15 rechaza las cerradas).
+
+- **Topes nuevos, fijados antes de descargar ni ver datos:** 2026T3 (trimestral), 2025 (anual), 2026-09 (mensual); nunca por debajo del
+  tope de V18; las fechas únicas no cambian; ediciones hasta 2026-12-31. src/v18/sellado.tope los aplica con el manifiesto por defecto.
+- **Sin cambio:** exclusiones espaciales (provincias v6 salvo Madrid, bloques de V15 y V16); ventanas de los episodios históricos (E2 Ley
+  11/2020, E3 1998-2010, E6 cohortes, E8 ITP), que no dependen del corte.
+- **Qué se reestima:** las especificaciones cuya muestra termina en el tope (E1 si hay SERPAVI 2025, E2-A1 y E2-A2, E5, E6-R2 si hay
+  IPVA 2025, E7, E9, E12, F1-F3). Código de estimación sin cambios salvo el fin de la ventana; el resultado anterior se conserva y se
+  compara. Toda cifra de cifras_clave que cambie va a ERRATA.
+- **Dónde:** en el PC del autor (Remote Control): la base completa (data/base/hechos.parquet) y la red a INE, MIVAU y BdE solo están allí.

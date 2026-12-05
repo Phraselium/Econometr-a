@@ -448,6 +448,33 @@ def registrar_apertura_v6(provincia: str, motivo: str, orden_autor: str, utc: st
     _log_md(utc, f"apertura v6 provincia {prov}", "V19.2", [f"provincia {prov} (todos los niveles)"], f"ABIERTA por orden del autor: {motivo}")
 
 
+APERTURA_CORTE = HERE / "docs" / "v19" / "apertura_corte.json"   # V19 K31: corte temporal de V15 y V18 abierto por orden del autor
+
+
+def apertura_corte() -> dict:
+    """Apertura del corte temporal de V15/V18 (docs/v19/apertura_corte.json) o {} si no existe. Las hipótesis que lista quedan
+    cerradas «sin evaluación» (C4): ningún evaluate_v15 ni evaluate_v18 puede abrirlas, porque sus periodos posteriores al corte
+    ya se usan en entrenamiento. Las exclusiones espaciales (v6, V15, V16) no cambian."""
+    if not APERTURA_CORTE.exists():
+        return {}
+    return json.loads(APERTURA_CORTE.read_text(encoding="utf-8"))
+
+
+def hipotesis_cerradas_por_corte() -> set[str]:
+    """Claves «v15:H1», «v18:E1-A1»… cerradas sin evaluación por la apertura del corte."""
+    return set(apertura_corte().get("hipotesis_cerradas", []))
+
+
+def registrar_apertura_corte(datos: dict, utc: str) -> None:
+    """Escribe UNA vez docs/v19/apertura_corte.json y su línea en el registro versionado de accesos. Idempotente."""
+    if APERTURA_CORTE.exists():
+        return
+    APERTURA_CORTE.parent.mkdir(parents=True, exist_ok=True)
+    APERTURA_CORTE.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    _log_md(utc, "apertura del corte temporal V15/V18", "V19 K31", ["topes temporales de sellado_v18.json"],
+            "ABIERTO por orden del autor; cerradas sin evaluación: " + ", ".join(datos.get("hipotesis_cerradas", [])))
+
+
 def excluir_sellados_v6_salvo_abiertas(df: pd.DataFrame, col: str, nivel: str) -> pd.DataFrame:
     """Como excluir_sellados_v6(), pero conserva las provincias abiertas por el autor (provincias_abiertas_v6()). Para CCAA,
     conserva las comunidades uniprovinciales cuya provincia está abierta."""
@@ -634,6 +661,8 @@ def evaluate_v15(hipotesis: str, fn, rama: str, nombres: list[str]):
     """Abre la muestra sellada V15 UNA vez por hipótesis confirmatoria (registrado antes de leer), solo con la puerta abierta
     (etiqueta prereg-v15 publicada en el remoto en 542b4fd;
     src/v15/puerta.py). fn(dict) -> dict."""
+    if f"v15:{hipotesis}" in hipotesis_cerradas_por_corte():
+        raise PermissionError(f"v15:{hipotesis} quedó cerrada sin evaluación por la apertura del corte (docs/v19/apertura_corte.json).")
     sys.path.insert(0, str(HERE / "src" / "v15"))
     from puerta import abierta
     ok, motivo = abierta(json.loads(PROYECTO.read_text(encoding="utf-8")))
@@ -780,7 +809,7 @@ def hipotesis_v15_pendientes(variables: set[str]) -> list[str]:
     pend = []
     for p, hs in HIPOTESIS_V15_POR_PREGUNTA.items():
         if variables & set(man.get(p, {}).get("variables", [])):
-            pend += [h for h in hs if not any(x.startswith(f"v15:{h}") for x in hechas)]
+            pend += [h for h in hs if not any(x.startswith(f"v15:{h}") for x in hechas) and f"v15:{h}" not in hipotesis_cerradas_por_corte()]
     return sorted(set(pend))
 
 

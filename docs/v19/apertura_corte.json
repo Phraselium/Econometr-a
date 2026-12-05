@@ -1,0 +1,34 @@
+{
+ "descripcion": "V19 K31. Apertura del corte temporal de V15 y V18 por orden expresa del autor: los modelos de V18 se reestiman con datos hasta 2026T3. Las hipótesis listadas quedan cerradas sin evaluación (C4 definitiva). Las exclusiones espaciales (v6 salvo las provincias abiertas, bloques de V15 y V16) no cambian.",
+ "utc": "2026-12-05T22:11:25Z",
+ "orden_autor": [
+  "Borja, 2026-12-05 22:08 UTC, tarjeta «¿Gasto de forma irreversible la vía causal de 7 hipótesis para añadir un trimestre?»: «Sí: reestimar con datos a 2026T3»",
+  "Borja, 2026-12-05 22:11 UTC, tarjeta «¿Reestimo también lo que gasta las 5 pruebas selladas pendientes de V15?»: «Todo ahora»"
+ ],
+ "tope_nuevo": {
+  "T": "2026T3",
+  "A": "2025",
+  "M": "2026-09"
+ },
+ "regla": "tope = máximo(tope de V18, corte nuevo de la frecuencia); fechas únicas (D) sin cambio. Fijado antes de descargar ni mirar datos nuevos.",
+ "edicion_maxima": "2026-12-31",
+ "hipotesis_cerradas": [
+  "v18:E1-A1",
+  "v18:E2-A1",
+  "v18:E3-A1",
+  "v18:E3-A2",
+  "v18:E3-A3",
+  "v18:E5-R1",
+  "v18:E6-R2",
+  "v15:H1",
+  "v15:H2",
+  "v15:H3",
+  "v15:H4",
+  "v15:H5"
+ ],
+ "referencias": [
+  "docs/v18/plan_replicacion_adenda.md (1.11)",
+  "docs/v15/preregistro_v15_adenda.md (C. Calendario)",
+  "docs/v19/decisiones.md (K31)"
+ ]
+}

@@ -53,13 +53,31 @@ def entrada(variable: str, nivel: str, frecuencia: str, manifiesto: dict | str |
     return man["topes"][k]
 
 
+def _corte(manifiesto) -> dict:
+    """La apertura del corte (V19 K31) solo se aplica con el manifiesto por defecto, nunca a manifiestos de prueba."""
+    if manifiesto is None or (isinstance(manifiesto, dict) and manifiesto is _CACHE.get(str(MANIFIESTO.resolve()))):
+        return holdout.apertura_corte()
+    return {}
+
+
+def tope_abierto(t: str, frecuencia: str, corte: dict) -> str:
+    """V19 K31: tope tras la apertura del corte (docs/v19/apertura_corte.json): el corte nuevo de la frecuencia, nunca por debajo del
+    tope de V18. Fechas únicas (D) de un corte declarado no cambian salvo que el corte nuevo de D sea posterior."""
+    nuevo = corte.get("tope_nuevo", {}).get(frecuencia)
+    return max(str(t), str(nuevo)) if nuevo else str(t)
+
+
 def tope(variable: str, nivel: str, frecuencia: str, manifiesto: dict | str | Path | None = None) -> str:
-    """Último periodo de entrenamiento (incluido) de variable|nivel|frecuencia."""
+    """Último periodo de entrenamiento (incluido) de variable|nivel|frecuencia. Con el corte abierto por el autor (V19 K31) y el
+    manifiesto por defecto, el tope sube al corte nuevo de la frecuencia (docs/v19/apertura_corte.json)."""
     e = entrada(variable, nivel, frecuencia, manifiesto)
     if e.get("sellada_entera"):
         raise PermissionError(f"{variable}|{nivel}|{frecuencia} está sellada entera (regla {e.get('regla')}): no se usa en V18")
     if not e.get("tope"):
         raise PermissionError(f"{variable}|{nivel}|{frecuencia}: tope pendiente ({e.get('fuente_clave', '')})")
+    corte = _corte(manifiesto)
+    if corte and frecuencia != "D":
+        return tope_abierto(str(e["tope"]), frecuencia, corte)
     return str(e["tope"])
 
 
@@ -109,6 +127,7 @@ def filtrar(df: pd.DataFrame, columna_codigo: str, nivel: str, columna_periodo: 
     out = df[per <= t]
     if "muestra_sellada_v6" in out:
         out = out[~out["muestra_sellada_v6"].fillna(False).astype(bool)]
-    if "edicion" in out and e.get("edicion_maxima"):
-        out = out[~(pd.to_datetime(out["edicion"], errors="coerce") > pd.Timestamp(e["edicion_maxima"]))]
+    ed_max = _corte(manifiesto if manifiesto is not None else None).get("edicion_maxima") or e.get("edicion_maxima")
+    if "edicion" in out and ed_max:
+        out = out[~(pd.to_datetime(out["edicion"], errors="coerce") > pd.Timestamp(ed_max))]
     return _territorio(out, columna_codigo, nivel, man).copy()

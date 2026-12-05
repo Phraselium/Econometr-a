@@ -100,3 +100,25 @@ data/raw/v19/ con manifiesto y sha256. areas_suelo.py las usa en cuanto están; 
 descriptivo. No es una elasticidad (precio y cantidad se mueven a la vez); no entra en cifras_clave.
 
 **K19 (revisión humana).** docs/v19/revision_externa_v19.md: perfiles, lecturas y preguntas para dos o tres revisores externos.
+
+**K20 (áreas oficiales).** Con el Atlas Digital de las Áreas Urbanas 2026 del MIVAU en data/raw/v19/areas_urbanas/ (87 grandes áreas
+urbanas, 759 municipios), P5 usa las grandes áreas urbanas oficiales y deja la aproximación propia (K16) solo como respaldo si falta el
+fichero. Las cifras P5 cambian de valor respecto a la aproximación (ERRATA). Valencia pierde el 44 % de la población de su área por los
+bloques sellados de V15 y V16; se dice en el texto.
+
+**K21 (capacidad neta del suelo).** Capacidad = viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU (MIVAU,
+campo munnvivpnd), por hogar nuevo proyectado 2026-2040. Solo áreas con cobertura del SIU de al menos el 80 % de su población. Escenarios
+de densidad y ejecución: ×0,75 (solo se ejecuta el 75 % de lo previsto; el Banco de España da ejecuciones del 28-46 % del suelo previsto
+en las grandes áreas) y ×1,5 (densidad un 50 % mayor). Red Natura 2000: porcentaje de superficie. Zonas inundables: no restadas, porque la
+descarga del SNCZI exige una verificación manual (pendiente del autor). La capacidad no descuenta el atraso ni suma el suelo consolidado.
+
+**K22 (escenarios migratorios).** Hogares de cada escenario = hogares del escenario central (INE 54562) × población del escenario /
+población central (INE Proyecciones 2026-2075; contraste con EUROPOP2023, variantes BSL, NMIGR, LMIGR y HMIGR, relativas a BSL). Supone
+el tamaño medio del hogar igual entre escenarios: con saldo nulo exagera la caída de hogares, porque el envejecimiento eleva la tasa de
+jefatura; por eso el rango publicado excluye el saldo nulo y lo da en nota. Calendario con el atraso central y la reposición central.
+
+**K23 (precio de la vivienda reciente).** Robustez del criterio de precio con el valor tasado de la vivienda libre de hasta 5 años
+(MIVAU). El MIVAU no publica un corte a 2 años; se usa el de 5. Mismas provincias, mismo año (2024, tope V18) y mismo coste.
+
+**K24 (bibliografía).** Crossref consultado desde el PC del autor: 162 de 164 DOI existen. Sin cuartil Scimago (403), ninguna referencia
+pasa a VERIFICADA; las que tienen DOI comprobado se marcan «DOI verificado; cuartil no verificado».

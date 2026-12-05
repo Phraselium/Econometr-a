@@ -80,3 +80,11 @@ El autor ordenó los cinco cambios propuestos y la apertura de Madrid («Hazlo t
 - «Sin Madrid se infravalora la concentración» (politólogo 9; ambiental 8): Madrid entra en todas las cuentas (K15). Con ella, la cuota de las cinco mayores provincias en el aumento del empleo de 2019-2024 supera la mitad, y la pendiente de Gibrat ponderada de 2002-2024 es positiva.
 - El suelo de los polos (geógrafo 1-5; técnico municipal 3) se mide con datos propios del Catastro por área; el SIU y las restricciones ambientales llegan de las descargas hechas en el PC del autor (K17).
 - La revisión humana externa tiene una guía (docs/v19/revision_externa_v19.md).
+
+Integración de las descargas (V19.2, K20-K24):
+
+- Áreas oficiales del MIVAU en lugar de la aproximación: las seis mayores áreas reunieron el 69 % del aumento de la población y el 44 % del de las viviendas.
+- Capacidad neta del suelo (técnico municipal 3; geógrafo 2; promotor 4): el suelo en desarrollo del SIU da en las seis mayores áreas 1,04 viviendas pendientes por hogar nuevo (0,78 con ejecución parcial; 1,57 con más densidad), sin el atraso. 10 de 65 grandes áreas con cobertura no llegan a 1.
+- Escenarios migratorios (demógrafo 1-3): la producción que cierra a 2041 va de unas 174.000 a 275.000 viviendas al año según el escenario del INE; con saldo bajo, el triple cierra en 2036; con saldo alto, no.
+- Precio de la vivienda reciente (promotor 2; economista urbano 3): con la vivienda de hasta 5 años, 5 provincias superan 1,25 veces el coste (se añade Málaga).
+- Zonas inundables y cuartiles Scimago siguen pendientes del autor (verificación manual).

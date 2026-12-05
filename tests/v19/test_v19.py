@@ -90,3 +90,24 @@ def test_areas_sin_municipios_sellados():
     a = pd.read_csv(OUT / "p5_areas.csv")
     usable = m[~m.excluido].groupby("area").size()
     assert (a.set_index("area").municipios == usable.reindex(a.area).values).all()
+
+
+def test_escenarios_migratorios_ordenados():
+    """V19.2 (K22): más saldo migratorio, más hogares nuevos y más producción para cerrar; el central coincide con P1."""
+    m = pd.read_csv(OUT / "p6_escenarios_migratorios.csv")
+    c = m[(m.fuente == "INE 2026-2075") & (m.forma == "constante")].set_index("escenario")
+    orden = ["Saldo migratorio nulo", "Saldo migratorio bajo", "Central", "Saldo migratorio alto"]
+    assert c.loc[orden, "hogares_nuevos_2026_2040"].is_monotonic_increasing
+    assert c.loc[orden, "prod_cierre_2041"].is_monotonic_increasing
+    h = {x["id"]: x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8"))}
+    assert abs(c.loc["Central", "prod_cierre_2041"] - h["V19-P1-PROD-CIERRE-2041"]["valor"]) < 1
+
+
+def test_capacidad_siu_rango():
+    """V19.2 (K21): el rango de capacidad del SIU va de la ejecución parcial a la densidad mayor."""
+    h = {x["id"]: x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8"))}
+    s = h["V19-P5-SIU-PENDIENTES-6AREAS"]
+    assert s["min"] < s["valor"] < s["max"]
+    b = h["V19-P5-SIU-AREAS-BAJO-1"]
+    assert b["min"] <= b["valor"] <= b["max"]
+    assert sum(k.startswith("V19-P5-") for k in h) == 11

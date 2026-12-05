@@ -14,13 +14,14 @@
 
 - 2026-12-05 · V19.2 (orden del autor: «Hazlo todo»; K15-K19). Madrid abierta y registrada (docs/v19/aperturas_v6.json). src/v19/areas_suelo.py: áreas urbanas (aproximación propia hasta tener el Atlas del MIVAU), demanda frente a vivienda nueva y solares, precio por área y respuesta descriptiva de la oferta; 7 cifras V19-P5-*. Con Madrid, las cinco mayores provincias reúnen el 51 % del aumento del empleo de 2019-2024; las seis mayores áreas, el 72 % del aumento de la población de 2015-2025 y el 46 % del de las viviendas, con el 10 % de los solares. Guía de revisión humana: docs/v19/revision_externa_v19.md. Descargas oficiales en curso en el PC del autor (K17).
 
+- 2026-12-05 · V19.2, integración de las descargas (K20-K24): áreas oficiales del MIVAU (68 grandes áreas analizadas), capacidad del SIU con escenarios de densidad y ejecución, Red Natura 2000, escenarios migratorios del INE y EUROPOP2023 (P6), precio de la vivienda de hasta 5 años (P6) y verificación en Crossref (162 de 164 DOI). 54 cifras V19-* (43 + 11 P5). Resultados: seis mayores áreas, 69 % del aumento de la población y 44 % del de las viviendas; 1,04 viviendas pendientes en el SIU por hogar nuevo (0,78-1,57); producción que cierra a 2041, 174.000-275.000 al año según la migración.
+
 ## Siguiente (tareas del autor o de una sesión con acceso)
-- Integrar las descargas de data/raw/v19/ (áreas oficiales, SIU, Red Natura, zonas inundables, obra nueva, EUROPOP2023, verificación de referencias) y regenerar con `make v19`.
-- Lo pendiente del panel (sintesis.md, sección 3): veredictos de las partes II, VII y VIII; medidas fiscales de 2026 y coste público en la parte VII; tabla de efectos distributivos; ECV por quintil; escenarios migratorios del INE, Eurostat y la AIReF.
-- Cruzar el SNCZI (zonas inundables) y el SIU con el Catastro por municipio; cociente de «sector por urbanizar».
-- Verificar en Crossref y Scimago las referencias nuevas (bibliografía, entradas 19 y 23-26) y leer los originales marcados como no leídos (BdE IA 2025 cap. 2 completo, Semestre Europeo 2025-2026, OCDE Brick by Brick, FMI Article IV, Defensor del Pueblo 2026).
+- Zonas inundables (SNCZI): descargar a mano los cuatro zip de láminas de 100 años y zonas de flujo preferente en data/raw/v19/restricciones/_originales/snczi/ y ejecutar data/raw/v19/_scripts/c2_restricciones_calculo.py; luego `make v19`.
+- Cuartiles Scimago a mano en docs/v19/verificacion_referencias.csv.
+- Lo pendiente del panel (sintesis.md, sección 3): veredictos de las partes II, VII y VIII; medidas fiscales de 2026 y coste público en la parte VII; tabla de efectos distributivos; ECV por quintil; escenarios migratorios de la AIReF.
+- Leer los originales marcados como no leídos (BdE IA 2025 cap. 2 completo, Semestre Europeo 2025-2026, OCDE Brick by Brick, FMI Article IV, Defensor del Pueblo 2026).
 - Coste de construcción por provincia con una fuente oficial o colegial (sustituiría la calibración K3).
-- Decidir si se abre Madrid (muestra sellada v6) para la concentración del empleo, o si se espera a la evaluación sellada.
 
 ## Subagentes y tokens
 - V19.0: ninguno. V19.1: 14 subagentes críticos (uno por perspectiva, solo escritura en docs/v19/critica/; sin recuento de tokens disponible en la sesión).

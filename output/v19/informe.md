@@ -164,47 +164,82 @@ Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo
 | León | 125.321 | 125.536 | 0,2 | 42.013 | -0,8 | -0,8 |
 | Palencia | 19.516 | 21.674 | 11,1 | inf | 15,1 | -8,8 |
 | Zamora | 45.822 | 52.590 | 14,8 | inf | 49,1 | -7,8 |
+
+<a id="p6"></a>
+## P6. Robustez: escenarios migratorios y precio de la vivienda reciente
+
+Hogares de cada escenario: los del escenario central del INE multiplicados por la población del escenario sobre la central (el tamaño medio del hogar no cambia entre escenarios; con saldo nulo, el envejecimiento haría caer menos los hogares de lo que indica este escalado).
+
+| Fuente | Escenario | Forma | Hogares nuevos 2026-2040 | Cierre con el triple | Brecha 2041 con el triple | Brecha 2041 al ritmo actual | Producción que cierra en 2041 |
+|---|---|---|---|---|---|---|---|
+| INE 2026-2075 | Central | constante | 2.184.048 | 2038 | 0 | 2.110.000 | 224.477 |
+| INE 2026-2075 | Central | rampa | 2.184.048 | después de 2041 | 190.000 | 2.110.000 | 224.477 |
+| INE 2026-2075 | Saldo migratorio nulo | constante | -699.609 | 2029 | 0 | 0 | 32.233 |
+| INE 2026-2075 | Saldo migratorio nulo | rampa | -699.609 | 2032 | 0 | 0 | 32.233 |
+| INE 2026-2075 | Saldo migratorio bajo | constante | 1.671.890 | 2036 | 0 | 1.600.000 | 190.333 |
+| INE 2026-2075 | Saldo migratorio bajo | rampa | 1.671.890 | 2039 | 0 | 1.600.000 | 190.333 |
+| INE 2026-2075 | Saldo migratorio alto | constante | 2.696.352 | después de 2041 | 110.000 | 2.620.000 | 258.630 |
+| INE 2026-2075 | Saldo migratorio alto | rampa | 2.696.352 | después de 2041 | 700.000 | 2.620.000 | 258.630 |
+| INE 2026-2075 | Fecundidad y saldo migratorio bajos | constante | 1.429.641 | 2036 | 0 | 1.360.000 | 174.183 |
+| INE 2026-2075 | Fecundidad y saldo migratorio bajos | rampa | 1.429.641 | 2038 | 0 | 1.360.000 | 174.183 |
+| INE 2026-2075 | Fecundidad y saldo migratorio altos | constante | 2.941.833 | después de 2041 | 360.000 | 2.870.000 | 274.996 |
+| INE 2026-2075 | Fecundidad y saldo migratorio altos | rampa | 2.941.833 | después de 2041 | 940.000 | 2.870.000 | 274.996 |
+| EUROPOP2023 | BSL | constante | 2.184.048 | 2038 | 0 | 2.110.000 | 224.477 |
+| EUROPOP2023 | BSL | rampa | 2.184.048 | después de 2041 | 190.000 | 2.110.000 | 224.477 |
+| EUROPOP2023 | NMIGR | constante | 333.985 | 2032 | 0 | 260.000 | 101.139 |
+| EUROPOP2023 | NMIGR | rampa | 333.985 | 2035 | 0 | 260.000 | 101.139 |
+| EUROPOP2023 | LMIGR | constante | 1.338.322 | 2034 | 0 | 1.270.000 | 168.095 |
+| EUROPOP2023 | LMIGR | rampa | 1.338.322 | 2037 | 0 | 1.270.000 | 168.095 |
+| EUROPOP2023 | HMIGR | constante | 3.038.532 | después de 2041 | 460.000 | 2.970.000 | 281.442 |
+| EUROPOP2023 | HMIGR | rampa | 3.038.532 | después de 2041 | 1.040.000 | 2.970.000 | 281.442 |
+
+Lectura: el año en que construir deja de ser la solución depende sobre todo del saldo migratorio. Con saldo bajo, el triple cierra la brecha antes de 2041; con saldo alto, no.
+
+Precio de la vivienda reciente (libre de hasta 5 años, 2024) sobre el coste mínimo con suelo: 5 provincias por encima de 1,25 y 17 por debajo de 0,75, de 36 con dato. La vivienda reciente se tasa más cara que el conjunto; la clasificación apenas cambia.
+
 <a id="p5"></a>
 ## P5. Suelo y demanda por áreas urbanas
 
-Áreas: aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo. Madrid está abierta por orden del autor (V19.2); las otras diez provincias selladas en v6 y los municipios de bloques sellados de V15 y V16 no se leen; un área con un núcleo sellado queda fuera entera, y la tabla da la parte de la población de cada área que queda excluida. Viviendas y solares: solo territorio común (el Catastro no cubre País Vasco ni Navarra).
+Áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU). Madrid está abierta por orden del autor (V19.2); las otras diez provincias selladas en v6 y los municipios de bloques sellados de V15 y V16 no se leen; un área con un núcleo sellado queda fuera entera, y la tabla da la parte de la población de cada área que queda excluida. Viviendas y solares: solo territorio común (el Catastro no cubre País Vasco ni Navarra).
 
 | Área | Municipios | % población excluida | Población 2025 | Δ población 2015-2025 | Δ afiliados 2015-2024 | Δ viviendas 2015-2025 | Viviendas por 100 hab. nuevos | Solares 2026 | Hogares nuevos 2026-2040 | Precio/coste mínimo | Incompleta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Fuera de las áreas urbanas | 4023 | 37 | 9.633.507 | 151.828 | 393.509 | 210.130 | 138 | 1.296.246 | 389.315 | — | sí |
-| Área de Madrid | 121 | 0 | 7.004.250 | 700.607 | 898.445 | 160.605 | 23 | 99.080 | 391.295 | 1,74 | sí |
-| Área de Barcelona | 115 | 10 | 4.833.734 | 367.289 | 460.166 | 74.549 | 20 | 64.663 | 177.200 | 1,52 | sí |
-| Área de Sevilla | 12 | 24 | 1.125.744 | 16.226 | 121.489 | 21.176 | 131 | 16.640 | 29.938 | 0,93 | sí |
-| Área de València | 8 | 46 | 1.019.097 | 74.813 | 136.144 | 12.324 | 16 | 11.731 | 56.177 | 1,02 | sí |
-| Área de Málaga | 7 | 8 | 830.694 | 57.192 | 115.719 | 14.581 | 25 | 13.301 | 51.563 | 1,30 | sí |
-| Área de Alacant/Alicante | 8 | 40 | 669.014 | 61.722 | 83.912 | 12.530 | 20 | 10.776 | 50.793 | — | sí |
-| Área de Granada | 49 | 0 | 599.801 | 29.036 | 55.759 | 10.716 | 37 | 28.760 | 32.321 | — | sí |
-| Área de Coruña, A | 21 | 0 | 586.878 | 17.675 | 40.959 | 8.405 | 48 | 50.665 | 13.950 | 0,87 | no |
-| Área de Bilbao | 5 | 47 | 585.669 | 5.994 | 36.098 | — | — | — | 13.735 | 1,32 | sí |
-| Área de Tarragona | 79 | 0 | 582.563 | 56.470 | 43.859 | 8.517 | 15 | 26.313 | 50.327 | 0,79 | no |
-| Área de Vigo | 19 | 3 | 570.399 | 3.318 | 31.752 | 10.413 | 314 | 94.514 | 11.869 | 0,87 | sí |
-| Área de Valladolid | 46 | 1 | 423.235 | 9.252 | 27.199 | 7.195 | 78 | 14.641 | 10.783 | 0,77 | sí |
-| Área de Marbella | 14 | 16 | 421.396 | 57.286 | 36.285 | 13.020 | 23 | 13.743 | 26.157 | 1,52 | sí |
-| Área de Santander | 27 | 5 | 385.881 | 8.355 | 24.345 | 4.847 | 58 | 18.314 | 12.875 | 0,94 | sí |
-| Área de Córdoba | 8 | 1 | 355.458 | -4.637 | 27.297 | 13.268 | — | 7.191 | 5.801 | 0,72 | sí |
-| Área de Girona | 87 | 0 | 349.802 | 37.886 | 40.277 | 3.151 | 8 | 20.143 | 23.842 | 0,91 | no |
-| Área de Vitoria-Gasteiz | 26 | 4 | 296.151 | 18.962 | 19.158 | — | — | — | 13.173 | — | sí |
-| Área de Cádiz | 3 | 35 | 294.152 | -5.224 | 25.818 | 5.647 | — | 4.272 | 10.796 | 1,00 | sí |
-| Área de Castelló de la Plana/Castellón de la Plana | 18 | 34 | 289.844 | 23.396 | 24.879 | 1.949 | 8 | 12.717 | 22.084 | — | sí |
-| Área de Almería | 13 | 0 | 284.193 | 21.305 | 30.362 | 4.727 | 22 | 8.049 | 21.669 | 0,68 | no |
-| Área de Roquetas de Mar | 14 | 0 | 252.716 | 31.483 | 21.366 | 419 | 1 | 8.869 | 19.269 | 0,61 | no |
-| Área de Santiago de Compostela | 19 | 0 | 237.131 | 6.734 | 17.048 | 4.292 | 64 | 52.306 | 5.627 | 0,97 | no |
-| Área de Lleida | 47 | 9 | 235.895 | 10.831 | 20.330 | 3.160 | 29 | 9.472 | 10.743 | 0,57 | sí |
-| Área de Salamanca | 74 | 1 | 227.758 | 4.940 | 14.627 | 2.188 | 44 | 13.753 | 3.241 | 0,83 | sí |
+| Fuera de las grandes áreas urbanas | 4555 | 42 | 8.677.000 | 174.269 | 322.833 | 206.189 | 118 | 1.486.705 | 363.046 | — | sí |
+| Área de Madrid | 52 | 0 | 6.615.528 | 626.291 | 864.321 | 149.212 | 24 | 58.891 | 364.173 | 1,74 | no |
+| Área de Barcelona | 144 | 8 | 5.016.453 | 387.429 | 465.329 | 76.850 | 20 | 80.141 | 183.617 | 1,52 | sí |
+| Área de Sevilla | 7 | 23 | 1.032.698 | 14.423 | 120.042 | 20.278 | 141 | 12.118 | 27.464 | 0,95 | sí |
+| Área de Málaga | 7 | 5 | 1.003.444 | 80.101 | 128.337 | 20.960 | 26 | 17.002 | 62.286 | 1,31 | sí |
+| Área de Valencia | 2 | 44 | 931.720 | 65.424 | 125.087 | 11.491 | 18 | 7.529 | 51.361 | 1,04 | sí |
+| Área de Alicante - Elche | 2 | 20 | 611.778 | 55.818 | 80.719 | 11.322 | 20 | 8.670 | 46.448 | — | sí |
+| Área de Vigo - Pontevedra | 14 | 0 | 589.379 | 3.781 | 39.951 | 10.651 | 282 | 74.255 | 12.264 | 0,86 | no |
+| Área de Bilbao | 5 | 36 | 585.669 | 5.994 | 36.098 | — | — | — | 13.735 | 1,32 | sí |
+| Área de Granada | 31 | 0 | 550.974 | 27.050 | 53.790 | 10.623 | 39 | 22.294 | 29.690 | 0,98 | no |
+| Área de La Bahía De Cádiz | 4 | 21 | 507.786 | -4.466 | 40.300 | 7.873 | — | 6.989 | 18.637 | 0,86 | sí |
+| Área de A Coruña | 10 | 0 | 431.318 | 21.388 | 38.637 | 6.085 | 28 | 23.040 | 10.252 | 0,99 | no |
+| Área de Tarragona - Reus | 16 | 0 | 417.569 | 39.279 | 32.083 | 5.431 | 14 | 10.830 | 36.073 | 0,79 | no |
+| Área de Valladolid | 17 | 0 | 416.097 | 9.465 | 27.173 | 7.101 | 75 | 13.248 | 10.601 | 0,77 | no |
+| Área de Córdoba | 1 | 0 | 323.262 | -4.100 | 27.042 | 12.157 | — | 5.153 | 5.276 | 0,72 | no |
+| Área de Santander - Torrelavega | 7 | 2 | 322.316 | 4.205 | 18.494 | 3.669 | 87 | 9.720 | 10.754 | 0,94 | sí |
+| Área de Vitoria/Gasteiz | 1 | 0 | 260.699 | 16.781 | 17.039 | — | — | — | 11.695 | — | no |
+| Área de Castellón De La Plana | 3 | 27 | 242.165 | 17.690 | 22.465 | -69 | -0 | 6.304 | 18.452 | — | sí |
+| Área de Almería | 5 | 0 | 239.920 | 15.153 | 27.873 | 3.891 | 26 | 5.144 | 18.293 | 0,70 | no |
+| Área de La Costa Blanca | 8 | 12 | 222.932 | 23.737 | 16.997 | 6.916 | 29 | 9.238 | 16.926 | — | sí |
+| Área de Donostia/San Sebastián | 1 | 55 | 189.866 | 3.771 | 16.501 | — | — | — | 4.766 | — | sí |
+| Área de León | 7 | 1 | 189.719 | -4.483 | 11.278 | 2.843 | — | 15.373 | 1.164 | 0,63 | sí |
+| Área de Salamanca | 6 | 0 | 187.607 | 2.111 | 12.793 | 1.480 | 70 | 4.986 | 2.669 | 0,83 | no |
+| Área de Burgos | 2 | 0 | 179.560 | 441 | 12.818 | 3.812 | 864 | 3.560 | 5.783 | 0,78 | no |
+| Área de Albacete | 1 | 0 | 175.400 | 3.279 | 17.071 | 3.189 | 97 | 2.458 | 5.793 | 0,71 | no |
 
-Seis mayores áreas: 72,4 % del aumento de la población, 63,1 % del de los afiliados y 46,1 % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: 23 en esas áreas y 76 en el resto.
+Seis mayores áreas: 69,5 % del aumento de la población, 61,8 % del de los afiliados y 44,1 % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: 24 en esas áreas y 71 en el resto.
 Lectura: la demanda se concentra en las grandes áreas en mayor proporción que la vivienda nueva. Es una descripción, no un efecto. Fuera de las grandes áreas pesan las segundas residencias y los municipios que pierden población, que inflan las viviendas por habitante nuevo.
 Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2025 sobre la del valor tasado 2015-2024, columna viv_sobre_precio de p5_areas.csv; no es una elasticidad, porque precio y cantidad se mueven a la vez.
+Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis mayores áreas con cobertura: 1,04 (con ejecución del 75 %: 0,78; con densidad un 50 % mayor: 1,57). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.
+Red Natura 2000: 18,1 % de la superficie de las seis mayores áreas (media de áreas). Las zonas inundables (SNCZI) no se han podido restar: la descarga del MITECO exige una verificación manual.
 Detalle: p5_areas.csv y p5_municipios_area.csv.
 
 ## Límites
 
 - Diez provincias selladas no se leen; las cifras provinciales cubren 42 provincias (40 con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.
 - La proyección del INE no reacciona a los precios ni a la vivienda disponible; su caída de hogares nuevos depende sobre todo del supuesto migratorio.
-- El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada.
+- El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada (P6 lo repite con la vivienda de hasta 5 años).
 - Nada de este informe es una estimación de un efecto. Capa C4.

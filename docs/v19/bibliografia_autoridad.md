@@ -99,7 +99,7 @@ Ninguna cifra se ha completado de memoria: donde no se leyó el original, la fic
 - Informe sobre España del Semestre Europeo 2025 y 2026 (original, no la prensa).
 - *Brick by Brick* (OCDE) y el Article IV 2025 y 2026 del FMI: párrafos sobre vivienda.
 - Defensor del Pueblo (2026).
-- Comprobación en Crossref y Scimago de las referencias 19 y 23-26 (regla VERIFICADA).
+- Comprobación en Scimago (cuartil) de todas las referencias con DOI; Crossref hecho en V19.2 (abajo). Diamond (2016) y Duranton y Puga (2023) siguen sin DOI comprobado.
 
 
 ## Fuentes añadidas tras el panel crítico (V19.1, 2026-12-05)
@@ -134,3 +134,17 @@ Leídas por el panel crítico (docs/v19/critica/) salvo donde se indica. Todas N
 34. **KPMG (2025). Informe sobre la financiación del sector promotor** (noviembre de 2025). Saldo de crédito promotor de unos 25.000 millones en 2024, según el panel. *Uso:* límite de financiación (parte IV bis, apartado 6).
 
 **No leídas en el original (solo prensa), citadas con esa marca:** Pla Director Urbanístic metropolità de Barcelona (aprobación inicial, 10-02-2026; unas 220.000 viviendas hasta 2050); MIVAU, capacidad de «hasta 2,4 millones» de viviendas en 1.069 sectores (25-03-2026); Banco de España, IEF de otoño de 2026.
+
+
+## Verificación en Crossref (V19.2, 2026-12-05)
+
+Consulta hecha desde el ordenador del autor (Crossref no es accesible desde la nube): 164 DOI del proyecto (docs/literatura.md y este fichero),
+detalle en docs/v19/verificacion_referencias.csv. **162 existen en Crossref** con título, revista y año coincidentes; **2 no**:
+10.2307/4615733 (Holm 1979; ya anotado como verificación parcial en docs/literatura.md) y 10.12842/mesval_dt2022_05 (MESVAL DT 05/2022;
+ya anotado como no verificado). Scimago devolvió 403 a la consulta automática: **ningún cuartil se ha podido comprobar**.
+
+Estado que resulta para las referencias de este fichero con DOI: Glaeser y Gyourko (2018, ref. 19), Saiz (2010, ref. 21), Hsieh y Moretti
+(2019, ref. 23) y *Brick by Brick* vol. 2 (OCDE 2023, ref. 13): **DOI verificado en Crossref; cuartil no verificado**. Con la regla del
+proyecto (DOI y cuartil) ninguna pasa todavía a VERIFICADA. Pendiente del autor: anotar a mano el cuartil SJR de cada revista en la columna
+cuartil_sjr del CSV.
+

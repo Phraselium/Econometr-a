@@ -40,6 +40,8 @@ V19RAW = RAIZ / "data" / "raw" / "v19"
 UMBRAL_NUCLEO, RADIO_KM = 100_000, 25.0
 A0, A1 = 2015, 2025                       # padrón y Catastro: 1-1-2015 a 1-1-2025 (tope obra_nueva_neta_catastro = 2025)
 E0, E1 = "2015-12", "2024-12"             # afiliación: diciembre (antes de 2021 solo hay diciembre); tope anual 2025
+FUERA = "Fuera de las grandes áreas urbanas"
+DENSIDAD = {"baja": 0.75, "alta": 1.5}   # escenarios de capacidad neta: ejecución parcial del suelo previsto y densificación (K21)
 HOG_POR_HAB = None                        # se calcula: tamaño medio del hogar nacional (INE 54562, 1-1-2026)
 
 
@@ -99,14 +101,15 @@ def hogares_nuevos(m: pd.DataFrame) -> pd.Series:
 
 
 def areas_oficiales() -> tuple[pd.Series | None, str]:
-    d = V19RAW / "areas_urbanas"
-    for f in sorted(d.glob("*.csv")) if d.exists() else []:
-        t = pd.read_csv(f, dtype=str)
-        cod = next((c for c in t.columns if c.lower() in ("codigo_ine", "cod_mun", "cod_ine", "municipio_codigo")), None)
-        area = next((c for c in t.columns if "area" in c.lower() and "nombre" in c.lower()), None)
-        if cod and area:
-            return t.set_index(t[cod].str.zfill(5))[area], f"MIVAU, Atlas de las Áreas Urbanas ({f.name})"
-    return None, ""
+    """Grandes áreas urbanas (GAU) del Atlas Digital de las Áreas Urbanas del MIVAU (edición 2026), descargado en V19.2 (K17)."""
+    f = V19RAW / "areas_urbanas" / "areas_urbanas_municipio_2026.csv"
+    if not f.exists():
+        return None, ""
+    t = pd.read_csv(f, dtype=str)
+    t = t[t.tipo.str.startswith("Gran Área Urbana")]
+    nombre = t.nombre_gau.str.replace("ÁREA URBANA DE ", "", regex=False).str.replace("ÁREA URBANA ", "", regex=False).str.title()
+    return pd.Series(("Área de " + nombre).values, index=t.codigo_ine.str.zfill(5).values), \
+        "MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)"
 
 
 def _dist_km(lat0, lon0, lat1, lon1):
@@ -135,7 +138,7 @@ def areas_aproximadas(m: pd.DataFrame) -> pd.Series:
     d = _dist_km(m.lat.values[:, None], m.lon.values[:, None], la[None, :], lo[None, :])
     j = d.argmin(axis=1)
     cerca = d[np.arange(len(m)), j] <= RADIO_KM
-    return pd.Series(np.where(cerca, nombre_area[j], "Fuera de las áreas urbanas"), index=m.index)
+    return pd.Series(np.where(cerca, nombre_area[j], FUERA), index=m.index)
 
 
 def valor_tasado_mun(anio: int) -> pd.Series:
@@ -147,13 +150,13 @@ def valor_tasado_mun(anio: int) -> pd.Series:
     return t.set_index("cod_mun").municipio.map(v).rename(f"vt_{anio}").dropna()
 
 
-def opcional(familia: str, columnas: list[str]) -> pd.DataFrame | None:
-    d = V19RAW / familia
-    for f in sorted(d.glob("*.csv")) if d.exists() else []:
-        t = pd.read_csv(f, dtype={"codigo_ine": str})
-        if "codigo_ine" in t and set(columnas) <= set(t.columns):
-            return t.assign(codigo_ine=t.codigo_ine.str.zfill(5)).set_index("codigo_ine")[columnas]
-    return None
+def opcional(familia: str, columnas: dict[str, str], fichero: str) -> pd.DataFrame | None:
+    """Fichero de data/raw/v19/<familia>/ con codigo_ine, si está (descargas V19.2, K17); renombra columnas."""
+    f = V19RAW / familia / fichero
+    if not f.exists():
+        return None
+    t = pd.read_csv(f, dtype={"codigo_ine": str})
+    return t.assign(codigo_ine=t.codigo_ine.str.zfill(5)).set_index("codigo_ine")[list(columnas)].rename(columns=columnas)
 
 
 def main() -> int:
@@ -162,19 +165,22 @@ def main() -> int:
     m["hog_nuevos_2026_2040"] = hogares_nuevos(m)
     oficial, fuente_area = areas_oficiales()
     if oficial is not None:
-        m["area"] = m.index.map(oficial).fillna("Fuera de las áreas urbanas")
+        m["area"] = m.index.map(oficial).fillna(FUERA)
     else:
         m["area"] = areas_aproximadas(m)
         fuente_area = (f"aproximación propia: núcleos de {U.fmt(UMBRAL_NUCLEO)} habitantes o más, unidos si distan menos de {RADIO_KM:g} km, "
                        f"y municipios a menos de {RADIO_KM:g} km de un núcleo")
-    siu = opcional("siu", ["viviendas_previstas"])
-    res = opcional("restricciones", ["pct_natura2000", "pct_inundable_t100"])
+    siu = opcional("siu", {"munnumviv": "viviendas_previstas", "munnvivpnd": "viviendas_pendientes"}, "siu_municipio.csv")
+    res = opcional("restricciones", {"pct_natura2000": "pct_natura2000", "pct_inundable_t100": "pct_inundable_t100", "sup_km2": "sup_km2"},
+                   "restricciones_municipio.csv")
     if siu is not None:
         m = m.join(siu)
+        m["en_siu"] = m.viviendas_pendientes.notna()
     if res is not None:
         m = m.join(res)
     m["nucleo_excluido"] = m.excluido & (m.pob_1 >= UMBRAL_NUCLEO)
-    sumas = ["pob_0", "pob_1", "emp_0", "emp_1", "viv_0", "viv_1", "solares", "hog_nuevos_2026_2040"] + (["viviendas_previstas"] if siu is not None else [])
+    sumas = ["pob_0", "pob_1", "emp_0", "emp_1", "viv_0", "viv_1", "solares", "hog_nuevos_2026_2040"] + \
+        (["viviendas_previstas", "viviendas_pendientes"] if siu is not None else [])
     usable = m[~m.excluido]
     a = usable.groupby("area")[sumas].sum(min_count=1)
     a["municipios"] = usable.groupby("area").size()
@@ -185,7 +191,7 @@ def main() -> int:
     pct_foral = usable[foral].groupby("area").pob_1.sum().reindex(a.index).fillna(0) / usable.groupby("area").pob_1.sum().reindex(a.index)
     a.loc[pct_foral > 0.5, ["viv_0", "viv_1", "solares"]] = np.nan   # áreas mayoritariamente forales: sin dato de Catastro
     a["incompleta"] = a.index.isin(m[m.excluido].area.unique())
-    a = a[~a.index.isin(m[m.nucleo_excluido].area.unique()) | (a.index == "Fuera de las áreas urbanas")]   # área con un núcleo sellado: fuera entera
+    a = a[~a.index.isin(m[m.nucleo_excluido].area.unique()) | (a.index == FUERA)]   # área con un núcleo sellado: fuera entera
     a["d_pob"] = a.pob_1 - a.pob_0
     a["d_emp"] = a.emp_1 - a.emp_0
     a["d_viv"] = a.viv_1 - a.viv_0
@@ -193,11 +199,12 @@ def main() -> int:
     a["emp_por_viv_nueva"] = a.d_emp / a.d_viv.where(a.d_viv > 0)
     a["solares_por_hogar_nuevo"] = a.solares / a.hog_nuevos_2026_2040.where(a.hog_nuevos_2026_2040 > 0)
     if siu is not None:
-        a["capacidad_siu_sobre_hogares"] = a.viviendas_previstas / a.hog_nuevos_2026_2040.where(a.hog_nuevos_2026_2040 > 0)
+        a["pct_pob_en_siu"] = 100 * usable[usable.en_siu].groupby("area").pob_1.sum().reindex(a.index).fillna(0) / a.pob_1
+        a["siu_pendientes_sobre_hogares"] = a.viviendas_pendientes / a.hog_nuevos_2026_2040.where(a.hog_nuevos_2026_2040 > 0)
+        a.loc[a.pct_pob_en_siu < 80, "siu_pendientes_sobre_hogares"] = np.nan   # cobertura del SIU insuficiente en el área
     if res is not None:
-        w = usable.dropna(subset=["pct_natura2000"])
-        a["pct_natura2000_medio"] = w.groupby("area").pct_natura2000.mean()
-        a["pct_inundable_t100_medio"] = w.groupby("area").pct_inundable_t100.mean()
+        w = usable.dropna(subset=["pct_natura2000", "sup_km2"])
+        a["pct_natura2000"] = w.groupby("area").apply(lambda x: np.average(x.pct_natura2000, weights=x.sup_km2), include_groups=False)
     # precio: valor tasado de los municipios de más de 25.000 habitantes, media ponderada por población
     vt = pd.read_csv(OUT / "p1_umbral_municipal.csv", dtype={"cod_mun": str}).set_index("cod_mun")
     j = usable.join(vt[["valor_tasado", "q_central"]], how="inner")
@@ -219,7 +226,7 @@ def main() -> int:
 
     # ---- cifras
     ana = a.sum(numeric_only=True)   # territorio analizado (sin municipios excluidos); viviendas y solares, solo territorio común
-    grandes = a[a.index != "Fuera de las áreas urbanas"].head(6)
+    grandes = a[a.index != FUERA].head(6)
     resto = a[~a.index.isin(grandes.index)]
     cuota = lambda col: 100 * grandes[col].sum() / ana[col]
     com = lambda t: t[t.d_viv.notna()]
@@ -250,10 +257,32 @@ def main() -> int:
             100 * grandes.hog_nuevos_2026_2040.sum() / a.hog_nuevos_2026_2040.clip(lower=0).sum(), None, None, "%", "2026-2040", "territorio analizado", fu + ["INE 54562"],
             "juicio experto (calibración)", "sin rango", "p5", nota + "; hogares de la provincia repartidos por población municipal de 2025")
     if siu is not None:
-        c = grandes.viviendas_previstas.sum() / grandes.hog_nuevos_2026_2040.sum()
-        U.hecho("P5-SIU-CAPACIDAD-6AREAS", "Viviendas previstas en el suelo en transformación (SIU) por hogar nuevo proyectado 2026-2040, seis mayores áreas urbanas",
-                c, None, None, "viviendas por hogar", "SIU; 2026-2040", "seis áreas urbanas", fu + ["MIVAU, Sistema de Información Urbana"], "juicio experto (calibración)", "sin rango", "p5", nota)
+        fu_s = fu + ["MIVAU, Sistema de Información Urbana (datos de 26-11-2026)"]
+        g = a[(a.index != FUERA) & a.siu_pendientes_sobre_hogares.notna()]
+        g6 = grandes[grandes.siu_pendientes_sobre_hogares.notna()]
+        U.hecho("P5-SIU-PENDIENTES-6AREAS", "Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, "
+                "seis mayores áreas urbanas con cobertura del SIU de al menos el 80 % de su población",
+                g6.viviendas_pendientes.sum() / g6.hog_nuevos_2026_2040.sum(), DENSIDAD["baja"] * g6.viviendas_pendientes.sum() / g6.hog_nuevos_2026_2040.sum(),
+                DENSIDAD["alta"] * g6.viviendas_pendientes.sum() / g6.hog_nuevos_2026_2040.sum(), "cociente", "SIU 2026; 2026-2040",
+                f"{len(g6)} de las seis mayores áreas: {', '.join(g6.index)}", fu_s, "juicio experto (calibración)", "rango", "p5",
+                nota + f"; min: solo se ejecuta el {100 * DENSIDAD['baja']:.0f} % de lo previsto; max: densidad un {100 * (DENSIDAD['alta'] - 1):.0f} % mayor; sin el atraso acumulado")
+        U.hecho("P5-SIU-AREAS-BAJO-1", "Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-2040",
+                int((g.siu_pendientes_sobre_hogares < 1).sum()), int((g.siu_pendientes_sobre_hogares * DENSIDAD["alta"] < 1).sum()),
+                int((g.siu_pendientes_sobre_hogares * DENSIDAD["baja"] < 1).sum()), "áreas", "SIU 2026; 2026-2040", f"{len(g)} grandes áreas con cobertura del SIU de al menos el 80 %",
+                fu_s, "juicio experto (calibración)", "rango", "p5", nota + "; el SIU no cuenta el suelo urbano consolidado (solares y rehabilitación); "
+                f"min: densidad un {100 * (DENSIDAD['alta'] - 1):.0f} % mayor que la planeada; max: solo se ejecuta el {100 * DENSIDAD['baja']:.0f} % de lo previsto; "
+                "los hogares nuevos no incluyen el atraso acumulado")
+        U.hecho("P5-SIU-PENDIENTES-ESPANA", "Viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU, municipios analizados",
+                usable.viviendas_pendientes.sum(), None, None, "viviendas", "SIU 2026", f"{int(usable.en_siu.sum())} municipios analizados con dato en el SIU",
+                fu_s[-1:], "hecho", "sin rango", "p5", "cobertura parcial del SIU; sin las diez provincias selladas")
+    if res is not None:
+        U.hecho("P5-NATURA-6AREAS", "Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000",
+                np.average(grandes.pct_natura2000.dropna(), weights=None) if grandes.pct_natura2000.notna().any() else None, None, None, "%", "2024",
+                "seis áreas urbanas (media simple de áreas, cada una ponderada por superficie)", fu + ["MITECO, Red Natura 2000 (diciembre de 2024); IGN, límites municipales"],
+                "hecho", "sin rango", "p5", nota)
     nuevos = list(U.HECHOS)
+    _v = {h["id"]: h["valor"] for h in nuevos}
+    siu6, nat6 = _v.get("V19-P5-SIU-PENDIENTES-6AREAS"), _v.get("V19-P5-NATURA-6AREAS")
     h = [x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8")) if not x["id"].startswith("V19-P5-")]
     (OUT / "hechos.json").write_text(json.dumps(h + nuevos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
@@ -273,6 +302,12 @@ def main() -> int:
           "áreas pesan las segundas residencias y los municipios que pierden población, que inflan las viviendas por habitante nuevo.",
           "Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2025 sobre la del valor tasado 2015-2024, columna viv_sobre_precio de p5_areas.csv; "
           "no es una elasticidad, porque precio y cantidad se mueven a la vez.",
+          "Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis "
+          f"mayores áreas con cobertura: {U.fmt(siu6, 2)} (con ejecución del {100 * DENSIDAD['baja']:.0f} %: {U.fmt(siu6 * DENSIDAD['baja'], 2)}; con densidad un "
+          f"{100 * (DENSIDAD['alta'] - 1):.0f} % mayor: {U.fmt(siu6 * DENSIDAD['alta'], 2)}). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares "
+          "nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.",
+          f"Red Natura 2000: {U.fmt(nat6, 1)} % de la superficie de las seis mayores áreas (media de áreas). Las zonas inundables (SNCZI) no se han podido "
+          "restar: la descarga del MITECO exige una verificación manual.",
           "Detalle: p5_areas.csv y p5_municipios_area.csv."]
     inf = (OUT / "informe.md").read_text(encoding="utf-8")
     inf = inf.split('\n<a id="p5"></a>')[0].rstrip("\n").split("\n## Límites")[0]

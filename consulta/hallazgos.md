@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 44; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2262.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 54; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2272.
 
 ## Versión v4
 
@@ -2276,13 +2276,23 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P4-PROV-SUELO-SUBE-MAS` | Provincias no selladas en las que el precio del suelo urbano subió más que el valor tasado de la vivienda, 2014-2016 a 2022-2024 | 22 provincias | C4 | 2014-2016 a 2022-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P4-SOLARES-TOTAL` | Solares (parcelas urbanas vacantes) en 2026 en las provincias analizadas de territorio común | 2.111.815 solares | C4 | 2026 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P4-SOLARES-VAR` | Variación del número de solares (suelo urbano vacante) en las provincias analizadas de territorio común, 2012-2026 | 3,53 % | C4 | 2012-2026 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P5-CUOTA-EMP-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de los afiliados del territorio analizado, diciembre de 2015 a d… | 63,12 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P5-CUOTA-HOGARES-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en los hogares nuevos proyectados 2026-2040 (reparto municipal propio) | 50,48 % | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P5-CUOTA-POB-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, 2015-2025 | 72,41 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P5-CUOTA-SOLARES-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026) | 10,38 % | C4 | 2026 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P5-CUOTA-VIV-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territor… | 46,07 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P5-VIV-POR-100-HAB-6AREAS` | Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2015-2025 | 23,15 viviendas por 100 habitantes | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P5-VIV-POR-100-HAB-RESTO` | Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025 | 75,56 viviendas por 100 habitantes | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-CUOTA-EMP-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de los afiliados del territorio analizado, diciembre de 2015 a d… | 61,83 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-CUOTA-HOGARES-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en los hogares nuevos proyectados 2026-2040 (reparto municipal propio) | 48,68 % | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-CUOTA-POB-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, 2015-2025 | 69,47 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-CUOTA-SOLARES-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026) | 8,82 % | C4 | 2026 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-CUOTA-VIV-6AREAS` | Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territor… | 44,15 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-NATURA-6AREAS` | Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000 | 18,11 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-SIU-AREAS-BAJO-1` | Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-… | 10 áreas (7 a 13) | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-SIU-PENDIENTES-6AREAS` | Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, seis mayores… | 1,04 cociente (0,783 a 1,57) | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-SIU-PENDIENTES-ESPANA` | Viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU, municipios analizados | 4.643.998 viviendas | C4 | SIU 2026 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-VIV-POR-100-HAB-6AREAS` | Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2015-2025 | 23,6 viviendas por 100 habitantes | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-VIV-POR-100-HAB-RESTO` | Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025 | 71,42 viviendas por 100 habitantes | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-BRECHA-2041-X3-SALDO-ALTO` | Brecha que quedaría a 1-1-2041 produciendo tres veces lo actual desde 2026 con el saldo migratorio alto del INE (0 = cerrada ante… | 110.000 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-CIERRE-X3-SALDO-BAJO` | Año de cierre de la brecha central produciendo tres veces lo actual desde 2026 con el saldo migratorio bajo del INE | 2.036 año natural | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-HOGARES-2026-2040-MIGR` | Hogares nuevos 2026-2040 según el escenario de población del INE (escalado propio) | 2.180.000 hogares (1.430.000 a 2.940.000) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-PROD-CIERRE-2041-MIGR` | Producción anual constante que cerraría la brecha central a 1-1-2041 según el escenario de población del INE | 224.477 viviendas/año (174.183 a 274.996) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-PROV-Q-BAJO-075-OBRA-NUEVA` | Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años (2024) por debajo de 0,75 veces el coste mínimo con s… | 17 provincias | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA` | Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años (2024) por encima de 1,25 veces el coste mínimo con s… | 5 provincias | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 
 ## Versión v2
 

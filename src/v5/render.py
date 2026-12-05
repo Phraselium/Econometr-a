@@ -33,7 +33,8 @@ MARC = re.compile(r"\{\{([A-Za-z0-9_.+\-]+)(?::([a-z_]+))?\}\}")
 
 
 CONTEOS = {"instrumentos", "variables", "hipótesis", "CCAA", "referencias", "afirmaciones", "distritos", "documentos", "medidas", "especificaciones",
-           "series", "entidades", "tareas", "clase", "declarantes", "hechos/anio", "procedimientos/anio", "lanzamientos/anio"}
+           "series", "entidades", "tareas", "clase", "declarantes", "hechos/anio", "procedimientos/anio", "lanzamientos/anio",
+           "áreas"}   # V19.2: grandes áreas urbanas
 
 
 def muestra_rango(r) -> bool:

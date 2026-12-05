@@ -42,3 +42,5 @@ Sin red: `make v19` regenera output/v19/, las cifras V19-* de output/v5/cifras_c
 ## Lo que el autor ya sabe que falta
 
 La sección 3 de la síntesis del panel y la sección «Siguiente» de docs/v19/estado.md lo enumeran, con lo que espera datos que la nube no puede descargar.
+
+Después de V19.2 quedan dos tareas manuales: las zonas inundables del SNCZI (descarga con verificación en la web del MITECO; luego data/raw/v19/_scripts/c2_restricciones_calculo.py) y los cuartiles Scimago en docs/v19/verificacion_referencias.csv. Preguntas añadidas para los revisores: ¿es razonable el escalado de hogares por población entre escenarios migratorios (K22)? ¿Es el SIU (viviendas pendientes) la medida adecuada de capacidad del suelo en desarrollo, y son razonables los factores 0,75 y 1,5 (K21)?

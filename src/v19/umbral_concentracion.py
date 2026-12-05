@@ -306,6 +306,60 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
             "cuota_atraso_sobre": cuota_atraso_sobre}
 
 
+# =============================================================================== P6 · robustez: obra nueva y escenarios migratorios (V19.2)
+RAW19 = RAIZ / "data" / "raw" / "v19"
+F_ESC_INE = RAW19 / "escenarios_poblacion" / "ine_prop_2026_2075_total_escenarios_hasta_2050.csv"
+F_EUROPOP = RAW19 / "escenarios_poblacion" / "europop2023_ES_total_variantes_2022_2050.csv"
+F_OBRA_NUEVA = RAW19 / "obra_nueva" / "valor_tasado_largo.csv"
+ESC_MIGR = ("Central", "Saldo migratorio nulo", "Saldo migratorio bajo", "Saldo migratorio alto",
+            "Fecundidad y saldo migratorio bajos", "Fecundidad y saldo migratorio altos")
+
+
+def valor_tasado_obra_nueva(p: pd.DataFrame) -> pd.Series:
+    """Valor tasado de la vivienda libre de hasta 5 años (MIVAU; el corte publicado es 5 años, no 2), media de los cuatro trimestres."""
+    v = pd.read_csv(F_OBRA_NUEVA, dtype={"codigo_ine": str})
+    v = v[(v.serie == "vt_libre_hasta_5_anios") & (v.periodo.str[:4].astype(int) == ANIO_PRECIO)
+          & v.nivel.isin(["provincia", "ccaa_uniprovincial"])].copy()
+    v["cod_prov"] = v.codigo_ine.str.zfill(2)
+    v = v[v.cod_prov.isin(set(p.cod_prov))]
+    v = holdout.excluir_sellados_v6_salvo_abiertas(v, "cod_prov", "provincia")
+    g = v.drop_duplicates(["cod_prov", "periodo"]).groupby("cod_prov").valor.agg(["mean", "count"])
+    return g[g["count"] == 4]["mean"]
+
+
+def p6(r1: dict, nac_h: pd.Series) -> dict:
+    t = r1["prov"]
+    vn = r1["vt_nueva"]
+    t["valor_tasado_hasta_5_anios"] = t.cod_prov.map(vn)
+    t["q_central_obra_nueva"] = t.valor_tasado_hasta_5_anios / (COSTE_EJECUCION["central"] * RECARGO)
+    t["situacion_obra_nueva"] = clasificar(t.q_central_obra_nueva)
+    t.to_csv(OUT / "p1_umbral_provincial.csv", index=False)
+    # Escenarios migratorios: H_s(t) = H_c(t) · P_s(t) / P_c(t), con la población de cada escenario del INE (2026-2075)
+    e = pd.read_csv(F_ESC_INE)
+    pop = e.pivot(index="anio", columns="escenario", values="poblacion")
+    anios = [a for a in nac_h.index if a in pop.index]
+    A, R, q = r1["A"], r1["R"], r1["q_actual"]
+    filas = []
+    fuentes = [("INE 2026-2075", s, pop[s] / pop["Central"]) for s in ESC_MIGR]
+    if F_EUROPOP.exists():   # contraste: EUROPOP2023 (Eurostat), variantes migratorias relativas a la base
+        eu = pd.read_csv(F_EUROPOP).pivot(index="anio", columns="variante", values="poblacion")
+        fuentes += [("EUROPOP2023", v, eu[v] / eu["BSL"]) for v in ("BSL", "NMIGR", "LMIGR", "HMIGR")]
+    for fuente, s, ratio in fuentes:
+        hs = nac_h.loc[anios] * ratio.reindex(anios)
+        dh = incrementos(hs)
+        for forma in ("constante", "rampa"):
+            prod = q * 3 if forma == "constante" else rampa(q, q * 3, dh.index)
+            anio, tray = calendario(A["central"], dh, R, prod)
+            anio_act, tray_act = calendario(A["central"], dh, R, q)
+            filas.append({"fuente": fuente, "escenario": s, "forma": forma, "hogares_nuevos_2026_2040": float(dh.sum()),
+                          "anio_cierre_x3": anio, "brecha_2041_x3": float(tray.iloc[-1]) if anio is None else 0.0,
+                          "brecha_2041_ritmo_actual": float(tray_act.iloc[-1]) if anio_act is None else 0.0,
+                          "prod_cierre_2041": (A["central"] + dh.sum() + R * len(dh)) / len(dh)})
+    mig = pd.DataFrame(filas)
+    mig.to_csv(OUT / "p6_escenarios_migratorios.csv", index=False)
+    return {"mig": mig, "prov": t}
+
+
 # =============================================================================== P2 · concentración del empleo y la demanda
 def gibrat(epa: pd.DataFrame, a0: int, a1: int, ponderada: bool = False):
     """Crecimiento anual del empleo (%) sobre el log del empleo inicial: contraste de Gibrat (K12). Pendiente > 0: las grandes crecen más."""
@@ -528,6 +582,62 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
           "medias de tres años; el precio del suelo de la estadística depende de las pocas transacciones de cada trimestre")
 
 
+def hechos_p6(r6: dict) -> None:
+    m = r6["mig"]
+    ine = m[(m.fuente == "INE 2026-2075") & (m.forma == "constante")].set_index("escenario")
+    eu = m[(m.fuente == "EUROPOP2023") & (m.forma == "constante")].set_index("escenario")
+    rp = m[(m.fuente == "INE 2026-2075") & (m.forma == "rampa")].set_index("escenario")
+    fu = ["INE Proyección de Hogares 2026-2041 (tabla 54562)", "INE Proyecciones de Población 2026-2075 (escenarios)", "v5.1 T3 (atraso y reposición)",
+          "V17 D3 (producción 2024-2025)"]
+    met = "hogares de cada escenario = hogares del escenario central × población del escenario / población central (tamaño medio del hogar fijo)"
+    sin_nulo = ine.drop(index="Saldo migratorio nulo")
+    hecho("P6-PROD-CIERRE-2041-MIGR", "Producción anual constante que cerraría la brecha central a 1-1-2041 según el escenario de población del INE",
+          ine.loc["Central", "prod_cierre_2041"], sin_nulo.prod_cierre_2041.min(), sin_nulo.prod_cierre_2041.max(), "viviendas/año", "2026-2040", "España", fu,
+          "juicio experto (calibración)", "rango", "p6",
+          f"{met}; min-max: escenarios con saldo bajo o alto, solo o con fecundidad; con saldo migratorio nulo: {fmt(ine.loc['Saldo migratorio nulo', 'prod_cierre_2041'])}; "
+          f"EUROPOP2023 sin migración: {fmt(eu.loc['NMIGR', 'prod_cierre_2041'])}")
+    hecho("P6-HOGARES-2026-2040-MIGR", "Hogares nuevos 2026-2040 según el escenario de población del INE (escalado propio)",
+          r4(ine.loc["Central", "hogares_nuevos_2026_2040"]), r4(sin_nulo.hogares_nuevos_2026_2040.min()), r4(sin_nulo.hogares_nuevos_2026_2040.max()),
+          "hogares", "2026-2040", "España", fu[:2], "juicio experto (calibración)", "rango", "p6",
+          f"{met}; con saldo migratorio nulo: {fmt(r4(ine.loc['Saldo migratorio nulo', 'hogares_nuevos_2026_2040']))}; redondeada a decenas de millar")
+    hecho("P6-CIERRE-X3-SALDO-BAJO", "Año de cierre de la brecha central produciendo tres veces lo actual desde 2026 con el saldo migratorio bajo del INE",
+          ine.loc["Saldo migratorio bajo", "anio_cierre_x3"], None, None, "año natural", "2026-2041", "España", fu, "juicio experto (calibración)", "sin rango", "p6",
+          f"{met}; con la rampa: {anio(rp.loc['Saldo migratorio bajo', 'anio_cierre_x3'])}")
+    hecho("P6-BRECHA-2041-X3-SALDO-ALTO", "Brecha que quedaría a 1-1-2041 produciendo tres veces lo actual desde 2026 con el saldo migratorio alto del INE (0 = cerrada antes)",
+          r4(ine.loc["Saldo migratorio alto", "brecha_2041_x3"]), None, None, "viviendas", "2026-2041", "España", fu, "juicio experto (calibración)", "sin rango", "p6",
+          f"{met}; con la rampa: {fmt(r4(rp.loc['Saldo migratorio alto', 'brecha_2041_x3']))}; redondeada a decenas de millar")
+    t = r6["prov"]
+    n = int(t.q_central_obra_nueva.notna().sum())
+    fu_q = [f"MIVAU valor tasado de la vivienda libre de hasta 5 años {ANIO_PRECIO}", "UVE, IVE y APCE (2025-2026), costes de construcción", "Glaeser y Gyourko (2018)"]
+    hecho("P6-PROV-Q-SOBRE-GG-OBRA-NUEVA", f"Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años ({ANIO_PRECIO}) por encima de 1,25 veces el coste mínimo con suelo",
+          int((t.q_central_obra_nueva > UMBRAL_GG).sum()), None, None, "provincias", str(ANIO_PRECIO), f"{n} provincias analizadas con dato", fu_q,
+          "juicio experto (calibración)", "sin rango", "p6",
+          "robustez de P1-PROV-Q-SOBRE-GG con el precio de la vivienda reciente; el corte publicado por el MIVAU es 5 años, no 2: "
+          + ", ".join(t.loc[t.q_central_obra_nueva > UMBRAL_GG].sort_values("q_central_obra_nueva", ascending=False).provincia))
+    hecho("P6-PROV-Q-BAJO-075-OBRA-NUEVA", f"Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años ({ANIO_PRECIO}) por debajo de 0,75 veces el coste mínimo con suelo",
+          int((t.q_central_obra_nueva < BANDA_BAJA).sum()), None, None, "provincias", str(ANIO_PRECIO), f"{n} provincias analizadas con dato", fu_q,
+          "juicio experto (calibración)", "sin rango", "p6", "robustez de P1-PROV-Q-BAJO-075")
+
+
+def informe_p6(r6: dict) -> list[str]:
+    m = r6["mig"]
+    L = ['<a id="p6"></a>', "## P6. Robustez: escenarios migratorios y precio de la vivienda reciente", "",
+         "Hogares de cada escenario: los del escenario central del INE multiplicados por la población del escenario sobre la central (el tamaño medio del hogar "
+         "no cambia entre escenarios; con saldo nulo, el envejecimiento haría caer menos los hogares de lo que indica este escalado).", "",
+         "| Fuente | Escenario | Forma | Hogares nuevos 2026-2040 | Cierre con el triple | Brecha 2041 con el triple | Brecha 2041 al ritmo actual | Producción que cierra en 2041 |",
+         "|---|---|---|---|---|---|---|---|"]
+    for r in m.itertuples():
+        L.append(f"| {r.fuente} | {r.escenario} | {r.forma} | {fmt(r.hogares_nuevos_2026_2040)} | {anio(r.anio_cierre_x3)} | {fmt(r4(r.brecha_2041_x3))} | "
+                 f"{fmt(r4(r.brecha_2041_ritmo_actual))} | {fmt(r.prod_cierre_2041)} |")
+    t = r6["prov"]
+    L += ["", "Lectura: el año en que construir deja de ser la solución depende sobre todo del saldo migratorio. Con saldo bajo, el triple cierra la brecha antes de 2041; "
+          "con saldo alto, no.", "",
+          f"Precio de la vivienda reciente (libre de hasta 5 años, {ANIO_PRECIO}) sobre el coste mínimo con suelo: "
+          f"{int((t.q_central_obra_nueva > UMBRAL_GG).sum())} provincias por encima de 1,25 y {int((t.q_central_obra_nueva < BANDA_BAJA).sum())} por debajo de 0,75, "
+          f"de {int(t.q_central_obra_nueva.notna().sum())} con dato. La vivienda reciente se tasa más cara que el conjunto; la clasificación apenas cambia.", ""]
+    return L
+
+
 def anio(x) -> str:
     return "después de 2041" if x is None or pd.isna(x) else str(int(x))
 
@@ -539,7 +649,7 @@ def fmt(x, d=0):
     return s.replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def informe(r1: dict, r2: dict, r4_: dict) -> None:
+def informe(r1: dict, r2: dict, r4_: dict, r6: dict) -> None:
     E = ANIO_EPA
     L = ["# V19 · Cuándo deja de ser construir la solución, concentración territorial y límite del suelo (a posteriori, C4)", "",
          "Análisis a posteriori, contable y descriptivo, hecho después de ver los datos del proyecto. Capa C4. No estima efectos ni usa lenguaje causal. "
@@ -635,10 +745,11 @@ def informe(r1: dict, r2: dict, r4_: dict) -> None:
     for cod, r in r4_["tabla"].sort_values("solares_por_mil_hogares_nuevos").iterrows():
         L.append(f"| {r.provincia} | {fmt(r.solares_2012)} | {fmt(r['solares_' + r4_['a1']])} | {fmt(r.var_solares_pct, 1)} | {fmt(r.solares_por_mil_hogares_nuevos)} | "
                  f"{fmt(r.var_suelo_pct, 1)} | {fmt(r.var_valor_tasado_pct, 1)} |")
-    L += ["", "## Límites", "",
+    L += [""] + informe_p6(r6)
+    L += ["## Límites", "",
           f"- Diez provincias selladas no se leen; las cifras provinciales cubren {len(r1['prov'])} provincias ({int(r1['prov'].q_central.notna().sum())} con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.",
           "- La proyección del INE no reacciona a los precios ni a la vivienda disponible; su caída de hogares nuevos depende sobre todo del supuesto migratorio.",
-          "- El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada.",
+          "- El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada (P6 lo repite con la vivienda de hasta 5 años).",
           "- Nada de este informe es una estimación de un efecto. Capa C4."]
     (OUT / "informe.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
@@ -651,17 +762,20 @@ def main() -> int:
     epa, epa_nac = epa_anual()
     vt, vt_nac = valor_tasado(p)
     r1 = p1(p, proy, nac_h, vt, vt_nac)
+    r1["vt_nueva"] = valor_tasado_obra_nueva(p)
+    r6 = p6(r1, nac_h)
     r1["mun"] = valor_tasado_municipal(p)
     r1["mun"].to_csv(OUT / "p1_umbral_municipal.csv", index=False)
     r2 = p2(p, epa, epa_nac, proy)
     r4_ = p4(p, proy)
     construir_hechos(r1, r2, r4_)
+    hechos_p6(r6)
     (OUT / "hechos.json").write_text(json.dumps(HECHOS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    informe(r1, r2, r4_)
+    informe(r1, r2, r4_, r6)
     gb = r2["gibrat"]
     g0 = gb[(gb.ventana == f"2014-{ANIO_EPA}") & ~gb.ponderada].iloc[0]
     res = {"rama": "V19", "pregunta": "¿Cuándo deja de ser construir la solución? ¿Hay concentración del empleo y la demanda y cuándo terminaría? ¿Se agota el suelo?",
-           "capa": "C4", "datos": ["INE 54562", "INE EPA provincial", "MIVAU valor tasado", "MIVAU suelo urbano", "Catastro solares", "v5.1 T3", "V17 D3"], "N": len(p),
+           "capa": "C4", "datos": ["INE 54562", "INE proyecciones 2026-2075", "EUROPOP2023", "INE EPA provincial", "MIVAU valor tasado", "MIVAU suelo urbano", "Catastro solares", "v5.1 T3", "V17 D3"], "N": len(p),
            "metodo": "calendario contable de la brecha de stock con rampa y rejilla; coste mínimo de Glaeser y Gyourko; cuotas, disimilitud y contraste de Gibrat; solares y precio del suelo",
            "estimacion": {f"gibrat_2014_{ANIO_EPA}": g0.pendiente}, "ic95": [g0.ic95_inf, g0.ic95_sup], "p_ajustado": None,
            "nivel_evidencia": "DESCRIPTIVO (a posteriori)",

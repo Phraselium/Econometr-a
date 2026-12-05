@@ -65,13 +65,19 @@ Supuestos y límites:
 
 ## 6. Áreas urbanas (P5, K16-K18)
 
-- **Áreas:** Atlas de las Áreas Urbanas del MIVAU si está en data/raw/v19/areas_urbanas/. Si no, aproximación propia: núcleos = municipios con 100.000 habitantes o más en 2025; los núcleos a menos de 25 km entre sí (distancia entre centroides, fórmula del haversine) forman una sola área por enlace simple, con el nombre del núcleo más poblado; cada municipio va al área de su núcleo más cercano si está a menos de 25 km.
+- **Áreas:** grandes áreas urbanas del Atlas Digital de las Áreas Urbanas 2026 del MIVAU (data/raw/v19/areas_urbanas/; K20). Si falta el fichero, aproximación propia: núcleos = municipios con 100.000 habitantes o más en 2025; los núcleos a menos de 25 km entre sí (distancia entre centroides, fórmula del haversine) forman una sola área por enlace simple, con el nombre del núcleo más poblado; cada municipio va al área de su núcleo más cercano si está a menos de 25 km.
 - **Demanda:** población a 1-1-2015 y 1-1-2025 (padrón, cifras oficiales); afiliados a la Seguridad Social en diciembre de 2015 y de 2024 por municipio de la cuenta de cotización (cota inferior, celdas de menos de cinco sin dato); hogares nuevos 2026-2040 = hogares nuevos de la provincia (INE 54562) × peso del municipio en la población provincial de 2025 (juicio experto).
-- **Oferta y suelo:** unidades urbanas de uso residencial y solares del Catastro (territorio común; las áreas mayoritariamente forales quedan sin dato). Viviendas previstas en el SIU y porcentaje de superficie en Red Natura 2000 y zonas inundables cuando estén en data/raw/v19/.
+- **Oferta y suelo:** unidades urbanas de uso residencial y solares del Catastro (territorio común; las áreas mayoritariamente forales quedan sin dato).
+- **Capacidad neta (K21):** viviendas previstas pendientes en el suelo en desarrollo del SIU (MIVAU, datos de 26-11-2026) por hogar nuevo 2026-2040; solo áreas con el 80 % o más de su población en municipios del SIU; escenarios ×0,75 (ejecución parcial) y ×1,5 (densidad). Red Natura 2000 (MITECO, diciembre de 2024) en porcentaje de superficie municipal, media de áreas ponderada por superficie. Zonas inundables (SNCZI): pendientes.
 - **Precio:** valor tasado de 2024 de los municipios de más de 25.000 habitantes, medio ponderado por población. Solo se da si esos municipios suman el 40 % o más de la población del área.
 - **Respuesta de la oferta (descriptiva):** Δlog viviendas 2015-2025 / Δlog valor tasado 2015-2024. No es una elasticidad.
 - **Cuotas:** sobre el territorio analizado (sin municipios excluidos). Seis mayores áreas = las seis de más población en 2025, sin contar «Fuera de las áreas urbanas».
 
-## 7. Lo que no hace
+## 7. Robustez (P6, K22-K23)
+
+- **Escenarios migratorios:** H_s(t) = H_c(t) · P_s(t) / P_c(t), con P de los escenarios del INE 2026-2075 y, como contraste, de EUROPOP2023 (relativo a su base). Se recalculan el calendario (triple, constante y en rampa), la brecha a 2041 al ritmo actual y la producción constante que cierra en 2041. El rango publicado excluye el saldo nulo (el escalado exagera ahí la caída de hogares).
+- **Precio de la vivienda reciente:** valor tasado de la vivienda libre de hasta 5 años (MIVAU, 2024) sobre el mismo coste mínimo.
+
+## 8. Lo que no hace
 
 No estima efectos, no evalúa nada sellado, no promueve capas y no usa lenguaje causal. Las cifras van a cifras_clave con la clase «juicio experto (calibración)» cuando dependen de supuestos, «hecho» cuando son cuentas directas de datos oficiales y «OF» cuando son cifras oficiales.

@@ -136,4 +136,11 @@ notas. Se leen los DOI de `docs/v19/bibliografia_autoridad.md`, `docs/literatura
   Crossref; ya anotado así en `docs/literatura.md`) y `10.12842/mesval_dt2022_05` (Crossref 404).
 - Cuartil de Scimago: **cuartil no verificado** en todas las filas. scimagojr.com responde 403 a las consultas
   automáticas (protección del sitio), que no se eluden. Puede completarse a mano desde el navegador.
+- Tabla de Scimago (añadida el 05-12-2026): `data/raw/v19/referencias/scimagojr_2025.csv`, descargada a mano por
+  el autor con el botón «Download data» de https://www.scimagojr.com/journalrank.php y registrada por
+  `_scripts/f2_scimago_registro.py` (CSV original sin modificar, ';', 32.193 revistas, 11 MB). **Es el ranking de
+  2025, no el de 2024**: el botón sirve el año por defecto. Se guarda con su año real. Por ISSN casan 144 de los 151
+  DOI con ISSN de `verificacion_referencias.csv`. El cuartil «en el año de publicación» exige la tabla de cada año;
+  con esta solo se puede anotar el cuartil SJR de 2025, que no es el mismo dato. `cuartil_sjr` sigue como
+  «cuartil no verificado» hasta que se decida qué año usar.
 - No se ha cambiado ningún otro documento.

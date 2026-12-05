@@ -328,7 +328,14 @@ html{scroll-padding-top:64px}
 .axl{left:calc(7em + 10px + (100% - 7em - 2.6em - 20px) * var(--p))}
 table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--ln)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}
 .stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut)}}
-@media print{nav.toc{display:none}.pg{break-inside:avoid;break-after:page}}
+@page{size:297mm 210mm;margin:0}
+@media print{:root{color-scheme:light}body{background:#fff;font-size:16px;-webkit-print-color-adjust:exact;print-color-adjust:exact}nav.toc{display:none}main{padding:0}
+.cover{height:210mm;padding:30mm 18mm 0;break-after:page}.cover h1{font-size:52px}.cover p{font-size:17px}.kpis b{font-size:44px!important}.kpis span{font-size:15px}
+.pg{width:297mm;height:210mm;max-width:none;margin:0;border:0;padding:12mm 15mm 8mm;break-after:page;break-inside:avoid;overflow:hidden;display:flex;flex-direction:column}
+.pg:last-child{break-after:auto}.two{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)!important}.kl{grid-template-columns:repeat(4,minmax(0,1fr))!important}.mat{grid-template-columns:repeat(2,minmax(0,1fr))!important}.three,.cover .kpis{grid-template-columns:repeat(3,minmax(0,1fr))!important}.cover .kpis{grid-template-columns:repeat(4,minmax(0,1fr))!important}.br{grid-template-columns:minmax(0,13em) minmax(0,1fr)!important}.mk{left:calc(13em + 12px)!important;width:calc(100% - 13em - 12px)!important}.dr{grid-template-columns:8.5em minmax(0,1fr) 3em!important}.dots .band{left:calc(8.5em + 10px + (100% - 8.5em - 3em - 20px) * .375)!important;width:calc((100% - 8.5em - 3em - 20px) * .25)!important}.axl{left:calc(8.5em + 10px + (100% - 8.5em - 3em - 20px) * var(--p))!important}.stack thead{display:table-header-group!important}.stack tr{display:table-row!important}.stack td{display:table-cell!important;padding:6px 10px!important;border-bottom:1px solid var(--ln)!important}.stack td::before{content:none!important}.pg h2{font-size:28px;margin-bottom:18px}.pf{margin-top:auto;font-size:12px}.ph{font-size:13px}.ph{margin-bottom:10px}
+.so li{padding-bottom:8px}.bars{gap:9px}.bt{height:30px}.bl,.bt b{font-size:14.5px}.fig{min-height:400px}
+.dots{padding-top:14px;font-size:10.5px}.dr{height:10.4px;font-size:10.5px}.dt i{width:9px;height:9px}
+.pk h3{font-size:19px}.pk ul{font-size:15px}.pyr .gt{font-size:18px;padding:16px 20px}.cell h3{font-size:19px}.cell li{font-size:15.5px}.cell .sub{font-size:14.5px}table{font-size:15.5px}.three p{font-size:16px}th,td{padding:6px 10px}}
 """
 
 JS = """<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>"""

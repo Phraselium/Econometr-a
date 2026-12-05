@@ -74,3 +74,29 @@ cifras nuevas P4-* y P1-NECESIDAD-ACUM-2041. El cruce del SNCZI con el Catastro 
 «solo añade viviendas vacías»). La brecha de stock se presenta como condición necesaria; el criterio económico es la convergencia del
 precio al coste mínimo mercado a mercado. Lo que el panel pidió y cambia partes ya publicadas (veredictos de las partes II, VII y VIII;
 medidas fiscales de 2026; coste público) queda para el autor (docs/v19/critica/sintesis.md, sección 3).
+
+## V19.2: suelo y demanda por áreas urbanas, con Madrid (2026-12-05)
+
+**K15 (apertura de Madrid).** El autor preguntó si había que tener en cuenta el suelo donde más se demanda y si el estudio estaba al
+nivel de un informe de la OCDE o del Banco de España. Se le propusieron cinco cambios y abrir Madrid, avisándole de que abrirla gasta
+su validación sellada v6. Respondió: «Hazlo todo» (2026-12-05, 11:36 UTC). Se registra la apertura de la provincia 28 (todos los niveles)
+en docs/v19/aperturas_v6.json y en docs/v2/holdout_accesos.md con holdout.registrar_apertura_v6(); la lectura pasa por
+holdout.excluir_sellados_v6_salvo_abiertas(). Consecuencia: ningún evaluate_v6 posterior puede tratar a Madrid como fuera de muestra; las
+otras diez provincias siguen selladas. Las cuentas de Madrid que V17 dejó en blanco se toman de v5 A4 (publicado antes del sellado v6).
+Cambian de valor las cifras provinciales y de concentración de V19 (ERRATA).
+
+**K16 (áreas urbanas).** La provincia no es el mercado. Se agrega por áreas urbanas: las del Atlas de las Áreas Urbanas del MIVAU si
+están en data/raw/v19/areas_urbanas/; si no, una aproximación propia declarada (núcleos de 100.000 habitantes o más en 2025, unidos si
+distan menos de 25 km; municipios a menos de 25 km de un núcleo). Demanda: padrón 2015-2025, afiliados de diciembre de 2015 y 2024
+(cota inferior), hogares nuevos 2026-2040 del INE repartidos por la población municipal de 2025 (juicio experto). Oferta: viviendas y
+solares del Catastro (territorio común). Un área con un núcleo sellado sale entera; la tabla da la parte de la población excluida.
+
+**K17 (datos que la nube no alcanza).** El proxy del entorno de la nube bloquea mivau.gob.es, ine.es, ec.europa.eu, miteco.gob.es,
+datos.gob.es y crossref.org. Las descargas de las áreas oficiales, el SIU, Red Natura 2000 y zonas inundables, la obra nueva del
+MIVAU, EUROPOP2023 y la verificación de referencias se hacen en el PC del autor (sesión remota del 2026-12-05) y se suben a
+data/raw/v19/ con manifiesto y sha256. areas_suelo.py las usa en cuanto están; mientras, lo dice en el texto.
+
+**K18 (respuesta de la oferta).** Se publica la variación del log de las viviendas frente a la del valor tasado por área como cociente
+descriptivo. No es una elasticidad (precio y cantidad se mueven a la vez); no entra en cifras_clave.
+
+**K19 (revisión humana).** docs/v19/revision_externa_v19.md: perfiles, lecturas y preguntas para dos o tres revisores externos.

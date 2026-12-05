@@ -25,7 +25,8 @@ def test_hechos_c4_a_posteriori():
 
 
 def test_sin_provincias_selladas():
-    sel = set(holdout.provincias_selladas_v6())
+    """Ninguna provincia sellada en v6 salvo las abiertas por el autor y registradas (V19.2: Madrid)."""
+    sel = set(holdout.provincias_selladas_v6()) - set(holdout.provincias_abiertas_v6())
     for f, col in (("p1_umbral_provincial.csv", "cod_prov"), ("p1_umbral_municipal.csv", "cod_prov")):
         d = pd.read_csv(OUT / f, dtype={col: str})
         assert not set(d[col].str.zfill(2)) & sel, f
@@ -73,3 +74,19 @@ def test_en_cifras_clave():
     assert len(v) == len(h)
     assert (v.capa == "C4").all()
     assert v.origen.str.startswith("output/v19/hechos.json:").all()
+
+
+def test_apertura_madrid_registrada():
+    """V19.2: la apertura de Madrid consta en docs/v19/aperturas_v6.json y en el registro versionado de accesos."""
+    assert holdout.provincias_abiertas_v6() == ["28"]
+    assert "apertura v6 provincia 28" in (RAIZ / "docs" / "v2" / "holdout_accesos.md").read_text(encoding="utf-8")
+
+
+def test_areas_sin_municipios_sellados():
+    """V19.2: ningún municipio excluido entra en las sumas por área; las otras diez provincias selladas no aparecen."""
+    m = pd.read_csv(OUT / "p5_municipios_area.csv", dtype={"cod_mun": str, "cod_prov": str})
+    sel = set(holdout.provincias_selladas_v6()) - set(holdout.provincias_abiertas_v6())
+    assert m.loc[m.cod_prov.isin(sel), "excluido"].all()
+    a = pd.read_csv(OUT / "p5_areas.csv")
+    usable = m[~m.excluido].groupby("area").size()
+    assert (a.set_index("area").municipios == usable.reindex(a.area).values).all()

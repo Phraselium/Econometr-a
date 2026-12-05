@@ -89,7 +89,9 @@ def fuga_v6_texto(texto: str) -> bool:
     if not LEE_DATOS.search(texto):
         return False
     # V18: sellado.filtrar (src/v18/sellado.py) aplica holdout.excluir_sellados_v6 más las exclusiones de V15/V16 y el tope temporal
-    return "excluir_sellados_v6(" not in texto and "sellado.filtrar(" not in texto and not DECLARACION.search(texto)
+    # V19.2: excluir_sellados_v6_salvo_abiertas() es la misma guarda con las provincias abiertas por el autor (docs/v19/aperturas_v6.json)
+    return ("excluir_sellados_v6(" not in texto and "excluir_sellados_v6_salvo_abiertas(" not in texto and "sellado.filtrar(" not in texto
+            and not DECLARACION.search(texto))
 
 
 def fuga_v6() -> list[str]:

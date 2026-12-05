@@ -106,6 +106,7 @@ documento_final:
 # territorial; después cifras_clave, documento final y publicación (docs/v19/decisiones.md)
 v19:
 	$(PY) src/v19/umbral_concentracion.py
+	$(PY) src/v19/areas_suelo.py
 	$(PY) src/v5/cifras_clave.py
 	$(PY) src/documento_final/documento_final.py
 

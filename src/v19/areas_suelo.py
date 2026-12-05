@@ -1,0 +1,286 @@
+"""V19.2 · Suelo y demanda por áreas urbanas (ampliación a posteriori, capa C4; orden del autor del 2026-12-05: «Hazlo todo»).
+
+Pregunta: ¿hay suelo donde se concentra la demanda? La provincia no es el mercado: se trabaja por áreas urbanas, que cruzan
+límites provinciales, y se compara en cada una la demanda (población, empleo y hogares nuevos) con la oferta (viviendas
+nuevas del Catastro) y con el suelo disponible (solares del Catastro; viviendas previstas en el Sistema de Información Urbana
+y restricciones de Red Natura 2000 y zonas inundables cuando estén en data/raw/v19).
+
+Áreas: el Atlas Estadístico de las Áreas Urbanas del MIVAU (data/raw/v19/areas_urbanas/) si está en el repositorio; si no,
+una APROXIMACIÓN PROPIA declarada: núcleos = municipios con 100.000 habitantes o más en 2025; cada municipio se asigna al
+núcleo más cercano a menos de 25 km (distancia entre centroides). Se rotula en cada cifra cuál de las dos se ha usado.
+
+Sellado: municipios de provincias selladas en v6 fuera salvo las abiertas por el autor (Madrid; docs/v19/aperturas_v6.json),
+con holdout.excluir_sellados_v6_salvo_abiertas; municipios de bloques sellados de V15 y V16 fuera (sellado.mascara_v15_v16);
+cada serie hasta su tope de sellado de V18. Un área con municipios excluidos se publica con la marca «incompleta».
+
+Lee: data/base/geo/municipios.parquet; data/raw/v16/tension_social/padron_cifras_oficiales (INE, padrón); data/raw/v11/
+ss_afiliacion_municipio (Seguridad Social, afiliados por municipio, cota inferior); data/raw/catastro_urbana_municipios.csv.gz
+y data/raw/v4/catastro_solares_municipios.csv.gz (Catastro); data/raw/v5/ine_b1_t54562_proy_hogares.csv (INE);
+data/raw/mivau_valor_tasado_municipios.csv (MIVAU); opcionales en data/raw/v19/. Escribe output/v19/p5_*.csv, añade las cifras
+V19-P5-* a output/v19/hechos.json y una sección a output/v19/informe.md. Sin red; determinista.
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+RAIZ = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(RAIZ / "src"))
+sys.path.insert(0, str(RAIZ / "src" / "v19"))
+import holdout  # noqa: E402
+from v18 import sellado  # noqa: E402
+import umbral_concentracion as U  # noqa: E402
+
+OUT = RAIZ / "output" / "v19"
+V19RAW = RAIZ / "data" / "raw" / "v19"
+UMBRAL_NUCLEO, RADIO_KM = 100_000, 25.0
+A0, A1 = 2015, 2025                       # padrón y Catastro: 1-1-2015 a 1-1-2025 (tope obra_nueva_neta_catastro = 2025)
+E0, E1 = "2015-12", "2024-12"             # afiliación: diciembre (antes de 2021 solo hay diciembre); tope anual 2025
+HOG_POR_HAB = None                        # se calcula: tamaño medio del hogar nacional (INE 54562, 1-1-2026)
+
+
+def municipios() -> pd.DataFrame:
+    import shapely
+    m = pd.read_parquet(RAIZ / "data/base/geo/municipios.parquet", columns=["cod_municipio", "nombre_municipio", "geometry"])
+    g = shapely.from_wkb(m.geometry.values)
+    c = shapely.centroid(g)
+    m = pd.DataFrame({"cod_mun": m.cod_municipio.astype(str).str.zfill(5), "nombre": m.nombre_municipio,
+                      "lon": shapely.get_x(c), "lat": shapely.get_y(c)})
+    m["cod_prov"] = m.cod_mun.str[:2]
+    m["excluido"] = ~m.index.isin(holdout.excluir_sellados_v6_salvo_abiertas(m, "cod_mun", "municipio").index) | \
+        sellado.mascara_v15_v16(m.cod_mun, "municipio")
+    return m
+
+
+def padron() -> pd.DataFrame:
+    p = pd.read_csv(RAIZ / "data/raw/v16/tension_social/padron_cifras_oficiales/ine_cifras_oficiales_padron_municipio_29005.csv.gz",
+                    sep=";", dtype=str)
+    p = p[(p.Sexo == "Total") & p.Periodo.isin([str(A0), str(A1)])].copy()
+    p["cod_mun"] = p.Municipios.str[:5]
+    p["v"] = pd.to_numeric(p.Total.str.replace(".", "", regex=False), errors="coerce")
+    return p.pivot_table(index="cod_mun", columns="Periodo", values="v").rename(columns={str(A0): "pob_0", str(A1): "pob_1"})
+
+
+def afiliacion() -> pd.DataFrame:
+    a = pd.read_csv(RAIZ / "data/raw/v11/ss_afiliacion_municipio/afiliacion_municipio_mensual.csv.gz", dtype={"cod_municipio": str})
+    a = a[a.mes.isin([E0, E1])]
+    g = a.groupby(["cod_municipio", "mes"]).afiliados_suma_numerica.sum().unstack()
+    g.index = g.index.str.zfill(5)
+    return g.rename(columns={E0: "emp_0", E1: "emp_1"})
+
+
+def catastro() -> pd.DataFrame:
+    c = pd.read_csv(RAIZ / "data/raw/catastro_urbana_municipios.csv.gz", dtype={"codigo": str})
+    c = c[c.serie.str.startswith("catastro_uu_res_") & c.periodo.isin([A0, A1])]
+    v = c.pivot_table(index="codigo", columns="periodo", values="valor").rename(columns={A0: "viv_0", A1: "viv_1"})
+    v.index = v.index.str.zfill(5)
+    s = pd.read_csv(RAIZ / "data/raw/v4/catastro_solares_municipios.csv.gz", dtype={"cod_mun": str})
+    tope = int(sellado.tope("catastro_solares", "municipio", "A"))
+    s = s[s.anio == tope].set_index(s.cod_mun.str.zfill(5)[s.anio == tope])[["uu_solar"]].rename(columns={"uu_solar": "solares"})
+    return v.join(s, how="outer")
+
+
+def hogares_nuevos(m: pd.DataFrame) -> pd.Series:
+    """Hogares nuevos 2026-2040 por municipio: los de su provincia (INE 54562) repartidos por su peso en la población provincial
+    de 2025. Aproximación declarada: el INE no proyecta por municipio."""
+    h = pd.read_csv(RAIZ / "data/raw/v5/ine_b1_t54562_proy_hogares.csv")
+    h = h[h.nombre.str.endswith(". Total. ")].copy()
+    h["k"] = h.nombre.str.replace(". Total. ", "", regex=False).map(U.kn)
+    prov = pd.read_csv(RAIZ / "output/v5_1/T3/tablas/necesidad_provincial.csv", dtype={"cod_prov": str})[["cod_prov", "provincia"]]
+    prov["k"] = prov.provincia.map(U.kn)
+    h = h.merge(prov, on="k").drop_duplicates(["cod_prov", "anyo"]).pivot(index="cod_prov", columns="anyo", values="valor")
+    dh = h[2041] - h[2026]
+    peso = m.pob_1 / m.groupby("cod_prov").pob_1.transform("sum")
+    return (m.cod_prov.map(dh) * peso).rename("hog_nuevos_2026_2040")
+
+
+def areas_oficiales() -> tuple[pd.Series | None, str]:
+    d = V19RAW / "areas_urbanas"
+    for f in sorted(d.glob("*.csv")) if d.exists() else []:
+        t = pd.read_csv(f, dtype=str)
+        cod = next((c for c in t.columns if c.lower() in ("codigo_ine", "cod_mun", "cod_ine", "municipio_codigo")), None)
+        area = next((c for c in t.columns if "area" in c.lower() and "nombre" in c.lower()), None)
+        if cod and area:
+            return t.set_index(t[cod].str.zfill(5))[area], f"MIVAU, Atlas de las Áreas Urbanas ({f.name})"
+    return None, ""
+
+
+def _dist_km(lat0, lon0, lat1, lon1):
+    lat0, lon0, lat1, lon1 = map(np.radians, (lat0, lon0, lat1, lon1))
+    return 2 * 6371 * np.arcsin(np.sqrt(np.sin((lat1 - lat0) / 2) ** 2 + np.cos(lat0) * np.cos(lat1) * np.sin((lon1 - lon0) / 2) ** 2))
+
+
+def areas_aproximadas(m: pd.DataFrame) -> pd.Series:
+    """Núcleos de UMBRAL_NUCLEO habitantes o más; los núcleos a menos de RADIO_KM entre sí forman una sola área (enlace simple), que
+    toma el nombre del núcleo más poblado; cada municipio va al área de su núcleo más cercano si está a menos de RADIO_KM."""
+    nuc = m[m.pob_1 >= UMBRAL_NUCLEO].sort_values("pob_1", ascending=False)
+    la, lo = nuc.lat.values, nuc.lon.values
+    dn = _dist_km(la[:, None], lo[:, None], la[None, :], lo[None, :])
+    padre = list(range(len(nuc)))
+    def raiz(i):
+        while padre[i] != i:
+            padre[i] = padre[padre[i]]
+            i = padre[i]
+        return i
+    for i in range(len(nuc)):
+        for j in range(i + 1, len(nuc)):
+            if dn[i, j] <= RADIO_KM:
+                ri, rj = raiz(i), raiz(j)
+                padre[max(ri, rj)] = min(ri, rj)   # el índice menor es el núcleo más poblado
+    nombre_area = np.array(["Área de " + nuc.nombre.values[raiz(i)] for i in range(len(nuc))])
+    d = _dist_km(m.lat.values[:, None], m.lon.values[:, None], la[None, :], lo[None, :])
+    j = d.argmin(axis=1)
+    cerca = d[np.arange(len(m)), j] <= RADIO_KM
+    return pd.Series(np.where(cerca, nombre_area[j], "Fuera de las áreas urbanas"), index=m.index)
+
+
+def valor_tasado_mun(anio: int) -> pd.Series:
+    """Valor tasado medio de un año (cuatro trimestres) de los municipios de más de 25.000 habitantes, por código INE."""
+    t = pd.read_csv(OUT / "p1_umbral_municipal.csv", dtype={"cod_mun": str})[["cod_mun", "municipio"]]
+    v = pd.read_csv(RAIZ / "data/raw/mivau_valor_tasado_municipios.csv")
+    v = v[v.periodo.str.startswith(str(anio))].groupby("territorio").valor.agg(["mean", "count"])
+    v = v[v["count"] == 4]["mean"]
+    return t.set_index("cod_mun").municipio.map(v).rename(f"vt_{anio}").dropna()
+
+
+def opcional(familia: str, columnas: list[str]) -> pd.DataFrame | None:
+    d = V19RAW / familia
+    for f in sorted(d.glob("*.csv")) if d.exists() else []:
+        t = pd.read_csv(f, dtype={"codigo_ine": str})
+        if "codigo_ine" in t and set(columnas) <= set(t.columns):
+            return t.assign(codigo_ine=t.codigo_ine.str.zfill(5)).set_index("codigo_ine")[columnas]
+    return None
+
+
+def main() -> int:
+    m = municipios().set_index("cod_mun", drop=False)
+    m = m.join(padron()).join(afiliacion()).join(catastro())
+    m["hog_nuevos_2026_2040"] = hogares_nuevos(m)
+    oficial, fuente_area = areas_oficiales()
+    if oficial is not None:
+        m["area"] = m.index.map(oficial).fillna("Fuera de las áreas urbanas")
+    else:
+        m["area"] = areas_aproximadas(m)
+        fuente_area = (f"aproximación propia: núcleos de {U.fmt(UMBRAL_NUCLEO)} habitantes o más, unidos si distan menos de {RADIO_KM:g} km, "
+                       f"y municipios a menos de {RADIO_KM:g} km de un núcleo")
+    siu = opcional("siu", ["viviendas_previstas"])
+    res = opcional("restricciones", ["pct_natura2000", "pct_inundable_t100"])
+    if siu is not None:
+        m = m.join(siu)
+    if res is not None:
+        m = m.join(res)
+    m["nucleo_excluido"] = m.excluido & (m.pob_1 >= UMBRAL_NUCLEO)
+    sumas = ["pob_0", "pob_1", "emp_0", "emp_1", "viv_0", "viv_1", "solares", "hog_nuevos_2026_2040"] + (["viviendas_previstas"] if siu is not None else [])
+    usable = m[~m.excluido]
+    a = usable.groupby("area")[sumas].sum(min_count=1)
+    a["municipios"] = usable.groupby("area").size()
+    a["pct_pob_excluida"] = 100 * m[m.excluido].groupby("area").pob_1.sum().reindex(a.index).fillna(0) / m.groupby("area").pob_1.sum().reindex(a.index)
+    foral = usable.cod_prov.isin(["01", "20", "31", "48"])   # el Catastro de territorio común no cubre País Vasco ni Navarra
+    for c in ("viv_0", "viv_1", "solares"):
+        a[c] = usable[~foral].groupby("area")[c].sum(min_count=1).reindex(a.index)
+    pct_foral = usable[foral].groupby("area").pob_1.sum().reindex(a.index).fillna(0) / usable.groupby("area").pob_1.sum().reindex(a.index)
+    a.loc[pct_foral > 0.5, ["viv_0", "viv_1", "solares"]] = np.nan   # áreas mayoritariamente forales: sin dato de Catastro
+    a["incompleta"] = a.index.isin(m[m.excluido].area.unique())
+    a = a[~a.index.isin(m[m.nucleo_excluido].area.unique()) | (a.index == "Fuera de las áreas urbanas")]   # área con un núcleo sellado: fuera entera
+    a["d_pob"] = a.pob_1 - a.pob_0
+    a["d_emp"] = a.emp_1 - a.emp_0
+    a["d_viv"] = a.viv_1 - a.viv_0
+    a["viv_por_100_hab_nuevos"] = 100 * a.d_viv / a.d_pob.where(a.d_pob > 0)
+    a["emp_por_viv_nueva"] = a.d_emp / a.d_viv.where(a.d_viv > 0)
+    a["solares_por_hogar_nuevo"] = a.solares / a.hog_nuevos_2026_2040.where(a.hog_nuevos_2026_2040 > 0)
+    if siu is not None:
+        a["capacidad_siu_sobre_hogares"] = a.viviendas_previstas / a.hog_nuevos_2026_2040.where(a.hog_nuevos_2026_2040 > 0)
+    if res is not None:
+        w = usable.dropna(subset=["pct_natura2000"])
+        a["pct_natura2000_medio"] = w.groupby("area").pct_natura2000.mean()
+        a["pct_inundable_t100_medio"] = w.groupby("area").pct_inundable_t100.mean()
+    # precio: valor tasado de los municipios de más de 25.000 habitantes, media ponderada por población
+    vt = pd.read_csv(OUT / "p1_umbral_municipal.csv", dtype={"cod_mun": str}).set_index("cod_mun")
+    j = usable.join(vt[["valor_tasado", "q_central"]], how="inner")
+    a["valor_tasado_ponderado"] = j.groupby("area").apply(lambda x: np.average(x.valor_tasado, weights=x.pob_1), include_groups=False)
+    a["pct_pob_con_precio"] = 100 * j.groupby("area").pob_1.sum().reindex(a.index).fillna(0) / a.pob_1
+    a.loc[a.pct_pob_con_precio < 40, "valor_tasado_ponderado"] = np.nan   # sin precio si los municipios con dato no llegan al 40 % de la población
+    a["q_central"] = a.valor_tasado_ponderado / (U.COSTE_EJECUCION["central"] * U.RECARGO)
+    # respuesta de la oferta, descriptiva: variación del log de las viviendas frente a la del valor tasado, 2015-2024 (no es una elasticidad)
+    vt0 = valor_tasado_mun(2015)
+    jj = usable.join(vt[["valor_tasado"]], how="inner").join(vt0, how="inner")
+    p0 = jj.groupby("area").apply(lambda x: np.average(x.vt_2015, weights=x.pob_1), include_groups=False)
+    p1 = jj.groupby("area").apply(lambda x: np.average(x.valor_tasado, weights=x.pob_1), include_groups=False)
+    a["dlog_precio_2015_2024"] = np.log(p1 / p0).reindex(a.index).where(a.pct_pob_con_precio >= 40)
+    a["dlog_viv_2015_2025"] = np.log(a.viv_1 / a.viv_0)
+    a["viv_sobre_precio"] = a.dlog_viv_2015_2025 / a.dlog_precio_2015_2024.where(a.dlog_precio_2015_2024 > 0.05)
+    a = a.sort_values("pob_1", ascending=False)
+    a.to_csv(OUT / "p5_areas.csv", index_label="area")
+    m[["cod_mun", "nombre", "cod_prov", "area", "excluido"] + sumas].to_csv(OUT / "p5_municipios_area.csv", index=False)
+
+    # ---- cifras
+    ana = a.sum(numeric_only=True)   # territorio analizado (sin municipios excluidos); viviendas y solares, solo territorio común
+    grandes = a[a.index != "Fuera de las áreas urbanas"].head(6)
+    resto = a[~a.index.isin(grandes.index)]
+    cuota = lambda col: 100 * grandes[col].sum() / ana[col]
+    com = lambda t: t[t.d_viv.notna()]
+    viv_g = 100 * com(grandes).d_viv.sum() / com(grandes).d_pob.sum()
+    viv_r = 100 * com(resto).d_viv.sum() / com(resto).d_pob.sum()
+    fu = ["INE padrón (cifras oficiales)", "Seguridad Social, afiliados por municipio", "Catastro, estadística de bienes urbanos", fuente_area]
+    excl = 100 * m[m.excluido].pob_1.sum() / m.pob_1.sum()
+    nota = (f"áreas: {fuente_area}; seis mayores por población: {', '.join(grandes.index)}; cuotas sobre el territorio analizado, que excluye las "
+            f"provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 ({excl:.0f} % de la población de 2025)".replace(".", ",", 1)
+            .replace(",", ",", 0))
+    U.HECHOS.clear()
+    U.hecho("P5-CUOTA-POB-6AREAS", f"Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, {A0}-{A1}",
+            cuota("d_pob"), None, None, "%", f"{A0}-{A1}", "España; seis áreas urbanas", fu, "hecho", "sin rango", "p5", nota)
+    U.hecho("P5-CUOTA-EMP-6AREAS", f"Cuota de las seis mayores áreas urbanas analizadas en el aumento de los afiliados del territorio analizado, diciembre de {E0[:4]} a diciembre de {E1[:4]}",
+            cuota("d_emp"), None, None, "%", f"{E0[:4]}-{E1[:4]}", "España; seis áreas urbanas", fu, "hecho", "sin rango", "p5",
+            nota + "; afiliados por municipio de la cuenta de cotización, cota inferior (celdas de menos de cinco sin dato)")
+    U.hecho("P5-CUOTA-VIV-6AREAS", f"Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territorio común), {A0}-{A1}",
+            cuota("d_viv"), None, None, "%", f"{A0}-{A1}", "España (territorio común); seis áreas urbanas", fu, "hecho", "sin rango", "p5", nota)
+    U.hecho("P5-VIV-POR-100-HAB-6AREAS", f"Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, {A0}-{A1}",
+            viv_g, None, None, "viviendas por 100 habitantes", f"{A0}-{A1}", "seis áreas urbanas", fu, "hecho", "sin rango", "p5",
+            nota + f"; en el resto del territorio analizado: {viv_r:.0f}".replace(".", ","))
+    U.hecho("P5-VIV-POR-100-HAB-RESTO", f"Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, {A0}-{A1}",
+            viv_r, None, None, "viviendas por 100 habitantes", f"{A0}-{A1}", "resto del territorio analizado", fu, "hecho", "sin rango", "p5", nota)
+    U.hecho("P5-CUOTA-SOLARES-6AREAS", f"Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro ({int(sellado.tope('catastro_solares', 'municipio', 'A'))})",
+            100 * grandes.solares.sum() / a.solares.sum(), None, None, "%", str(sellado.tope("catastro_solares", "municipio", "A")), "territorio común analizado", fu, "hecho", "sin rango", "p5",
+            nota + "; un solar es una parcela, no una capacidad en viviendas")
+    U.hecho("P5-CUOTA-HOGARES-6AREAS", "Cuota de las seis mayores áreas urbanas analizadas en los hogares nuevos proyectados 2026-2040 (reparto municipal propio)",
+            100 * grandes.hog_nuevos_2026_2040.sum() / a.hog_nuevos_2026_2040.clip(lower=0).sum(), None, None, "%", "2026-2040", "territorio analizado", fu + ["INE 54562"],
+            "juicio experto (calibración)", "sin rango", "p5", nota + "; hogares de la provincia repartidos por población municipal de 2025")
+    if siu is not None:
+        c = grandes.viviendas_previstas.sum() / grandes.hog_nuevos_2026_2040.sum()
+        U.hecho("P5-SIU-CAPACIDAD-6AREAS", "Viviendas previstas en el suelo en transformación (SIU) por hogar nuevo proyectado 2026-2040, seis mayores áreas urbanas",
+                c, None, None, "viviendas por hogar", "SIU; 2026-2040", "seis áreas urbanas", fu + ["MIVAU, Sistema de Información Urbana"], "juicio experto (calibración)", "sin rango", "p5", nota)
+    nuevos = list(U.HECHOS)
+    h = [x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8")) if not x["id"].startswith("V19-P5-")]
+    (OUT / "hechos.json").write_text(json.dumps(h + nuevos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    # ---- informe
+    L = ["", '<a id="p5"></a>', "## P5. Suelo y demanda por áreas urbanas", "",
+         f"Áreas: {fuente_area}. Madrid está abierta por orden del autor (V19.2); las otras diez provincias selladas en v6 y los municipios de "
+         "bloques sellados de V15 y V16 no se leen; un área con un núcleo sellado queda fuera entera, y la tabla da la parte de la población de cada área que queda "
+         "excluida. Viviendas y solares: solo territorio común (el Catastro no cubre País Vasco ni Navarra).", "",
+         "| Área | Municipios | % población excluida | Población 2025 | Δ población 2015-2025 | Δ afiliados 2015-2024 | Δ viviendas 2015-2025 | Viviendas por 100 hab. nuevos | Solares 2026 | Hogares nuevos 2026-2040 | Precio/coste mínimo | Incompleta |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for n, r in a.head(25).iterrows():
+        L.append(f"| {n} | {int(r.municipios)} | {U.fmt(r.pct_pob_excluida)} | {U.fmt(r.pob_1)} | {U.fmt(r.d_pob)} | {U.fmt(r.d_emp)} | {U.fmt(r.d_viv)} | {U.fmt(r.viv_por_100_hab_nuevos)} | "
+                 f"{U.fmt(r.solares)} | {U.fmt(r.hog_nuevos_2026_2040)} | {U.fmt(r.q_central, 2)} | {'sí' if r.incompleta else 'no'} |")
+    L += ["", f"Seis mayores áreas: {U.fmt(cuota('d_pob'), 1)} % del aumento de la población, {U.fmt(cuota('d_emp'), 1)} % del de los afiliados y "
+          f"{U.fmt(cuota('d_viv'), 1)} % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: {U.fmt(viv_g)} en esas áreas y {U.fmt(viv_r)} en el resto.",
+          "Lectura: la demanda se concentra en las grandes áreas en mayor proporción que la vivienda nueva. Es una descripción, no un efecto. Fuera de las grandes "
+          "áreas pesan las segundas residencias y los municipios que pierden población, que inflan las viviendas por habitante nuevo.",
+          "Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2025 sobre la del valor tasado 2015-2024, columna viv_sobre_precio de p5_areas.csv; "
+          "no es una elasticidad, porque precio y cantidad se mueven a la vez.",
+          "Detalle: p5_areas.csv y p5_municipios_area.csv."]
+    inf = (OUT / "informe.md").read_text(encoding="utf-8")
+    inf = inf.split('\n<a id="p5"></a>')[0].rstrip("\n").split("\n## Límites")[0]
+    lim = (OUT / "informe.md").read_text(encoding="utf-8").split("\n## Límites", 1)
+    (OUT / "informe.md").write_text(inf + "\n".join(L) + "\n\n## Límites" + (lim[1] if len(lim) > 1 else "\n"), encoding="utf-8")
+    print(f"V19 P5: {len(a)} áreas ({fuente_area}); {len(nuevos)} cifras")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

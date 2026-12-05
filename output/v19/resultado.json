@@ -11,14 +11,14 @@
   "v5.1 T3",
   "V17 D3"
  ],
- "N": 41,
+ "N": 42,
  "metodo": "calendario contable de la brecha de stock con rampa y rejilla; coste mínimo de Glaeser y Gyourko; cuotas, disimilitud y contraste de Gibrat; solares y precio del suelo",
  "estimacion": {
-  "gibrat_2014_2024": 0.378893000833818
+  "gibrat_2014_2024": 0.3483951840542316
  },
  "ic95": [
-  0.20715515609404622,
-  0.5506308455735898
+  0.1996662813493293,
+  0.4971240867591339
  ],
  "p_ajustado": null,
  "nivel_evidencia": "DESCRIPTIVO (a posteriori)",
@@ -27,7 +27,6 @@
    "07",
    "22",
    "26",
-   "28",
    "30",
    "31",
    "33",
@@ -35,6 +34,9 @@
    "38",
    "44",
    "50"
+  ],
+  "provincias_abiertas_v6": [
+   "28"
   ],
   "anio_epa": 2024,
   "anio_precio": 2024,

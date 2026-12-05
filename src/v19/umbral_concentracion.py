@@ -98,12 +98,17 @@ def r4(x):
 
 # =============================================================================== lecturas
 def provincias() -> pd.DataFrame:
-    """Necesidad v5.1 y déficit V17 por provincia, sin las selladas v6."""
+    """Necesidad v5.1 y déficit V17 por provincia, sin las selladas v6 salvo las abiertas por el autor (Madrid, V19.2)."""
     n = pd.read_csv(RAIZ / "output/v5_1/T3/tablas/necesidad_provincial.csv", dtype={"cod_prov": str})
     d = pd.read_csv(RAIZ / "output/v17/d3/deficit_provincial_concentracion.csv", dtype={"cod_prov": str})
     d = d[["cod_prov", "delta_hogares", "altas_libres", "altas_protegidas", "deficit_bajas0"]]
+    abiertas = holdout.provincias_abiertas_v6()
+    if abiertas:   # V19.2: las provincias abiertas por el autor no tienen detalle en V17; se toma de v5 A4 (publicado antes del sellado v6)
+        a4 = pd.read_csv(RAIZ / "output/v5/A4/tablas/A4_deficit_provincial_ECP_MIVAU.csv", dtype={"cod_prov": str})
+        a4 = a4[(a4.periodo == "2021-2025") & a4.cod_prov.isin(abiertas)][d.columns]
+        d = pd.concat([d[~d.cod_prov.isin(abiertas)], a4])
     p = n.merge(d, on="cod_prov", how="left")
-    p = holdout.excluir_sellados_v6(p, "cod_prov", "provincia").copy()
+    p = holdout.excluir_sellados_v6_salvo_abiertas(p, "cod_prov", "provincia").copy()
     p["k"] = p.provincia.map(kn)
     p["produccion_anual"] = (p.altas_libres + p.altas_protegidas) / 5.0   # altas 2021-2025 (V17), media anual
     return p
@@ -117,7 +122,7 @@ def proyeccion_hogares(p: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
     h = h[h.k.isin(set(p.k))].drop_duplicates(["k", "anyo"])
     m = h.pivot(index="k", columns="anyo", values="valor")
     m = m.merge(p[["k", "cod_prov"]], left_index=True, right_on="k").set_index("cod_prov").drop(columns="k")
-    m = holdout.excluir_sellados_v6(m.reset_index(), "cod_prov", "provincia").set_index("cod_prov")
+    m = holdout.excluir_sellados_v6_salvo_abiertas(m.reset_index(), "cod_prov", "provincia").set_index("cod_prov")
     assert len(m) == len(p), "cruce de la proyección de hogares incompleto"
     return m, nac
 
@@ -130,7 +135,7 @@ def epa_anual() -> tuple[pd.DataFrame, pd.Series]:
     e = e[e.anio <= ANIO_EPA]
     nac = e[e.nivel == "nacional"].groupby("anio").valor.agg(["mean", "count"])
     nac = nac[nac["count"] == 4]["mean"]
-    pr = holdout.excluir_sellados_v6(e[e.nivel == "provincia"], "codigo", "provincia")
+    pr = holdout.excluir_sellados_v6_salvo_abiertas(e[e.nivel == "provincia"], "codigo", "provincia")
     g = pr.groupby(["codigo", "anio"]).valor.agg(["mean", "count"]).reset_index()
     g = g[g["count"] == 4].pivot(index="codigo", columns="anio", values="mean")
     return g, nac
@@ -164,7 +169,7 @@ def valor_tasado_municipal(p: pd.DataFrame) -> pd.DataFrame:
     m["km"] = m.territorio.map(kn)
     m = m.merge(codigos_municipio(), on=["cod_prov", "km"], how="left")
     sin_codigo = int(m.drop_duplicates("territorio").cod_mun.isna().sum())
-    m = holdout.excluir_sellados_v6(m[m.cod_mun.notna()], "cod_prov", "provincia")
+    m = holdout.excluir_sellados_v6_salvo_abiertas(m[m.cod_mun.notna()], "cod_prov", "provincia")
     antes = m.cod_mun.nunique()
     m = m[~sellado.mascara_v15_v16(m.cod_mun, "municipio")]
     g = m.groupby(["cod_prov", "cod_mun", "territorio"]).valor.agg(["mean", "count"]).reset_index()
@@ -184,7 +189,7 @@ def valor_tasado(p: pd.DataFrame, anios: tuple[int, ...] = (ANIO_PRECIO,)) -> tu
     v["k"] = v.territorio.map(kn)
     v = v.merge(p[["k", "cod_prov"]], on="k")
     v = v[(v.nivel == "provincia") | ~v.cod_prov.isin(v.loc[v.nivel == "provincia", "cod_prov"])]
-    v = holdout.excluir_sellados_v6(v, "cod_prov", "provincia")
+    v = holdout.excluir_sellados_v6_salvo_abiertas(v, "cod_prov", "provincia")
     g = v.groupby("cod_prov").valor.agg(["mean", "count"])
     return g[g["count"] == 4 * len(anios)]["mean"], nac
 
@@ -314,7 +319,7 @@ def p2(p: pd.DataFrame, epa: pd.DataFrame, epa_nac: pd.Series, proy: pd.DataFram
     anios = [a for a in epa.columns if a >= 2002]
     sh = epa[anios].div(epa_nac[anios], axis=1) * 100    # cuota sobre el empleo nacional (52 provincias)
     nombres = p.set_index("cod_prov").provincia
-    orden = epa[2014].sort_values(ascending=False).index   # provincias no selladas por empleo en 2014
+    orden = epa[2014].sort_values(ascending=False).index   # provincias analizadas por empleo en 2014
     top5 = orden[:5]
     cuota_top5 = sh.loc[top5].sum()
     E = ANIO_EPA
@@ -372,7 +377,9 @@ def p4(p: pd.DataFrame, proy: pd.DataFrame) -> dict:
     c = pd.read_csv(RAIZ / "data/raw/v4/catastro_solares_municipios.csv.gz", dtype={"cod_mun": str})
     c["anio"] = c.anio.astype(str)
     c["cod_mun"] = c.cod_mun.str.zfill(5)
+    abiertas = c[c.cod_mun.str[:2].isin(holdout.provincias_abiertas_v6()) & (c.anio <= sellado.tope("catastro_solares", "municipio", "A"))]
     c = sellado.filtrar(c, "cod_mun", "municipio", "anio", "catastro_solares", "A")   # v6, V15, V16 y tope
+    c = pd.concat([c, abiertas[~sellado.mascara_v15_v16(abiertas.cod_mun, "municipio")]])   # V19.2: provincias abiertas
     c["cod_prov"] = c.cod_mun.str[:2]
     sol = c.groupby(["cod_prov", "anio"]).uu_solar.sum().unstack()
     a0, a1 = "2012", str(ANIO_SOLARES)
@@ -389,7 +396,7 @@ def p4(p: pd.DataFrame, proy: pd.DataFrame) -> dict:
     s["a"] = s.periodo.str[:4].astype(int)
     s["k"] = s.territorio.map(kn).replace({"guipuzcoa": "gipuzkoa", "vizcaya": "bizkaia", "alava": "araba"})
     s = s.merge(p[["k", "cod_prov"]], on="k")
-    s = holdout.excluir_sellados_v6(s, "cod_prov", "provincia")
+    s = holdout.excluir_sellados_v6_salvo_abiertas(s, "cod_prov", "provincia")
     (i0, f0), (i1, f1) = VENTANA_SUELO
     su0 = s[s.a.between(i0, f0)].groupby("cod_prov").valor.mean()
     su1 = s[s.a.between(i1, f1)].groupby("cod_prov").valor.mean()
@@ -448,25 +455,25 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
     t = r1["prov"]
     n = len(t)
     hecho("P1-PROV-FLUJO-NO-CUBIERTO", "Provincias no selladas cuya producción 2021-2025 no cubre ni los hogares nuevos de 2026-2030 más la reposición",
-          int((~t.flujo_cubierto_hoy).sum()), None, None, "provincias", "2026-2030", f"{n} provincias no selladas", fu_p, "cota", "sin rango", "p1")
+          int((~t.flujo_cubierto_hoy).sum()), None, None, "provincias", "2026-2030", f"{n} provincias analizadas", fu_p, "cota", "sin rango", "p1")
     hecho("P1-PROV-SIN-CIERRE-ACTUAL", "Provincias no selladas con atraso que no lo cierran antes de 2041 al ritmo de producción actual",
-          int(t.cierre_ritmo_actual.isna().sum()), None, None, "provincias", "2026-2041", f"{n} provincias no selladas", fu_p, "juicio experto (calibración)", "sin rango", "p1")
+          int(t.cierre_ritmo_actual.isna().sum()), None, None, "provincias", "2026-2041", f"{n} provincias analizadas", fu_p, "juicio experto (calibración)", "sin rango", "p1")
     hecho("P1-PROV-SIN-CIERRE-X2", "Provincias no selladas que no cierran el atraso antes de 2041 produciendo el doble",
-          int(t.cierre_x2.isna().sum()), None, None, "provincias", "2026-2041", f"{n} provincias no selladas", fu_p, "juicio experto (calibración)", "sin rango", "p1")
+          int(t.cierre_x2.isna().sum()), None, None, "provincias", "2026-2041", f"{n} provincias analizadas", fu_p, "juicio experto (calibración)", "sin rango", "p1")
     fu_q = [f"MIVAU valor tasado de la vivienda libre {ANIO_PRECIO}", "UVE, IVE y APCE (2025-2026), costes de construcción", "Glaeser y Gyourko (2018)"]
     nq = int(t.q_central.notna().sum())
     hecho("P1-PROV-Q-BAJO-075", f"Provincias no selladas con valor tasado {ANIO_PRECIO} por debajo de 0,75 veces el coste mínimo de producción con suelo (coste central)",
           int((t.q_central < BANDA_BAJA).sum()), int((t.q_bajo < BANDA_BAJA).sum()), int((t.q_alto < BANDA_BAJA).sum()), "provincias", str(ANIO_PRECIO),
-          f"{nq} provincias no selladas con dato", fu_q, "juicio experto (calibración)", "rango", "p1",
+          f"{nq} provincias analizadas con dato", fu_q, "juicio experto (calibración)", "rango", "p1",
           f"min: construcción 1.100 €/m²; max: 1.645 €/m²; con costes blandos (+15 %): {int((t.q_central_con_blandos < BANDA_BAJA).sum())}")
     hecho("P1-PROV-Q-SOBRE-GG", f"Provincias no selladas con valor tasado {ANIO_PRECIO} por encima de 1,25 veces el coste mínimo de producción con suelo (coste central)",
           int((t.q_central > UMBRAL_GG).sum()), int((t.q_alto > UMBRAL_GG).sum()), int((t.q_bajo > UMBRAL_GG).sum()), "provincias", str(ANIO_PRECIO),
-          f"{nq} provincias no selladas con dato", fu_q, "juicio experto (calibración)", "rango", "p1", "min: coste alto; max: coste bajo")
-    hecho("P1-ATRASO-CUOTA-Q-BAJO", "Parte del atraso de las provincias no selladas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (coste central)",
-          r1["cuota_atraso_bajo"], None, None, "%", str(ANIO_PRECIO), f"{nq} provincias no selladas con dato", fu_q + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "sin rango", "p1",
+          f"{nq} provincias analizadas con dato", fu_q, "juicio experto (calibración)", "rango", "p1", "min: coste alto; max: coste bajo")
+    hecho("P1-ATRASO-CUOTA-Q-BAJO", "Parte del atraso de las provincias analizadas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (coste central)",
+          r1["cuota_atraso_bajo"], None, None, "%", str(ANIO_PRECIO), f"{nq} provincias analizadas con dato", fu_q + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "sin rango", "p1",
           f"en provincias por encima de 1,25: {r1['cuota_atraso_sobre']:.1f} %".replace(".", ","))
     mu = r1["mun"]
-    hecho("P1-MUN-Q-SOBRE-GG", f"Municipios de más de 25.000 habitantes (provincias no selladas, sin bloques sellados de V15 y V16) con valor tasado {ANIO_PRECIO} por encima de 1,25 veces el coste mínimo (coste central)",
+    hecho("P1-MUN-Q-SOBRE-GG", f"Municipios de más de 25.000 habitantes (provincias analizadas, sin bloques sellados de V15 y V16) con valor tasado {ANIO_PRECIO} por encima de 1,25 veces el coste mínimo (coste central)",
           int((mu.q_central > UMBRAL_GG).sum()), int((mu.q_alto > UMBRAL_GG).sum()), int((mu.q_bajo > UMBRAL_GG).sum()), "municipios", str(ANIO_PRECIO),
           f"{len(mu)} municipios con dato", ["MIVAU valor tasado, municipios de más de 25.000 habitantes"] + fu_q[1:],
           "juicio experto (calibración)", "rango", "p1", "min: coste alto; max: coste bajo")
@@ -481,42 +488,42 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
     E = ANIO_EPA
     conc = r2["conc"].set_index("periodo")
     for per in ("2002-2007", "2014-2019", f"2019-{E}"):
-        hecho(f"P2-CUOTA-TOP5-CREC-{per}", f"Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, {per}",
-              conc.loc[per, "cuota_top5_del_crec_nacional"], None, None, "%", per, "España; cinco provincias no selladas", fu_e, "hecho", "sin rango", "p2",
+        hecho(f"P2-CUOTA-TOP5-CREC-{per}", f"Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, {per}",
+              conc.loc[per, "cuota_top5_del_crec_nacional"], None, None, "%", per, "España; cinco provincias analizadas", fu_e, "hecho", "sin rango", "p2",
               f"cuota de esas provincias en el empleo al inicio: {conc.loc[per, 'cuota_top5_del_empleo_inicial']:.1f} %; "
               f"con tres provincias, {conc.loc[per, 'cuota_top3_del_crec_nacional']:.1f} %; con diez, {conc.loc[per, 'cuota_top10_del_crec_nacional']:.1f} %".replace(".", ","))
     ct = r2["cuota_top5"]
-    hecho("P2-CUOTA-TOP5-EMPLEO", "Cuota del empleo nacional de las cinco provincias no selladas con más empleo", ct.loc[E], ct.loc[2014], ct.loc[2007],
-          "%", f"{E} (min = 2014; max = 2007)", "España; cinco provincias no selladas", fu_e, "hecho", "referencias", "p2")
+    hecho("P2-CUOTA-TOP5-EMPLEO", "Cuota del empleo nacional de las cinco provincias analizadas con más empleo", ct.loc[E], ct.loc[2014], ct.loc[2007],
+          "%", f"{E} (min = 2014; max = 2007)", "España; cinco provincias analizadas", fu_e, "hecho", "referencias", "p2")
     gb = r2["gibrat"].set_index(["ventana", "ponderada"])
     for ventana in (f"2014-{E}", f"2002-{E}", "2007-2019"):
         x = gb.loc[(ventana, False)]
         w = gb.loc[(ventana, True)]
         hecho(f"P2-GIBRAT-{ventana}", f"Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), {ventana}; positiva = las grandes crecen más",
-              x.pendiente, x.ic95_inf, x.ic95_sup, "pp de crecimiento anual por log", ventana, f"{r2['n']} provincias no selladas", fu_e,
+              x.pendiente, x.ic95_inf, x.ic95_sup, "pp de crecimiento anual por log", ventana, f"{r2['n']} provincias analizadas", fu_e,
               "asociación", "rango", "p2", f"MCO, errores HC3, IC95; ponderada por el empleo inicial: {w.pendiente:.2f} (IC95 {w.ic95_inf:.2f} a {w.ic95_sup:.2f})".replace(".", ","))
     d = r2["disim"]
     hecho("P2-DISIMILITUD-EMPLEO-VIVIENDA", f"Índice de disimilitud entre el reparto provincial del empleo nuevo (2021-{E}) y el de la vivienda nueva (2021-2025)",
-          d["empleo_vs_vivienda"], None, None, "% (parte que habría que reubicar)", f"2021-{E}", f"{r2['n']} provincias no selladas",
+          d["empleo_vs_vivienda"], None, None, "% (parte que habría que reubicar)", f"2021-{E}", f"{r2['n']} provincias analizadas",
           fu_e + ["V17 D3 (altas 2021-2025)"], "hecho", "sin rango", "p2", "sin referencia de ruido muestral de la EPA")
     hecho("P2-DISIMILITUD-HOGARES-VIVIENDA", "Índice de disimilitud entre el reparto provincial de los hogares nuevos y el de la vivienda nueva, 2021-2025",
-          d["hogares_vs_vivienda"], None, None, "% (parte que habría que reubicar)", "2021-2025", f"{r2['n']} provincias no selladas",
+          d["hogares_vs_vivienda"], None, None, "% (parte que habría que reubicar)", "2021-2025", f"{r2['n']} provincias analizadas",
           ["V17 D3 (hogares y altas 2021-2025)"], "hecho", "sin rango", "p2")
     cd = r2["cuota_def"]
-    hecho("P2-CUOTA-HOGARES-TOP5-DEFICIT", "Cuota de los hogares nuevos proyectados en las cinco provincias no selladas con más déficit",
+    hecho("P2-CUOTA-HOGARES-TOP5-DEFICIT", "Cuota de los hogares nuevos proyectados en las cinco provincias analizadas con más déficit",
           cd["2026-2030"], cd["2036-2040"], r2["cuota_def_actual"], "%", "2026-2030 (min = 2036-2040; max = observado 2021-2025)",
-          "41 provincias no selladas", ["INE Proyección de Hogares 2026-2041 (tabla 54562)", "V17 D3"], "juicio experto (calibración)", "referencias", "p2",
+          f"{len(r1['prov'])} provincias analizadas", ["INE Proyección de Hogares 2026-2041 (tabla 54562)", "V17 D3"], "juicio experto (calibración)", "referencias", "p2",
           "la proyección del INE reparte la inmigración con las cuotas de 2021-2024 fijas: la persistencia es en parte un supuesto del método")
     fu_s = ["Catastro, solares por municipio (territorio común)", "INE Proyección de Hogares 2026-2041 (tabla 54562)"]
-    hecho("P4-SOLARES-VAR", f"Variación del número de solares (suelo urbano vacante) en las provincias no selladas de territorio común, 2012-{r4_['a1']}",
-          r4_["var_solares_nac"], None, None, "%", f"2012-{r4_['a1']}", f"{r4_['n_solares']} provincias no selladas de territorio común", fu_s[:1], "hecho", "sin rango", "p4",
+    hecho("P4-SOLARES-VAR", f"Variación del número de solares (suelo urbano vacante) en las provincias analizadas de territorio común, 2012-{r4_['a1']}",
+          r4_["var_solares_nac"], None, None, "%", f"2012-{r4_['a1']}", f"{r4_['n_solares']} provincias analizadas de territorio común", fu_s[:1], "hecho", "sin rango", "p4",
           "sin municipios de bloques sellados de V15 y V16; un solar es una parcela, no un número de viviendas")
-    hecho("P4-SOLARES-TOTAL", f"Solares (parcelas urbanas vacantes) en {r4_['a1']} en las provincias no selladas de territorio común",
-          r4_["solares_total"], None, None, "solares", r4_["a1"], f"{r4_['n_solares']} provincias no selladas de territorio común", fu_s[:1], "hecho", "sin rango", "p4",
+    hecho("P4-SOLARES-TOTAL", f"Solares (parcelas urbanas vacantes) en {r4_['a1']} en las provincias analizadas de territorio común",
+          r4_["solares_total"], None, None, "solares", r4_["a1"], f"{r4_['n_solares']} provincias analizadas de territorio común", fu_s[:1], "hecho", "sin rango", "p4",
           "sin municipios de bloques sellados de V15 y V16; incluye parcelas pequeñas y de municipios sin demanda; no es una capacidad en viviendas")
     (i0, f0), (i1, f1) = VENTANA_SUELO
     hecho("P4-PROV-SUELO-SUBE-MAS", f"Provincias no selladas en las que el precio del suelo urbano subió más que el valor tasado de la vivienda, {i0}-{f0} a {i1}-{f1}",
-          r4_["n_suelo_sube_mas"], None, None, "provincias", f"{i0}-{f0} a {i1}-{f1}", f"{r4_['n_suelo']} provincias no selladas con dato",
+          r4_["n_suelo_sube_mas"], None, None, "provincias", f"{i0}-{f0} a {i1}-{f1}", f"{r4_['n_suelo']} provincias analizadas con dato",
           ["MIVAU, precio medio del suelo urbano", "MIVAU valor tasado de la vivienda libre"], "juicio experto (calibración)", "sin rango", "p4",
           "medias de tres años; el precio del suelo de la estadística depende de las pocas transacciones de cada trimestre")
 
@@ -536,7 +543,8 @@ def informe(r1: dict, r2: dict, r4_: dict) -> None:
     E = ANIO_EPA
     L = ["# V19 · Cuándo deja de ser construir la solución, concentración territorial y límite del suelo (a posteriori, C4)", "",
          "Análisis a posteriori, contable y descriptivo, hecho después de ver los datos del proyecto. Capa C4. No estima efectos ni usa lenguaje causal. "
-         "Las 11 provincias selladas en v6 (entre ellas Madrid) no se leen por debajo del nivel nacional (holdout.excluir_sellados_v6). "
+         "Provincias analizadas: las no selladas en v6 más Madrid, abierta por orden del autor (V19.2; docs/v19/aperturas_v6.json). Las otras diez "
+         "selladas no se leen por debajo del nivel nacional (holdout.excluir_sellados_v6_salvo_abiertas). "
          f"Revisión V19.1 tras el panel crítico (docs/v19/critica/sintesis.md): EPA y valor tasado hasta {ANIO_PRECIO} (topes de sellado de V18); "
          "municipios de bloques sellados de V15 y V16 fuera.", "",
          '<a id="p1"></a>', "## P1. ¿Cuándo dejaría de ser construir la solución?", "",
@@ -583,12 +591,12 @@ def informe(r1: dict, r2: dict, r4_: dict) -> None:
         L.append(f"| {r.provincia} | {fmt(r.atraso_central)} | {fmt(r.produccion_anual_2021_2025)} | {fmt(r.hogares_nuevos_2026_2030)} | {c(r.cierre_ritmo_actual)} | "
                  f"{c(r.cierre_x2)} | {fmt(r.valor_tasado)} | {fmt(r.q_central, 2)} | {r.situacion} |")
     mu = r1["mun"]
-    L += ["", f"Municipios de más de 25.000 habitantes con dato (provincias no selladas, cruzados por código INE; {mu.attrs['fuera_v15_v16']} fuera por "
+    L += ["", f"Municipios de más de 25.000 habitantes con dato (provincias analizadas, cruzados por código INE; {mu.attrs['fuera_v15_v16']} fuera por "
           f"estar en bloques sellados de V15 o V16 y {mu.attrs['sin_codigo']} sin código): {len(mu)}. " +
           "; ".join(f"{k}: {v}" for k, v in mu.situacion.value_counts().items()) + ". Detalle en p1_umbral_municipal.csv.",
           f"Parte del atraso provincial en provincias por debajo de 0,75: {fmt(r1['cuota_atraso_bajo'], 1)} %; en provincias por encima de 1,25: {fmt(r1['cuota_atraso_sobre'], 1)} %."]
     L += ["", '<a id="p2"></a>', "## P2. ¿Hay concentración del empleo y de la demanda?", "",
-          f"Cinco provincias no selladas con más empleo en 2014: {', '.join(r2['top5'])}. Madrid está sellada y no entra en estas cuentas.", "",
+          f"Cinco provincias analizadas con más empleo en 2014: {', '.join(r2['top5'])}. Madrid, abierta en V19.2, entra en estas cuentas.", "",
           "| Periodo | Aumento del empleo nacional (miles) | De ello, en las cinco (miles) | Cuota del aumento, cinco (%) | Tres (%) | Diez (%) | Cuota de las cinco en el empleo al inicio (%) |",
           "|---|---|---|---|---|---|---|"]
     for r in r2["conc"].itertuples():
@@ -609,18 +617,18 @@ def informe(r1: dict, r2: dict, r4_: dict) -> None:
           f"{fmt(r2['disim']['empleo_vs_vivienda'], 1)} %; hogares nuevos frente a vivienda nueva, {fmt(r2['disim']['hogares_vs_vivienda'], 1)} %; "
           f"empleo nuevo frente a hogares nuevos, {fmt(r2['disim']['empleo_vs_hogares'], 1)} %. Sin referencia de ruido muestral.", "",
           '<a id="p3"></a>', "## P3. ¿Cuándo terminaría el desequilibrio?", "",
-          f"Cinco provincias no selladas con más déficit 2021-2025: {', '.join(r2['top5_def'])}. Su cuota en los hogares nuevos fue del "
+          f"Cinco provincias analizadas con más déficit 2021-2025: {', '.join(r2['top5_def'])}. Su cuota en los hogares nuevos fue del "
           f"{fmt(r2['cuota_def_actual'], 1)} % en 2021-2025; el INE la proyecta en " +
           ", ".join(f"{fmt(v, 1)} % en {k}" for k, v in r2["cuota_def"].items()) + ". El INE reparte la inmigración futura con las cuotas provinciales de "
           "2021-2024 y las mantiene: la persistencia de la concentración en la proyección es en parte un supuesto del método, no un resultado.", "",
           "Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende de dónde se cree el empleo, del transporte y del suelo.", "",
           '<a id="p4"></a>', "## P4. ¿Se agota el suelo?", "",
           f"Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: {fmt(r1['prod_cierre'][2041] * 15)}.",
-          f"Solares (parcelas urbanas vacantes) en las provincias no selladas de territorio común: {fmt(r4_['var_solares_nac'], 1)} % entre 2012 y {r4_['a1']}. "
+          f"Solares (parcelas urbanas vacantes) en las provincias analizadas de territorio común: {fmt(r4_['var_solares_nac'], 1)} % entre 2012 y {r4_['a1']}. "
           f"Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial {fmt(r4_['solares_por_mil_mediana'])} "
           f"(percentiles 10 y 90: {fmt(r4_['solares_por_mil_q'][0])} y {fmt(r4_['solares_por_mil_q'][1])}). Un solar es una parcela, no un número de viviendas.",
           f"Precio del suelo urbano frente al valor tasado ({VENTANA_SUELO[0][0]}-{VENTANA_SUELO[0][1]} a {VENTANA_SUELO[1][0]}-{VENTANA_SUELO[1][1]}): "
-          f"el suelo subió más que la vivienda en {r4_['n_suelo_sube_mas']} de {r4_['n_suelo']} provincias no selladas con dato. Es la señal económica de escasez "
+          f"el suelo subió más que la vivienda en {r4_['n_suelo_sube_mas']} de {r4_['n_suelo']} provincias analizadas con dato. Es la señal económica de escasez "
           "de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.", "",
           "| Provincia | Solares 2012 | Solares " + r4_["a1"] + " | Variación (%) | Solares por mil hogares nuevos | Suelo, variación (%) | Valor tasado, variación (%) |",
           "|---|---|---|---|---|---|---|"]
@@ -628,7 +636,7 @@ def informe(r1: dict, r2: dict, r4_: dict) -> None:
         L.append(f"| {r.provincia} | {fmt(r.solares_2012)} | {fmt(r['solares_' + r4_['a1']])} | {fmt(r.var_solares_pct, 1)} | {fmt(r.solares_por_mil_hogares_nuevos)} | "
                  f"{fmt(r.var_suelo_pct, 1)} | {fmt(r.var_valor_tasado_pct, 1)} |")
     L += ["", "## Límites", "",
-          "- Madrid y las otras diez provincias selladas no se leen; las cifras provinciales cubren 41 provincias (39 con dato de precio). Los totales nacionales sí las incluyen.",
+          f"- Diez provincias selladas no se leen; las cifras provinciales cubren {len(r1['prov'])} provincias ({int(r1['prov'].q_central.notna().sum())} con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.",
           "- La proyección del INE no reacciona a los precios ni a la vivienda disponible; su caída de hogares nuevos depende sobre todo del supuesto migratorio.",
           "- El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada.",
           "- Nada de este informe es una estimación de un efecto. Capa C4."]
@@ -657,7 +665,8 @@ def main() -> int:
            "metodo": "calendario contable de la brecha de stock con rampa y rejilla; coste mínimo de Glaeser y Gyourko; cuotas, disimilitud y contraste de Gibrat; solares y precio del suelo",
            "estimacion": {f"gibrat_2014_{ANIO_EPA}": g0.pendiente}, "ic95": [g0.ic95_inf, g0.ic95_sup], "p_ajustado": None,
            "nivel_evidencia": "DESCRIPTIVO (a posteriori)",
-           "diagnosticos": {"provincias_selladas_excluidas": sorted(holdout.provincias_selladas_v6()), "anio_epa": ANIO_EPA, "anio_precio": ANIO_PRECIO,
+           "diagnosticos": {"provincias_selladas_excluidas": sorted(set(holdout.provincias_selladas_v6()) - set(holdout.provincias_abiertas_v6())),
+                            "provincias_abiertas_v6": holdout.provincias_abiertas_v6(), "anio_epa": ANIO_EPA, "anio_precio": ANIO_PRECIO,
                             "municipios_fuera_v15_v16": r1["mun"].attrs["fuera_v15_v16"]},
            "fuera_muestra": None, "notas": "a posteriori; capa C4; sin lenguaje causal; revisión V19.1 tras el panel crítico"}
     (OUT / "resultado.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=float) + "\n", encoding="utf-8")

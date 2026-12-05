@@ -71,3 +71,12 @@ La regla para decidir no ha sido quién lo dice ni cuántos lo dicen, sino si el
 2. El criterio económico es el precio frente al coste mínimo, mercado a mercado. Con el valor tasado medio de 2024, solo unas pocas provincias lo superan con holgura, y la mitad del atraso está donde el precio queda por debajo de 0,75 veces el coste: allí la producción a precio de mercado no es el instrumento.
 3. El suelo no se agota a escala nacional. Escasea en los polos y lo que limita es el planeamiento, la gestión, el plazo y, en el litoral, el agua y la inundabilidad.
 4. La concentración del empleo sube en las expansiones y baja en las recesiones; no hay tendencia de largo plazo distinguible del ciclo, y no hay fecha de fin.
+
+## 6. Después de la síntesis (V19.2, 2026-12-05)
+
+El autor ordenó los cinco cambios propuestos y la apertura de Madrid («Hazlo todo»). Con ello:
+
+- «La provincia no es el mercado de trabajo» (economista urbano 5; geógrafo 6) pasa de pendiente a hecho: sección 5 bis y P5, por áreas urbanas.
+- «Sin Madrid se infravalora la concentración» (politólogo 9; ambiental 8): Madrid entra en todas las cuentas (K15). Con ella, la cuota de las cinco mayores provincias en el aumento del empleo de 2019-2024 supera la mitad, y la pendiente de Gibrat ponderada de 2002-2024 es positiva.
+- El suelo de los polos (geógrafo 1-5; técnico municipal 3) se mide con datos propios del Catastro por área; el SIU y las restricciones ambientales llegan de las descargas hechas en el PC del autor (K17).
+- La revisión humana externa tiene una guía (docs/v19/revision_externa_v19.md).

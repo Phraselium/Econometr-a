@@ -1,6 +1,6 @@
 # V19 · Cuándo deja de ser construir la solución, concentración territorial y límite del suelo (a posteriori, C4)
 
-Análisis a posteriori, contable y descriptivo, hecho después de ver los datos del proyecto. Capa C4. No estima efectos ni usa lenguaje causal. Las 11 provincias selladas en v6 (entre ellas Madrid) no se leen por debajo del nivel nacional (holdout.excluir_sellados_v6). Revisión V19.1 tras el panel crítico (docs/v19/critica/sintesis.md): EPA y valor tasado hasta 2024 (topes de sellado de V18); municipios de bloques sellados de V15 y V16 fuera.
+Análisis a posteriori, contable y descriptivo, hecho después de ver los datos del proyecto. Capa C4. No estima efectos ni usa lenguaje causal. Provincias analizadas: las no selladas en v6 más Madrid, abierta por orden del autor (V19.2; docs/v19/aperturas_v6.json). Las otras diez selladas no se leen por debajo del nivel nacional (holdout.excluir_sellados_v6_salvo_abiertas). Revisión V19.1 tras el panel crítico (docs/v19/critica/sintesis.md): EPA y valor tasado hasta 2024 (topes de sellado de V18); municipios de bloques sellados de V15 y V16 fuera.
 
 <a id="p1"></a>
 ## P1. ¿Cuándo dejaría de ser construir la solución?
@@ -37,6 +37,7 @@ Producción anual constante que cierra la brecha central: a 1-1-2031, 427.571; a
 
 | Provincia | Atraso central | Producción/año 2021-2025 | Hogares nuevos 2026-2030 | Cierre al ritmo actual | Cierre x2 | Valor tasado (€/m²) | Precio/coste mínimo (central) | Situación |
 |---|---|---|---|---|---|---|---|---|
+| Madrid | 159.032 | 19.262 | 187.269 | después de 2041 | 2040 | 3.240 | 1,61 | por encima del coste (1,25-2) |
 | Barcelona | 132.749 | 9.665 | 113.931 | después de 2041 | después de 2041 | 2.693 | 1,34 | por encima del coste (1,25-2) |
 | Valencia/València | 85.623 | 3.772 | 70.667 | después de 2041 | después de 2041 | 1.504 | 0,75 | claramente por debajo del coste (< 0,75) |
 | Alicante/Alacant | 68.166 | 4.815 | 71.262 | después de 2041 | después de 2041 | 1.596 | 0,79 | en torno al coste (0,75-1,25) |
@@ -79,39 +80,39 @@ Producción anual constante que cierra la brecha central: a 1-1-2031, 427.571; a
 | Zamora | 1.395 | 152 | -116 | 2034 | 2030 | 826 | 0,41 | claramente por debajo del coste (< 0,75) |
 | Soria | 517 | 457 | 1.259 | 2028 | 2026 | 962 | 0,48 | claramente por debajo del coste (< 0,75) |
 
-Municipios de más de 25.000 habitantes con dato (provincias no selladas, cruzados por código INE; 43 fuera por estar en bloques sellados de V15 o V16 y 21 sin código): 159. claramente por debajo del coste (< 0,75): 79; en torno al coste (0,75-1,25): 62; por encima del coste (1,25-2): 16; muy por encima del coste (> 2): 2. Detalle en p1_umbral_municipal.csv.
-Parte del atraso provincial en provincias por debajo de 0,75: 51,1 %; en provincias por encima de 1,25: 21,5 %.
+Municipios de más de 25.000 habitantes con dato (provincias analizadas, cruzados por código INE; 43 fuera por estar en bloques sellados de V15 o V16 y 21 sin código): 187. claramente por debajo del coste (< 0,75): 79; en torno al coste (0,75-1,25): 79; por encima del coste (1,25-2): 25; muy por encima del coste (> 2): 4. Detalle en p1_umbral_municipal.csv.
+Parte del atraso provincial en provincias por debajo de 0,75: 42,0 %; en provincias por encima de 1,25: 35,5 %.
 
 <a id="p2"></a>
 ## P2. ¿Hay concentración del empleo y de la demanda?
 
-Cinco provincias no selladas con más empleo en 2014: Barcelona, Valencia/València, Alicante/Alacant, Sevilla, Málaga. Madrid está sellada y no entra en estas cuentas.
+Cinco provincias analizadas con más empleo en 2014: Madrid, Barcelona, Valencia/València, Alicante/Alacant, Sevilla. Madrid, abierta en V19.2, entra en estas cuentas.
 
 | Periodo | Aumento del empleo nacional (miles) | De ello, en las cinco (miles) | Cuota del aumento, cinco (%) | Tres (%) | Diez (%) | Cuota de las cinco en el empleo al inicio (%) |
 |---|---|---|---|---|---|---|
-| 2002-2007 | 3.789,8 | 1.151,1 | 30,4 | 22,3 | 40,5 | 28,9 |
-| 2014-2019 | 2.435,1 | 789,5 | 32,4 | 23,4 | 41,7 | 28,8 |
-| 2019-2024 | 1.874,6 | 719,4 | 38,4 | 28,4 | 47,0 | 29,2 |
-| 2014-2024 | 4.309,7 | 1.508,9 | 35,0 | 25,6 | 44,0 | 28,8 |
+| 2002-2007 | 3.789,8 | 1.575,1 | 41,6 | 33,5 | 53,6 | 41,2 |
+| 2014-2019 | 2.435,1 | 1.063,0 | 43,7 | 34,3 | 56,3 | 41,3 |
+| 2019-2024 | 1.874,6 | 955,8 | 51,0 | 43,2 | 63,2 | 41,6 |
+| 2014-2024 | 4.309,7 | 2.018,8 | 46,8 | 38,2 | 59,3 | 41,3 |
 
-Cuota de esas cinco en el empleo nacional: 28,9 % en 2002, 29,2 % en 2007, 28,8 % en 2014 y 30,0 % en 2024. Sube en las expansiones y baja en las recesiones.
+Cuota de esas cinco en el empleo nacional: 41,2 % en 2002, 41,3 % en 2007, 41,3 % en 2014 y 42,4 % en 2024. Sube en las expansiones y baja en las recesiones.
 
 Contraste de Gibrat (crecimiento anual del empleo sobre el log del empleo inicial; MCO y MCP ponderados por el empleo inicial, errores HC3). Pendiente positiva: las provincias con más empleo crecen más. La pendiente cambia con la ventana y el error de muestreo de la EPA en el empleo inicial la sesga hacia valores negativos.
 
 | Ventana | Pendiente (MCO) | IC95 | Pendiente ponderada | IC95 |
 |---|---|---|---|---|
-| 2002-2007 | 0,449 | -0,060 a 0,957 | 0,081 | -0,494 a 0,656 |
-| 2007-2019 | -0,142 | -0,456 a 0,171 | 0,067 | -0,037 a 0,171 |
-| 2014-2019 | 0,320 | 0,044 a 0,595 | 0,225 | -0,342 a 0,793 |
-| 2014-2024 | 0,379 | 0,207 a 0,551 | 0,333 | -0,165 a 0,831 |
-| 2002-2024 | 0,109 | -0,065 a 0,284 | 0,154 | -0,049 a 0,356 |
+| 2002-2007 | 0,395 | -0,049 a 0,840 | 0,076 | -0,156 a 0,308 |
+| 2007-2019 | -0,097 | -0,384 a 0,190 | 0,121 | -0,014 a 0,256 |
+| 2014-2019 | 0,288 | 0,055 a 0,520 | 0,159 | -0,031 a 0,348 |
+| 2014-2024 | 0,348 | 0,200 a 0,497 | 0,250 | 0,058 a 0,442 |
+| 2002-2024 | 0,119 | -0,032 a 0,271 | 0,163 | 0,065 a 0,261 |
 
-Índice de disimilitud (parte del total que habría que reubicar para igualar los repartos): empleo nuevo 2021-2024 frente a vivienda nueva 2021-2025, 16,6 %; hogares nuevos frente a vivienda nueva, 15,0 %; empleo nuevo frente a hogares nuevos, 16,3 %. Sin referencia de ruido muestral.
+Índice de disimilitud (parte del total que habría que reubicar para igualar los repartos): empleo nuevo 2021-2024 frente a vivienda nueva 2021-2025, 15,7 %; hogares nuevos frente a vivienda nueva, 14,6 %; empleo nuevo frente a hogares nuevos, 13,2 %. Sin referencia de ruido muestral.
 
 <a id="p3"></a>
 ## P3. ¿Cuándo terminaría el desequilibrio?
 
-Cinco provincias no selladas con más déficit 2021-2025: Barcelona, Valencia/València, Alicante/Alacant, Tarragona, Málaga. Su cuota en los hogares nuevos fue del 48,5 % en 2021-2025; el INE la proyecta en 52,1 % en 2026-2030, 50,6 % en 2031-2035, 50,3 % en 2036-2040. El INE reparte la inmigración futura con las cuotas provinciales de 2021-2024 y las mantiene: la persistencia de la concentración en la proyección es en parte un supuesto del método, no un resultado.
+Cinco provincias analizadas con más déficit 2021-2025: Madrid, Barcelona, Valencia/València, Alicante/Alacant, Tarragona. Su cuota en los hogares nuevos fue del 53,1 % en 2021-2025; el INE la proyecta en 56,5 % en 2026-2030, 55,3 % en 2031-2035, 54,8 % en 2036-2040. El INE reparte la inmigración futura con las cuotas provinciales de 2021-2024 y las mantiene: la persistencia de la concentración en la proyección es en parte un supuesto del método, no un resultado.
 
 Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende de dónde se cree el empleo, del transporte y del suelo.
 
@@ -119,11 +120,12 @@ Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende d
 ## P4. ¿Se agota el suelo?
 
 Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: 3.367.153.
-Solares (parcelas urbanas vacantes) en las provincias no selladas de territorio común: 4,6 % entre 2012 y 2026. Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial 1.795 (percentiles 10 y 90: 418 y 21.401). Un solar es una parcela, no un número de viviendas.
-Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo subió más que la vivienda en 22 de 35 provincias no selladas con dato. Es la señal económica de escasez de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.
+Solares (parcelas urbanas vacantes) en las provincias analizadas de territorio común: 3,5 % entre 2012 y 2026. Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial 1.632 (percentiles 10 y 90: 400 y 21.317). Un solar es una parcela, no un número de viviendas.
+Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo subió más que la vivienda en 22 de 35 provincias analizadas con dato. Es la señal económica de escasez de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.
 
 | Provincia | Solares 2012 | Solares 2026 | Variación (%) | Solares por mil hogares nuevos | Suelo, variación (%) | Valor tasado, variación (%) |
 |---|---|---|---|---|---|---|
+| Madrid | 116.827 | 99.820 | -14,6 | 254 | — | 45,8 |
 | Melilla | 747 | 941 | 26,0 | 312 | — | — |
 | Alicante/Alacant | 60.439 | 50.650 | -16,2 | 329 | 36,5 | 22,4 |
 | Málaga | 44.470 | 41.159 | -7,4 | 370 | 31,6 | 46,9 |
@@ -162,10 +164,47 @@ Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo
 | León | 125.321 | 125.536 | 0,2 | 42.013 | -0,8 | -0,8 |
 | Palencia | 19.516 | 21.674 | 11,1 | inf | 15,1 | -8,8 |
 | Zamora | 45.822 | 52.590 | 14,8 | inf | 49,1 | -7,8 |
+<a id="p5"></a>
+## P5. Suelo y demanda por áreas urbanas
+
+Áreas: aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo. Madrid está abierta por orden del autor (V19.2); las otras diez provincias selladas en v6 y los municipios de bloques sellados de V15 y V16 no se leen; un área con un núcleo sellado queda fuera entera, y la tabla da la parte de la población de cada área que queda excluida. Viviendas y solares: solo territorio común (el Catastro no cubre País Vasco ni Navarra).
+
+| Área | Municipios | % población excluida | Población 2025 | Δ población 2015-2025 | Δ afiliados 2015-2024 | Δ viviendas 2015-2025 | Viviendas por 100 hab. nuevos | Solares 2026 | Hogares nuevos 2026-2040 | Precio/coste mínimo | Incompleta |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Fuera de las áreas urbanas | 4023 | 37 | 9.633.507 | 151.828 | 393.509 | 210.130 | 138 | 1.296.246 | 389.315 | — | sí |
+| Área de Madrid | 121 | 0 | 7.004.250 | 700.607 | 898.445 | 160.605 | 23 | 99.080 | 391.295 | 1,74 | sí |
+| Área de Barcelona | 115 | 10 | 4.833.734 | 367.289 | 460.166 | 74.549 | 20 | 64.663 | 177.200 | 1,52 | sí |
+| Área de Sevilla | 12 | 24 | 1.125.744 | 16.226 | 121.489 | 21.176 | 131 | 16.640 | 29.938 | 0,93 | sí |
+| Área de València | 8 | 46 | 1.019.097 | 74.813 | 136.144 | 12.324 | 16 | 11.731 | 56.177 | 1,02 | sí |
+| Área de Málaga | 7 | 8 | 830.694 | 57.192 | 115.719 | 14.581 | 25 | 13.301 | 51.563 | 1,30 | sí |
+| Área de Alacant/Alicante | 8 | 40 | 669.014 | 61.722 | 83.912 | 12.530 | 20 | 10.776 | 50.793 | — | sí |
+| Área de Granada | 49 | 0 | 599.801 | 29.036 | 55.759 | 10.716 | 37 | 28.760 | 32.321 | — | sí |
+| Área de Coruña, A | 21 | 0 | 586.878 | 17.675 | 40.959 | 8.405 | 48 | 50.665 | 13.950 | 0,87 | no |
+| Área de Bilbao | 5 | 47 | 585.669 | 5.994 | 36.098 | — | — | — | 13.735 | 1,32 | sí |
+| Área de Tarragona | 79 | 0 | 582.563 | 56.470 | 43.859 | 8.517 | 15 | 26.313 | 50.327 | 0,79 | no |
+| Área de Vigo | 19 | 3 | 570.399 | 3.318 | 31.752 | 10.413 | 314 | 94.514 | 11.869 | 0,87 | sí |
+| Área de Valladolid | 46 | 1 | 423.235 | 9.252 | 27.199 | 7.195 | 78 | 14.641 | 10.783 | 0,77 | sí |
+| Área de Marbella | 14 | 16 | 421.396 | 57.286 | 36.285 | 13.020 | 23 | 13.743 | 26.157 | 1,52 | sí |
+| Área de Santander | 27 | 5 | 385.881 | 8.355 | 24.345 | 4.847 | 58 | 18.314 | 12.875 | 0,94 | sí |
+| Área de Córdoba | 8 | 1 | 355.458 | -4.637 | 27.297 | 13.268 | — | 7.191 | 5.801 | 0,72 | sí |
+| Área de Girona | 87 | 0 | 349.802 | 37.886 | 40.277 | 3.151 | 8 | 20.143 | 23.842 | 0,91 | no |
+| Área de Vitoria-Gasteiz | 26 | 4 | 296.151 | 18.962 | 19.158 | — | — | — | 13.173 | — | sí |
+| Área de Cádiz | 3 | 35 | 294.152 | -5.224 | 25.818 | 5.647 | — | 4.272 | 10.796 | 1,00 | sí |
+| Área de Castelló de la Plana/Castellón de la Plana | 18 | 34 | 289.844 | 23.396 | 24.879 | 1.949 | 8 | 12.717 | 22.084 | — | sí |
+| Área de Almería | 13 | 0 | 284.193 | 21.305 | 30.362 | 4.727 | 22 | 8.049 | 21.669 | 0,68 | no |
+| Área de Roquetas de Mar | 14 | 0 | 252.716 | 31.483 | 21.366 | 419 | 1 | 8.869 | 19.269 | 0,61 | no |
+| Área de Santiago de Compostela | 19 | 0 | 237.131 | 6.734 | 17.048 | 4.292 | 64 | 52.306 | 5.627 | 0,97 | no |
+| Área de Lleida | 47 | 9 | 235.895 | 10.831 | 20.330 | 3.160 | 29 | 9.472 | 10.743 | 0,57 | sí |
+| Área de Salamanca | 74 | 1 | 227.758 | 4.940 | 14.627 | 2.188 | 44 | 13.753 | 3.241 | 0,83 | sí |
+
+Seis mayores áreas: 72,4 % del aumento de la población, 63,1 % del de los afiliados y 46,1 % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: 23 en esas áreas y 76 en el resto.
+Lectura: la demanda se concentra en las grandes áreas en mayor proporción que la vivienda nueva. Es una descripción, no un efecto. Fuera de las grandes áreas pesan las segundas residencias y los municipios que pierden población, que inflan las viviendas por habitante nuevo.
+Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2025 sobre la del valor tasado 2015-2024, columna viv_sobre_precio de p5_areas.csv; no es una elasticidad, porque precio y cantidad se mueven a la vez.
+Detalle: p5_areas.csv y p5_municipios_area.csv.
 
 ## Límites
 
-- Madrid y las otras diez provincias selladas no se leen; las cifras provinciales cubren 41 provincias (39 con dato de precio). Los totales nacionales sí las incluyen.
+- Diez provincias selladas no se leen; las cifras provinciales cubren 42 provincias (40 con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.
 - La proyección del INE no reacciona a los precios ni a la vivienda disponible; su caída de hogares nuevos depende sobre todo del supuesto migratorio.
 - El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada.
 - Nada de este informe es una estimación de un efecto. Capa C4.

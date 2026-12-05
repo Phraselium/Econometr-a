@@ -1,6 +1,6 @@
 <!-- Generado por `make publicacion` desde docs/v19/metodologia.md. No editar a mano: se regenera y un test lo comprueba. -->
 
-# V19 · Metodología de la parte IV bis (revisión V19.1, 2026-12-05)
+# V19 · Metodología de la parte IV bis (revisiones V19.1 y V19.2, 2026-12-05)
 
 Ampliación a posteriori, capa C4: contable y descriptiva, sin estimación de efectos ni pre-registro. Código: src/v19/umbral_concentracion.py (`make v19`). Salidas: output/v19/. Decisiones: docs/v19/decisiones.md (K1-K14). Crítica y síntesis: docs/v19/critica/.
 
@@ -18,7 +18,7 @@ Ampliación a posteriori, capa C4: contable y descriptiva, sin estimación de ef
 | Solares por municipio | data/raw/v4/catastro_solares_municipios.csv.gz | 2026 | sellado.filtrar(..., "catastro_solares", "A") |
 | Códigos de municipio | data/raw/ine_diccionario_municipios_2026.xlsx | — | Cruce del fichero municipal por código INE (regla V7) |
 
-- Provincias selladas v6 (07, 22, 26, 28, 30, 31, 33, 35, 38, 44 y 50): fuera de toda tabla provincial (holdout.excluir_sellados_v6). Los totales nacionales las incluyen.
+- Provincias selladas v6 (07, 22, 26, 30, 31, 33, 35, 38, 44 y 50): fuera de toda tabla provincial, municipal y de áreas. Madrid (28) se abrió por orden del autor (V19.2, K15): se lee con holdout.excluir_sellados_v6_salvo_abiertas y la apertura consta en docs/v19/aperturas_v6.json y docs/v2/holdout_accesos.md. Los totales nacionales incluyen todas.
 - Municipios de bloques sellados de V15 y V16: fuera (sellado.mascara_v15_v16). 43 municipios de más de 25.000 habitantes salen por esta regla y 21 quedan sin código INE (nombre no casado).
 - Los solares del Catastro no cubren el País Vasco ni Navarra (territorio foral).
 
@@ -65,6 +65,15 @@ Supuestos y límites:
 - **Límite económico:** variación del precio medio del suelo urbano (MIVAU) frente a la del valor tasado, entre las medias de 2014-2016 y 2022-2024. Si el suelo sube más, crece la parte del suelo en el precio, que es la señal de escasez económica. La estadística de suelo descansa en pocas transacciones.
 - **Límites de gestión, plazo, agua e inundabilidad:** documentales (CNMC 2026; Ley de Aguas, art. 25.4; SNCZI). No se miden.
 
-## 6. Lo que no hace
+## 6. Áreas urbanas (P5, K16-K18)
+
+- **Áreas:** Atlas de las Áreas Urbanas del MIVAU si está en data/raw/v19/areas_urbanas/. Si no, aproximación propia: núcleos = municipios con 100.000 habitantes o más en 2025; los núcleos a menos de 25 km entre sí (distancia entre centroides, fórmula del haversine) forman una sola área por enlace simple, con el nombre del núcleo más poblado; cada municipio va al área de su núcleo más cercano si está a menos de 25 km.
+- **Demanda:** población a 1-1-2015 y 1-1-2025 (padrón, cifras oficiales); afiliados a la Seguridad Social en diciembre de 2015 y de 2024 por municipio de la cuenta de cotización (cota inferior, celdas de menos de cinco sin dato); hogares nuevos 2026-2040 = hogares nuevos de la provincia (INE 54562) × peso del municipio en la población provincial de 2025 (juicio experto).
+- **Oferta y suelo:** unidades urbanas de uso residencial y solares del Catastro (territorio común; las áreas mayoritariamente forales quedan sin dato). Viviendas previstas en el SIU y porcentaje de superficie en Red Natura 2000 y zonas inundables cuando estén en data/raw/v19/.
+- **Precio:** valor tasado de 2024 de los municipios de más de 25.000 habitantes, medio ponderado por población. Solo se da si esos municipios suman el 40 % o más de la población del área.
+- **Respuesta de la oferta (descriptiva):** Δlog viviendas 2015-2025 / Δlog valor tasado 2015-2024. No es una elasticidad.
+- **Cuotas:** sobre el territorio analizado (sin municipios excluidos). Seis mayores áreas = las seis de más población en 2025, sin contar «Fuera de las áreas urbanas».
+
+## 7. Lo que no hace
 
 No estima efectos, no evalúa nada sellado, no promueve capas y no usa lenguaje causal. Las cifras van a cifras_clave con la clase «juicio experto (calibración)» cuando dependen de supuestos, «hecho» cuando son cuentas directas de datos oficiales y «OF» cuando son cifras oficiales.

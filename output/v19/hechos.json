@@ -315,12 +315,12 @@
  {
   "id": "V19-P1-PROV-FLUJO-NO-CUBIERTO",
   "indicador": "Provincias no selladas cuya producción 2021-2025 no cubre ni los hogares nuevos de 2026-2030 más la reposición",
-  "valor": 37.0,
+  "valor": 38.0,
   "min": null,
   "max": null,
   "unidad": "provincias",
   "periodo": "2026-2030",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE Proyección de Hogares 2026-2041 (tabla 54562)",
    "v5.1 T3 (atraso y reposición)",
@@ -336,12 +336,12 @@
  {
   "id": "V19-P1-PROV-SIN-CIERRE-ACTUAL",
   "indicador": "Provincias no selladas con atraso que no lo cierran antes de 2041 al ritmo de producción actual",
-  "valor": 37.0,
+  "valor": 38.0,
   "min": null,
   "max": null,
   "unidad": "provincias",
   "periodo": "2026-2041",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE Proyección de Hogares 2026-2041 (tabla 54562)",
    "v5.1 T3 (atraso y reposición)",
@@ -362,7 +362,7 @@
   "max": null,
   "unidad": "provincias",
   "periodo": "2026-2041",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE Proyección de Hogares 2026-2041 (tabla 54562)",
    "v5.1 T3 (atraso y reposición)",
@@ -383,7 +383,7 @@
   "max": 33.0,
   "unidad": "provincias",
   "periodo": "2024",
-  "cobertura": "39 provincias no selladas con dato",
+  "cobertura": "40 provincias analizadas con dato",
   "fuentes": [
    "MIVAU valor tasado de la vivienda libre 2024",
    "UVE, IVE y APCE (2025-2026), costes de construcción",
@@ -399,12 +399,12 @@
  {
   "id": "V19-P1-PROV-Q-SOBRE-GG",
   "indicador": "Provincias no selladas con valor tasado 2024 por encima de 1,25 veces el coste mínimo de producción con suelo (coste central)",
-  "valor": 3.0,
-  "min": 0.0,
-  "max": 5.0,
+  "valor": 4.0,
+  "min": 1.0,
+  "max": 6.0,
   "unidad": "provincias",
   "periodo": "2024",
-  "cobertura": "39 provincias no selladas con dato",
+  "cobertura": "40 provincias analizadas con dato",
   "fuentes": [
    "MIVAU valor tasado de la vivienda libre 2024",
    "UVE, IVE y APCE (2025-2026), costes de construcción",
@@ -419,13 +419,13 @@
  },
  {
   "id": "V19-P1-ATRASO-CUOTA-Q-BAJO",
-  "indicador": "Parte del atraso de las provincias no selladas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (coste central)",
-  "valor": 51.0956,
+  "indicador": "Parte del atraso de las provincias analizadas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (coste central)",
+  "valor": 42.0252,
   "min": null,
   "max": null,
   "unidad": "%",
   "periodo": "2024",
-  "cobertura": "39 provincias no selladas con dato",
+  "cobertura": "40 provincias analizadas con dato",
   "fuentes": [
    "MIVAU valor tasado de la vivienda libre 2024",
    "UVE, IVE y APCE (2025-2026), costes de construcción",
@@ -437,17 +437,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p1",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); en provincias por encima de 1,25: 21,5 %"
+  "nota": "a posteriori (V19); en provincias por encima de 1,25: 35,5 %"
  },
  {
   "id": "V19-P1-MUN-Q-SOBRE-GG",
-  "indicador": "Municipios de más de 25.000 habitantes (provincias no selladas, sin bloques sellados de V15 y V16) con valor tasado 2024 por encima de 1,25 veces el coste mínimo (coste central)",
-  "valor": 18.0,
-  "min": 6.0,
-  "max": 48.0,
+  "indicador": "Municipios de más de 25.000 habitantes (provincias analizadas, sin bloques sellados de V15 y V16) con valor tasado 2024 por encima de 1,25 veces el coste mínimo (coste central)",
+  "valor": 29.0,
+  "min": 14.0,
+  "max": 72.0,
   "unidad": "municipios",
   "periodo": "2024",
-  "cobertura": "159 municipios con dato",
+  "cobertura": "187 municipios con dato",
   "fuentes": [
    "MIVAU valor tasado, municipios de más de 25.000 habitantes",
    "UVE, IVE y APCE (2025-2026), costes de construcción",
@@ -465,10 +465,10 @@
   "indicador": "Municipios de más de 25.000 habitantes con valor tasado 2024 por debajo de 0,75 veces el coste mínimo (coste central)",
   "valor": 79.0,
   "min": 50.0,
-  "max": 100.0,
+  "max": 102.0,
   "unidad": "municipios",
   "periodo": "2024",
-  "cobertura": "159 municipios con dato",
+  "cobertura": "187 municipios con dato",
   "fuentes": [
    "MIVAU valor tasado, municipios de más de 25.000 habitantes",
    "UVE, IVE y APCE (2025-2026), costes de construcción",
@@ -504,13 +504,13 @@
  },
  {
   "id": "V19-P2-CUOTA-TOP5-CREC-2002-2007",
-  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2002-2007",
-  "valor": 30.3721,
+  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2002-2007",
+  "valor": 41.56,
   "min": null,
   "max": null,
   "unidad": "%",
   "periodo": "2002-2007",
-  "cobertura": "España; cinco provincias no selladas",
+  "cobertura": "España; cinco provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)"
   ],
@@ -519,17 +519,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p2",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 28,9 %; con tres provincias, 22,3 %; con diez, 40,5 %"
+  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 41,2 %; con tres provincias, 33,5 %; con diez, 53,6 %"
  },
  {
   "id": "V19-P2-CUOTA-TOP5-CREC-2014-2019",
-  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2014-2019",
-  "valor": 32.4213,
+  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2014-2019",
+  "valor": 43.6528,
   "min": null,
   "max": null,
   "unidad": "%",
   "periodo": "2014-2019",
-  "cobertura": "España; cinco provincias no selladas",
+  "cobertura": "España; cinco provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)"
   ],
@@ -538,17 +538,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p2",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 28,8 %; con tres provincias, 23,4 %; con diez, 41,7 %"
+  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 41,3 %; con tres provincias, 34,3 %; con diez, 56,3 %"
  },
  {
   "id": "V19-P2-CUOTA-TOP5-CREC-2019-2024",
-  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2019-2024",
-  "valor": 38.3735,
+  "indicador": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2019-2024",
+  "valor": 50.9869,
   "min": null,
   "max": null,
   "unidad": "%",
   "periodo": "2019-2024",
-  "cobertura": "España; cinco provincias no selladas",
+  "cobertura": "España; cinco provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)"
   ],
@@ -557,17 +557,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p2",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 29,2 %; con tres provincias, 28,4 %; con diez, 47,0 %"
+  "nota": "a posteriori (V19); cuota de esas provincias en el empleo al inicio: 41,6 %; con tres provincias, 43,2 %; con diez, 63,2 %"
  },
  {
   "id": "V19-P2-CUOTA-TOP5-EMPLEO",
-  "indicador": "Cuota del empleo nacional de las cinco provincias no selladas con más empleo",
-  "valor": 30.0297,
-  "min": 28.7921,
-  "max": 29.1745,
+  "indicador": "Cuota del empleo nacional de las cinco provincias analizadas con más empleo",
+  "valor": 42.436,
+  "min": 41.341,
+  "max": 41.2795,
   "unidad": "%",
   "periodo": "2024 (min = 2014; max = 2007)",
-  "cobertura": "España; cinco provincias no selladas",
+  "cobertura": "España; cinco provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)"
   ],
@@ -581,12 +581,12 @@
  {
   "id": "V19-P2-GIBRAT-2014-2024",
   "indicador": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2014-2024; positiva = las grandes crecen más",
-  "valor": 0.3789,
-  "min": 0.2072,
-  "max": 0.5506,
+  "valor": 0.3484,
+  "min": 0.1997,
+  "max": 0.4971,
   "unidad": "pp de crecimiento anual por log",
   "periodo": "2014-2024",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)"
   ],
@@ -595,17 +595,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p2",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); MCO, errores HC3, IC95; ponderada por el empleo inicial: 0,33 (IC95 -0,17 a 0,83)"
+  "nota": "a posteriori (V19); MCO, errores HC3, IC95; ponderada por el empleo inicial: 0,25 (IC95 0,06 a 0,44)"
  },
  {
   "id": "V19-P2-GIBRAT-2002-2024",
   "indicador": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2002-2024; positiva = las grandes crecen más",
-  "valor": 0.1094,
-  "min": -0.0647,
-  "max": 0.2836,
+  "valor": 0.1193,
+  "min": -0.0322,
+  "max": 0.2708,
   "unidad": "pp de crecimiento anual por log",
   "periodo": "2002-2024",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)"
   ],
@@ -614,17 +614,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p2",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); MCO, errores HC3, IC95; ponderada por el empleo inicial: 0,15 (IC95 -0,05 a 0,36)"
+  "nota": "a posteriori (V19); MCO, errores HC3, IC95; ponderada por el empleo inicial: 0,16 (IC95 0,06 a 0,26)"
  },
  {
   "id": "V19-P2-GIBRAT-2007-2019",
   "indicador": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2007-2019; positiva = las grandes crecen más",
-  "valor": -0.1425,
-  "min": -0.4558,
-  "max": 0.1709,
+  "valor": -0.0969,
+  "min": -0.3839,
+  "max": 0.19,
   "unidad": "pp de crecimiento anual por log",
   "periodo": "2007-2019",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)"
   ],
@@ -633,17 +633,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p2",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); MCO, errores HC3, IC95; ponderada por el empleo inicial: 0,07 (IC95 -0,04 a 0,17)"
+  "nota": "a posteriori (V19); MCO, errores HC3, IC95; ponderada por el empleo inicial: 0,12 (IC95 -0,01 a 0,26)"
  },
  {
   "id": "V19-P2-DISIMILITUD-EMPLEO-VIVIENDA",
   "indicador": "Índice de disimilitud entre el reparto provincial del empleo nuevo (2021-2024) y el de la vivienda nueva (2021-2025)",
-  "valor": 16.5654,
+  "valor": 15.6637,
   "min": null,
   "max": null,
   "unidad": "% (parte que habría que reubicar)",
   "periodo": "2021-2024",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE EPA, ocupados por provincia (medias anuales)",
    "V17 D3 (altas 2021-2025)"
@@ -658,12 +658,12 @@
  {
   "id": "V19-P2-DISIMILITUD-HOGARES-VIVIENDA",
   "indicador": "Índice de disimilitud entre el reparto provincial de los hogares nuevos y el de la vivienda nueva, 2021-2025",
-  "valor": 15.0094,
+  "valor": 14.5951,
   "min": null,
   "max": null,
   "unidad": "% (parte que habría que reubicar)",
   "periodo": "2021-2025",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "V17 D3 (hogares y altas 2021-2025)"
   ],
@@ -676,13 +676,13 @@
  },
  {
   "id": "V19-P2-CUOTA-HOGARES-TOP5-DEFICIT",
-  "indicador": "Cuota de los hogares nuevos proyectados en las cinco provincias no selladas con más déficit",
-  "valor": 52.1262,
-  "min": 50.2517,
-  "max": 48.4516,
+  "indicador": "Cuota de los hogares nuevos proyectados en las cinco provincias analizadas con más déficit",
+  "valor": 56.479,
+  "min": 54.8292,
+  "max": 53.0981,
   "unidad": "%",
   "periodo": "2026-2030 (min = 2036-2040; max = observado 2021-2025)",
-  "cobertura": "41 provincias no selladas",
+  "cobertura": "42 provincias analizadas",
   "fuentes": [
    "INE Proyección de Hogares 2026-2041 (tabla 54562)",
    "V17 D3"
@@ -696,13 +696,13 @@
  },
  {
   "id": "V19-P4-SOLARES-VAR",
-  "indicador": "Variación del número de solares (suelo urbano vacante) en las provincias no selladas de territorio común, 2012-2026",
-  "valor": 4.6281,
+  "indicador": "Variación del número de solares (suelo urbano vacante) en las provincias analizadas de territorio común, 2012-2026",
+  "valor": 3.5293,
   "min": null,
   "max": null,
   "unidad": "%",
   "periodo": "2012-2026",
-  "cobertura": "38 provincias no selladas de territorio común",
+  "cobertura": "39 provincias analizadas de territorio común",
   "fuentes": [
    "Catastro, solares por municipio (territorio común)"
   ],
@@ -715,13 +715,13 @@
  },
  {
   "id": "V19-P4-SOLARES-TOTAL",
-  "indicador": "Solares (parcelas urbanas vacantes) en 2026 en las provincias no selladas de territorio común",
-  "valor": 2011995.0,
+  "indicador": "Solares (parcelas urbanas vacantes) en 2026 en las provincias analizadas de territorio común",
+  "valor": 2111815.0,
   "min": null,
   "max": null,
   "unidad": "solares",
   "periodo": "2026",
-  "cobertura": "38 provincias no selladas de territorio común",
+  "cobertura": "39 provincias analizadas de territorio común",
   "fuentes": [
    "Catastro, solares por municipio (territorio común)"
   ],
@@ -740,7 +740,7 @@
   "max": null,
   "unidad": "provincias",
   "periodo": "2014-2016 a 2022-2024",
-  "cobertura": "35 provincias no selladas con dato",
+  "cobertura": "35 provincias analizadas con dato",
   "fuentes": [
    "MIVAU, precio medio del suelo urbano",
    "MIVAU valor tasado de la vivienda libre"
@@ -751,5 +751,160 @@
   "ficha": "output/v19/informe.md#p4",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19); medias de tres años; el precio del suelo de la estadística depende de las pocas transacciones de cada trimestre"
+ },
+ {
+  "id": "V19-P5-CUOTA-POB-6AREAS",
+  "indicador": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, 2015-2025",
+  "valor": 72.4089,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2025",
+  "cobertura": "España; seis áreas urbanas",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: aproximación propia: núcleos de 100,000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo; seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de València, Área de Málaga, Área de Alacant/Alicante; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025)"
+ },
+ {
+  "id": "V19-P5-CUOTA-EMP-6AREAS",
+  "indicador": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de los afiliados del territorio analizado, diciembre de 2015 a diciembre de 2024",
+  "valor": 63.1223,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2024",
+  "cobertura": "España; seis áreas urbanas",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: aproximación propia: núcleos de 100,000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo; seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de València, Área de Málaga, Área de Alacant/Alicante; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025); afiliados por municipio de la cuenta de cotización, cota inferior (celdas de menos de cinco sin dato)"
+ },
+ {
+  "id": "V19-P5-CUOTA-VIV-6AREAS",
+  "indicador": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territorio común), 2015-2025",
+  "valor": 46.0705,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2025",
+  "cobertura": "España (territorio común); seis áreas urbanas",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: aproximación propia: núcleos de 100,000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo; seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de València, Área de Málaga, Área de Alacant/Alicante; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025)"
+ },
+ {
+  "id": "V19-P5-VIV-POR-100-HAB-6AREAS",
+  "indicador": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2015-2025",
+  "valor": 23.1455,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas por 100 habitantes",
+  "periodo": "2015-2025",
+  "cobertura": "seis áreas urbanas",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: aproximación propia: núcleos de 100,000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo; seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de València, Área de Málaga, Área de Alacant/Alicante; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025); en el resto del territorio analizado: 76"
+ },
+ {
+  "id": "V19-P5-VIV-POR-100-HAB-RESTO",
+  "indicador": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025",
+  "valor": 75.5619,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas por 100 habitantes",
+  "periodo": "2015-2025",
+  "cobertura": "resto del territorio analizado",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: aproximación propia: núcleos de 100,000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo; seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de València, Área de Málaga, Área de Alacant/Alicante; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025)"
+ },
+ {
+  "id": "V19-P5-CUOTA-SOLARES-6AREAS",
+  "indicador": "Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026)",
+  "valor": 10.3758,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2026",
+  "cobertura": "territorio común analizado",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: aproximación propia: núcleos de 100,000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo; seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de València, Área de Málaga, Área de Alacant/Alicante; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025); un solar es una parcela, no una capacidad en viviendas"
+ },
+ {
+  "id": "V19-P5-CUOTA-HOGARES-6AREAS",
+  "indicador": "Cuota de las seis mayores áreas urbanas analizadas en los hogares nuevos proyectados 2026-2040 (reparto municipal propio)",
+  "valor": 50.4791,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2026-2040",
+  "cobertura": "territorio analizado",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "aproximación propia: núcleos de 100.000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo",
+   "INE 54562"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); áreas: aproximación propia: núcleos de 100,000 habitantes o más, unidos si distan menos de 25 km, y municipios a menos de 25 km de un núcleo; seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de València, Área de Málaga, Área de Alacant/Alicante; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (30 % de la población de 2025); hogares de la provincia repartidos por población municipal de 2025"
  }
 ]

@@ -420,6 +420,51 @@ def excluir_sellados_v6(df: pd.DataFrame, col: str, nivel: str) -> pd.DataFrame:
     return df[~cod.str.zfill(ancho[nivel]).str[:2].isin(provincias_selladas_v6())]
 
 
+APERTURAS_V6 = HERE / "docs" / "v19" / "aperturas_v6.json"   # V19.2: provincias v6 abiertas por orden del autor (versionado)
+
+
+def provincias_abiertas_v6() -> list[str]:
+    """Provincias selladas en v6 que el autor ha abierto para uso descriptivo (docs/v19/aperturas_v6.json). Abrir una provincia
+    gasta su validación sellada v6: ningún evaluate_v6 posterior puede tratarla como fuera de muestra."""
+    if not APERTURAS_V6.exists():
+        return []
+    return sorted(a["provincia"] for a in json.loads(APERTURAS_V6.read_text(encoding="utf-8"))["aperturas"])
+
+
+def registrar_apertura_v6(provincia: str, motivo: str, orden_autor: str, utc: str) -> None:
+    """Registra UNA vez la apertura de una provincia sellada v6 (en aperturas_v6.json y en el registro versionado de accesos).
+    Idempotente: si ya está abierta no escribe nada (make check no debe dejar cambios en git)."""
+    prov = str(provincia).zfill(2)
+    if prov not in provincias_selladas_v6():
+        raise ValueError(f"{prov} no es una provincia sellada en v6")
+    if prov in provincias_abiertas_v6():
+        return
+    datos = json.loads(APERTURAS_V6.read_text(encoding="utf-8")) if APERTURAS_V6.exists() else {
+        "descripcion": "Provincias selladas en v6 abiertas para uso descriptivo por orden expresa del autor; su validación sellada v6 queda gastada.",
+        "aperturas": []}
+    datos["aperturas"].append({"provincia": prov, "utc": utc, "motivo": motivo, "orden_autor": orden_autor})
+    APERTURAS_V6.parent.mkdir(parents=True, exist_ok=True)
+    APERTURAS_V6.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    _log_md(utc, f"apertura v6 provincia {prov}", "V19.2", [f"provincia {prov} (todos los niveles)"], f"ABIERTA por orden del autor: {motivo}")
+
+
+def excluir_sellados_v6_salvo_abiertas(df: pd.DataFrame, col: str, nivel: str) -> pd.DataFrame:
+    """Como excluir_sellados_v6(), pero conserva las provincias abiertas por el autor (provincias_abiertas_v6()). Para CCAA,
+    conserva las comunidades uniprovinciales cuya provincia está abierta."""
+    abiertas = set(provincias_abiertas_v6())
+    fuera = excluir_sellados_v6(df, col, nivel)
+    if not abiertas or nivel == "nacional":
+        return fuera
+    cod = df[col].astype(str).str.strip()
+    if nivel == "ccaa":
+        uni = {CCAA_PROV[p] for p in abiertas if sum(v == CCAA_PROV[p] for v in CCAA_PROV.values()) == 1}
+        extra = df[cod.str.zfill(2).isin(uni)]
+    else:
+        ancho = {"provincia": 2, "municipio": 5, "distrito": 7, "seccion": 10}[nivel]
+        extra = df[cod.str.zfill(ancho).str[:2].isin(abiertas)]
+    return pd.concat([fuera, extra]).loc[lambda d: ~d.index.duplicated()].sort_index()
+
+
 def distrito_sellado_v6(cod_dist: str) -> bool | None:
     """Distrito (7 dígitos) sellado si su provincia lo está. None si fue sellado en v3: se EXCLUYE de todo uso en v6."""
     d = str(cod_dist).zfill(7)

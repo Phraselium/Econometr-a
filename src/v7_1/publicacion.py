@@ -78,6 +78,7 @@ FUENTES: dict[str, str] = {
     "metodologia/v19_metodologia.md": "docs/v19/metodologia.md",
     "metodologia/decisiones_v19.md": "docs/v19/decisiones.md",
     "metodologia/v19_sintesis_panel_critico.md": "docs/v19/critica/sintesis.md",
+    "metodologia/v19_revision_externa.md": "docs/v19/revision_externa_v19.md",
     "metodologia/preregistro_v9.md": "docs/v9/hipotesis.md",
     "metodologia/preregistro_v9_addendum_a1.md": "docs/v9/hipotesis_addendum_a1.md",
     "metodologia/revision_v9_F2.md": "docs/v9/revision_f2.md",

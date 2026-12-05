@@ -137,3 +137,15 @@ contraste con las instituciones y confianza con «qué la cambiaría»; anexo de
 pie de cada página. Las cifras nuevas que dibuja salen de src/v19/series_nacionales.py (P7, 11 cifras V19-P7-*, descriptivas, C4, con los
 topes de sellado de V18; sin estimación). Ninguna cifra publicada cambia. Los enlaces vienen de los registros de descarga del repositorio y
 de docs/v19/bibliografia_autoridad.md; no se pudieron abrir desde la nube (proxy).
+
+## K27 (2026-12-05) · Informe ejecutivo v3: densidad, ciclos, Europa y econometría
+
+A petición del autor («mucho hueco en blanco en algunas y mucho texto en otras»; «¿qué pasa con nuestra parte econométrica…, por qué has
+descartado lo que has descartado y qué criterio de inclusión has seguido?»; «¿y el análisis histórico? ¿y el europeo?»; «revisa de nuevo el
+repositorio»), el informe pasa a 31 páginas: tarjetas del resumen con una cifra grande; tres viñetas por página; impresión que llena la
+página; debate en una página de nueve tarjetas con cifra; contabilidad de la subida titulada «de cada 100 puntos»; déficit frente a Banco de
+España y Comisión en el contraste. Páginas nuevas: cinco ciclos 1995-2026 (V8-OBS, V12-B1, V8-M8, V8-M1, crédito y terminadas de P7),
+España frente a la UE-27 (CA-EU, mediana y percentil 75), y la sección «Lo que mide la econometría» (14 diseños de V18 con estimación, IC95,
+p ajustado, clase y literatura; largo plazo, predicción y votos de V8; método y criterio de inclusión). Titularidad (V12-B5) y zonas
+tensionadas (V9-D1a, con pretendencias) entran en el debate y las medidas. Los p ajustados y los F se leen de
+output/v18/estimacion/*/resultado.json; ninguna cifra de cifras_clave cambia y no hay estimación nueva (C4 donde aplica).

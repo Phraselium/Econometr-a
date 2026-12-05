@@ -20,6 +20,8 @@
 
 - 2026-12-05 · Informe ejecutivo, versión 2 (K26): 28 páginas apaisadas con hilo conductor, debate público y medidas contrastados, contraste con las instituciones y 50 fuentes numeradas con enlace. P7: 11 cifras V19-P7-* (src/v19/series_nacionales.py; en `make v19` antes de cifras_clave). PDF en output/v19/informe_ejecutivo/informe_ejecutivo.pdf.
 
+- 2026-12-05 · K27: informe ejecutivo v3 (31 páginas): densidad reequilibrada, cinco ciclos, España frente a la UE, sección «Lo que mide la econometría» (3 páginas), titularidad y zonas tensionadas. Artifact y PDF actualizados.
+
 ## Siguiente (tareas del autor o de una sesión con acceso)
 - Revisar el informe ejecutivo v2 y comprobar los enlaces del anexo de fuentes desde un navegador (desde la nube no se pueden abrir).
 - Lo pendiente del panel (sintesis.md, sección 3): veredictos de las partes II, VII y VIII; medidas fiscales de 2026 y coste público en la parte VII; tabla de efectos distributivos; ECV por quintil; escenarios migratorios de la AIReF.

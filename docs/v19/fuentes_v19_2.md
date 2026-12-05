@@ -143,4 +143,13 @@ notas. Se leen los DOI de `docs/v19/bibliografia_autoridad.md`, `docs/literatura
   DOI con ISSN de `verificacion_referencias.csv`. El cuartil «en el año de publicación» exige la tabla de cada año;
   con esta solo se puede anotar el cuartil SJR de 2025, que no es el mismo dato. `cuartil_sjr` sigue como
   «cuartil no verificado» hasta que se decida qué año usar.
+- Tablas de Scimago por año (añadidas el 05-12-2026, tras decidir el autor usar el cuartil del año de
+  publicación): `_scripts/f3_scimago_anios.py` toma las tablas «scimagojr AAAA.csv» descargadas a mano, fija el
+  año por la cabecera («Total Docs. (AAAA)»), descarta duplicados idénticos y las copia sin modificar a
+  `data/raw/v19/referencias/_originales/scimago/` (ignorado por git; sha256 en el manifiesto y en
+  `data/CHECKSUMS.sha256`). Años disponibles: 2021, 2022, 2023, 2024 y 2025. **Faltan 1999, 2001, 2002, 2003 y
+  2005-2020.** Scimago empieza en 1999: para las 32 referencias anteriores y las 5 de 2026 no habrá cuartil del
+  año de publicación. Extracto versionado: `data/raw/v19/referencias/scimago_cuartiles_referencias.csv`
+  (anio_sjr, issn, titulo_sjr, sjr, sjr_best_quartile, categorias; 425 filas, 85 de las 91 ISSN de las
+  referencias). Con los años disponibles, 32 de las 162 referencias en Crossref tienen ya el cuartil de su año.
 - No se ha cambiado ningún otro documento.

@@ -1,0 +1,426 @@
+anio_sjr,issn,titulo_sjr,sjr,sjr_best_quartile,categorias
+2021,00028282,American Economic Review,20.361,Q1,Economics and Econometrics (Q1)
+2022,00028282,American Economic Review,21.833,Q1,Economics and Econometrics (Q1)
+2023,00028282,American Economic Review,22.344,Q1,Economics and Econometrics (Q1)
+2024,00028282,American Economic Review,25.102,Q1,Economics and Econometrics (Q1)
+2025,00028282,American Economic Review,23.489,Q1,Economics and Econometrics (Q1)
+2021,0004900X,Australian Economic Papers,0.450,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2022,0004900X,Australian Economic Papers,0.480,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2023,0004900X,Australian Economic Papers,0.488,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2024,0004900X,Australian Economic Papers,0.471,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2025,0004900X,Australian Economic Papers,0.368,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2021,00063444,Biometrika,3.172,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,00063444,Biometrika,3.566,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,00063444,Biometrika,3.358,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,00063444,Biometrika,3.605,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,00063444,Biometrika,3.400,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,00084085,Canadian Journal of Economics,0.736,Q2,Economics and Econometrics (Q2)
+2022,00084085,Canadian Journal of Economics,0.786,Q2,Economics and Econometrics (Q2)
+2023,00084085,Canadian Journal of Economics,0.787,Q2,Economics and Econometrics (Q2)
+2024,00084085,Canadian Journal of Economics,0.669,Q2,Economics and Econometrics (Q2)
+2025,00084085,Canadian Journal of Economics,0.893,Q2,Economics and Econometrics (Q2)
+2021,00129682,Econometrica,13.199,Q1,Economics and Econometrics (Q1)
+2022,00129682,Econometrica,12.979,Q1,Economics and Econometrics (Q1)
+2023,00129682,Econometrica,17.701,Q1,Economics and Econometrics (Q1)
+2024,00129682,Econometrica,21.091,Q1,Economics and Econometrics (Q1)
+2025,00129682,Econometrica,19.935,Q1,Economics and Econometrics (Q1)
+2021,00130133,Economic Journal,5.108,Q1,Economics and Econometrics (Q1)
+2022,00130133,Economic Journal,4.334,Q1,Economics and Econometrics (Q1)
+2023,00130133,Economic Journal,4.507,Q1,Economics and Econometrics (Q1)
+2024,00130133,Economic Journal,5.371,Q1,Economics and Econometrics (Q1)
+2025,00130133,Economic Journal,5.181,Q1,Economics and Econometrics (Q1)
+2021,00220515,Journal of Economic Literature,9.445,Q1,Economics and Econometrics (Q1)
+2022,00220515,Journal of Economic Literature,12.966,Q1,Economics and Econometrics (Q1)
+2023,00220515,Journal of Economic Literature,11.092,Q1,Economics and Econometrics (Q1)
+2024,00220515,Journal of Economic Literature,12.749,Q1,Economics and Econometrics (Q1)
+2025,00220515,Journal of Economic Literature,16.872,Q1,Economics and Econometrics (Q1)
+2021,00221082,Journal of Finance,16.463,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2022,00221082,Journal of Finance,15.515,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2023,00221082,Journal of Finance,19.139,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2024,00221082,Journal of Finance,22.836,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2025,00221082,Journal of Finance,22.270,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2021,00222186,Journal of Law and Economics,1.598,Q1,Economics and Econometrics (Q1); Law (Q1)
+2022,00222186,Journal of Law and Economics,1.612,Q1,Economics and Econometrics (Q1); Law (Q1)
+2023,00222186,Journal of Law and Economics,1.295,Q1,Economics and Econometrics (Q1); Law (Q1)
+2024,00222186,Journal of Law and Economics,1.839,Q1,Economics and Econometrics (Q1); Law (Q1)
+2025,00222186,Journal of Law and Economics,1.592,Q1,Economics and Econometrics (Q1); Law (Q1)
+2021,00223808,Journal of Political Economy,18.476,Q1,Economics and Econometrics (Q1)
+2022,00223808,Journal of Political Economy,20.643,Q1,Economics and Econometrics (Q1)
+2023,00223808,Journal of Political Economy,18.530,Q1,Economics and Econometrics (Q1)
+2024,00223808,Journal of Political Economy,17.087,Q1,Economics and Econometrics (Q1)
+2025,00223808,Journal of Political Economy,16.250,Q1,Economics and Econometrics (Q1)
+2021,00224146,Journal of Regional Science,0.880,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2022,00224146,Journal of Regional Science,1.199,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2023,00224146,Journal of Regional Science,1.026,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2024,00224146,Journal of Regional Science,1.170,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2025,00224146,Journal of Regional Science,0.913,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2021,00251909,Management Science,5.094,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2022,00251909,Management Science,5.322,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2023,00251909,Management Science,5.438,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2024,00251909,Management Science,5.720,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2025,00251909,Management Science,6.428,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2021,00280283,National Tax Journal,0.958,Q1,Accounting (Q1); Finance (Q1); Economics and Econometrics (Q2)
+2022,00280283,National Tax Journal,1.100,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2023,00280283,National Tax Journal,1.557,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2024,00280283,National Tax Journal,1.437,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2025,00280283,National Tax Journal,1.232,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2021,00335533,Quarterly Journal of Economics,31.348,Q1,Economics and Econometrics (Q1)
+2022,00335533,Quarterly Journal of Economics,36.730,Q1,Economics and Econometrics (Q1)
+2023,00335533,Quarterly Journal of Economics,30.448,Q1,Economics and Econometrics (Q1)
+2024,00335533,Quarterly Journal of Economics,35.995,Q1,Economics and Econometrics (Q1)
+2025,00335533,Quarterly Journal of Economics,33.069,Q1,Economics and Econometrics (Q1)
+2021,00346527,Review of Economic Studies,15.527,Q1,Economics and Econometrics (Q1)
+2022,00346527,Review of Economic Studies,14.432,Q1,Economics and Econometrics (Q1)
+2023,00346527,Review of Economic Studies,13.609,Q1,Economics and Econometrics (Q1)
+2024,00346527,Review of Economic Studies,19.166,Q1,Economics and Econometrics (Q1)
+2025,00346527,Review of Economic Studies,23.622,Q1,Economics and Econometrics (Q1)
+2021,00346535,Review of Economics and Statistics,8.245,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2022,00346535,Review of Economics and Statistics,8.371,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2023,00346535,Review of Economics and Statistics,7.553,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2024,00346535,Review of Economics and Statistics,7.425,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2025,00346535,Review of Economics and Statistics,8.830,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2021,00368075,Science,14.589,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2022,00368075,Science,13.328,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2023,00368075,Science,11.902,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2024,00368075,Science,10.416,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2025,00368075,Science,10.948,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2021,00420980,Urban Studies,1.907,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2022,00420980,Urban Studies,2.100,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2023,00420980,Urban Studies,1.806,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2024,00420980,Urban Studies,1.980,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2025,00420980,Urban Studies,1.809,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2021,00472727,Journal of Public Economics,5.089,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2022,00472727,Journal of Public Economics,5.100,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2023,00472727,Journal of Public Economics,5.144,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2024,00472727,Journal of Public Economics,4.092,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2025,00472727,Journal of Public Economics,3.601,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2021,00905364,Annals of Statistics,6.350,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,00905364,Annals of Statistics,5.219,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,00905364,Annals of Statistics,5.335,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,00905364,Annals of Statistics,4.769,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,00905364,Annals of Statistics,3.697,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,00941190,Journal of Urban Economics,2.823,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2022,00941190,Journal of Urban Economics,3.076,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2023,00941190,Journal of Urban Economics,4.314,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2024,00941190,Journal of Urban Economics,3.854,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2025,00941190,Journal of Urban Economics,2.957,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2021,01439782,Journal of Time Series Analysis,0.875,Q2,"Applied Mathematics (Q2); Statistics and Probability (Q2); Statistics, Probability and Uncertainty (Q2)"
+2022,01439782,Journal of Time Series Analysis,0.967,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,01439782,Journal of Time Series Analysis,0.875,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q2); Statistics, Probability and Uncertainty (Q2)"
+2024,01439782,Journal of Time Series Analysis,0.944,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,01439782,Journal of Time Series Analysis,0.945,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,01621459,Journal of the American Statistical Association,4.405,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,01621459,Journal of the American Statistical Association,3.397,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,01621459,Journal of the American Statistical Association,3.922,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,01621459,Journal of the American Statistical Association,4.103,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,01621459,Journal of the American Statistical Association,3.790,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,01651765,Economics Letters,0.683,Q2,Economics and Econometrics (Q2); Finance (Q2)
+2022,01651765,Economics Letters,0.679,Q2,Economics and Econometrics (Q2); Finance (Q2)
+2023,01651765,Economics Letters,0.729,Q2,Economics and Econometrics (Q2); Finance (Q2)
+2024,01651765,Economics Letters,0.755,Q2,Economics and Econometrics (Q2); Finance (Q2)
+2025,01651765,Economics Letters,0.718,Q2,Economics and Econometrics (Q2); Finance (Q2)
+2021,01651889,Journal of Economic Dynamics and Control,1.154,Q1,Applied Mathematics (Q1); Control and Optimization (Q1); Economics and Econometrics (Q1)
+2022,01651889,Journal of Economic Dynamics and Control,1.134,Q1,Applied Mathematics (Q1); Control and Optimization (Q1); Economics and Econometrics (Q1)
+2023,01651889,Journal of Economic Dynamics and Control,1.799,Q1,Applied Mathematics (Q1); Control and Optimization (Q1); Economics and Econometrics (Q1)
+2024,01651889,Journal of Economic Dynamics and Control,1.714,Q1,Applied Mathematics (Q1); Control and Optimization (Q1); Economics and Econometrics (Q1)
+2025,01651889,Journal of Economic Dynamics and Control,1.324,Q1,Applied Mathematics (Q1); Control and Optimization (Q1); Economics and Econometrics (Q1)
+2021,01660462,Regional Science and Urban Economics,1.080,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2022,01660462,Regional Science and Urban Economics,1.247,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2023,01660462,Regional Science and Urban Economics,1.412,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2024,01660462,Regional Science and Urban Economics,1.917,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2025,01660462,Regional Science and Urban Economics,1.472,Q1,Economics and Econometrics (Q1); Urban Studies (Q1)
+2021,01692070,International Journal of Forecasting,1.990,Q1,Business and International Management (Q1)
+2022,01692070,International Journal of Forecasting,1.972,Q1,Business and International Management (Q1)
+2023,01692070,International Journal of Forecasting,2.691,Q1,Business and International Management (Q1)
+2024,01692070,International Journal of Forecasting,2.428,Q1,Business and International Management (Q1)
+2025,01692070,International Journal of Forecasting,2.272,Q1,Business and International Management (Q1)
+2021,02642751,Cities,1.656,Q1,"Development (Q1); Sociology and Political Science (Q1); Tourism, Leisure and Hospitality Management (Q1); Urban Studies (Q1)"
+2022,02642751,Cities,1.718,Q1,"Development (Q1); Sociology and Political Science (Q1); Tourism, Leisure and Hospitality Management (Q1); Urban Studies (Q1)"
+2023,02642751,Cities,1.733,Q1,"Development (Q1); Sociology and Political Science (Q1); Tourism, Leisure and Hospitality Management (Q1); Urban Studies (Q1)"
+2024,02642751,Cities,1.839,Q1,"Development (Q1); Sociology and Political Science (Q1); Tourism, Leisure and Hospitality Management (Q1); Urban Studies (Q1)"
+2025,02642751,Cities,1.772,Q1,"Development (Q1); Sociology and Political Science (Q1); Tourism, Leisure and Hospitality Management (Q1); Urban Studies (Q1)"
+2021,0304405X,Journal of Financial Economics,10.418,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1); Strategy and Management (Q1)
+2022,0304405X,Journal of Financial Economics,10.601,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1); Strategy and Management (Q1)
+2023,0304405X,Journal of Financial Economics,13.655,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1); Strategy and Management (Q1)
+2024,0304405X,Journal of Financial Economics,17.669,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1); Strategy and Management (Q1)
+2025,0304405X,Journal of Financial Economics,18.748,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1); Strategy and Management (Q1)
+2021,03044076,Journal of Econometrics,3.523,Q1,Applied Mathematics (Q1); Economics and Econometrics (Q1); History and Philosophy of Science (Q1)
+2022,03044076,Journal of Econometrics,5.744,Q1,Applied Mathematics (Q1); Economics and Econometrics (Q1); History and Philosophy of Science (Q1)
+2023,03044076,Journal of Econometrics,9.161,Q1,Economics and Econometrics (Q1)
+2024,03044076,Journal of Econometrics,12.168,Q1,Applied Mathematics (Q1); Economics and Econometrics (Q1)
+2025,03044076,Journal of Econometrics,6.575,Q1,Applied Mathematics (Q1); Economics and Econometrics (Q1)
+2021,03059049,Oxford Bulletin of Economics and Statistics,1.654,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,03059049,Oxford Bulletin of Economics and Statistics,1.743,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,03059049,Oxford Bulletin of Economics and Statistics,1.790,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,03059049,Oxford Bulletin of Economics and Statistics,0.984,Q1,"Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1); Economics and Econometrics (Q2)"
+2025,03059049,Oxford Bulletin of Economics and Statistics,0.971,Q1,"Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1); Economics and Econometrics (Q2)"
+2021,03067734,International Statistical Review,1.066,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,03067734,International Statistical Review,0.800,Q2,"Statistics and Probability (Q2); Statistics, Probability and Uncertainty (Q2)"
+2023,03067734,International Statistical Review,1.048,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,03067734,International Statistical Review,0.922,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,03067734,International Statistical Review,1.112,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,03361454,Economie et Statistique,0.234,Q3,Economics and Econometrics (Q3); Sociology and Political Science (Q3); Statistics and Probability (Q4)
+2022,03361454,Economie et Statistique,0.238,Q3,Economics and Econometrics (Q3); Sociology and Political Science (Q3); Statistics and Probability (Q4)
+2023,03361454,Economie et Statistique,0.197,Q3,Sociology and Political Science (Q3); Economics and Econometrics (Q4); Statistics and Probability (Q4)
+2024,03361454,Economie et Statistique,0.246,Q3,Economics and Econometrics (Q3); Sociology and Political Science (Q3); Statistics and Probability (Q4)
+2025,03361454,Economie et Statistique,0.300,Q2,Sociology and Political Science (Q2); Economics and Econometrics (Q3); Statistics and Probability (Q3)
+2021,03470520,Scandinavian Journal of Economics,0.890,Q2,Economics and Econometrics (Q2)
+2022,03470520,Scandinavian Journal of Economics,0.667,Q2,Economics and Econometrics (Q2)
+2023,03470520,Scandinavian Journal of Economics,1.175,Q1,Economics and Econometrics (Q1)
+2024,03470520,Scandinavian Journal of Economics,1.093,Q1,Economics and Econometrics (Q1)
+2025,03470520,Scandinavian Journal of Economics,1.340,Q1,Economics and Econometrics (Q1)
+2021,03784266,Journal of Banking and Finance,1.466,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2022,03784266,Journal of Banking and Finance,1.716,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2023,03784266,Journal of Banking and Finance,1.663,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2024,03784266,Journal of Banking and Finance,1.816,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2025,03784266,Journal of Banking and Finance,1.954,Q1,Economics and Econometrics (Q1); Finance (Q1)
+2021,07322399,Marketing Science,6.584,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2022,07322399,Marketing Science,7.593,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2023,07322399,Marketing Science,5.643,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2024,07322399,Marketing Science,7.543,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2025,07322399,Marketing Science,8.324,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2021,0734306X,Journal of Labor Economics,5.389,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2022,0734306X,Journal of Labor Economics,4.727,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2023,0734306X,Journal of Labor Economics,6.084,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2024,0734306X,Journal of Labor Economics,6.404,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2025,0734306X,Journal of Labor Economics,6.774,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2021,07350015,Journal of Business and Economic Statistics,5.241,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,07350015,Journal of Business and Economic Statistics,6.150,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,07350015,Journal of Business and Economic Statistics,3.385,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,07350015,Journal of Business and Economic Statistics,4.171,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,07350015,Journal of Business and Economic Statistics,3.508,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,07474938,Econometric Reviews,1.115,Q1,Economics and Econometrics (Q1)
+2022,07474938,Econometric Reviews,1.052,Q1,Economics and Econometrics (Q1)
+2023,07474938,Econometric Reviews,1.051,Q1,Economics and Econometrics (Q1)
+2024,07474938,Econometric Reviews,1.536,Q1,Economics and Econometrics (Q1)
+2025,07474938,Econometric Reviews,1.013,Q2,Economics and Econometrics (Q2)
+2021,08837252,Journal of Applied Econometrics,2.936,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2022,08837252,Journal of Applied Econometrics,2.495,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2023,08837252,Journal of Applied Econometrics,2.130,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2024,08837252,Journal of Applied Econometrics,2.305,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2025,08837252,Journal of Applied Econometrics,3.547,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2021,08953309,Journal of Economic Perspectives,7.785,Q1,Economics and Econometrics (Q1)
+2022,08953309,Journal of Economic Perspectives,8.590,Q1,Economics and Econometrics (Q1)
+2023,08953309,Journal of Economic Perspectives,7.496,Q1,Economics and Econometrics (Q1)
+2024,08953309,Journal of Economic Perspectives,8.262,Q1,Economics and Econometrics (Q1)
+2025,08953309,Journal of Economic Perspectives,8.181,Q1,Economics and Econometrics (Q1)
+2021,08997667,Neural Computation,1.213,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2022,08997667,Neural Computation,1.544,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q1)
+2023,08997667,Neural Computation,0.948,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2024,08997667,Neural Computation,0.829,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2025,08997667,Neural Computation,0.671,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2021,09574174,Expert Systems with Applications,2.070,Q1,Artificial Intelligence (Q1); Computer Science Applications (Q1); Engineering (miscellaneous) (Q1)
+2022,09574174,Expert Systems with Applications,1.873,Q1,Artificial Intelligence (Q1); Computer Science Applications (Q1); Engineering (miscellaneous) (Q1)
+2023,09574174,Expert Systems with Applications,1.875,Q1,Artificial Intelligence (Q1); Computer Science Applications (Q1); Engineering (miscellaneous) (Q1)
+2024,09574174,Expert Systems with Applications,1.854,Q1,Artificial Intelligence (Q1); Computer Science Applications (Q1); Engineering (miscellaneous) (Q1)
+2025,09574174,Expert Systems with Applications,1.939,Q1,Artificial Intelligence (Q1); Computer Science Applications (Q1); Engineering (miscellaneous) (Q1)
+2021,10511377,Journal of Housing Economics,0.849,Q2,Economics and Econometrics (Q2)
+2022,10511377,Journal of Housing Economics,0.795,Q2,Economics and Econometrics (Q2)
+2023,10511377,Journal of Housing Economics,0.746,Q2,Economics and Econometrics (Q2)
+2024,10511377,Journal of Housing Economics,0.855,Q2,Economics and Econometrics (Q2)
+2025,10511377,Journal of Housing Economics,0.768,Q2,Economics and Econometrics (Q2)
+2021,10959203,Science,14.589,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2022,10959203,Science,13.328,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2023,10959203,Science,11.902,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2024,10959203,Science,10.416,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2025,10959203,Science,10.948,Q1,History and Philosophy of Science (Q1); Multidisciplinary (Q1)
+2021,10991255,Journal of Applied Econometrics,2.936,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2022,10991255,Journal of Applied Econometrics,2.495,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2023,10991255,Journal of Applied Econometrics,2.130,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2024,10991255,Journal of Applied Econometrics,2.305,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2025,10991255,Journal of Applied Econometrics,3.547,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2021,11334762,Ciudad y Territorio Estudios Territoriales,0.256,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"
+2022,11334762,Ciudad y Territorio Estudios Territoriales,0.281,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"
+2023,11334762,Ciudad y Territorio Estudios Territoriales,0.407,Q2,"Geography, Planning and Development (Q2); Urban Studies (Q2)"
+2024,11334762,Ciudad y Territorio Estudios Territoriales,0.326,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"
+2025,11334762,Ciudad y Territorio Estudios Territoriales,0.288,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"
+2021,1360063X,Urban Studies,1.907,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2022,1360063X,Urban Studies,2.100,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2023,1360063X,Urban Studies,1.806,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2024,1360063X,Urban Studies,1.980,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2025,1360063X,Urban Studies,1.809,Q1,Environmental Science (miscellaneous) (Q1); Urban Studies (Q1)
+2021,13684221,Econometrics Journal,3.732,Q1,Economics and Econometrics (Q1)
+2022,13684221,Econometrics Journal,1.506,Q1,Economics and Econometrics (Q1)
+2023,13684221,Econometrics Journal,3.244,Q1,Economics and Econometrics (Q1)
+2024,13684221,Econometrics Journal,4.051,Q1,Economics and Econometrics (Q1)
+2025,13684221,Econometrics Journal,6.123,Q1,Economics and Econometrics (Q1)
+2021,1368423X,Econometrics Journal,3.732,Q1,Economics and Econometrics (Q1)
+2022,1368423X,Econometrics Journal,1.506,Q1,Economics and Econometrics (Q1)
+2023,1368423X,Econometrics Journal,3.244,Q1,Economics and Econometrics (Q1)
+2024,1368423X,Econometrics Journal,4.051,Q1,Economics and Econometrics (Q1)
+2025,1368423X,Econometrics Journal,6.123,Q1,Economics and Econometrics (Q1)
+2021,13697412,Journal of the Royal Statistical Society. Series B: Statistical Methodology,6.251,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,13697412,Journal of the Royal Statistical Society. Series B: Statistical Methodology,3.976,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,13697412,Journal of the Royal Statistical Society. Series B: Statistical Methodology,4.330,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,13697412,Journal of the Royal Statistical Society. Series B: Statistical Methodology,3.308,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,13697412,Journal of the Royal Statistical Society. Series B: Statistical Methodology,3.734,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,14643510,Biometrika,3.172,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,14643510,Biometrika,3.566,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,14643510,Biometrika,3.358,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,14643510,Biometrika,3.605,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,14643510,Biometrika,3.400,Q1,"Agricultural and Biological Sciences (miscellaneous) (Q1); Applied Mathematics (Q1); Mathematics (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,14678454,Australian Economic Papers,0.450,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2022,14678454,Australian Economic Papers,0.480,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2023,14678454,Australian Economic Papers,0.488,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2024,14678454,Australian Economic Papers,0.471,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2025,14678454,Australian Economic Papers,0.368,Q2,"Economics, Econometrics and Finance (miscellaneous) (Q2)"
+2021,1467937X,Review of Economic Studies,15.527,Q1,Economics and Econometrics (Q1)
+2022,1467937X,Review of Economic Studies,14.432,Q1,Economics and Econometrics (Q1)
+2023,1467937X,Review of Economic Studies,13.609,Q1,Economics and Econometrics (Q1)
+2024,1467937X,Review of Economic Studies,19.166,Q1,Economics and Econometrics (Q1)
+2025,1467937X,Review of Economic Studies,23.622,Q1,Economics and Econometrics (Q1)
+2021,14679442,Scandinavian Journal of Economics,0.890,Q2,Economics and Econometrics (Q2)
+2022,14679442,Scandinavian Journal of Economics,0.667,Q2,Economics and Econometrics (Q2)
+2023,14679442,Scandinavian Journal of Economics,1.175,Q1,Economics and Econometrics (Q1)
+2024,14679442,Scandinavian Journal of Economics,1.093,Q1,Economics and Econometrics (Q1)
+2025,14679442,Scandinavian Journal of Economics,1.340,Q1,Economics and Econometrics (Q1)
+2021,14679787,Journal of Regional Science,0.880,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2022,14679787,Journal of Regional Science,1.199,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2023,14679787,Journal of Regional Science,1.026,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2024,14679787,Journal of Regional Science,1.170,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2025,14679787,Journal of Regional Science,0.913,Q1,Development (Q1); Environmental Science (miscellaneous) (Q1)
+2021,14679868,Journal of the Royal Statistical Society. Series B: Statistical Methodology,6.251,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,14679868,Journal of the Royal Statistical Society. Series B: Statistical Methodology,3.976,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,14679868,Journal of the Royal Statistical Society. Series B: Statistical Methodology,4.330,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,14679868,Journal of the Royal Statistical Society. Series B: Statistical Methodology,3.308,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,14679868,Journal of the Royal Statistical Society. Series B: Statistical Methodology,3.734,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,14679892,Journal of Time Series Analysis,0.875,Q2,"Applied Mathematics (Q2); Statistics and Probability (Q2); Statistics, Probability and Uncertainty (Q2)"
+2022,14679892,Journal of Time Series Analysis,0.967,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,14679892,Journal of Time Series Analysis,0.875,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q2); Statistics, Probability and Uncertainty (Q2)"
+2024,14679892,Journal of Time Series Analysis,0.944,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,14679892,Journal of Time Series Analysis,0.945,Q1,"Applied Mathematics (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,14680084,Oxford Bulletin of Economics and Statistics,1.654,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,14680084,Oxford Bulletin of Economics and Statistics,1.743,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,14680084,Oxford Bulletin of Economics and Statistics,1.790,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,14680084,Oxford Bulletin of Economics and Statistics,0.984,Q1,"Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1); Economics and Econometrics (Q2)"
+2025,14680084,Oxford Bulletin of Economics and Statistics,0.971,Q1,"Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1); Economics and Econometrics (Q2)"
+2021,14680262,Econometrica,13.199,Q1,Economics and Econometrics (Q1)
+2022,14680262,Econometrica,12.979,Q1,Economics and Econometrics (Q1)
+2023,14680262,Econometrica,17.701,Q1,Economics and Econometrics (Q1)
+2024,14680262,Econometrica,21.091,Q1,Economics and Econometrics (Q1)
+2025,14680262,Econometrica,19.935,Q1,Economics and Econometrics (Q1)
+2021,1526548X,Marketing Science,6.584,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2022,1526548X,Marketing Science,7.593,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2023,1526548X,Marketing Science,5.643,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2024,1526548X,Marketing Science,7.543,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2025,1526548X,Marketing Science,8.324,Q1,Business and International Management (Q1); Economics and Econometrics (Q1); Marketing (Q1)
+2021,15265501,Management Science,5.094,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2022,15265501,Management Science,5.322,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2023,15265501,Management Science,5.438,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2024,15265501,Management Science,5.720,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2025,15265501,Management Science,6.428,Q1,Management Science and Operations Research (Q1); Strategy and Management (Q1)
+2021,1530888X,Neural Computation,1.213,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2022,1530888X,Neural Computation,1.544,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q1)
+2023,1530888X,Neural Computation,0.948,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2024,1530888X,Neural Computation,0.829,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2025,1530888X,Neural Computation,0.671,Q1,Arts and Humanities (miscellaneous) (Q1); Cognitive Neuroscience (Q2)
+2021,15309142,Review of Economics and Statistics,8.245,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2022,15309142,Review of Economics and Statistics,8.371,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2023,15309142,Review of Economics and Statistics,7.553,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2024,15309142,Review of Economics and Statistics,7.425,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2025,15309142,Review of Economics and Statistics,8.830,Q1,Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1)
+2021,15314650,Quarterly Journal of Economics,31.348,Q1,Economics and Econometrics (Q1)
+2022,15314650,Quarterly Journal of Economics,36.730,Q1,Economics and Econometrics (Q1)
+2023,15314650,Quarterly Journal of Economics,30.448,Q1,Economics and Econometrics (Q1)
+2024,15314650,Quarterly Journal of Economics,35.995,Q1,Economics and Econometrics (Q1)
+2025,15314650,Quarterly Journal of Economics,33.069,Q1,Economics and Econometrics (Q1)
+2021,15324168,Econometric Reviews,1.115,Q1,Economics and Econometrics (Q1)
+2022,15324168,Econometric Reviews,1.052,Q1,Economics and Econometrics (Q1)
+2023,15324168,Econometric Reviews,1.051,Q1,Economics and Econometrics (Q1)
+2024,15324168,Econometric Reviews,1.536,Q1,Economics and Econometrics (Q1)
+2025,15324168,Econometric Reviews,1.013,Q2,Economics and Econometrics (Q2)
+2021,1536867X,Stata Journal,2.747,Q1,Mathematics (miscellaneous) (Q1)
+2022,1536867X,Stata Journal,3.115,Q1,Mathematics (miscellaneous) (Q1)
+2023,1536867X,Stata Journal,3.453,Q1,Mathematics (miscellaneous) (Q1)
+2024,1536867X,Stata Journal,1.645,Q1,Mathematics (miscellaneous) (Q1)
+2025,1536867X,Stata Journal,1.699,Q1,"Economics and Econometrics (Q1); Mathematics (miscellaneous) (Q1); Software (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,15368734,Stata Journal,2.747,Q1,Mathematics (miscellaneous) (Q1)
+2022,15368734,Stata Journal,3.115,Q1,Mathematics (miscellaneous) (Q1)
+2023,15368734,Stata Journal,3.453,Q1,Mathematics (miscellaneous) (Q1)
+2024,15368734,Stata Journal,1.645,Q1,Mathematics (miscellaneous) (Q1)
+2025,15368734,Stata Journal,1.699,Q1,"Economics and Econometrics (Q1); Mathematics (miscellaneous) (Q1); Software (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,15372707,Journal of Business and Economic Statistics,5.241,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,15372707,Journal of Business and Economic Statistics,6.150,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,15372707,Journal of Business and Economic Statistics,3.385,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,15372707,Journal of Business and Economic Statistics,4.171,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,15372707,Journal of Business and Economic Statistics,3.508,Q1,"Economics and Econometrics (Q1); Social Sciences (miscellaneous) (Q1); Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,1537274X,Journal of the American Statistical Association,4.405,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,1537274X,Journal of the American Statistical Association,3.397,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,1537274X,Journal of the American Statistical Association,3.922,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,1537274X,Journal of the American Statistical Association,4.103,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,1537274X,Journal of the American Statistical Association,3.790,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,15375285,Journal of Law and Economics,1.598,Q1,Economics and Econometrics (Q1); Law (Q1)
+2022,15375285,Journal of Law and Economics,1.612,Q1,Economics and Econometrics (Q1); Law (Q1)
+2023,15375285,Journal of Law and Economics,1.295,Q1,Economics and Econometrics (Q1); Law (Q1)
+2024,15375285,Journal of Law and Economics,1.839,Q1,Economics and Econometrics (Q1); Law (Q1)
+2025,15375285,Journal of Law and Economics,1.592,Q1,Economics and Econometrics (Q1); Law (Q1)
+2021,15375307,Journal of Labor Economics,5.389,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2022,15375307,Journal of Labor Economics,4.727,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2023,15375307,Journal of Labor Economics,6.084,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2024,15375307,Journal of Labor Economics,6.404,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2025,15375307,Journal of Labor Economics,6.774,Q1,Economics and Econometrics (Q1); Industrial Relations (Q1)
+2021,1537534X,Journal of Political Economy,18.476,Q1,Economics and Econometrics (Q1)
+2022,1537534X,Journal of Political Economy,20.643,Q1,Economics and Econometrics (Q1)
+2023,1537534X,Journal of Political Economy,18.530,Q1,Economics and Econometrics (Q1)
+2024,1537534X,Journal of Political Economy,17.087,Q1,Economics and Econometrics (Q1)
+2025,1537534X,Journal of Political Economy,16.250,Q1,Economics and Econometrics (Q1)
+2021,15405982,Canadian Journal of Economics,0.736,Q2,Economics and Econometrics (Q2)
+2022,15405982,Canadian Journal of Economics,0.786,Q2,Economics and Econometrics (Q2)
+2023,15405982,Canadian Journal of Economics,0.787,Q2,Economics and Econometrics (Q2)
+2024,15405982,Canadian Journal of Economics,0.669,Q2,Economics and Econometrics (Q2)
+2025,15405982,Canadian Journal of Economics,0.893,Q2,Economics and Econometrics (Q2)
+2021,15406261,Journal of Finance,16.463,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2022,15406261,Journal of Finance,15.515,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2023,15406261,Journal of Finance,19.139,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2024,15406261,Journal of Finance,22.836,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2025,15406261,Journal of Finance,22.270,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2021,19447477,National Tax Journal,0.958,Q1,Accounting (Q1); Finance (Q1); Economics and Econometrics (Q2)
+2022,19447477,National Tax Journal,1.100,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2023,19447477,National Tax Journal,1.557,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2024,19447477,National Tax Journal,1.437,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2025,19447477,National Tax Journal,1.232,Q1,Accounting (Q1); Economics and Econometrics (Q1); Finance (Q1)
+2021,19457707,American Economic Journal: Macroeconomics,9.804,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2022,19457707,American Economic Journal: Macroeconomics,10.871,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2023,19457707,American Economic Journal: Macroeconomics,12.324,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2024,19457707,American Economic Journal: Macroeconomics,13.528,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2025,19457707,American Economic Journal: Macroeconomics,12.637,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2021,19457715,American Economic Journal: Macroeconomics,9.804,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2022,19457715,American Economic Journal: Macroeconomics,10.871,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2023,19457715,American Economic Journal: Macroeconomics,12.324,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2024,19457715,American Economic Journal: Macroeconomics,13.528,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2025,19457715,American Economic Journal: Macroeconomics,12.637,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2021,19457731,American Economic Journal: Economic Policy,8.636,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2022,19457731,American Economic Journal: Economic Policy,8.175,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2023,19457731,American Economic Journal: Economic Policy,6.519,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2024,19457731,American Economic Journal: Economic Policy,7.940,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2025,19457731,American Economic Journal: Economic Policy,7.737,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2021,1945774X,American Economic Journal: Economic Policy,8.636,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2022,1945774X,American Economic Journal: Economic Policy,8.175,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2023,1945774X,American Economic Journal: Economic Policy,6.519,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2024,1945774X,American Economic Journal: Economic Policy,7.940,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2025,1945774X,American Economic Journal: Economic Policy,7.737,Q1,"Economics, Econometrics and Finance (miscellaneous) (Q1)"
+2021,21688966,Annals of Statistics,6.350,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2022,21688966,Annals of Statistics,5.219,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2023,21688966,Annals of Statistics,5.335,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2024,21688966,Annals of Statistics,4.769,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2025,21688966,Annals of Statistics,3.697,Q1,"Statistics and Probability (Q1); Statistics, Probability and Uncertainty (Q1)"
+2021,22150366,The Lancet Psychiatry,8.932,Q1,Biological Psychiatry (Q1); Psychiatry and Mental Health (Q1)
+2022,22150366,The Lancet Psychiatry,8.167,Q1,Biological Psychiatry (Q1); Psychiatry and Mental Health (Q1)
+2023,22150366,The Lancet Psychiatry,7.827,Q1,Biological Psychiatry (Q1); Psychiatry and Mental Health (Q1)
+2024,22150366,The Lancet Psychiatry,7.458,Q1,Biological Psychiatry (Q1); Psychiatry and Mental Health (Q1)
+2025,22150366,The Lancet Psychiatry,8.070,Q1,Biological Psychiatry (Q1); Psychiatry and Mental Health (Q1)
+2021,22356282,Swiss Journal of Economics and Statistics,1.170,Q1,Economics and Econometrics (Q1); Statistics and Probability (Q1)
+2022,22356282,Swiss Journal of Economics and Statistics,0.997,Q1,Statistics and Probability (Q1); Economics and Econometrics (Q2)
+2023,22356282,Swiss Journal of Economics and Statistics,1.030,Q1,Statistics and Probability (Q1); Economics and Econometrics (Q2)
+2024,22356282,Swiss Journal of Economics and Statistics,0.362,Q3,Economics and Econometrics (Q3); Statistics and Probability (Q3)
+2025,22356282,Swiss Journal of Economics and Statistics,0.329,Q3,Economics and Econometrics (Q3); Statistics and Probability (Q3)
+2021,23973374,Nature Human Behaviour,5.205,Q1,Behavioral Neuroscience (Q1); Experimental and Cognitive Psychology (Q1); Social Psychology (Q1)
+2022,23973374,Nature Human Behaviour,5.639,Q1,Behavioral Neuroscience (Q1); Experimental and Cognitive Psychology (Q1); Social Psychology (Q1)
+2023,23973374,Nature Human Behaviour,6.097,Q1,Behavioral Neuroscience (Q1); Experimental and Cognitive Psychology (Q1); Social Psychology (Q1)
+2024,23973374,Nature Human Behaviour,5.537,Q1,Behavioral Neuroscience (Q1); Experimental and Cognitive Psychology (Q1); Social Psychology (Q1)
+2025,23973374,Nature Human Behaviour,4.896,Q1,Behavioral Neuroscience (Q1); Experimental and Cognitive Psychology (Q1); Social Psychology (Q1)
+2021,26593254,Ciudad y Territorio Estudios Territoriales,0.256,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"
+2022,26593254,Ciudad y Territorio Estudios Territoriales,0.281,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"
+2023,26593254,Ciudad y Territorio Estudios Territoriales,0.407,Q2,"Geography, Planning and Development (Q2); Urban Studies (Q2)"
+2024,26593254,Ciudad y Territorio Estudios Territoriales,0.326,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"
+2025,26593254,Ciudad y Territorio Estudios Territoriales,0.288,Q2,"Urban Studies (Q2); Geography, Planning and Development (Q3)"

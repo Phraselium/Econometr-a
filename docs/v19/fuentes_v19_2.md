@@ -53,30 +53,37 @@ Advertencias:
 - El enlace del catálogo de datos.gob.es (e05233601-siu-datos-graficos) apunta a una URL antigua de
   mitma.gob.es que hoy da 404; los ficheros están en la página del SIU del MIVAU citada arriba.
 
-## c. restricciones — PARCIAL (Red Natura 2000 hecho; SNCZI no descargable de forma automática)
+## c. restricciones — HECHO (Red Natura 2000 y, desde la descarga manual del autor, SNCZI)
 
 | Fichero | Fuente y edición | Contenido |
 |---|---|---|
 | `_originales/rn2000-shp.zip` (no versionado, 118 MB) | MITECO, Banco de Datos de la Naturaleza, Red Natura 2000 (capas `Es_Lic_SCI_Zepa_SPA_*_202412`, diciembre de 2024), https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/3-rn2000/rn2000-shp.zip | LIC/ZEC y ZEPA, regiones mediterránea-alpina-atlántica y macaronésica |
 | `_originales/ign_au/au_*.gml` (no versionados, 17 páginas, 217 MB) | IGN, servicio WFS INSPIRE de Unidades Administrativas (https://www.ign.es/wfs-inspire/unidades-administrativas), estado del 05-12-2026 | Recintos municipales oficiales (ETRS89) |
-| `restricciones_municipio.csv` (derivado) | `_scripts/c2_restricciones_calculo.py` | codigo_ine, municipio_ign, sup_km2, pct_natura2000, pct_inundable_t100, pct_flujo_preferente |
+| `_originales/snczi/laminasPB-q100.zip` (no versionado, 1.046 MB) | MITECO, SNCZI, https://gis.miteco.gob.es/descargas/app/DescargaFichero?f=laminasPB-q100.zip; capa `Q100_3Ciclo_PB_20260727` | Zonas inundables T=100 años (probabilidad media u ocasional), Península y Baleares, 3.er ciclo |
+| `_originales/snczi/laminasCanarias-q100.zip` (no versionado, 3 MB) | ídem, `f=laminasCanarias-q100.zip`; capa `Q100_2Ciclo_Canarias_20231218_ETRS89` | T=100 años, Canarias, 2.º ciclo |
+| `_originales/snczi/laminas-zfp-PB.zip` (no versionado, 553 MB) | ídem, `f=laminas-zfp-PB.zip`; capa `ZFP_PenBal_sinHipotesis_20260727` | Zona de flujo preferente, Península y Baleares |
+| `_originales/snczi/laminas-zfp-can.zip` (no versionado, 0,4 MB) | ídem, `f=laminas-zfp-can.zip`; capa `ZFP_Can_sinHipotesis_20241204` | Zona de flujo preferente, Canarias |
+| `restricciones_municipio.csv` (derivado) | `_scripts/c2_restricciones_calculo.py` | codigo_ine, municipio_ign, sup_km2, pct_natura2000, pct_inundable_t100, pct_flujo_preferente (8.132 municipios) |
 
-Método: áreas en ETRS89-LAEA (EPSG:3035, proyección equivalente); para cada municipio se une la parte de la capa que
-cae dentro del término antes de medir (los LIC y las ZEPA se solapan y no se cuentan dos veces); la parte marina de
-la Red Natura queda fuera porque solo se mide dentro del término municipal. Se excluyen los códigos 54xxx del IGN
-(territorios que no son municipios del INE). Los límites se tomaron del WFS del IGN porque el Centro de Descargas del
-CNIG pide superar un captcha.
+Método: áreas en ETRS89-LAEA (EPSG:3035, proyección equivalente). Cada capa se descompone en polígonos simples
+(solo se reparan los no válidos: 13 en Red Natura, 573 en T100 y 2.583 en flujo preferente); para cada municipio se
+recorta cada polígono al término y se unen los recortes antes de medir (los LIC y las ZEPA se solapan y no se cuentan
+dos veces). La parte marina de la Red Natura queda fuera porque solo se mide dentro del término. Se excluyen los
+códigos 54xxx del IGN (territorios que no son municipios del INE). Los límites se tomaron del WFS del IGN porque el
+Centro de Descargas del CNIG pide superar un captcha. El recálculo deja `pct_natura2000` idéntico al de la primera
+versión (diferencia máxima 0).
 
-**SNCZI (zonas inundables T100 y zona de flujo preferente): NO DISPONIBLE en esta descarga.** Las páginas oficiales
-(https://www.miteco.gob.es/es/cartografia-y-sig/ide/descargas/agua/zi-lamina.html y
-https://www.miteco.gob.es/es/cartografia-y-sig/ide/descargas/agua/laminas-zona-flujo-preferente.html) enlazan a
-`https://gis.miteco.gob.es/descargas/app/DescargaFichero?f=laminasPB-q100.zip`, `laminasCanarias-q100.zip`,
-`laminas-zfp-PB.zip` y `laminas-zfp-can.zip`; ese servicio responde con un formulario protegido por un desafío
-ALTCHA (prueba frente a accesos automáticos), que no se elude. El servicio de la capa en
-wms.mapama.gob.es es solo WMS (imagen), no WFS, y el servicio OGC API Features de MAPAMA no publica estas capas.
-Columnas `pct_inundable_t100` y `pct_flujo_preferente`: vacías. Para completarlas basta con que el autor descargue a
-mano esos cuatro zip en `data/raw/v19/restricciones/_originales/snczi/` y vuelva a ejecutar
-`_scripts/c2_restricciones_calculo.py` (los usa si existen).
+SNCZI: el servicio de descarga de MITECO exige superar un desafío ALTCHA (prueba frente a accesos automáticos), que
+no se eludió: el autor descargó los cuatro zip a mano desde el navegador el 05-12-2026 y
+`_scripts/c0_snczi_registro.py` los copia, comprueba que son zip válidos con un .shp dentro y los registra con su
+sha256. Resultado: dato en los 8.132 municipios; T100 > 0 en 4.096 (media 2,68 %, mediana 0,007 %, máximo 100 % en
+Fresno de la Polvorosa, Zamora; siguen Sant Jaume d'Enveja 98,1 % y Deltebre 91,0 %, en el delta del Ebro); flujo
+preferente > 0 en 3.936 (media 1,63 %, máximo 100 %). Advertencias:
+- Un 0 significa «sin zona cartografiada en el SNCZI», no «sin riesgo»: la cartografía cubre solo los tramos
+  estudiados (áreas de riesgo potencial significativo), no toda la red fluvial.
+- Las capas no son del mismo ciclo: T100 de la Península y Baleares es del 3.er ciclo (julio de 2026) y la de
+  Canarias del 2.º (diciembre de 2023); por eso, y por las distintas fechas de edición, la zona de flujo preferente
+  supera en más de 0,5 puntos a la T100 en 16 municipios, aunque por definición debería estar contenida en ella.
 
 ## d. obra_nueva — HECHO (con corte de antigüedad de cinco años, no de dos)
 

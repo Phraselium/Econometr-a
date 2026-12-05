@@ -17,6 +17,7 @@ import zipfile
 from pathlib import Path
 
 import geopandas as gpd
+import numpy as np
 import pandas as pd
 import shapely
 
@@ -51,22 +52,34 @@ def leer_zip_shp(zp: Path) -> gpd.GeoDataFrame:
 
 
 def pct_dentro(mun: gpd.GeoDataFrame, capa: gpd.GeoDataFrame) -> pd.Series:
-    geoms = shapely.make_valid(capa.geometry.values)
-    geoms = geoms[~shapely.is_empty(geoms)]
+    # piezas simples (las láminas vienen como grandes multipolígonos que cruzan cientos de términos) y
+    # reparación solo de las no válidas
+    geoms = shapely.get_parts(capa.geometry.values)
+    malas = ~shapely.is_valid(geoms)
+    if malas.any():
+        geoms[malas] = shapely.make_valid(geoms[malas])
+        geoms = shapely.get_parts(geoms)
+    geoms = geoms[~shapely.is_empty(geoms) & (shapely.get_type_id(geoms) == 3)]  # solo polígonos
+    print("  piezas:", len(geoms), "reparadas:", int(malas.sum()), flush=True)
     arbol = shapely.STRtree(geoms)
     i_mun, i_cap = arbol.query(mun.geometry.values, predicate="intersects")
     area = pd.Series(0.0, index=mun.index)
-    for k in pd.unique(i_mun):
-        trozos = geoms[i_cap[i_mun == k]]
-        m = mun.geometry.values[k]
-        inter = shapely.intersection(shapely.union_all(trozos), m)
-        area.iloc[k] = shapely.area(inter)
+    orden = np.argsort(i_mun, kind="stable")  # pares agrupados por municipio (evita recorrer todos en cada uno)
+    i_mun, i_cap = i_mun[orden], i_cap[orden]
+    cortes = np.flatnonzero(np.diff(i_mun)) + 1
+    for j, (ks, cs) in enumerate(zip(np.split(i_mun, cortes), np.split(i_cap, cortes))):
+        m = mun.geometry.values[ks[0]]
+        # se recorta cada pieza al término antes de unir (las láminas cruzan muchos municipios)
+        recortes = shapely.intersection(geoms[cs], m)
+        area.iloc[ks[0]] = shapely.area(shapely.union_all(recortes[~shapely.is_empty(recortes)]))
+        if j % 1000 == 0:
+            print(f"  {j} municipios con intersección procesados", flush=True)
     return 100 * area / mun.geometry.area
 
 
 def main() -> None:
     mun = municipios()
-    print("municipios:", len(mun))
+    print("municipios:", len(mun), flush=True)
     out = pd.DataFrame({"codigo_ine": mun.codigo_ine, "municipio_ign": mun.municipio_ign,
                         "sup_km2": (mun.geometry.area / 1e6).round(4)})
     out["pct_natura2000"] = pct_dentro(mun, leer_zip_shp(ORIG / "rn2000-shp.zip")).round(3)
@@ -75,6 +88,7 @@ def main() -> None:
         zips = sorted(sn.glob(f"*{pref}*.zip")) if sn.exists() else []
         if zips:
             capa = pd.concat([leer_zip_shp(z) for z in zips], ignore_index=True)
+            print(col, "objetos:", len(capa), flush=True)
             out[col] = pct_dentro(mun, capa).round(3)
         else:
             out[col] = pd.NA  # NO DISPONIBLE: descarga del SNCZI protegida por desafío ALTCHA

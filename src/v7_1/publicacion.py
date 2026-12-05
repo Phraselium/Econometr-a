@@ -74,6 +74,10 @@ FUENTES: dict[str, str] = {
     # Consolidación final (publicación 2.0 preparada): documento final y su resumen ejecutivo (src/documento_final/documento_final.py)
     "publicacion/documento_final/documento_final.md": "output/documento_final/documento_final.md",
     "publicacion/documento_final/resumen_ejecutivo.md": "output/documento_final/resumen_ejecutivo.md",
+    # V19 (ampliación a posteriori, C4): método, decisiones y síntesis del panel crítico de la parte IV bis
+    "metodologia/v19_metodologia.md": "docs/v19/metodologia.md",
+    "metodologia/decisiones_v19.md": "docs/v19/decisiones.md",
+    "metodologia/v19_sintesis_panel_critico.md": "docs/v19/critica/sintesis.md",
     "metodologia/preregistro_v9.md": "docs/v9/hipotesis.md",
     "metodologia/preregistro_v9_addendum_a1.md": "docs/v9/hipotesis_addendum_a1.md",
     "metodologia/revision_v9_F2.md": "docs/v9/revision_f2.md",

@@ -34,3 +34,4 @@
 - V18 en curso (bibliografía, replicación e impactos): leer docs/v18/plan.md y docs/v18/estado.md al empezar o tras compactar
 - V17 se ejecuta dentro de V18 (fases 0-3 y 5); leer docs/v17/plan.md
 - V19 (2026-12-05): ampliación a posteriori, C4, sin estimación nueva: cuándo deja de ser construir la solución, concentración del empleo y la demanda, fuentes por autoridad y nivel (docs/v19/decisiones.md, docs/v19/estado.md; `make v19`; documento final, parte IV bis y anexo F)
+- V19.1 (2026-12-05): revisión tras un panel crítico de 14 perspectivas (docs/v19/critica/sintesis.md) y límite del suelo (P4); topes de sellado de V18 también en lo a posteriori; método en docs/v19/metodologia.md

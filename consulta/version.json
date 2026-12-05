@@ -12,9 +12,9 @@
  },
  "referencia_modelizacion": "V8",
  "referencia_deficit_y_necesidad": "v7.1 con correcciones de v7.2",
- "commit": "82ebb89",
+ "commit": "569dee8",
  "commit_nota": "commit del último cambio de contenido de output/ (git log -1 --format=%h -- output), no HEAD: HEAD cambia con cada commit y rompería la comparación con lo versionado",
- "fecha": "2026-10-23",
+ "fecha": "2026-12-05",
  "doi": "PENDIENTE",
  "doi_preregistro_v8": "PENDIENTE",
  "repositorio": "https://github.com/Phraselium/vivienda-espana-evidencia",
@@ -32,8 +32,8 @@
   "Archivar Econometr-a",
   "Pendientes que no bloquean la 2.0"
  ],
- "n_cifras_clave": 2133,
- "sha256_cifras_clave": "0ff9f827d35cc07daed1cf307d36403fb7360ca27204f752a5fa8db48ff7af78",
+ "n_cifras_clave": 2140,
+ "sha256_cifras_clave": "25e45b7c6955b3477769b7c2a267fa3ce2fd43ca86d2679648082f529b277a07",
  "autor": "Borja Romero, economista (firma individual, independiente)",
  "difusion": "V10: base única, atlas descriptivo, figuras, web y monitor (sin modelos nuevos)",
  "web_prevista": "https://phraselium.github.io/vivienda-espana-evidencia/"

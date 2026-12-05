@@ -51,7 +51,7 @@ Ninguna cifra se ha completado de memoria: donde no se leyó el original, la fic
 ### Internacional
 11. **FMI (2025). *Spain: 2025 Article IV Consultation*, declaración final de la misión (10-04-2025) y comunicado del Directorio (05-06-2025).** https://www.imf.org/en/news/articles/2025/04/10/mcs-041025-spain-staff-concluding-statement-of-the-2025-article-iv-mission. NO VERIFICADA en su contenido de vivienda (no se leyó el texto). *Uso:* referencia de nivel internacional pendiente de lectura.
 12. **Biljanovska, N. y Valderrama, L. (2026). «The Case for Borrower-Based Macroprudential Measures in Spain».** FMI, Selected Issues Paper SIP/2026/055 (Country Report 26/103, junio de 2026). https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026055.pdf. Subidas especialmente intensas «in large urban areas and touristic regions where supply is more rigid»; préstamos con LTV > 80 % del 9 % (2023) al 16 % (2025T2). *Uso:* la rigidez de la oferta como rasgo local (P2); riesgo financiero de la demanda en zonas rígidas.
-13. **OCDE (2021). *Brick by Brick: Building Better Housing Policies*; y (2024) *Brick by Brick (Volume 2)*.** https://www.oecd.org/en/publications/brick-by-brick_b453b043-en ; https://www.oecd.org/en/publications/brick-by-brick-volume-2_e91cb19d-en.html. NO VERIFICADA en cifras (no se leyó el texto en V19). *Uso:* marco comparado de respuesta de la oferta y movilidad residencial.
+13. **OCDE (2021). *Brick by Brick: Building Better Housing Policies*; y (2023) *Brick by Brick (Volume 2)*** (6-06-2023; DOI 10.1787/e91cb19d-en; corregido en V19.1, antes «2024»). https://www.oecd.org/en/publications/brick-by-brick_b453b043-en ; https://www.oecd.org/en/publications/brick-by-brick-volume-2_e91cb19d-en.html. NO VERIFICADA en cifras (no se leyó el texto en V19). *Uso:* marco comparado de respuesta de la oferta y movilidad residencial.
 14. **OCDE (2025). *OECD Economic Surveys: Spain 2025*** (noviembre de 2025). https://www.oecd.org/en/publications/oecd-economic-surveys-spain-2025_abc5c435-en. El resumen ejecutivo no trata la vivienda; se cita como referencia de política general.
 
 ### Europeo
@@ -100,3 +100,37 @@ Ninguna cifra se ha completado de memoria: donde no se leyó el original, la fic
 - *Brick by Brick* (OCDE) y el Article IV 2025 y 2026 del FMI: párrafos sobre vivienda.
 - Defensor del Pueblo (2026).
 - Comprobación en Crossref y Scimago de las referencias 19 y 23-26 (regla VERIFICADA).
+
+
+## Fuentes añadidas tras el panel crítico (V19.1, 2026-12-05)
+
+Leídas por el panel crítico (docs/v19/critica/) salvo donde se indica. Todas NO VERIFICADA en Crossref (proxy 403). Correcciones a la lista anterior: *Brick by Brick* volumen 2 es de 2023; el informe sobre España de la Comisión de 2025 (ref. 15) se ha leído en el original («a housing deficit of approximately 600 000 units», p. 4, con la cifra del Banco de España de 2024); la ref. 18 (AIReF) queda pendiente de comprobar si sus revisiones del gasto sobre beneficios fiscales cubren la vivienda.
+
+**A. Estadística oficial y registros**
+20. **MIVAU, Observatorio de Vivienda y Suelo, boletín anual 2024** (4-07-2025). 100.980 viviendas terminadas en 2024 (p. 4); 97.837 certificados de fin de obra (p. 12). Leído parcialmente. *Uso:* base de producción alternativa (K10).
+21. **MIVAU, precio medio del suelo urbano** (Boletín Online, tabla 36400500) y **Catastro, solares por municipio** (data/raw/mivau_v2_suelo.csv; data/raw/v4/catastro_solares_municipios.csv.gz). *Uso:* P4.
+22. **MITECO (2018). *Perfil Ambiental de España 2017*, capítulo de suelo.** https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/publicaciones/02_05_suelo_pae2017_tcm30-498085.pdf. Parcelas urbanas en torno al 2 % del territorio (Catastro, territorio común). *Uso:* límite físico (P4).
+
+**B. Bancos centrales**
+23. **Banco de España, *Informe Anual 2025*, cap. 2, epígrafe de suelo y recuadro 2.1** (18-06-2026). Unos 7 millones de viviendas potenciales en el planeamiento (Sistema de Información Urbana); 1,1 millones en las seis grandes áreas (16 % del total, con el 36 % de los hogares) y unas 320.000 en sus capitales; ejecución del suelo previsto entre el 28 % (Sevilla) y el 46 % (Zaragoza); densificar añadiría unas 500.000 viviendas, con un máximo teórico de 1-1,2 millones. El recuadro 2.1 muestra que el precio medio por metro cuadrado infravalora la subida en las grandes áreas por composición. Lectura de V17 y del panel. *Uso:* P4 y límites del criterio de precio.
+24. **BCE, Gareis, J. (2026). «The fundamental drivers of recent developments in euro area housing investment».** *Economic Bulletin* 1/2026, recuadro 4. Leído. *Uso:* el ajuste de la oferta llega después de la demanda.
+
+**C. Organismos internacionales y europeos**
+25. **FMI (2026). *Spain: 2026 Article IV*, declaración (20-03-2026) e informe del personal (CR 26/102).** Leídos la declaración y el capítulo 1. Subida «more broad-based», oferta inelástica en las zonas de presión. *Uso:* límites del criterio de precio.
+26. **Comisión Europea (2026). *2026 Country Report – Spain*, SWD(2026) 209**, y **Consejo de la UE, Recomendación sobre España** (DO C/2026/3922). Leídos (parte 1). Escasez en áreas urbanas, islas y costa; «limited availability of buildable land». *Uso:* P4.
+27. **Comisión Europea (2025). *European Affordable Housing Plan*, COM(2025) 1025**, y **JRC (2025). *Housing investment needs in the EU*.** Leídos. El JRC sitúa casi el 70 % de la escasez española en cinco áreas metropolitanas. *Uso:* P2 y P4.
+
+**D. Instituciones españolas**
+28. **CNMC (2026). *Estudio sobre el suelo y la vivienda*, E/CNMC/001/25** (29-06-2026). https://www.cnmc.es/sites/default/files/6658260.pdf. El proceso urbanizador y edificatorio puede durar de 10 a 15 años, con frecuentes nulidades de planes. *Uso:* plazo del suelo (P4, K9).
+29. **Texto refundido de la Ley de Aguas, art. 25.4**, y **Sistema Nacional de Cartografía de Zonas Inundables (MITECO).** Norma y cartografía oficiales; no se han cruzado con los datos del proyecto. *Uso:* límites no económicos (P4).
+
+**E. Literatura revisada y documentos de trabajo**
+30. **Glaeser, E. y Gyourko, J. (2017). «The Economic Implications of Housing Supply».** NBER Working Paper 23833. https://www.nber.org/papers/w23833.pdf. Leído por el panel: coste mínimo = (construcción + suelo) × 1,17, con el suelo en el 20 % de la suma; banda 0,75-1,25 = precio no distinto del coste. *Uso:* criterio de precio (K8).
+31. **García-Montalvo, J. y Raya, J. M. (2018). «Constraints on LTV as a macroprudential tool: a precautionary tale».** *Oxford Economic Papers* 70(3). Sesgo al alza de las tasaciones antes de 2008. *Uso:* límite del valor tasado. Cuartil no verificado.
+32. **Ezquiaga, I. (2025). «Los suelos vacantes y la sombra del legado de la crisis bancaria».** *Investigaciones de Funcas* (junio de 2025). https://www.funcas.es/wp-content/uploads/2025/06/Los-suelos-vacantes-y-la-sombra-del-legado-de-la-crisis-bancaria.pdf. Unos 6,8 millones de viviendas en suelo en transformación (SIU 2023). *Uso:* P4.
+
+**H. Sectoriales (calibración del coste)**
+33. **UVE Valoraciones (2026), IVE y Cátedra Observatorio de la Vivienda UPV (Cos-Gayón, 2026).** Construcción por contrata del plurifamiliar en torno a 1.100-1.130 €/m² construido en 2025 (municipios grandes y Comunitat Valenciana). UVE, solo por la prensa (no leído en el original). *Uso:* extremo bajo del coste (K8).
+34. **KPMG (2025). Informe sobre la financiación del sector promotor** (noviembre de 2025). Saldo de crédito promotor de unos 25.000 millones en 2024, según el panel. *Uso:* límite de financiación (parte IV bis, apartado 6).
+
+**No leídas en el original (solo prensa), citadas con esa marca:** Pla Director Urbanístic metropolità de Barcelona (aprobación inicial, 10-02-2026; unas 220.000 viviendas hasta 2050); MIVAU, capacidad de «hasta 2,4 millones» de viviendas en 1.069 sectores (25-03-2026); Banco de España, IEF de otoño de 2026.

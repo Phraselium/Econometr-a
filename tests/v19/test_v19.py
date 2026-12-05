@@ -35,10 +35,35 @@ def test_sin_provincias_selladas():
 
 def test_calendario_coherente():
     c = pd.read_csv(OUT / "p1_calendario_nacional.csv")
-    cen = c[c.atraso == "central"].set_index("escenario")
-    # más producción nunca deja más brecha a 2041
-    b = cen.loc[["ritmo_actual", "x1_5", "x2", "x2_5", "x3"], "brecha_2041"].tolist()
-    assert all(x >= y for x, y in zip(b, b[1:]))
+    for forma in ("constante", "rampa"):
+        cen = c[(c.atraso == "central") & (c.forma == forma)].set_index("escenario")
+        # más producción nunca deja más brecha a 2041
+        b = cen.loc[["ritmo_actual", "x1_5", "x2", "x2_5", "x3"], "brecha_2041"].tolist()
+        assert all(x >= y for x, y in zip(b, b[1:]))
+    # la rampa nunca cierra antes que la producción constante con el mismo objetivo
+    x = c[c.atraso == "central"].pivot(index="escenario", columns="forma", values="brecha_2041")
+    assert (x.rampa >= x.constante).all()
+
+
+def test_topes_de_sellado_v18():
+    """V19.1 (K7): EPA y valor tasado no pasan del tope de sellado de V18; municipios sin bloques sellados de V15 y V16."""
+    from v18 import sellado
+    e = pd.read_csv(OUT / "p2_empleo_provincial.csv")
+    tope = int(sellado.tope("ocupados_epa", "provincia", "A"))
+    anios = [int(c.split("_")[1]) for c in e.columns if c.startswith("ocupados_")]
+    assert max(anios) <= tope
+    m = pd.read_csv(OUT / "p1_umbral_municipal.csv", dtype={"cod_mun": str})
+    assert not sellado.mascara_v15_v16(m.cod_mun, "municipio").any()
+    r = json.loads((OUT / "resultado.json").read_text(encoding="utf-8"))
+    assert r["diagnosticos"]["anio_precio"] <= int(sellado.tope("valor_tasado", "provincia", "A"))
+
+
+def test_bandas_glaeser_gyourko():
+    """V19.1 (K8): el cociente usa el coste mínimo con suelo (x 1,25) y margen (x 1,17) y las bandas del original."""
+    t = pd.read_csv(OUT / "p1_umbral_provincial.csv").dropna(subset=["q_central"])
+    assert ((t.valor_tasado / t.q_central) / 1375.0).round(4).eq(round(1.25 * 1.17, 4)).all()
+    assert (t.loc[t.q_central < 0.75, "situacion"].str.startswith("claramente por debajo")).all()
+    assert (t.loc[t.q_central.between(0.75, 1.25), "situacion"].str.startswith("en torno al coste")).all()
 
 
 def test_en_cifras_clave():

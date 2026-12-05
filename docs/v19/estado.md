@@ -7,10 +7,17 @@
   - Documento final: parte IV bis (docs/documento_final/plantilla/23_construir_concentracion.md), párrafo en el resumen ejecutivo y en el inglés, y anexo F (95_anexo_f_bibliografia.md). Bibliografía completa: docs/v19/bibliografia_autoridad.md (34 entradas).
   - Resultados principales: al ritmo actual (83.700/año) la brecha no se cierra antes de 2041; con el triple, en 2038 (2037-2040); con el triple y movilizando vacías, en 2032. La formación de hogares proyectada cae de 1.024.156 (2026-2030) a 463.511 (2036-2040). Precio frente a coste: solo 5 de 41 provincias superan 1,25 veces el coste central; 100 municipios grandes superan el coste. Empleo: las cinco provincias no selladas con más empleo reúnen el 35,9 % del aumento de 2019-2025 frente al 30,4 % de 2002-2007; convergencia beta positiva (divergencia) en 2014-2025.
 
+- 2026-12-05 · Segunda orden del autor: «¿No hay un límite en el que se agota el suelo?» y panel crítico con todas las perspectivas. 14 críticas en docs/v19/critica/ (economía urbana, econometría, promoción y construcción, derecho urbanístico, ciencia política, sociología, filosofía, geografía, informes oficiales, banca, urbanismo municipal, agua y territorio, Hacienda, demografía); síntesis en docs/v19/critica/sintesis.md.
+  - Revisión V19.1 (decisiones K7-K14): topes de sellado de V18 y municipios por código INE; coste mínimo de Glaeser y Gyourko con suelo y margen; rampa; rejilla de incertidumbre; niveles absolutos; contraste de Gibrat; P4 suelo (solares del Catastro y precio del suelo). 37 cifras V19-* (ERRATA del 2026-12-05, segunda fila). Método: docs/v19/metodologia.md (copiado a metodologia/ por make publicacion).
+  - Resultados V19.1: el triple desde 2026 cierra la brecha central en 2038, pero con una rampa realista quedan unas 190.000 en 2041; en la rejilla, el triple no cierra antes de 2041 en el 41 % (constante) y el 78 % (rampa) de las combinaciones. Precio frente a coste mínimo (2024): 3 de 39 provincias por encima de 1,25 y 29 por debajo de 0,75, con el 51 % del atraso. Suelo: no se agota a escala nacional (unos 7 millones planificados frente a unos 3,37 millones necesarios a 2041); el suelo subió más que la vivienda en 22 provincias. Gibrat: solo 2014-2019 y 2014-2024 sin ponderar son distintas de cero.
+  - MCP del INE: configurado en .mcp.json, pero servicios.ine.es está bloqueado en la nube; el directorio de conectores no tiene servidores de datos públicos (Eurostat, BdE, OCDE, Catastro).
+
 ## Siguiente (tareas del autor o de una sesión con acceso)
+- Lo pendiente del panel (sintesis.md, sección 3): veredictos de las partes II, VII y VIII; medidas fiscales de 2026 y coste público en la parte VII; tabla de efectos distributivos; ECV por quintil; escenarios migratorios del INE, Eurostat y la AIReF.
+- Cruzar el SNCZI (zonas inundables) y el SIU con el Catastro por municipio; cociente de «sector por urbanizar».
 - Verificar en Crossref y Scimago las referencias nuevas (bibliografía, entradas 19 y 23-26) y leer los originales marcados como no leídos (BdE IA 2025 cap. 2 completo, Semestre Europeo 2025-2026, OCDE Brick by Brick, FMI Article IV, Defensor del Pueblo 2026).
 - Coste de construcción por provincia con una fuente oficial o colegial (sustituiría la calibración K3).
 - Decidir si se abre Madrid (muestra sellada v6) para la concentración del empleo, o si se espera a la evaluación sellada.
 
 ## Subagentes y tokens
-- Ninguno (trabajo hecho en la sesión principal).
+- V19.0: ninguno. V19.1: 14 subagentes críticos (uno por perspectiva, solo escritura en docs/v19/critica/; sin recuento de tokens disponible en la sesión).

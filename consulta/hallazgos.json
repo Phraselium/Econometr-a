@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2281,
+ "n": 2288,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -54360,23 +54360,23 @@
    ]
   },
   {
-   "id": "V19-P1-ANIO-FLUJO-BAJO-ACTUAL",
-   "enunciado": "Primer año en que los hogares nuevos proyectados más la reposición quedan por debajo de la producción actual (España)",
-   "cifra": 2040.0,
+   "id": "V19-P1-ATRASO-CUOTA-Q-BAJO",
+   "enunciado": "Parte del atraso de las provincias no selladas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (coste central)",
+   "cifra": 51.0956,
    "rango": null,
-   "unidad": "año natural",
-   "periodo": "2026-2041",
-   "ambito": "España",
-   "mercado": "no aplica",
+   "unidad": "%",
+   "periodo": "2024",
+   "ambito": "39 provincias no selladas con dato",
+   "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "fuente": "MIVAU valor tasado de la vivienda libre 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018); v5.1 T3 (atraso)",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.040 año natural",
+   "cifra_texto": "51,1 %",
    "min_max": [
     null,
     null,
@@ -54385,11 +54385,11 @@
   },
   {
    "id": "V19-P1-BRECHA-2041-RITMO-ACTUAL",
-   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual (0 = cerrada antes)",
-   "cifra": 2111645.35,
+   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual desde 2026 (0 = cerrada antes)",
+   "cifra": 2110000.0,
    "rango": [
-    1922287.15,
-    2365723.85
+    1920000.0,
+    2370000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54403,47 +54403,20 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.111.645 viviendas (1.922.287 a 2.365.724)",
+   "cifra_texto": "2.110.000 viviendas (1.920.000 a 2.370.000)",
    "min_max": [
-    1922287.15,
-    2365723.85,
-    "rango"
-   ]
-  },
-  {
-   "id": "V19-P1-BRECHA-2041-X1-5",
-   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1.5 veces lo actual (0 = cerrada antes)",
-   "cifra": 1483891.6,
-   "rango": [
-    1294533.4,
-    1737970.1
-   ],
-   "unidad": "viviendas",
-   "periodo": "2026-2041",
-   "ambito": "España (52 provincias)",
-   "mercado": "no aplica",
-   "capa": "C4",
-   "metodo": "ver ficha de origen",
-   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
-   "ruta": "output/v19/hechos.json",
-   "version": "v19",
-   "estado": "vigente",
-   "tipo": "cifra",
-   "fecha_dato": "2026-07-01",
-   "cifra_texto": "1.483.892 viviendas (1.294.533 a 1.737.970)",
-   "min_max": [
-    1294533.4,
-    1737970.1,
+    1920000.0,
+    2370000.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-BRECHA-2041-X2",
-   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual (0 = cerrada antes)",
-   "cifra": 856137.85,
+   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual desde 2026 (0 = cerrada antes)",
+   "cifra": 860000.0,
    "rango": [
-    666779.65,
-    1110216.35
+    670000.0,
+    1110000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54457,20 +54430,20 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "856.138 viviendas (666.780 a 1.110.216)",
+   "cifra_texto": "860.000 viviendas (670.000 a 1.110.000)",
    "min_max": [
-    666779.65,
-    1110216.35,
+    670000.0,
+    1110000.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-BRECHA-2041-X2-5",
-   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2.5 veces lo actual (0 = cerrada antes)",
-   "cifra": 228384.1,
+   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2.5 veces lo actual desde 2026 (0 = cerrada antes)",
+   "cifra": 230000.0,
    "rango": [
-    39025.9,
-    482462.6
+    40000.0,
+    480000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54484,20 +54457,20 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "228.384 viviendas (39.026 a 482.463)",
+   "cifra_texto": "230.000 viviendas (40.000 a 480.000)",
    "min_max": [
-    39025.9,
-    482462.6,
+    40000.0,
+    480000.0,
     "rango"
    ]
   },
   {
-   "id": "V19-P1-BRECHA-2041-X3",
-   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 3 veces lo actual (0 = cerrada antes)",
-   "cifra": 0.0,
+   "id": "V19-P1-BRECHA-2041-X3-RAMPA",
+   "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) si la producción sube al triple con una rampa (la actual hasta 2027, subida lineal hasta 2031; 0 = cerrada antes)",
+   "cifra": 190000.0,
    "rango": [
     0.0,
-    0.0
+    440000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54511,16 +54484,16 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "0 viviendas",
+   "cifra_texto": "190.000 viviendas (0 a 440.000)",
    "min_max": [
     0.0,
-    0.0,
+    440000.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-CIERRE-X2-5-VACIAS",
-   "enunciado": "Año de cierre produciendo 2.5 veces lo actual si además se movilizan las vacías en zonas con presión (v5.1, central)",
+   "enunciado": "Año de cierre produciendo 2.5 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
    "cifra": 2036.0,
    "rango": null,
    "unidad": "año natural",
@@ -54544,7 +54517,7 @@
   },
   {
    "id": "V19-P1-CIERRE-X3",
-   "enunciado": "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual",
+   "enunciado": "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual desde 2026",
    "cifra": 2038.0,
    "rango": [
     2037.0,
@@ -54570,8 +54543,56 @@
    ]
   },
   {
+   "id": "V19-P1-CIERRE-X3-NO-CIERRA",
+   "enunciado": "Combinaciones de la rejilla de incertidumbre en las que el triple desde 2026 no cierra la brecha antes de 2041",
+   "cifra": 40.7407,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2026-2041",
+   "ambito": "España (52 provincias)",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "40,74 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-CIERRE-X3-RAMPA-NO-CIERRA",
+   "enunciado": "Combinaciones de la rejilla de incertidumbre en las que el triple con la rampa no cierra la brecha antes de 2041",
+   "cifra": 77.7778,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2026-2041",
+   "ambito": "España (52 provincias)",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "77,78 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P1-CIERRE-X3-VACIAS",
-   "enunciado": "Año de cierre produciendo 3 veces lo actual si además se movilizan las vacías en zonas con presión (v5.1, central)",
+   "enunciado": "Año de cierre produciendo 3 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
    "cifra": 2032.0,
    "rango": null,
    "unidad": "año natural",
@@ -54642,30 +54663,81 @@
    ]
   },
   {
-   "id": "V19-P1-MUN-Q-SOBRE-COSTE",
-   "enunciado": "Municipios de más de 25.000 habitantes (provincias no selladas) con valor tasado 2025 por encima del coste de reposición sin suelo (coste central)",
-   "cifra": 100.0,
+   "id": "V19-P1-MUN-Q-BAJO-075",
+   "enunciado": "Municipios de más de 25.000 habitantes con valor tasado 2024 por debajo de 0,75 veces el coste mínimo (coste central)",
+   "cifra": 79.0,
    "rango": [
-    74.0,
-    137.0
+    50.0,
+    100.0
    ],
    "unidad": "municipios",
-   "periodo": "2025",
-   "ambito": "223 municipios de más de 25.000 habitantes con dato en provincias no selladas",
+   "periodo": "2024",
+   "ambito": "159 municipios con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "MIVAU valor tasado, municipios de más de 25.000 habitantes; APCE (2026), costes de construcción 2025 (Cataluña); Glaeser y Gyourko (2018)",
+   "fuente": "MIVAU valor tasado, municipios de más de 25.000 habitantes; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018)",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "100 municipios (74 a 137)",
+   "cifra_texto": "79 municipios (50 a 100)",
    "min_max": [
-    74.0,
-    137.0,
+    50.0,
+    100.0,
     "rango"
+   ]
+  },
+  {
+   "id": "V19-P1-MUN-Q-SOBRE-GG",
+   "enunciado": "Municipios de más de 25.000 habitantes (provincias no selladas, sin bloques sellados de V15 y V16) con valor tasado 2024 por encima de 1,25 veces el coste mínimo (coste central)",
+   "cifra": 18.0,
+   "rango": [
+    6.0,
+    48.0
+   ],
+   "unidad": "municipios",
+   "periodo": "2024",
+   "ambito": "159 municipios con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado, municipios de más de 25.000 habitantes; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "18 municipios (6 a 48)",
+   "min_max": [
+    6.0,
+    48.0,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P1-NECESIDAD-ACUM-2041",
+   "enunciado": "Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041",
+   "cifra": 3370000.0,
+   "rango": null,
+   "unidad": "viviendas",
+   "periodo": "2026-2040",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "3.370.000 viviendas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
    ]
   },
   {
@@ -54765,56 +54837,56 @@
    ]
   },
   {
-   "id": "V19-P1-PROV-Q-BAJO-COSTE",
-   "enunciado": "Provincias no selladas con valor tasado 2025 por debajo del coste de reposición sin suelo (coste central)",
-   "cifra": 32.0,
+   "id": "V19-P1-PROV-Q-BAJO-075",
+   "enunciado": "Provincias no selladas con valor tasado 2024 por debajo de 0,75 veces el coste mínimo de producción con suelo (coste central)",
+   "cifra": 29.0,
    "rango": [
-    22.0,
-    34.0
+    19.0,
+    33.0
    ],
    "unidad": "provincias",
-   "periodo": "2025",
+   "periodo": "2024",
    "ambito": "39 provincias no selladas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "MIVAU valor tasado de la vivienda libre 2025; APCE (2026), costes de construcción 2025 (Cataluña); Glaeser y Gyourko (2018)",
+   "fuente": "MIVAU valor tasado de la vivienda libre 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018)",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "32 provincias (22 a 34)",
+   "cifra_texto": "29 provincias (19 a 33)",
    "min_max": [
-    22.0,
-    34.0,
+    19.0,
+    33.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-PROV-Q-SOBRE-GG",
-   "enunciado": "Provincias no selladas con valor tasado 2025 por encima de 1,25 veces el coste de reposición sin suelo (coste central)",
-   "cifra": 5.0,
+   "enunciado": "Provincias no selladas con valor tasado 2024 por encima de 1,25 veces el coste mínimo de producción con suelo (coste central)",
+   "cifra": 3.0,
    "rango": [
-    4.0,
-    7.0
+    0.0,
+    5.0
    ],
    "unidad": "provincias",
-   "periodo": "2025",
+   "periodo": "2024",
    "ambito": "39 provincias no selladas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "MIVAU valor tasado de la vivienda libre 2025; APCE (2026), costes de construcción 2025 (Cataluña); Glaeser y Gyourko (2018)",
+   "fuente": "MIVAU valor tasado de la vivienda libre 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018)",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "5 provincias (4 a 7)",
+   "cifra_texto": "3 provincias (0 a 5)",
    "min_max": [
-    4.0,
-    7.0,
+    0.0,
+    5.0,
     "rango"
    ]
   },
@@ -54868,82 +54940,28 @@
   },
   {
    "id": "V19-P1-Q-NACIONAL",
-   "enunciado": "Valor tasado nacional 2025 sobre el coste de reposición sin suelo",
-   "cifra": 1.17,
+   "enunciado": "Valor tasado nacional 2024 sobre el coste mínimo de producción con suelo",
+   "cifra": 0.9516,
    "rango": [
-    0.978,
-    1.4625
+    0.7954,
+    1.1895
    ],
    "unidad": "cociente",
-   "periodo": "2025",
+   "periodo": "2024",
    "ambito": "España",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "MIVAU valor tasado de la vivienda libre 2025; APCE (2026), costes de construcción 2025 (Cataluña); Glaeser y Gyourko (2018)",
+   "fuente": "MIVAU valor tasado de la vivienda libre 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018)",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1,17 cociente (0,978 a 1,46)",
+   "cifra_texto": "0,952 cociente (0,795 a 1,19)",
    "min_max": [
-    0.978,
-    1.4625,
-    "rango"
-   ]
-  },
-  {
-   "id": "V19-P2-BETA-2002-2007",
-   "enunciado": "La misma pendiente en 2002-2007",
-   "cifra": 0.4485,
-   "rango": [
-    -0.0602,
-    0.9573
-   ],
-   "unidad": "pp de crecimiento anual por log",
-   "periodo": "2002-2007",
-   "ambito": "41 provincias no selladas",
-   "mercado": "no aplica",
-   "capa": "C4",
-   "metodo": "ver ficha de origen",
-   "fuente": "INE EPA, ocupados por provincia (medias anuales)",
-   "ruta": "output/v19/hechos.json",
-   "version": "v19",
-   "estado": "vigente",
-   "tipo": "cifra",
-   "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,449 pp de crecimiento anual por l… (-0,06 a 0,957)",
-   "min_max": [
-    -0.0602,
-    0.9573,
-    "rango"
-   ]
-  },
-  {
-   "id": "V19-P2-BETA-2014-2025",
-   "enunciado": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial, 2014-2025 (positiva = las grandes crecen más)",
-   "cifra": 0.3935,
-   "rango": [
-    0.2119,
-    0.5751
-   ],
-   "unidad": "pp de crecimiento anual por log",
-   "periodo": "2014-2025",
-   "ambito": "41 provincias no selladas",
-   "mercado": "no aplica",
-   "capa": "C4",
-   "metodo": "ver ficha de origen",
-   "fuente": "INE EPA, ocupados por provincia (medias anuales)",
-   "ruta": "output/v19/hechos.json",
-   "version": "v19",
-   "estado": "vigente",
-   "tipo": "cifra",
-   "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,394 pp de crecimiento anual por l… (0,212 a 0,575)",
-   "min_max": [
-    0.2119,
-    0.5751,
+    0.7954,
+    1.1895,
     "rango"
    ]
   },
@@ -55020,12 +55038,12 @@
    ]
   },
   {
-   "id": "V19-P2-CUOTA-TOP5-CREC-2019-2025",
-   "enunciado": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2019-2025",
-   "cifra": 35.8779,
+   "id": "V19-P2-CUOTA-TOP5-CREC-2019-2024",
+   "enunciado": "Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, 2019-2024",
+   "cifra": 38.3735,
    "rango": null,
    "unidad": "%",
-   "periodo": "2019-2025",
+   "periodo": "2019-2024",
    "ambito": "España; cinco provincias no selladas",
    "mercado": "no aplica",
    "capa": "C4",
@@ -55036,7 +55054,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "35,88 %",
+   "cifra_texto": "38,37 %",
    "min_max": [
     null,
     null,
@@ -55046,10 +55064,10 @@
   {
    "id": "V19-P2-CUOTA-TOP5-EMPLEO",
    "enunciado": "Cuota del empleo nacional de las cinco provincias no selladas con más empleo",
-   "cifra": 29.9684,
+   "cifra": 30.0297,
    "rango": null,
    "unidad": "%",
-   "periodo": "2025 (min = 2014; max = 2007)",
+   "periodo": "2024 (min = 2014; max = 2007)",
    "ambito": "España; cinco provincias no selladas",
    "mercado": "no aplica",
    "capa": "C4",
@@ -55060,7 +55078,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "29,97 %",
+   "cifra_texto": "30,03 %",
    "min_max": [
     28.7921,
     29.1745,
@@ -55069,11 +55087,11 @@
   },
   {
    "id": "V19-P2-DISIMILITUD-EMPLEO-VIVIENDA",
-   "enunciado": "Índice de disimilitud entre el reparto provincial del empleo nuevo y el de la vivienda nueva, 2021-2025",
-   "cifra": 15.6726,
+   "enunciado": "Índice de disimilitud entre el reparto provincial del empleo nuevo (2021-2024) y el de la vivienda nueva (2021-2025)",
+   "cifra": 16.5654,
    "rango": null,
    "unidad": "% (parte que habría que reubicar)",
-   "periodo": "2021-2025",
+   "periodo": "2021-2024",
    "ambito": "41 provincias no selladas",
    "mercado": "no aplica",
    "capa": "C4",
@@ -55084,7 +55102,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "15,67 %",
+   "cifra_texto": "16,57 %",
    "min_max": [
     null,
     null,
@@ -55109,6 +55127,159 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "15,01 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P2-GIBRAT-2002-2024",
+   "enunciado": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2002-2024; positiva = las grandes crecen más",
+   "cifra": 0.1094,
+   "rango": [
+    -0.0647,
+    0.2836
+   ],
+   "unidad": "pp de crecimiento anual por log",
+   "periodo": "2002-2024",
+   "ambito": "41 provincias no selladas",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE EPA, ocupados por provincia (medias anuales)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "0,109 pp de crecimiento anual por l… (-0,065 a 0,284)",
+   "min_max": [
+    -0.0647,
+    0.2836,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P2-GIBRAT-2007-2019",
+   "enunciado": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2007-2019; positiva = las grandes crecen más",
+   "cifra": -0.1425,
+   "rango": [
+    -0.4558,
+    0.1709
+   ],
+   "unidad": "pp de crecimiento anual por log",
+   "periodo": "2007-2019",
+   "ambito": "41 provincias no selladas",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE EPA, ocupados por provincia (medias anuales)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "-0,142 pp de crecimiento anual por l… (-0,456 a 0,171)",
+   "min_max": [
+    -0.4558,
+    0.1709,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P2-GIBRAT-2014-2024",
+   "enunciado": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2014-2024; positiva = las grandes crecen más",
+   "cifra": 0.3789,
+   "rango": [
+    0.2072,
+    0.5506
+   ],
+   "unidad": "pp de crecimiento anual por log",
+   "periodo": "2014-2024",
+   "ambito": "41 provincias no selladas",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE EPA, ocupados por provincia (medias anuales)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "0,379 pp de crecimiento anual por l… (0,207 a 0,551)",
+   "min_max": [
+    0.2072,
+    0.5506,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P4-PROV-SUELO-SUBE-MAS",
+   "enunciado": "Provincias no selladas en las que el precio del suelo urbano subió más que el valor tasado de la vivienda, 2014-2016 a 2022-2024",
+   "cifra": 22.0,
+   "rango": null,
+   "unidad": "provincias",
+   "periodo": "2014-2016 a 2022-2024",
+   "ambito": "35 provincias no selladas con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, precio medio del suelo urbano; MIVAU valor tasado de la vivienda libre",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "22 provincias",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P4-SOLARES-TOTAL",
+   "enunciado": "Solares (parcelas urbanas vacantes) en 2026 en las provincias no selladas de territorio común",
+   "cifra": 2011995.0,
+   "rango": null,
+   "unidad": "solares",
+   "periodo": "2026",
+   "ambito": "38 provincias no selladas de territorio común",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Catastro, solares por municipio (territorio común)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.011.995 solares",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P4-SOLARES-VAR",
+   "enunciado": "Variación del número de solares (suelo urbano vacante) en las provincias no selladas de territorio común, 2012-2026",
+   "cifra": 4.6281,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2012-2026",
+   "ambito": "38 provincias no selladas de territorio común",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Catastro, solares por municipio (territorio común)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "4,63 %",
    "min_max": [
     null,
     null,

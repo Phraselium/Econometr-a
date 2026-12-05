@@ -1,18 +1,30 @@
-"""V19 · Ampliación a posteriori: cuándo dejaría de ser construir la solución y concentración territorial del empleo y la demanda.
+"""V19 · Ampliación a posteriori: cuándo dejaría de ser construir la solución, concentración territorial del empleo y la demanda
+y límite del suelo.
 
 Preguntas del autor (2026-12-05):
   P1. ¿A partir de cuándo construir dejaría de ser la solución?
   P2. ¿Hay un problema de concentración del empleo (y de la demanda) en pocas zonas?
   P3. ¿Cuándo terminaría ese desequilibrio?
+  P4. ¿Hay un límite en el que se agota el suelo? (segunda orden del autor, mismo día)
+
+Revisión V19.1 (2026-12-05, tras el panel crítico de docs/v19/critica/; docs/v19/decisiones.md K7-K14):
+  - topes de sellado de V18 (EPA y valor tasado hasta 2024; municipios de los bloques de V15 y V16 fuera, cruzados por código INE);
+  - coste mínimo de producción de Glaeser y Gyourko (suelo y margen incluidos) y sus bandas 0,75 / 1,25;
+  - rampa de producción y rejilla de incertidumbre (hogares, reposición, atraso);
+  - «convergencia beta» pasa a contraste de Gibrat (crecimiento según el tamaño), con varias ventanas y versión ponderada;
+  - P4: solares del Catastro y precio del suelo frente al valor tasado.
 
 Todo es a posteriori, contable o descriptivo, capa C4: no estima efectos, no promueve capas y no usa lenguaje causal. Lee:
-  - output/v5_1/T3/tablas/necesidad_provincial.csv (atraso A, reposición R, cartera K por provincia; publicado en v5.1);
-  - output/v17/d3/deficit_provincial_concentracion.csv (déficit y altas 2021-2025 por provincia; publicado en V17);
+  - output/v5_1/T3/tablas/necesidad_provincial.csv y necesidad_nacional.csv (atraso A, reposición R, vacías M; v5.1);
+  - output/v17/d3/deficit_provincial_concentracion.csv y escenarios_produccion_5_10_anios.csv (V17);
   - data/raw/v5/ine_b1_t54562_proy_hogares.csv (INE, Proyección de Hogares 2026-2041, tabla 54562);
-  - data/raw/ine_v2_epa_prov.csv (INE, EPA, ocupados por provincia, 2002T1-2026T2);
-  - data/raw/mivau_valor_tasado_nacional_ccaa_prov.csv (MIVAU, valor tasado de la vivienda libre, €/m²).
+  - data/raw/ine_v2_epa_prov.csv (INE, EPA, ocupados por provincia);
+  - data/raw/mivau_valor_tasado_nacional_ccaa_prov.csv y mivau_valor_tasado_municipios.csv (MIVAU, valor tasado de la vivienda libre);
+  - data/raw/v4/catastro_solares_municipios.csv.gz (Catastro, solares por municipio) y data/raw/mivau_v2_suelo.csv (MIVAU, suelo urbano);
+  - data/raw/ine_diccionario_municipios_2026.xlsx (códigos INE de municipio).
 Guarda de fuga v6 (check_v17, control 5): toda tabla provincial pasa por holdout.excluir_sellados_v6(); las 11 provincias
-selladas (entre ellas Madrid) no se leen por debajo del nivel nacional. Los totales nacionales sí se usan.
+selladas (entre ellas Madrid) no se leen por debajo del nivel nacional. Los totales nacionales sí se usan. Topes de V15/V16: cada
+serie se corta en sellado.tope() (docs/v18/sellado_v18.json) y los municipios pasan por sellado.mascara_v15_v16().
 
 Salidas: output/v19/ (CSV, hechos.json con ids V19-*, informe.md, resultado.json). Determinista; sin red; SEED=20261010.
 """
@@ -31,18 +43,33 @@ import statsmodels.api as sm
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ / "src"))
 import holdout  # noqa: E402
+from v18 import sellado  # noqa: E402
 
 OUT = RAIZ / "output" / "v19"
 SEED = 20261010
 HORIZONTE = 2041
 ESCENARIOS = {"ritmo_actual": 1.0, "x1_5": 1.5, "x2": 2.0, "x2_5": 2.5, "x3": 3.0}
-# Coste de reposición sin suelo (juicio experto, calibración; docs/v19/decisiones.md K3). Coste de ejecución de edificio
-# plurifamiliar: APCE Cataluña 2025, 1.645 €/m² (techo del rango, zona cara); suelo del rango 1.100 €/m² (juicio experto:
-# en torno a dos tercios del de Cataluña en provincias con salarios de la construcción más bajos). Se añaden honorarios,
-# licencias y tributos (15 %) y margen del promotor (15 %), como en Glaeser y Gyourko (2018).
+NIVELES_ABS = (150_000, 200_000, 250_000, 300_000)
+# Topes de sellado (K7): último año que se lee de cada serie (docs/v18/sellado_v18.json).
+ANIO_EPA = int(sellado.tope("ocupados_epa", "provincia", "A"))          # 2024
+ANIO_PRECIO = int(sellado.tope("valor_tasado", "provincia", "A"))       # 2024; municipios y nacional, el mismo año por coherencia
+ANIO_SUELO = min(int(sellado.tope("mivau_v2_suelo", "provincia", "A")), ANIO_PRECIO)
+ANIO_SOLARES = int(sellado.tope("catastro_solares", "municipio", "A"))  # 2026
+VENTANA_SUELO = ((2014, 2016), (ANIO_SUELO - 2, ANIO_SUELO))           # medias de tres años: el precio del suelo es ruidoso
+# Coste mínimo de producción (K8; Glaeser y Gyourko, 2018, NBER w23833): (construcción + suelo) x 1,17, con el suelo en el 20 % de
+# la suma (construcción / 0,8). Construcción por contrata del edificio plurifamiliar, €/m² construido (juicio experto, calibración):
+# 1.100 (UVE e IVE para municipios grandes y la Comunitat Valenciana, 2025), 1.645 (APCE, Cataluña, 2025; base no declarada) y el
+# punto medio. Sensibilidad: costes blandos (proyecto, licencias, tributos, financiación), +15 %.
 COSTE_EJECUCION = {"bajo": 1100.0, "central": 1375.0, "alto": 1645.0}
-RECARGO = 1.15 * 1.15
-UMBRAL_GG = 1.25   # Glaeser y Gyourko (2018): precio > 1,25 x coste mínimo de producción = oferta restringida
+SUELO_GG = 1 / (1 - 0.20)
+MARGEN_GG = 1.17
+RECARGO = SUELO_GG * MARGEN_GG
+BLANDOS = 1.15
+BANDA_BAJA, UMBRAL_GG = 0.75, 1.25
+# Rampa (K9): 2026-2027, lo ya visado o en obra (producción actual); 2028-2031, subida lineal hasta el objetivo.
+RAMPA_INICIO, RAMPA_FIN = 2027, 2031
+# Rejilla de incertidumbre (K11): hogares nuevos del INE x 0,8-1,2 (supuesto migratorio), reposición x 1-5, atraso mínimo a máximo.
+F_HOGARES, F_REPOSICION = (0.8, 1.0, 1.2), (1.0, 3.0, 5.0)
 HECHOS: list[dict] = []
 
 
@@ -62,6 +89,11 @@ def hecho(id_, indicador, valor, minimo, maximo, unidad, periodo, cobertura, fue
                    "periodo": periodo, "cobertura": cobertura, "fuentes": fuentes, "capa": "C4", "lectura_v17": lectura,
                    "fecha_dato": "2026-07-01", "ficha": f"output/v19/informe.md#{ficha}", "tipo_rango": tipo_rango,
                    "nota": "a posteriori (V19)" + (f"; {nota}" if nota else "")})
+
+
+def r4(x):
+    """Redondeo a decenas de millar: la brecha no se conoce a la unidad (K11)."""
+    return None if x is None else float(round(x, -4))
 
 
 # =============================================================================== lecturas
@@ -91,9 +123,11 @@ def proyeccion_hogares(p: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
 
 
 def epa_anual() -> tuple[pd.DataFrame, pd.Series]:
+    """Ocupados (media de cuatro trimestres) hasta ANIO_EPA, tope de sellado de V18."""
     e = pd.read_csv(RAIZ / "data/raw/ine_v2_epa_prov.csv", dtype={"codigo": str})
     e = e[e.medida == "EPA_ocupados"].copy()
     e["anio"] = e.periodo.str[:4].astype(int)
+    e = e[e.anio <= ANIO_EPA]
     nac = e[e.nivel == "nacional"].groupby("anio").valor.agg(["mean", "count"])
     nac = nac[nac["count"] == 4]["mean"]
     pr = holdout.excluir_sellados_v6(e[e.nivel == "provincia"], "codigo", "provincia")
@@ -106,23 +140,45 @@ ALIAS_PROV = {"lacoruna": "coruna", "cantabria": "cantabria", "cordaba": "cordob
               "castellon": "castellon", "araba": "araba", "valencia": "valencia"}
 
 
+def codigos_municipio() -> pd.DataFrame:
+    d = pd.read_excel(RAIZ / "data/raw/ine_diccionario_municipios_2026.xlsx", header=1, dtype=str)
+    d["cod_prov"] = d.CPRO.str.zfill(2)
+    d["cod_mun"] = d.cod_prov + d.CMUN.str.zfill(3)
+    d["km"] = d.NOMBRE.map(kn)
+    return d[["cod_prov", "cod_mun", "km"]].drop_duplicates(["cod_prov", "km"])
+
+
+def clasificar(q: pd.Series) -> pd.Series:
+    return pd.Series(np.select([q.isna(), q < BANDA_BAJA, q <= UMBRAL_GG, q <= 2.0],
+                               ["sin dato", "claramente por debajo del coste (< 0,75)", "en torno al coste (0,75-1,25)",
+                                "por encima del coste (1,25-2)"], "muy por encima del coste (> 2)"), index=q.index)
+
+
 def valor_tasado_municipal(p: pd.DataFrame) -> pd.DataFrame:
-    """Valor tasado 2025 (media de los cuatro trimestres) de los municipios de más de 25.000 habitantes de provincias no selladas."""
+    """Valor tasado de ANIO_PRECIO de los municipios de más de 25.000 habitantes, cruzados por código INE, sin provincias selladas v6
+    ni municipios de bloques sellados de V15 o V16."""
     m = pd.read_csv(RAIZ / "data/raw/mivau_valor_tasado_municipios.csv")
-    m = m[m.periodo.str.startswith("2025")].copy()
+    m = m[m.periodo.str.startswith(str(ANIO_PRECIO))].copy()
     m["k"] = m.provincia.map(kn).replace(ALIAS_PROV)
     m = m.merge(p[["k", "cod_prov"]], on="k")
-    m = holdout.excluir_sellados_v6(m, "cod_prov", "provincia")
-    g = m.groupby(["cod_prov", "territorio"]).valor.agg(["mean", "count"]).reset_index()
-    g = g[g["count"] == 4].rename(columns={"mean": "valor_tasado_2025", "territorio": "municipio"}).drop(columns="count")
+    m["km"] = m.territorio.map(kn)
+    m = m.merge(codigos_municipio(), on=["cod_prov", "km"], how="left")
+    sin_codigo = int(m.drop_duplicates("territorio").cod_mun.isna().sum())
+    m = holdout.excluir_sellados_v6(m[m.cod_mun.notna()], "cod_prov", "provincia")
+    antes = m.cod_mun.nunique()
+    m = m[~sellado.mascara_v15_v16(m.cod_mun, "municipio")]
+    g = m.groupby(["cod_prov", "cod_mun", "territorio"]).valor.agg(["mean", "count"]).reset_index()
+    g = g[g["count"] == 4].rename(columns={"mean": "valor_tasado", "territorio": "municipio"}).drop(columns="count")
     for s_, c in COSTE_EJECUCION.items():
-        g[f"q_{s_}"] = g.valor_tasado_2025 / (c * RECARGO)
+        g[f"q_{s_}"] = g.valor_tasado / (c * RECARGO)
+    g["situacion"] = clasificar(g.q_central)
+    g.attrs.update(sin_codigo=sin_codigo, fuera_v15_v16=int(antes - m.cod_mun.nunique()))
     return g
 
 
-def valor_tasado(p: pd.DataFrame) -> tuple[pd.Series, float]:
+def valor_tasado(p: pd.DataFrame, anios: tuple[int, ...] = (ANIO_PRECIO,)) -> tuple[pd.Series, float]:
     v = pd.read_csv(RAIZ / "data/raw/mivau_valor_tasado_nacional_ccaa_prov.csv")
-    v = v[v.periodo.str.startswith("2025")]
+    v = v[v.periodo.str[:4].astype(int).isin(anios)]
     nac = v[v.nivel == "nacional"].valor.mean()
     v = v[v.nivel.isin(["provincia", "ccaa"])].copy()   # las comunidades uniprovinciales (Cantabria) solo figuran como CCAA
     v["k"] = v.territorio.map(kn)
@@ -130,19 +186,27 @@ def valor_tasado(p: pd.DataFrame) -> tuple[pd.Series, float]:
     v = v[(v.nivel == "provincia") | ~v.cod_prov.isin(v.loc[v.nivel == "provincia", "cod_prov"])]
     v = holdout.excluir_sellados_v6(v, "cod_prov", "provincia")
     g = v.groupby("cod_prov").valor.agg(["mean", "count"])
-    return g[g["count"] == 4]["mean"], nac
+    return g[g["count"] == 4 * len(anios)]["mean"], nac
 
 
 # =============================================================================== P1 · calendario del cierre
-def calendario(G0: float, dH: pd.Series, reposicion_anual: float, produccion: float) -> tuple[int | None, pd.Series]:
-    """Brecha de stock G_t = G_{t-1} + ΔH_t + R − Q. Devuelve el primer año con G_t ≤ 0 (None si no se cierra en el horizonte)."""
+def calendario(G0: float, dH: pd.Series, reposicion_anual: float, produccion) -> tuple[int | None, pd.Series]:
+    """Brecha de stock G_t = G_{t-1} + ΔH_t + R − Q_t. `produccion` es un número (constante) o una serie por año.
+    Devuelve el primer año con G_t ≤ 0 (None si no se cierra en el horizonte)."""
     g, tray = G0, {}
     for anio, dh in dH.items():
-        g = g + dh + reposicion_anual - produccion
+        q = produccion.loc[anio] if isinstance(produccion, pd.Series) else produccion
+        g = g + dh + reposicion_anual - q
         tray[anio] = g
         if g <= 0:
             return anio, pd.Series(tray)
     return None, pd.Series(tray)
+
+
+def rampa(base: float, objetivo: float, anios) -> pd.Series:
+    """Producción por año: la actual hasta RAMPA_INICIO; subida lineal hasta el objetivo en RAMPA_FIN; después, constante."""
+    f = lambda a: 0.0 if a <= RAMPA_INICIO else min(1.0, (a - RAMPA_INICIO) / (RAMPA_FIN - RAMPA_INICIO))
+    return pd.Series({a: base + (objetivo - base) * f(a) for a in anios})
 
 
 def incrementos(m: pd.DataFrame | pd.Series) -> pd.DataFrame | pd.Series:
@@ -159,33 +223,54 @@ def incrementos(m: pd.DataFrame | pd.Series) -> pd.DataFrame | pd.Series:
 def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_nac: float) -> dict:
     dH = incrementos(proy)
     dHn = incrementos(nac_h)
-    # Nacional (52 provincias; totales nacionales): atraso A y reposición R de v5.1, producción 2024-2025 de V17 (83.700)
     nn = pd.read_csv(RAIZ / "output/v5_1/T3/tablas/necesidad_nacional.csv")
-    filas_nac = []
     esc = pd.read_csv(RAIZ / "output/v17/d3/escenarios_produccion_5_10_anios.csv")
     q_actual = float(esc.produccion_actual_2024_2025.iloc[0])
     A = {s: float(nn.loc[nn.componente == "A", s].iloc[0]) for s in ("min", "central", "max")}
     R = float(nn.loc[nn.componente == "R", "central"].iloc[0]) / 10.0
+    M = float(nn.loc[nn.componente == "M", "central"].iloc[0])   # vacías movilizables en zonas con presión (v5.1, central)
+    filas_nac = []
     for nombre, mult in ESCENARIOS.items():
         for s in ("min", "central", "max"):
-            anio, tray = calendario(A[s], dHn, R, q_actual * mult)
-            filas_nac.append({"escenario": nombre, "produccion_anual": q_actual * mult, "atraso": s, "atraso_inicial": A[s],
-                              "anio_cierre": anio, "brecha_2041": float(tray.iloc[-1]) if anio is None else 0.0})
-    M = float(nn.loc[nn.componente == "M", "central"].iloc[0])   # vacías movilizables en zonas con presión (v5.1, central)
-    for nombre, mult in ESCENARIOS.items():
-        anio, tray = calendario(A["central"] - M, dHn, R, q_actual * mult)
-        filas_nac.append({"escenario": nombre, "produccion_anual": q_actual * mult, "atraso": "central_menos_vacias", "atraso_inicial": A["central"] - M,
-                          "anio_cierre": anio, "brecha_2041": float(tray.iloc[-1]) if anio is None else 0.0})
+            for forma in ("constante", "rampa"):
+                prod = q_actual * mult if forma == "constante" else rampa(q_actual, q_actual * mult, dHn.index)
+                anio, tray = calendario(A[s], dHn, R, prod)
+                filas_nac.append({"escenario": nombre, "forma": forma, "produccion_objetivo": q_actual * mult, "atraso": s,
+                                  "atraso_inicial": A[s], "anio_cierre": anio, "brecha_2041": float(tray.iloc[-1]) if anio is None else 0.0})
+        for forma in ("constante", "rampa"):
+            prod = q_actual * mult if forma == "constante" else rampa(q_actual, q_actual * mult, dHn.index)
+            anio, tray = calendario(A["central"] - M, dHn, R, prod)
+            filas_nac.append({"escenario": nombre, "forma": forma, "produccion_objetivo": q_actual * mult, "atraso": "central_menos_vacias",
+                              "atraso_inicial": A["central"] - M, "anio_cierre": anio, "brecha_2041": float(tray.iloc[-1]) if anio is None else 0.0})
     nac = pd.DataFrame(filas_nac)
     nac.to_csv(OUT / "p1_calendario_nacional.csv", index=False)
-    # Producción que cerraría el atraso central a 2031, 2036 y 2041 (constante)
+    # Niveles absolutos (K10): la base de producción discrepa entre fuentes (83.700 V17; unas 92.000 BdE 2025; 100.980 OVS 2024)
+    absol = []
+    for nivel in NIVELES_ABS:
+        for forma in ("constante", "rampa"):
+            prod = float(nivel) if forma == "constante" else rampa(q_actual, nivel, dHn.index)
+            anio, tray = calendario(A["central"], dHn, R, prod)
+            absol.append({"produccion_objetivo": nivel, "forma": forma, "anio_cierre": anio, "brecha_2041": float(tray.iloc[-1]) if anio is None else 0.0})
+    absol = pd.DataFrame(absol)
+    absol.to_csv(OUT / "p1_calendario_niveles.csv", index=False)
+    # Rejilla de incertidumbre (K11) para el triple, constante y en rampa
+    rej = []
+    for fh in F_HOGARES:
+        for fr in F_REPOSICION:
+            for s in ("min", "central", "max"):
+                for forma in ("constante", "rampa"):
+                    prod = q_actual * 3 if forma == "constante" else rampa(q_actual, q_actual * 3, dHn.index)
+                    anio, _ = calendario(A[s], dHn * fh, R * fr, prod)
+                    rej.append({"f_hogares": fh, "f_reposicion": fr, "atraso": s, "forma": forma, "anio_cierre": anio})
+    rej = pd.DataFrame(rej)
+    rej.to_csv(OUT / "p1_rejilla_incertidumbre.csv", index=False)
+    # Producción constante que cerraría el atraso central a 2031, 2036 y 2041
     prod_cierre = {}
     for meta in (2030, 2035, 2040):
         anios = [a for a in dHn.index if a <= meta]
         prod_cierre[meta + 1] = (A["central"] + dHn.loc[anios].sum() + R * len(anios)) / len(anios)
-    # Hogares nuevos por quinquenio (INE)
     quinq = {f"{a}-{a + 4}": float(dHn.loc[a:a + 4].sum()) for a in (2026, 2031, 2036)}
-    anio_flujo_bajo_actual = next((a for a, v in dHn.items() if v + R < q_actual), None)
+    margen_flujo = float(q_actual - (dHn.iloc[-1] + R))   # margen del último año: indeterminado si es pequeño (K11)
     # Provincias
     filas = []
     for r in p.itertuples():
@@ -199,97 +284,158 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
             if r.A_central <= 0:
                 base[f"cierre_{nombre}"] = 2025
         base["flujo_cubierto_hoy"] = r.produccion_anual >= dh.loc[2026:2030].mean() + r.R_central / 10.0
-        base["valor_tasado_2025"] = vt.get(r.cod_prov, np.nan)
+        base["valor_tasado"] = vt.get(r.cod_prov, np.nan)
         filas.append(base)
     t = pd.DataFrame(filas)
     for s, c in COSTE_EJECUCION.items():
-        t[f"q_{s}"] = t.valor_tasado_2025 / (c * RECARGO)
-    t["situacion"] = np.select([t.q_central.isna(), t.q_bajo < 1.0, t.q_alto < 1.0, t.q_central >= UMBRAL_GG],
-                               ["sin dato de valor tasado", "por debajo del coste con cualquier supuesto",
-                                "en la franja del coste", "más de 1,25 veces el coste central"], "entre el coste y 1,25 veces el coste")
+        t[f"q_{s}"] = t.valor_tasado / (c * RECARGO)
+    t["q_central_con_blandos"] = t.q_central / BLANDOS
+    t["q_sin_suelo_v19_0"] = t.valor_tasado / (COSTE_EJECUCION["central"] * 1.15 * 1.15)   # definición de la versión anterior
+    t["situacion"] = clasificar(t.q_central)
     t.to_csv(OUT / "p1_umbral_provincial.csv", index=False)
-    return {"nac": nac, "prod_cierre": prod_cierre, "quinq": quinq, "R": R, "q_actual": q_actual, "A": A, "dHn": dHn,
-            "anio_flujo_bajo_actual": anio_flujo_bajo_actual, "prov": t, "vt_nac": vt_nac}
+    con = t[t.q_central.notna() & (t.atraso_central > 0)]
+    cuota_atraso_bajo = 100 * con.loc[con.q_central < BANDA_BAJA, "atraso_central"].sum() / con.atraso_central.sum()
+    cuota_atraso_sobre = 100 * con.loc[con.q_central > UMBRAL_GG, "atraso_central"].sum() / con.atraso_central.sum()
+    return {"nac": nac, "absol": absol, "rej": rej, "prod_cierre": prod_cierre, "quinq": quinq, "R": R, "q_actual": q_actual, "A": A,
+            "dHn": dHn, "margen_flujo": margen_flujo, "prov": t, "vt_nac": vt_nac, "cuota_atraso_bajo": cuota_atraso_bajo,
+            "cuota_atraso_sobre": cuota_atraso_sobre}
 
 
 # =============================================================================== P2 · concentración del empleo y la demanda
+def gibrat(epa: pd.DataFrame, a0: int, a1: int, ponderada: bool = False):
+    """Crecimiento anual del empleo (%) sobre el log del empleo inicial: contraste de Gibrat (K12). Pendiente > 0: las grandes crecen más."""
+    g = (np.log(epa[a1]) - np.log(epa[a0])) / (a1 - a0) * 100
+    X = sm.add_constant(np.log(epa[a0]))
+    m = (sm.WLS(g, X, weights=epa[a0]) if ponderada else sm.OLS(g, X)).fit(cov_type="HC3")
+    return float(m.params.iloc[1]), [float(x) for x in m.conf_int().iloc[1]], float(m.pvalues.iloc[1])
+
+
 def p2(p: pd.DataFrame, epa: pd.DataFrame, epa_nac: pd.Series, proy: pd.DataFrame) -> dict:
     anios = [a for a in epa.columns if a >= 2002]
     sh = epa[anios].div(epa_nac[anios], axis=1) * 100    # cuota sobre el empleo nacional (52 provincias)
-    top5 = epa[2014].nlargest(5).index                     # las cinco provincias no selladas con más empleo en 2014
     nombres = p.set_index("cod_prov").provincia
+    orden = epa[2014].sort_values(ascending=False).index   # provincias no selladas por empleo en 2014
+    top5 = orden[:5]
     cuota_top5 = sh.loc[top5].sum()
-    # Crecimiento del empleo por periodo y su concentración
-    def cuota_crec(a0, a1):
-        d = epa[a1] - epa[a0]
-        dn = epa_nac[a1] - epa_nac[a0]
-        return d, dn
-    periodos = {"2002-2007": (2002, 2007), "2014-2019": (2014, 2019), "2019-2025": (2019, 2025), "2014-2025": (2014, 2025)}
+    E = ANIO_EPA
+    periodos = {"2002-2007": (2002, 2007), "2014-2019": (2014, 2019), f"2019-{E}": (2019, E), f"2014-{E}": (2014, E)}
     filas = []
     for nombre, (a0, a1) in periodos.items():
-        d, dn = cuota_crec(a0, a1)
-        filas.append({"periodo": nombre, "crec_nacional_miles": dn, "crec_41_miles": d.sum(), "crec_top5_miles": d.loc[top5].sum(),
-                      "cuota_top5_del_crec_nacional": 100 * d.loc[top5].sum() / dn, "cuota_top5_del_empleo_inicial": sh.loc[top5, a0].sum()})
+        d = epa[a1] - epa[a0]
+        dn = epa_nac[a1] - epa_nac[a0]
+        fila = {"periodo": nombre, "crec_nacional_miles": dn, "crec_41_miles": d.sum(), "crec_top5_miles": d.loc[top5].sum(),
+                "cuota_top5_del_crec_nacional": 100 * d.loc[top5].sum() / dn, "cuota_top5_del_empleo_inicial": sh.loc[top5, a0].sum()}
+        for n in (3, 10):   # sensibilidad al número de provincias (K12)
+            fila[f"cuota_top{n}_del_crec_nacional"] = 100 * d.loc[orden[:n]].sum() / dn
+        filas.append(fila)
     conc = pd.DataFrame(filas)
     conc.to_csv(OUT / "p2_concentracion_crecimiento_empleo.csv", index=False)
-    # Desajuste territorial entre el empleo nuevo y la vivienda nueva (índice de disimilitud de Duncan, 41 provincias)
+    # Disimilitud de Duncan entre repartos provinciales (41 provincias): empleo nuevo 2021-ANIO_EPA y altas 2021-2025
     p2t = p.set_index("cod_prov")
-    d_emp = (epa[2025] - epa[2021]).clip(lower=0)
+    d_emp = (epa[E] - epa[2021]).clip(lower=0)
     prod = p2t.altas_libres + p2t.altas_protegidas
     hog = p2t.delta_hogares.clip(lower=0)
     comun = d_emp.index.intersection(prod.index)
     sdis = lambda a, b: 50 * (a.loc[comun] / a.loc[comun].sum() - b.loc[comun] / b.loc[comun].sum()).abs().sum()
     disim = {"empleo_vs_vivienda": sdis(d_emp, prod), "hogares_vs_vivienda": sdis(hog, prod), "empleo_vs_hogares": sdis(d_emp, hog)}
-    # Empleos creados por vivienda terminada 2021-2025, por provincia
-    ratio = ((epa[2025] - epa[2021]) * 1000 / prod).rename("empleos_por_vivienda_2021_2025")
-    # Convergencia beta: crecimiento anual del empleo 2014-2025 sobre el tamaño inicial (log), MCO con errores HC3
-    g = (np.log(epa[2025]) - np.log(epa[2014])) / 11 * 100
-    X = sm.add_constant(np.log(epa[2014]))
-    ols = sm.OLS(g, X).fit(cov_type="HC3")
-    b, ci = ols.params.iloc[1], ols.conf_int().iloc[1].tolist()
-    # Mismo contraste en 2002-2007 (comparación)
-    g0 = (np.log(epa[2007]) - np.log(epa[2002])) / 5 * 100
-    ols0 = sm.OLS(g0, sm.add_constant(np.log(epa[2002]))).fit(cov_type="HC3")
-    # Sigma: dispersión del log del empleo (41 provincias)
+    ratio = ((epa[E] - epa[2021]) * 1000 / prod).rename(f"empleos_por_vivienda_2021_{E}")
+    # Contraste de Gibrat en varias ventanas (K12)
+    ventanas = {"2002-2007": (2002, 2007), "2007-2019": (2007, 2019), "2014-2019": (2014, 2019), f"2014-{E}": (2014, E), f"2002-{E}": (2002, E)}
+    gb = []
+    for nombre, (a0, a1) in ventanas.items():
+        for pond in (False, True):
+            b, ci, pv = gibrat(epa, a0, a1, pond)
+            gb.append({"ventana": nombre, "ponderada": pond, "pendiente": b, "ic95_inf": ci[0], "ic95_sup": ci[1], "p": pv})
+    gb = pd.DataFrame(gb)
+    gb.to_csv(OUT / "p2_gibrat_ventanas.csv", index=False)
     sigma = np.log(epa[anios]).std()
-    # Tendencia de la cuota top-5, 2014-2025: pendiente en puntos por año
-    yrs = np.arange(2014, 2026)
-    pend = np.polyfit(yrs, cuota_top5.loc[2014:2025].values, 1)[0]
-    # Demanda proyectada: cuota de los hogares nuevos 2026-2041 en las provincias que concentran el déficit (top-5 del déficit)
+    yrs = np.arange(2014, E + 1)
+    pend = np.polyfit(yrs, cuota_top5.loc[2014:E].values, 1)[0]
     dH = incrementos(proy)
     top5_def = p.nlargest(5, "deficit_bajas0").cod_prov.tolist()
     cuota_def = {per: 100 * dH.loc[top5_def, a0:a1].sum().sum() / dH.loc[:, a0:a1].clip(lower=0).sum().sum()
                  for per, (a0, a1) in {"2026-2030": (2026, 2030), "2031-2035": (2031, 2035), "2036-2040": (2036, 2040)}.items()}
     cuota_def_actual = 100 * p.set_index("cod_prov").loc[top5_def, "delta_hogares"].sum() / p.delta_hogares.clip(lower=0).sum()
-    tab = pd.DataFrame({"provincia": nombres, "ocupados_2014": epa[2014], "ocupados_2025": epa[2025],
-                        "crec_anual_2014_2025_pct": g, "cuota_empleo_2025_pct": sh[2025]}).join(ratio)
+    tab = pd.DataFrame({"provincia": nombres, "ocupados_2014": epa[2014], f"ocupados_{E}": epa[E],
+                        f"crec_anual_2014_{E}_pct": (np.log(epa[E]) - np.log(epa[2014])) / (E - 2014) * 100,
+                        f"cuota_empleo_{E}_pct": sh[E]}).join(ratio)
     tab.to_csv(OUT / "p2_empleo_provincial.csv", index_label="codigo")
     pd.DataFrame({"cuota_top5_pct": cuota_top5, "sigma_log_empleo": sigma}).to_csv(OUT / "p2_serie_concentracion.csv")
-    return {"top5": [nombres[c] for c in top5], "cuota_top5": cuota_top5, "conc": conc, "disim": disim, "beta": b, "beta_ci": ci,
-            "beta_p": ols.pvalues.iloc[1], "beta0": ols0.params.iloc[1], "beta0_ci": ols0.conf_int().iloc[1].tolist(), "sigma": sigma,
+    return {"top5": [nombres[c] for c in top5], "cuota_top5": cuota_top5, "conc": conc, "disim": disim, "gibrat": gb, "sigma": sigma,
             "pend_top5": pend, "cuota_def": cuota_def, "cuota_def_actual": cuota_def_actual,
             "top5_def": [nombres[c] for c in top5_def], "ratio": ratio, "n": len(epa)}
 
 
+# =============================================================================== P4 · ¿se agota el suelo?
+def p4(p: pd.DataFrame, proy: pd.DataFrame) -> dict:
+    """Solares del Catastro (suelo finalista vacante, en número de solares) y precio del suelo urbano frente al valor tasado."""
+    c = pd.read_csv(RAIZ / "data/raw/v4/catastro_solares_municipios.csv.gz", dtype={"cod_mun": str})
+    c["anio"] = c.anio.astype(str)
+    c["cod_mun"] = c.cod_mun.str.zfill(5)
+    c = sellado.filtrar(c, "cod_mun", "municipio", "anio", "catastro_solares", "A")   # v6, V15, V16 y tope
+    c["cod_prov"] = c.cod_mun.str[:2]
+    sol = c.groupby(["cod_prov", "anio"]).uu_solar.sum().unstack()
+    a0, a1 = "2012", str(ANIO_SOLARES)
+    comun = sol.index[sol[a0].notna() & sol[a1].notna()]
+    var_nac = 100 * (sol.loc[comun, a1].sum() / sol.loc[comun, a0].sum() - 1)
+    dH = incrementos(proy)
+    hog = dH.loc[:, 2026:2040].clip(lower=0).sum(axis=1)
+    t = pd.DataFrame({"solares_2012": sol[a0], f"solares_{a1}": sol[a1]}).join(hog.rename("hogares_nuevos_2026_2040"), how="inner")
+    t["solares_por_mil_hogares_nuevos"] = 1000 * t[f"solares_{a1}"] / t.hogares_nuevos_2026_2040
+    t["var_solares_pct"] = 100 * (t[f"solares_{a1}"] / t.solares_2012 - 1)
+    # Precio del suelo urbano (MIVAU, todos los municipios) frente al valor tasado, medias de tres años
+    s = pd.read_csv(RAIZ / "data/raw/mivau_v2_suelo.csv")
+    s = s[(s.nivel == "provincia") & s.serie.str.startswith("suelo_pm2_provincia_")].copy()
+    s["a"] = s.periodo.str[:4].astype(int)
+    s["k"] = s.territorio.map(kn).replace({"guipuzcoa": "gipuzkoa", "vizcaya": "bizkaia", "alava": "araba"})
+    s = s.merge(p[["k", "cod_prov"]], on="k")
+    s = holdout.excluir_sellados_v6(s, "cod_prov", "provincia")
+    (i0, f0), (i1, f1) = VENTANA_SUELO
+    su0 = s[s.a.between(i0, f0)].groupby("cod_prov").valor.mean()
+    su1 = s[s.a.between(i1, f1)].groupby("cod_prov").valor.mean()
+    vt0, _ = valor_tasado(p, tuple(range(i0, f0 + 1)))
+    vt1, _ = valor_tasado(p, tuple(range(i1, f1 + 1)))
+    t = t.join(pd.DataFrame({"var_suelo_pct": 100 * (su1 / su0 - 1), "var_valor_tasado_pct": 100 * (vt1 / vt0 - 1)}), how="left")
+    t["suelo_sube_mas"] = t.var_suelo_pct > t.var_valor_tasado_pct
+    t = t.join(p.set_index("cod_prov").provincia)
+    t.to_csv(OUT / "p4_suelo_provincial.csv", index_label="cod_prov")
+    con = t.dropna(subset=["var_suelo_pct", "var_valor_tasado_pct"])
+    return {"tabla": t, "var_solares_nac": var_nac, "n_solares": len(comun), "a1": a1, "solares_total": float(sol.loc[comun, a1].sum()),
+            "solares_por_mil_mediana": float(t.solares_por_mil_hogares_nuevos.median()),
+            "solares_por_mil_q": [float(t.solares_por_mil_hogares_nuevos.quantile(q)) for q in (0.1, 0.9)],
+            "n_suelo_sube_mas": int(con.suelo_sube_mas.sum()), "n_suelo": len(con)}
+
+
 # =============================================================================== hechos e informe
-def construir_hechos(r1: dict, r2: dict) -> None:
+def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
     fu_p = ["INE Proyección de Hogares 2026-2041 (tabla 54562)", "v5.1 T3 (atraso y reposición)", "V17 D3 (producción 2024-2025)"]
     nac = r1["nac"]
-    for esc in ESCENARIOS:
-        x = nac[nac.escenario == esc].set_index("atraso")
-        hecho(f"P1-BRECHA-2041-{esc.upper().replace('_', '-')}", f"Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo {ESCENARIOS[esc]:g} veces lo actual (0 = cerrada antes)",
-              x.loc["central", "brecha_2041"], x.loc["min", "brecha_2041"], x.loc["max", "brecha_2041"], "viviendas", "2026-2041", "España (52 provincias)", fu_p,
-              "juicio experto (calibración)", "rango", "p1", f"producción constante {fmt(x.loc['central', 'produccion_anual'])} viviendas/año; min-max: atraso mínimo y máximo de v5.1")
-    x = nac[nac.escenario == "x3"].set_index("atraso")
-    hecho("P1-CIERRE-X3", "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual", x.loc["central", "anio_cierre"],
-          x.loc["min", "anio_cierre"], x.loc["max", "anio_cierre"], "año natural", "2026-2041", "España (52 provincias)", fu_p, "juicio experto (calibración)", "rango", "p1",
-          "min-max: atraso mínimo y máximo de v5.1")
+    cons = nac[nac.forma == "constante"]
+    for esc in ("ritmo_actual", "x2", "x2_5"):
+        x = cons[cons.escenario == esc].set_index("atraso")
+        hecho(f"P1-BRECHA-2041-{esc.upper().replace('_', '-')}", f"Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo {ESCENARIOS[esc]:g} veces lo actual desde 2026 (0 = cerrada antes)",
+              r4(x.loc["central", "brecha_2041"]), r4(x.loc["min", "brecha_2041"]), r4(x.loc["max", "brecha_2041"]), "viviendas", "2026-2041", "España (52 provincias)", fu_p,
+              "juicio experto (calibración)", "rango", "p1", f"producción constante {fmt(x.loc['central', 'produccion_objetivo'])} viviendas/año; min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar")
+    rej = r1["rej"]
+    x = cons[cons.escenario == "x3"].set_index("atraso")
+    g = rej[rej.forma == "constante"].anio_cierre
+    hecho("P1-CIERRE-X3", "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual desde 2026", x.loc["central", "anio_cierre"],
+          x.loc["min", "anio_cierre"], x.loc["max", "anio_cierre"], "año natural", "2026-2041", "España (52 provincias)", fu_p,
+          "juicio experto (calibración)", "rango", "p1", f"min-max: atraso mínimo y máximo de v5.1; en la rejilla de incertidumbre ({len(g)} combinaciones), "
+          f"cierre desde {int(g.min())} y {int(g.isna().sum())} sin cierre antes de 2041")
+    rp = nac[(nac.forma == "rampa") & (nac.escenario == "x3")].set_index("atraso")
+    hecho("P1-BRECHA-2041-X3-RAMPA", f"Brecha de vivienda que quedaría a 1-1-2041 (España) si la producción sube al triple con una rampa (la actual hasta {RAMPA_INICIO}, subida lineal hasta {RAMPA_FIN}; 0 = cerrada antes)",
+          r4(rp.loc["central", "brecha_2041"]), r4(rp.loc["min", "brecha_2041"]), r4(rp.loc["max", "brecha_2041"]), "viviendas", "2026-2041", "España (52 provincias)", fu_p,
+          "juicio experto (calibración)", "rango", "p1", "min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar")
+    for forma, sufijo, texto in (("constante", "", "desde 2026"), ("rampa", "-RAMPA", "con la rampa")):
+        g = rej[rej.forma == forma].anio_cierre
+        hecho(f"P1-CIERRE-X3{sufijo}-NO-CIERRA", f"Combinaciones de la rejilla de incertidumbre en las que el triple {texto} no cierra la brecha antes de 2041",
+              100 * g.isna().sum() / len(g), None, None, "%", "2026-2041", "España (52 provincias)", fu_p, "juicio experto (calibración)", "sin rango", "p1",
+              f"{len(g)} combinaciones: hogares del INE x 0,8-1,2; reposición x 1-5; atraso mínimo, central y máximo")
     for esc in ("x2_5", "x3"):
-        y = nac[(nac.escenario == esc) & (nac.atraso == "central_menos_vacias")].iloc[0]
-        hecho(f"P1-CIERRE-{esc.upper().replace('_', '-')}-VACIAS", f"Año de cierre produciendo {ESCENARIOS[esc]:g} veces lo actual si además se movilizan las vacías en zonas con presión (v5.1, central)",
+        y = cons[(cons.escenario == esc) & (cons.atraso == "central_menos_vacias")].iloc[0]
+        hecho(f"P1-CIERRE-{esc.upper().replace('_', '-')}-VACIAS", f"Año de cierre produciendo {ESCENARIOS[esc]:g} veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
               y.anio_cierre, None, None, "año natural", "2026-2041", "España (52 provincias)", fu_p + ["v5.1 T3 (vacías movilizables M)"], "juicio experto (calibración)", "sin rango", "p1")
-    hecho("P1-ANIO-FLUJO-BAJO-ACTUAL", "Primer año en que los hogares nuevos proyectados más la reposición quedan por debajo de la producción actual (España)",
-          r1["anio_flujo_bajo_actual"], None, None, "año natural", "2026-2041", "España", fu_p, "juicio experto (calibración)", "sin rango", "p1")
     hecho("P1-HOGARES-2026-2030", "Hogares nuevos proyectados por el INE, 2026-2030", r1["quinq"]["2026-2030"], None, None, "hogares", "2026-2030", "España",
           ["INE Proyección de Hogares 2026-2041 (tabla 54562)"], "OF", "sin rango", "p1")
     hecho("P1-HOGARES-2036-2040", "Hogares nuevos proyectados por el INE, 2036-2040", r1["quinq"]["2036-2040"], None, None, "hogares", "2036-2040", "España",
@@ -297,6 +443,8 @@ def construir_hechos(r1: dict, r2: dict) -> None:
     for meta, q in r1["prod_cierre"].items():
         hecho(f"P1-PROD-CIERRE-{meta}", f"Producción anual constante que cerraría la brecha central a 1 de enero de {meta}", q, None, None, "viviendas/año",
               f"2026-{meta - 1}", "España", fu_p, "juicio experto (calibración)", "sin rango", "p1")
+    hecho("P1-NECESIDAD-ACUM-2041", "Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041", r4(r1["prod_cierre"][2041] * 15), None, None,
+          "viviendas", "2026-2040", "España", fu_p, "juicio experto (calibración)", "sin rango", "p4")
     t = r1["prov"]
     n = len(t)
     hecho("P1-PROV-FLUJO-NO-CUBIERTO", "Provincias no selladas cuya producción 2021-2025 no cubre ni los hogares nuevos de 2026-2030 más la reposición",
@@ -305,47 +453,72 @@ def construir_hechos(r1: dict, r2: dict) -> None:
           int(t.cierre_ritmo_actual.isna().sum()), None, None, "provincias", "2026-2041", f"{n} provincias no selladas", fu_p, "juicio experto (calibración)", "sin rango", "p1")
     hecho("P1-PROV-SIN-CIERRE-X2", "Provincias no selladas que no cierran el atraso antes de 2041 produciendo el doble",
           int(t.cierre_x2.isna().sum()), None, None, "provincias", "2026-2041", f"{n} provincias no selladas", fu_p, "juicio experto (calibración)", "sin rango", "p1")
-    fu_q = ["MIVAU valor tasado de la vivienda libre 2025", "APCE (2026), costes de construcción 2025 (Cataluña)", "Glaeser y Gyourko (2018)"]
-    hecho("P1-PROV-Q-BAJO-COSTE", "Provincias no selladas con valor tasado 2025 por debajo del coste de reposición sin suelo (coste central)",
-          int((t.q_central < 1).sum()), int((t.q_bajo < 1).sum()), int((t.q_alto < 1).sum()), "provincias", "2025", f"{t.q_central.notna().sum()} provincias no selladas con dato",
-          fu_q, "juicio experto (calibración)", "rango", "p1", "min: coste bajo (1.100 €/m²); max: coste alto (1.645 €/m²)")
-    hecho("P1-PROV-Q-SOBRE-GG", "Provincias no selladas con valor tasado 2025 por encima de 1,25 veces el coste de reposición sin suelo (coste central)",
-          int((t.q_central >= UMBRAL_GG).sum()), int((t.q_alto >= UMBRAL_GG).sum()), int((t.q_bajo >= UMBRAL_GG).sum()), "provincias", "2025",
-          f"{t.q_central.notna().sum()} provincias no selladas con dato", fu_q, "juicio experto (calibración)", "rango", "p1",
-          "min: coste alto; max: coste bajo")
+    fu_q = [f"MIVAU valor tasado de la vivienda libre {ANIO_PRECIO}", "UVE, IVE y APCE (2025-2026), costes de construcción", "Glaeser y Gyourko (2018)"]
+    nq = int(t.q_central.notna().sum())
+    hecho("P1-PROV-Q-BAJO-075", f"Provincias no selladas con valor tasado {ANIO_PRECIO} por debajo de 0,75 veces el coste mínimo de producción con suelo (coste central)",
+          int((t.q_central < BANDA_BAJA).sum()), int((t.q_bajo < BANDA_BAJA).sum()), int((t.q_alto < BANDA_BAJA).sum()), "provincias", str(ANIO_PRECIO),
+          f"{nq} provincias no selladas con dato", fu_q, "juicio experto (calibración)", "rango", "p1",
+          f"min: construcción 1.100 €/m²; max: 1.645 €/m²; con costes blandos (+15 %): {int((t.q_central_con_blandos < BANDA_BAJA).sum())}")
+    hecho("P1-PROV-Q-SOBRE-GG", f"Provincias no selladas con valor tasado {ANIO_PRECIO} por encima de 1,25 veces el coste mínimo de producción con suelo (coste central)",
+          int((t.q_central > UMBRAL_GG).sum()), int((t.q_alto > UMBRAL_GG).sum()), int((t.q_bajo > UMBRAL_GG).sum()), "provincias", str(ANIO_PRECIO),
+          f"{nq} provincias no selladas con dato", fu_q, "juicio experto (calibración)", "rango", "p1", "min: coste alto; max: coste bajo")
+    hecho("P1-ATRASO-CUOTA-Q-BAJO", "Parte del atraso de las provincias no selladas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (coste central)",
+          r1["cuota_atraso_bajo"], None, None, "%", str(ANIO_PRECIO), f"{nq} provincias no selladas con dato", fu_q + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "sin rango", "p1",
+          f"en provincias por encima de 1,25: {r1['cuota_atraso_sobre']:.1f} %".replace(".", ","))
     mu = r1["mun"]
-    hecho("P1-MUN-Q-SOBRE-COSTE", "Municipios de más de 25.000 habitantes (provincias no selladas) con valor tasado 2025 por encima del coste de reposición sin suelo (coste central)",
-          int((mu.q_central >= 1).sum()), int((mu.q_alto >= 1).sum()), int((mu.q_bajo >= 1).sum()), "municipios", "2025",
-          f"{len(mu)} municipios de más de 25.000 habitantes con dato en provincias no selladas", ["MIVAU valor tasado, municipios de más de 25.000 habitantes"] + fu_q[1:],
+    hecho("P1-MUN-Q-SOBRE-GG", f"Municipios de más de 25.000 habitantes (provincias no selladas, sin bloques sellados de V15 y V16) con valor tasado {ANIO_PRECIO} por encima de 1,25 veces el coste mínimo (coste central)",
+          int((mu.q_central > UMBRAL_GG).sum()), int((mu.q_alto > UMBRAL_GG).sum()), int((mu.q_bajo > UMBRAL_GG).sum()), "municipios", str(ANIO_PRECIO),
+          f"{len(mu)} municipios con dato", ["MIVAU valor tasado, municipios de más de 25.000 habitantes"] + fu_q[1:],
           "juicio experto (calibración)", "rango", "p1", "min: coste alto; max: coste bajo")
-    hecho("P1-Q-NACIONAL", "Valor tasado nacional 2025 sobre el coste de reposición sin suelo", r1["vt_nac"] / (COSTE_EJECUCION["central"] * RECARGO),
-          r1["vt_nac"] / (COSTE_EJECUCION["alto"] * RECARGO), r1["vt_nac"] / (COSTE_EJECUCION["bajo"] * RECARGO), "cociente", "2025", "España", fu_q,
+    hecho("P1-MUN-Q-BAJO-075", f"Municipios de más de 25.000 habitantes con valor tasado {ANIO_PRECIO} por debajo de 0,75 veces el coste mínimo (coste central)",
+          int((mu.q_central < BANDA_BAJA).sum()), int((mu.q_bajo < BANDA_BAJA).sum()), int((mu.q_alto < BANDA_BAJA).sum()), "municipios", str(ANIO_PRECIO),
+          f"{len(mu)} municipios con dato", ["MIVAU valor tasado, municipios de más de 25.000 habitantes"] + fu_q[1:],
+          "juicio experto (calibración)", "rango", "p1", "min: coste bajo; max: coste alto")
+    hecho("P1-Q-NACIONAL", f"Valor tasado nacional {ANIO_PRECIO} sobre el coste mínimo de producción con suelo", r1["vt_nac"] / (COSTE_EJECUCION["central"] * RECARGO),
+          r1["vt_nac"] / (COSTE_EJECUCION["alto"] * RECARGO), r1["vt_nac"] / (COSTE_EJECUCION["bajo"] * RECARGO), "cociente", str(ANIO_PRECIO), "España", fu_q,
           "juicio experto (calibración)", "rango", "p1")
     fu_e = ["INE EPA, ocupados por provincia (medias anuales)"]
+    E = ANIO_EPA
     conc = r2["conc"].set_index("periodo")
-    for per in ("2002-2007", "2014-2019", "2019-2025"):
+    for per in ("2002-2007", "2014-2019", f"2019-{E}"):
         hecho(f"P2-CUOTA-TOP5-CREC-{per}", f"Cuota del aumento del empleo nacional que corresponde a las cinco provincias no selladas con más empleo, {per}",
               conc.loc[per, "cuota_top5_del_crec_nacional"], None, None, "%", per, "España; cinco provincias no selladas", fu_e, "hecho", "sin rango", "p2",
-              f"cuota de esas provincias en el empleo al inicio: {conc.loc[per, 'cuota_top5_del_empleo_inicial']:.1f} %".replace(".", ","))
+              f"cuota de esas provincias en el empleo al inicio: {conc.loc[per, 'cuota_top5_del_empleo_inicial']:.1f} %; "
+              f"con tres provincias, {conc.loc[per, 'cuota_top3_del_crec_nacional']:.1f} %; con diez, {conc.loc[per, 'cuota_top10_del_crec_nacional']:.1f} %".replace(".", ","))
     ct = r2["cuota_top5"]
-    hecho("P2-CUOTA-TOP5-EMPLEO", "Cuota del empleo nacional de las cinco provincias no selladas con más empleo", ct.loc[2025], ct.loc[2014], ct.loc[2007],
-          "%", "2025 (min = 2014; max = 2007)", "España; cinco provincias no selladas", fu_e, "hecho", "referencias", "p2")
-    hecho("P2-BETA-2014-2025", "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial, 2014-2025 (positiva = las grandes crecen más)",
-          r2["beta"], r2["beta_ci"][0], r2["beta_ci"][1], "pp de crecimiento anual por log", "2014-2025", f"{r2['n']} provincias no selladas", fu_e,
-          "asociación", "rango", "p2", "MCO, errores HC3, IC95")
-    hecho("P2-BETA-2002-2007", "La misma pendiente en 2002-2007", r2["beta0"], r2["beta0_ci"][0], r2["beta0_ci"][1], "pp de crecimiento anual por log",
-          "2002-2007", f"{r2['n']} provincias no selladas", fu_e, "asociación", "rango", "p2", "MCO, errores HC3, IC95")
+    hecho("P2-CUOTA-TOP5-EMPLEO", "Cuota del empleo nacional de las cinco provincias no selladas con más empleo", ct.loc[E], ct.loc[2014], ct.loc[2007],
+          "%", f"{E} (min = 2014; max = 2007)", "España; cinco provincias no selladas", fu_e, "hecho", "referencias", "p2")
+    gb = r2["gibrat"].set_index(["ventana", "ponderada"])
+    for ventana in (f"2014-{E}", f"2002-{E}", "2007-2019"):
+        x = gb.loc[(ventana, False)]
+        w = gb.loc[(ventana, True)]
+        hecho(f"P2-GIBRAT-{ventana}", f"Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), {ventana}; positiva = las grandes crecen más",
+              x.pendiente, x.ic95_inf, x.ic95_sup, "pp de crecimiento anual por log", ventana, f"{r2['n']} provincias no selladas", fu_e,
+              "asociación", "rango", "p2", f"MCO, errores HC3, IC95; ponderada por el empleo inicial: {w.pendiente:.2f} (IC95 {w.ic95_inf:.2f} a {w.ic95_sup:.2f})".replace(".", ","))
     d = r2["disim"]
-    hecho("P2-DISIMILITUD-EMPLEO-VIVIENDA", "Índice de disimilitud entre el reparto provincial del empleo nuevo y el de la vivienda nueva, 2021-2025",
-          d["empleo_vs_vivienda"], None, None, "% (parte que habría que reubicar)", "2021-2025", f"{r2['n']} provincias no selladas",
-          fu_e + ["V17 D3 (altas 2021-2025)"], "hecho", "sin rango", "p2")
+    hecho("P2-DISIMILITUD-EMPLEO-VIVIENDA", f"Índice de disimilitud entre el reparto provincial del empleo nuevo (2021-{E}) y el de la vivienda nueva (2021-2025)",
+          d["empleo_vs_vivienda"], None, None, "% (parte que habría que reubicar)", f"2021-{E}", f"{r2['n']} provincias no selladas",
+          fu_e + ["V17 D3 (altas 2021-2025)"], "hecho", "sin rango", "p2", "sin referencia de ruido muestral de la EPA")
     hecho("P2-DISIMILITUD-HOGARES-VIVIENDA", "Índice de disimilitud entre el reparto provincial de los hogares nuevos y el de la vivienda nueva, 2021-2025",
           d["hogares_vs_vivienda"], None, None, "% (parte que habría que reubicar)", "2021-2025", f"{r2['n']} provincias no selladas",
           ["V17 D3 (hogares y altas 2021-2025)"], "hecho", "sin rango", "p2")
     cd = r2["cuota_def"]
     hecho("P2-CUOTA-HOGARES-TOP5-DEFICIT", "Cuota de los hogares nuevos proyectados en las cinco provincias no selladas con más déficit",
           cd["2026-2030"], cd["2036-2040"], r2["cuota_def_actual"], "%", "2026-2030 (min = 2036-2040; max = observado 2021-2025)",
-          "41 provincias no selladas", ["INE Proyección de Hogares 2026-2041 (tabla 54562)", "V17 D3"], "juicio experto (calibración)", "referencias", "p2")
+          "41 provincias no selladas", ["INE Proyección de Hogares 2026-2041 (tabla 54562)", "V17 D3"], "juicio experto (calibración)", "referencias", "p2",
+          "la proyección del INE reparte la inmigración con las cuotas de 2021-2024 fijas: la persistencia es en parte un supuesto del método")
+    fu_s = ["Catastro, solares por municipio (territorio común)", "INE Proyección de Hogares 2026-2041 (tabla 54562)"]
+    hecho("P4-SOLARES-VAR", f"Variación del número de solares (suelo urbano vacante) en las provincias no selladas de territorio común, 2012-{r4_['a1']}",
+          r4_["var_solares_nac"], None, None, "%", f"2012-{r4_['a1']}", f"{r4_['n_solares']} provincias no selladas de territorio común", fu_s[:1], "hecho", "sin rango", "p4",
+          "sin municipios de bloques sellados de V15 y V16; un solar es una parcela, no un número de viviendas")
+    hecho("P4-SOLARES-TOTAL", f"Solares (parcelas urbanas vacantes) en {r4_['a1']} en las provincias no selladas de territorio común",
+          r4_["solares_total"], None, None, "solares", r4_["a1"], f"{r4_['n_solares']} provincias no selladas de territorio común", fu_s[:1], "hecho", "sin rango", "p4",
+          "sin municipios de bloques sellados de V15 y V16; incluye parcelas pequeñas y de municipios sin demanda; no es una capacidad en viviendas")
+    (i0, f0), (i1, f1) = VENTANA_SUELO
+    hecho("P4-PROV-SUELO-SUBE-MAS", f"Provincias no selladas en las que el precio del suelo urbano subió más que el valor tasado de la vivienda, {i0}-{f0} a {i1}-{f1}",
+          r4_["n_suelo_sube_mas"], None, None, "provincias", f"{i0}-{f0} a {i1}-{f1}", f"{r4_['n_suelo']} provincias no selladas con dato",
+          ["MIVAU, precio medio del suelo urbano", "MIVAU valor tasado de la vivienda libre"], "juicio experto (calibración)", "sin rango", "p4",
+          "medias de tres años; el precio del suelo de la estadística depende de las pocas transacciones de cada trimestre")
 
 
 def anio(x) -> str:
@@ -359,65 +532,105 @@ def fmt(x, d=0):
     return s.replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def informe(r1: dict, r2: dict) -> None:
-    L = ["# V19 · Cuándo deja de ser construir la solución y concentración territorial (a posteriori, C4)", "",
+def informe(r1: dict, r2: dict, r4_: dict) -> None:
+    E = ANIO_EPA
+    L = ["# V19 · Cuándo deja de ser construir la solución, concentración territorial y límite del suelo (a posteriori, C4)", "",
          "Análisis a posteriori, contable y descriptivo, hecho después de ver los datos del proyecto. Capa C4. No estima efectos ni usa lenguaje causal. "
-         "Las 11 provincias selladas en v6 (entre ellas Madrid) no se leen por debajo del nivel nacional (holdout.excluir_sellados_v6).", "",
+         "Las 11 provincias selladas en v6 (entre ellas Madrid) no se leen por debajo del nivel nacional (holdout.excluir_sellados_v6). "
+         f"Revisión V19.1 tras el panel crítico (docs/v19/critica/sintesis.md): EPA y valor tasado hasta {ANIO_PRECIO} (topes de sellado de V18); "
+         "municipios de bloques sellados de V15 y V16 fuera.", "",
          '<a id="p1"></a>', "## P1. ¿Cuándo dejaría de ser construir la solución?", "",
-         "**Criterio de cantidad.** La brecha de stock se cierra cuando la producción acumulada iguala el atraso inicial (déficit 2021-2025 y emancipación "
-         "retrasada; v5.1) más los hogares nuevos que proyecta el INE y la reposición. Desde ese año basta con construir al ritmo de la formación de "
-         "hogares; producir más ya no reduce la brecha, añade viviendas vacías.", "",
-         "| Escenario (producción constante) | Viviendas/año | Año de cierre (atraso central) | Con atraso mínimo | Con atraso máximo | Atraso central menos vacías movilizables |",
-         "|---|---|---|---|---|---|"]
+         "**Criterio de cantidad (condición necesaria).** La brecha de stock se cierra cuando la producción acumulada iguala el atraso inicial (déficit "
+         "2021-2025 y emancipación retrasada; v5.1) más los hogares nuevos que proyecta el INE y la reposición. Es una identidad contable: no dice qué "
+         "pasaría con los precios, y la formación de hogares que proyecta el INE no reacciona a los precios.", "",
+         "| Producción objetivo | Viviendas/año | Cierre, desde 2026 (atraso central) | Cierre con rampa | Atraso mínimo (desde 2026) | Atraso máximo (desde 2026) | Central menos vacías (desde 2026) |",
+         "|---|---|---|---|---|---|---|"]
     nac = r1["nac"]
     for esc, mult in ESCENARIOS.items():
-        x = nac[nac.escenario == esc].set_index("atraso")
-        a = lambda s: anio(x.loc[s, "anio_cierre"])
-        L.append(f"| {fmt(mult, 1)} veces la actual | {fmt(x.loc['central', 'produccion_anual'])} | {a('central')} | {a('min')} | {a('max')} | {a('central_menos_vacias')} |")
+        x = nac[nac.escenario == esc]
+        c = x[x.forma == "constante"].set_index("atraso")
+        rp = x[x.forma == "rampa"].set_index("atraso")
+        a = lambda df, s: anio(df.loc[s, "anio_cierre"])
+        L.append(f"| {fmt(mult, 1)} veces la actual | {fmt(c.loc['central', 'produccion_objetivo'])} | {a(c, 'central')} | {a(rp, 'central')} | "
+                 f"{a(c, 'min')} | {a(c, 'max')} | {a(c, 'central_menos_vacias')} |")
+    L += ["", f"Rampa: la producción actual hasta {RAMPA_INICIO} (lo terminado en esos años ya está visado o en obra) y subida lineal hasta el objetivo en {RAMPA_FIN}.", "",
+          "Niveles absolutos (la base de producción difiere entre fuentes: 83.700 al año en V17 con fin de obra de 2024-2025; unas 92.000 en 2025 según el "
+          "Banco de España; 100.980 terminadas en 2024 según el Observatorio de Vivienda y Suelo):", "",
+          "| Producción objetivo (viviendas/año) | Cierre, desde 2026 | Cierre con rampa |", "|---|---|---|"]
+    ab = r1["absol"]
+    for nivel in NIVELES_ABS:
+        z = ab[ab.produccion_objetivo == nivel].set_index("forma")
+        L.append(f"| {fmt(nivel)} | {anio(z.loc['constante', 'anio_cierre'])} | {anio(z.loc['rampa', 'anio_cierre'])} |")
+    rej = r1["rej"]
+    for forma in ("constante", "rampa"):
+        g = rej[rej.forma == forma].anio_cierre
+        L.append(f"\nRejilla de incertidumbre, triple {forma} ({len(g)} combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): "
+                 f"cierre entre {anio(g.min())} y {anio(g.max() if g.notna().all() else None)}; {int(g.isna().sum())} combinaciones no cierran antes de 2041.")
     L += ["", f"Hogares nuevos proyectados por el INE: {fmt(r1['quinq']['2026-2030'])} en 2026-2030, {fmt(r1['quinq']['2031-2035'])} en 2031-2035 "
-          f"y {fmt(r1['quinq']['2036-2040'])} en 2036-2040. Reposición anual (v5.1, central): {fmt(r1['R'])}. Producción actual (2024-2025): {fmt(r1['q_actual'])}.",
+          f"y {fmt(r1['quinq']['2036-2040'])} en 2036-2040. Reposición anual (v5.1, central): {fmt(r1['R'])}. Producción actual (2024-2025, V17): {fmt(r1['q_actual'])}. "
+          f"El margen entre la producción actual y los hogares nuevos más la reposición en 2040 es de {fmt(r1['margen_flujo'])} viviendas: el año en que el flujo cae "
+          "por debajo de la producción actual queda indeterminado.",
           "Producción anual constante que cierra la brecha central: " + "; ".join(f"a 1-1-{m}, {fmt(q)}" for m, q in r1["prod_cierre"].items()) + ".",
-          "", "**Criterio de precio.** Construir solo ayuda donde el precio supera el coste de producir (Glaeser y Gyourko, 2018). Donde el precio está por "
-          "debajo del coste de reposición sin suelo, no es rentable construir y la dificultad de acceso no procede de la escasez física. Coste: ejecución "
-          "1.100-1.645 €/m² (central 1.375; techo: APCE Cataluña 2025), más 15 % de honorarios, licencias y tributos y 15 % de margen. Es una calibración "
-          "(juicio experto): el valor tasado es de vivienda libre nueva y usada, y la obra nueva se tasa más alta.", "",
-          "| Provincia | Atraso central | Producción/año 2021-2025 | Hogares nuevos 2026-2030 | Cierre al ritmo actual | Cierre x2 | Valor tasado 2025 (€/m²) | Precio/coste (central) | Situación |",
+          "", f"**Criterio de precio.** Se compara el valor tasado medio de {ANIO_PRECIO} con el coste mínimo de producción de Glaeser y Gyourko (2018): "
+          "(construcción + suelo) x 1,17, con el suelo en el 20 % de la suma. Construcción por contrata de 1.100 a 1.645 €/m² (central 1.375; juicio experto). "
+          "Bandas del original: por debajo de 0,75, claramente por debajo del coste; de 0,75 a 1,25, el precio no es distinto del coste; por encima de 1,25, "
+          "el precio supera el coste. El valor tasado medio mezcla obra nueva y usada y pueblos con capitales: es una aproximación al precio de la obra nueva.", "",
+          "| Provincia | Atraso central | Producción/año 2021-2025 | Hogares nuevos 2026-2030 | Cierre al ritmo actual | Cierre x2 | Valor tasado (€/m²) | Precio/coste mínimo (central) | Situación |",
           "|---|---|---|---|---|---|---|---|---|"]
     t = r1["prov"].sort_values("atraso_central", ascending=False)
     for r in t.itertuples():
         c = lambda v: "ya cerrado" if v == 2025 else anio(v)
         L.append(f"| {r.provincia} | {fmt(r.atraso_central)} | {fmt(r.produccion_anual_2021_2025)} | {fmt(r.hogares_nuevos_2026_2030)} | {c(r.cierre_ritmo_actual)} | "
-                 f"{c(r.cierre_x2)} | {fmt(r.valor_tasado_2025)} | {fmt(r.q_central, 2)} | {r.situacion} |")
+                 f"{c(r.cierre_x2)} | {fmt(r.valor_tasado)} | {fmt(r.q_central, 2)} | {r.situacion} |")
     mu = r1["mun"]
-    L += ["", f"Municipios de más de 25.000 habitantes de provincias no selladas con dato: {len(mu)}. Con valor tasado 2025 por encima del coste central: "
-          f"{int((mu.q_central >= 1).sum())} (de {int((mu.q_alto >= 1).sum())} con el coste alto a {int((mu.q_bajo >= 1).sum())} con el bajo); por encima de 1,25 veces: "
-          f"{int((mu.q_central >= UMBRAL_GG).sum())}. Detalle en p1_umbral_municipal.csv.",
-          f"Año desde el que los hogares nuevos más la reposición quedan por debajo de la producción actual (España): {anio(r1['anio_flujo_bajo_actual'])}."]
+    L += ["", f"Municipios de más de 25.000 habitantes con dato (provincias no selladas, cruzados por código INE; {mu.attrs['fuera_v15_v16']} fuera por "
+          f"estar en bloques sellados de V15 o V16 y {mu.attrs['sin_codigo']} sin código): {len(mu)}. " +
+          "; ".join(f"{k}: {v}" for k, v in mu.situacion.value_counts().items()) + ". Detalle en p1_umbral_municipal.csv.",
+          f"Parte del atraso provincial en provincias por debajo de 0,75: {fmt(r1['cuota_atraso_bajo'], 1)} %; en provincias por encima de 1,25: {fmt(r1['cuota_atraso_sobre'], 1)} %."]
     L += ["", '<a id="p2"></a>', "## P2. ¿Hay concentración del empleo y de la demanda?", "",
           f"Cinco provincias no selladas con más empleo en 2014: {', '.join(r2['top5'])}. Madrid está sellada y no entra en estas cuentas.", "",
-          "| Periodo | Aumento del empleo nacional (miles) | De ello, en las cinco (miles) | Cuota del aumento (%) | Cuota en el empleo al inicio (%) |", "|---|---|---|---|---|"]
+          "| Periodo | Aumento del empleo nacional (miles) | De ello, en las cinco (miles) | Cuota del aumento, cinco (%) | Tres (%) | Diez (%) | Cuota de las cinco en el empleo al inicio (%) |",
+          "|---|---|---|---|---|---|---|"]
     for r in r2["conc"].itertuples():
-        L.append(f"| {r.periodo} | {fmt(r.crec_nacional_miles, 1)} | {fmt(r.crec_top5_miles, 1)} | {fmt(r.cuota_top5_del_crec_nacional, 1)} | {fmt(r.cuota_top5_del_empleo_inicial, 1)} |")
+        L.append(f"| {r.periodo} | {fmt(r.crec_nacional_miles, 1)} | {fmt(r.crec_top5_miles, 1)} | {fmt(r.cuota_top5_del_crec_nacional, 1)} | "
+                 f"{fmt(r.cuota_top3_del_crec_nacional, 1)} | {fmt(r.cuota_top10_del_crec_nacional, 1)} | {fmt(r.cuota_top5_del_empleo_inicial, 1)} |")
     ct = r2["cuota_top5"]
-    L += ["", f"Cuota de esas cinco en el empleo nacional: {fmt(ct.loc[2007], 1)} % en 2007, {fmt(ct.loc[2014], 1)} % en 2014 y {fmt(ct.loc[2025], 1)} % en 2025 "
-          f"(tendencia 2014-2025: {fmt(r2['pend_top5'], 3)} puntos por año).",
-          f"Convergencia beta (crecimiento anual del empleo sobre el log del empleo inicial, MCO con HC3): 2014-2025, {fmt(r2['beta'], 3)} "
-          f"(IC95 {fmt(r2['beta_ci'][0], 3)} a {fmt(r2['beta_ci'][1], 3)}; p = {fmt(r2['beta_p'], 3)}); 2002-2007, {fmt(r2['beta0'], 3)} "
-          f"(IC95 {fmt(r2['beta0_ci'][0], 3)} a {fmt(r2['beta0_ci'][1], 3)}). Una pendiente positiva indica que las provincias con más empleo crecen más (divergencia). Es una asociación.",
-          f"Índice de disimilitud 2021-2025 (parte del total que habría que reubicar para igualar los repartos): empleo nuevo frente a vivienda nueva, "
+    L += ["", f"Cuota de esas cinco en el empleo nacional: {fmt(ct.loc[2002], 1)} % en 2002, {fmt(ct.loc[2007], 1)} % en 2007, {fmt(ct.loc[2014], 1)} % en 2014 "
+          f"y {fmt(ct.loc[E], 1)} % en {E}. Sube en las expansiones y baja en las recesiones.", "",
+          "Contraste de Gibrat (crecimiento anual del empleo sobre el log del empleo inicial; MCO y MCP ponderados por el empleo inicial, errores HC3). "
+          "Pendiente positiva: las provincias con más empleo crecen más. La pendiente cambia con la ventana y el error de muestreo de la EPA en el "
+          "empleo inicial la sesga hacia valores negativos.", "", "| Ventana | Pendiente (MCO) | IC95 | Pendiente ponderada | IC95 |", "|---|---|---|---|---|"]
+    gb = r2["gibrat"]
+    for v in gb.ventana.unique():
+        a_ = gb[(gb.ventana == v) & ~gb.ponderada].iloc[0]
+        w = gb[(gb.ventana == v) & gb.ponderada].iloc[0]
+        L.append(f"| {v} | {fmt(a_.pendiente, 3)} | {fmt(a_.ic95_inf, 3)} a {fmt(a_.ic95_sup, 3)} | {fmt(w.pendiente, 3)} | {fmt(w.ic95_inf, 3)} a {fmt(w.ic95_sup, 3)} |")
+    L += ["", f"Índice de disimilitud (parte del total que habría que reubicar para igualar los repartos): empleo nuevo 2021-{E} frente a vivienda nueva 2021-2025, "
           f"{fmt(r2['disim']['empleo_vs_vivienda'], 1)} %; hogares nuevos frente a vivienda nueva, {fmt(r2['disim']['hogares_vs_vivienda'], 1)} %; "
-          f"empleo nuevo frente a hogares nuevos, {fmt(r2['disim']['empleo_vs_hogares'], 1)} %.", "",
+          f"empleo nuevo frente a hogares nuevos, {fmt(r2['disim']['empleo_vs_hogares'], 1)} %. Sin referencia de ruido muestral.", "",
           '<a id="p3"></a>', "## P3. ¿Cuándo terminaría el desequilibrio?", "",
           f"Cinco provincias no selladas con más déficit 2021-2025: {', '.join(r2['top5_def'])}. Su cuota en los hogares nuevos fue del "
           f"{fmt(r2['cuota_def_actual'], 1)} % en 2021-2025; el INE la proyecta en " +
-          ", ".join(f"{fmt(v, 1)} % en {k}" for k, v in r2["cuota_def"].items()) + ". La proyección del INE prolonga las tendencias migratorias recientes: "
-          "no es una predicción de lo que ocurrirá si cambian el empleo, los precios o las políticas.", "",
-          "Lectura: el desequilibrio de cantidad no termina solo. Termina cuando la producción supera la formación de hogares donde se forman; "
-          "el calendario de la tabla de P1 lo fecha en cada escenario. La concentración del empleo no muestra en estos datos una tendencia propia a corregirse.", "",
-          "## Límites", "",
-          "- Madrid y las otras diez provincias selladas no se leen; las cifras provinciales cubren 41 provincias. Los totales nacionales sí las incluyen.",
-          "- La proyección del INE no reacciona a los precios ni a la vivienda disponible; el calendario es contable y supone producción constante.",
-          "- El coste de reposición es una calibración con una fuente sectorial (APCE) y un supuesto para el resto; el valor tasado mezcla obra nueva y usada.",
+          ", ".join(f"{fmt(v, 1)} % en {k}" for k, v in r2["cuota_def"].items()) + ". El INE reparte la inmigración futura con las cuotas provinciales de "
+          "2021-2024 y las mantiene: la persistencia de la concentración en la proyección es en parte un supuesto del método, no un resultado.", "",
+          "Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende de dónde se cree el empleo, del transporte y del suelo.", "",
+          '<a id="p4"></a>', "## P4. ¿Se agota el suelo?", "",
+          f"Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: {fmt(r1['prod_cierre'][2041] * 15)}.",
+          f"Solares (parcelas urbanas vacantes) en las provincias no selladas de territorio común: {fmt(r4_['var_solares_nac'], 1)} % entre 2012 y {r4_['a1']}. "
+          f"Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial {fmt(r4_['solares_por_mil_mediana'])} "
+          f"(percentiles 10 y 90: {fmt(r4_['solares_por_mil_q'][0])} y {fmt(r4_['solares_por_mil_q'][1])}). Un solar es una parcela, no un número de viviendas.",
+          f"Precio del suelo urbano frente al valor tasado ({VENTANA_SUELO[0][0]}-{VENTANA_SUELO[0][1]} a {VENTANA_SUELO[1][0]}-{VENTANA_SUELO[1][1]}): "
+          f"el suelo subió más que la vivienda en {r4_['n_suelo_sube_mas']} de {r4_['n_suelo']} provincias no selladas con dato. Es la señal económica de escasez "
+          "de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.", "",
+          "| Provincia | Solares 2012 | Solares " + r4_["a1"] + " | Variación (%) | Solares por mil hogares nuevos | Suelo, variación (%) | Valor tasado, variación (%) |",
+          "|---|---|---|---|---|---|---|"]
+    for cod, r in r4_["tabla"].sort_values("solares_por_mil_hogares_nuevos").iterrows():
+        L.append(f"| {r.provincia} | {fmt(r.solares_2012)} | {fmt(r['solares_' + r4_['a1']])} | {fmt(r.var_solares_pct, 1)} | {fmt(r.solares_por_mil_hogares_nuevos)} | "
+                 f"{fmt(r.var_suelo_pct, 1)} | {fmt(r.var_valor_tasado_pct, 1)} |")
+    L += ["", "## Límites", "",
+          "- Madrid y las otras diez provincias selladas no se leen; las cifras provinciales cubren 41 provincias (39 con dato de precio). Los totales nacionales sí las incluyen.",
+          "- La proyección del INE no reacciona a los precios ni a la vivienda disponible; su caída de hogares nuevos depende sobre todo del supuesto migratorio.",
+          "- El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada.",
           "- Nada de este informe es una estimación de un efecto. Capa C4."]
     (OUT / "informe.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
@@ -433,15 +646,20 @@ def main() -> int:
     r1["mun"] = valor_tasado_municipal(p)
     r1["mun"].to_csv(OUT / "p1_umbral_municipal.csv", index=False)
     r2 = p2(p, epa, epa_nac, proy)
-    construir_hechos(r1, r2)
+    r4_ = p4(p, proy)
+    construir_hechos(r1, r2, r4_)
     (OUT / "hechos.json").write_text(json.dumps(HECHOS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    informe(r1, r2)
-    res = {"rama": "V19", "pregunta": "¿Cuándo deja de ser construir la solución? ¿Hay concentración del empleo y la demanda y cuándo terminaría?",
-           "capa": "C4", "datos": ["INE 54562", "INE EPA provincial", "MIVAU valor tasado", "v5.1 T3", "V17 D3"], "N": len(p),
-           "metodo": "calendario contable de la brecha de stock; cociente precio/coste (Glaeser-Gyourko); cuotas, disimilitud y convergencia beta",
-           "estimacion": {"beta_2014_2025": r2["beta"]}, "ic95": r2["beta_ci"], "p_ajustado": None, "nivel_evidencia": "DESCRIPTIVO (a posteriori)",
-           "diagnosticos": {"provincias_selladas_excluidas": sorted(holdout.provincias_selladas_v6())}, "fuera_muestra": None,
-           "notas": "a posteriori; capa C4; sin lenguaje causal"}
+    informe(r1, r2, r4_)
+    gb = r2["gibrat"]
+    g0 = gb[(gb.ventana == f"2014-{ANIO_EPA}") & ~gb.ponderada].iloc[0]
+    res = {"rama": "V19", "pregunta": "¿Cuándo deja de ser construir la solución? ¿Hay concentración del empleo y la demanda y cuándo terminaría? ¿Se agota el suelo?",
+           "capa": "C4", "datos": ["INE 54562", "INE EPA provincial", "MIVAU valor tasado", "MIVAU suelo urbano", "Catastro solares", "v5.1 T3", "V17 D3"], "N": len(p),
+           "metodo": "calendario contable de la brecha de stock con rampa y rejilla; coste mínimo de Glaeser y Gyourko; cuotas, disimilitud y contraste de Gibrat; solares y precio del suelo",
+           "estimacion": {f"gibrat_2014_{ANIO_EPA}": g0.pendiente}, "ic95": [g0.ic95_inf, g0.ic95_sup], "p_ajustado": None,
+           "nivel_evidencia": "DESCRIPTIVO (a posteriori)",
+           "diagnosticos": {"provincias_selladas_excluidas": sorted(holdout.provincias_selladas_v6()), "anio_epa": ANIO_EPA, "anio_precio": ANIO_PRECIO,
+                            "municipios_fuera_v15_v16": r1["mun"].attrs["fuera_v15_v16"]},
+           "fuera_muestra": None, "notas": "a posteriori; capa C4; sin lenguaje causal; revisión V19.1 tras el panel crítico"}
     (OUT / "resultado.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=float) + "\n", encoding="utf-8")
     print(f"V19: {len(HECHOS)} cifras -> {OUT.relative_to(RAIZ)}")
     return 0

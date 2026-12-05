@@ -1357,5 +1357,83 @@
   "ficha": "output/v19/informe.md#p7",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P8-POB-CRECIMIENTO",
+  "indicador": "Crecimiento de la población residente (ECP revisada), 1-1-2015 a 1-1-2026",
+  "valor": 3192900.0,
+  "min": null,
+  "max": null,
+  "unidad": "personas",
+  "periodo": "1-1-2015 a 1-1-2026",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP320, tabla 56934)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "OF",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p8",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); 1-1-2015 = 46.425.722; 1-1-2026 = 49.618.622; sustituye a V17-D3-POB-CRECIMIENTO (3.170.654, edición anterior)"
+ },
+ {
+  "id": "V19-P8-RESIDUO-MIGRACION",
+  "indicador": "Crecimiento no explicado por el saldo vegetativo (saldo migratorio exterior neto y ajustes estadísticos), ECP revisada",
+  "valor": 4089678.0,
+  "min": null,
+  "max": null,
+  "unidad": "personas",
+  "periodo": "2015-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP320, tabla 56934)",
+   "INE, Movimiento Natural de la Población (saldo vegetativo, V17-D3-SV-ACUMULADO)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p8",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); identidad contable: ΔPoblación − saldo vegetativo (-896.778); sustituye a V17-D3-RESIDUO-MIGRACION (4.067.432)"
+ },
+ {
+  "id": "V19-P8-RESIDUO-PESO",
+  "indicador": "Peso del residuo migratorio (más ajustes) en el crecimiento de la población, ECP revisada",
+  "valor": 128.0866,
+  "min": null,
+  "max": null,
+  "unidad": "% del crecimiento (puede superar 100)",
+  "periodo": "2015-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP320, tabla 56934)",
+   "INE, Movimiento Natural de la Población (saldo vegetativo, V17-D3-SV-ACUMULADO)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p8",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); supera el 100 % porque el saldo vegetativo es negativo"
+ },
+ {
+  "id": "V19-P8-HOGARES-CAMBIO-2021-2026",
+  "indicador": "Variación del número de hogares en viviendas familiares (ECP revisada)",
+  "valor": 1222460.0,
+  "min": null,
+  "max": null,
+  "unidad": "hogares",
+  "periodo": "1-1-2021 a 1-1-2026",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP355533, tabla 60131)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "OF",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p8",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); 1-1-2021 = 18.539.223; 1-1-2026 = 19.761.683; sustituye a V17-D3-HOGARES-CAMBIO-2021-2026 (1.222.836)"
  }
 ]

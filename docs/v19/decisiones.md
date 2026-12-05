@@ -161,3 +161,13 @@ proyecto (columna «antes»), no sobre la medida; la v2-v3 los mostraba como ver
 pasa a resumir el texto corregido («después») con una columna uniforme «efecto medido en España», y los veredictos del debate se rotulan
 como lectura de este informe sobre la afirmación pública. Ninguna cifra cambia. Nuevas: página «Lo que cuesta entrar» y movil.html (siete
 pantallas, mismas cifras de cifras_clave).
+
+## K29 (2026-12-05) · Ediciones revisadas de la ECP del INE en el informe ejecutivo
+
+Comprobación de las cifras más recientes del INE (descargas desde el PC del autor; la nube no llega a servicios.ine.es). Solo dos
+revisiones afectan a cifras dentro del tope de sellado de V18: la población a 1-1-2026 (ECP320) y los hogares a 1-1-2026 (ECP355533). El autor
+eligió «Adoptar las dos revisiones». Se guarda un extracto literal con URL y sha256 de los JSON originales en
+data/raw/v19/ine_revisiones_20261205/, y src/v19/revisiones_ine.py emite V19-P8-* con la identidad contable de V17-D3 (saldo vegetativo
+sin cambios). El informe ejecutivo pasa a las P8; las V17-D3 se conservan (ERRATA). V19-P7-HOGARES-POR-VIVIENDA-2021-2025 sigue con la
+base pública (diferencia de 376 hogares, sin efecto en la cifra redondeada). No se adoptan datos posteriores al tope (IPV, EPA,
+hipotecas y compraventas de 2026T3, ECP de 1-4-2026 en adelante): abrirlos exigiría cambiar los topes de V18 y gastar validación sellada.

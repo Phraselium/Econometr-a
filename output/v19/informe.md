@@ -247,6 +247,16 @@ Descriptivo (C4), sin estimación: resume con identificador lo que dibuja el inf
 - Eurostat (2015=100): España 101 %, zona del euro 59 % hasta 2026T2.
 
 Detalle: p7_series_anuales.csv, p7_series_trimestrales.csv y p7_hpi_paises.csv.
+<a id="p8"></a>
+## P8. Revisiones de la ECP adoptadas (INE, 2026-12-05)
+
+Descriptivo (C4), sin estimación. El INE revisó la población a 1-1-2026 y los hogares de la ECP; el autor adoptó la edición vigente el 2026-12-05 (docs/v19/decisiones.md, K29; ERRATA.md). Nada posterior a 1-1-2026 (tope de sellado de V18).
+
+- Población 1-1-2015 a 1-1-2026: +3.192.900 (antes +3.170.654).
+- Saldo vegetativo 2015-2025: -896.778 (sin cambios); residuo migratorio y ajustes: +4.089.678 (antes +4.067.432).
+- Hogares 1-1-2021 a 1-1-2026: +1.222.460 (antes +1.222.836).
+
+Ninguna lectura ni veredicto cambia; el documento final 2.0 conserva la edición anterior hasta que se regenere.
 
 ## Límites
 

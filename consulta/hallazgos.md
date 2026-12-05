@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 66; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2284.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 70; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2288.
 
 ## Versión v4
 
@@ -2305,6 +2305,10 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P7-VT-NOMINAL-DESDE-MINIMO` | Variación del valor tasado nominal de 2014T3 a 2026T2 | 61,77 % | C4 | 2014T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-VT-NOMINAL-FRENTE-2008` | Variación del valor tasado nominal de 2008T1 a 2026T2 | 12,07 % | C4 | 2008T1-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-VT-REAL-FRENTE-2008` | Variación del valor tasado real (deflactor del PIB) de 2008T1 a 2026T2 | -15,17 % | C4 | 2008T1-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P8-HOGARES-CAMBIO-2021-2026` | Variación del número de hogares en viviendas familiares (ECP revisada) | 1.222.460 hogares | C4 | 1-1-2021 a 1-1-2026 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P8-POB-CRECIMIENTO` | Crecimiento de la población residente (ECP revisada), 1-1-2015 a 1-1-2026 | 3.192.900 personas | C4 | 1-1-2015 a 1-1-2026 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P8-RESIDUO-MIGRACION` | Crecimiento no explicado por el saldo vegetativo (saldo migratorio exterior neto y ajustes estadísticos), ECP revisada | 4.089.678 personas | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P8-RESIDUO-PESO` | Peso del residuo migratorio (más ajustes) en el crecimiento de la población, ECP revisada | 128,1 % del crecimiento | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
 
 ## Versión v2
 

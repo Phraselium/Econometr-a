@@ -174,7 +174,7 @@ def F(refs: list[str], ids: str = "", nota: str = "") -> str:
 # ================================================================== datos
 PROD = c("V17-D3-PROD-ACTUAL")
 BOOM = c("V17-D3-PROD-BOOM")
-HOG_ANUAL = c("V17-D3-HOGARES-CAMBIO-2021-2026") / 5
+HOG_ANUAL = c("V19-P8-HOGARES-CAMBIO-2021-2026") / 5
 NEC10 = c("V17-D3-PROD-NECESARIA-10A")
 TRAY = pd.read_csv(V19 / "p1_trayectorias.csv")
 PROV = pd.read_csv(V19 / "p1_umbral_provincial.csv", dtype={"cod_prov": str})
@@ -313,7 +313,7 @@ pagina("", "Resumen ejecutivo",
        "Faltan viviendas donde se concentra el empleo: el precio sube con un país que forma tres hogares por cada vivienda que termina, y no hay un culpable único ni una solución única",
        f'{scr}<div class="kl">{caj}</div>',
        F(["mivau_vt", "ine_ecp", "mivau_fo", "bde_si", "mivau_au", "ine_epa"],
-         "V19-P7-VT-*, V17-B5-CREDITO-PIB, V19-P7-CREDITO-PIB-PICO, V17-D3-PROD-ACTUAL, V17-D3-HOGARES-CAMBIO-2021-2026, V19-P5-CUOTA-*, V19-P2-CUOTA-TOP5-CREC-2019-2024, V19-P1-*, V19-P6-PROD-CIERRE-2041-MIGR, V10-ATL-A1",
+         "V19-P7-VT-*, V17-B5-CREDITO-PIB, V19-P7-CREDITO-PIB-PICO, V17-D3-PROD-ACTUAL, V19-P8-HOGARES-CAMBIO-2021-2026, V19-P5-CUOTA-*, V19-P2-CUOTA-TOP5-CREC-2019-2024, V19-P1-*, V19-P6-PROD-CIERRE-2041-MIGR, V10-ATL-A1",
          "Todas las cifras son descriptivas, cotas o calibraciones (capas C1, C2 y C4): asociaciones y cuentas, no efectos causales medidos."), "resumen")
 
 # ================================================================== 3. Encuadre: árbol de preguntas
@@ -470,21 +470,21 @@ pagina("II", "II. Por qué",
                 f"De {mil(BOOM)} al año en 2005-2007 a {mil(c('V19-P7-TERMINADAS-MIN'))} en 2014; no se ha recuperado.",
                 f"Déficit acumulado: de {mil(c('L3-DEF-2124-SINBAJAS', 'min'))} a {mil(c('L3-DEF-2124-SINBAJAS', 'max'))} viviendas hasta 2024 y de {mil(c('L3-DEF-2125', 'min'))} a {mil(c('L3-DEF-2125', 'max'))} hasta 2025; con la emancipación retrasada, el atraso es de {mill(c('B1-H2'), 1)} millones."],
             "Viviendas terminadas al año (certificados de fin de obra), 1995-2025, con dos referencias de demanda"),
-       F(["mivau_fo", "ine_ecp", "ine_epa", "bde_ia25"], "V17-D3-PROD-ACTUAL, V17-D3-PROD-BOOM, V17-D3-HOGARES-CAMBIO-2021-2026, V19-P7-HOGARES-POR-VIVIENDA-2021-2025, V19-P7-TERMINADAS-MIN, V17-D3-PROD-NECESARIA-10A, L3-DEF-2124-SINBAJAS, L3-DEF-2125, B1-H2, V17-D3-OCUPADOS-CONSTRUCCION",
+       F(["mivau_fo", "ine_ecp", "ine_epa", "bde_ia25"], "V17-D3-PROD-ACTUAL, V17-D3-PROD-BOOM, V19-P8-HOGARES-CAMBIO-2021-2026, V19-P7-HOGARES-POR-VIVIENDA-2021-2025, V19-P7-TERMINADAS-MIN, V17-D3-PROD-NECESARIA-10A, L3-DEF-2124-SINBAJAS, L3-DEF-2125, B1-H2, V17-D3-OCUPADOS-CONSTRUCCION",
          "Hogares nuevos según la Estadística Continua de Población; los terminados no restan la reposición del parque ni la vivienda secundaria."), "porque")
 
-w1 = barras([("Saldo vegetativo (nacimientos menos defunciones)", c("V17-D3-SV-ACUMULADO"), "c4"), ("Saldo migratorio y ajustes estadísticos", c("V17-D3-RESIDUO-MIGRACION"), "c1"),
-             ("Crecimiento de la población", c("V17-D3-POB-CRECIMIENTO"), "c3")], 4_400_000, fmt=lambda v: ("+" if v > 0 else "") + mill(v) + " M", minimo=-1_200_000)
+w1 = barras([("Saldo vegetativo (nacimientos menos defunciones)", c("V17-D3-SV-ACUMULADO"), "c4"), ("Saldo migratorio y ajustes estadísticos", c("V19-P8-RESIDUO-MIGRACION"), "c1"),
+             ("Crecimiento de la población", c("V19-P8-POB-CRECIMIENTO"), "c3")], 4_400_000, fmt=lambda v: ("+" if v > 0 else "") + mill(v) + " M", minimo=-1_200_000)
 w2 = barras([("Más población", c("V17-D3-HOGARES-MOTOR-POBLACION"), "c1"), ("Envejecimiento (estructura por edad)", c("V17-D3-HOGARES-MOTOR-EDAD"), "c1"),
              ("Cambios en la formación de hogares (jefatura)", c("V17-D3-HOGARES-MOTOR-JEFATURA"), "c2")], 1_000_000, fmt=lambda v: ("+" if v > 0 else "") + mil(v), minimo=-100_000)
 pagina("II", "II. Por qué",
-       f"La población crece solo por la migración, y el envejecimiento añade hogares: {mill(c('V17-D3-HOGARES-CAMBIO-2021-2026'))} millones de hogares más en cinco años",
+       f"La población crece solo por la migración, y el envejecimiento añade hogares: {mill(c('V19-P8-HOGARES-CAMBIO-2021-2026'))} millones de hogares más en cinco años",
        f'<div class="two"><div class="ex"><h4>Población residente, 1-1-2015 a 1-1-2026</h4>{w1}<h4 style="margin-top:22px">Hogares nuevos 2021-2026 por componente (descomposición contable)</h4>{w2}</div>'
        f'<ul class="so"><li>Desde 2017 mueren más personas de las que nacen; toda la población nueva procede del saldo migratorio.</li>'
        f'<li>El envejecimiento añade hogares aunque la población no crezca: las personas mayores viven en hogares más pequeños.</li>'
        f'<li>Viven de alquiler el {n(c("V17-D3-TENENCIA-ALQUILER-EXTR"))} % de los hogares de persona de referencia nacida fuera y el {n(c("V17-D3-TENENCIA-ALQUILER-ESP"))} % del resto. Es contabilidad: ningún dato indica que un hogar inmigrante presione más que otro equivalente.</li>'
        '</ul></div>',
-       F(["ine_ecp", "ine_censo"], "V17-D3-POB-CRECIMIENTO, V17-D3-SV-ACUMULADO, V17-D3-RESIDUO-MIGRACION, V17-D3-HOGARES-CAMBIO-2021-2026, V17-D3-HOGARES-MOTOR-*, V17-D3-TENENCIA-*",
+       F(["ine_ecp", "ine_censo"], "V19-P8-POB-CRECIMIENTO, V17-D3-SV-ACUMULADO, V19-P8-RESIDUO-MIGRACION, V19-P8-HOGARES-CAMBIO-2021-2026, V17-D3-HOGARES-MOTOR-*, V17-D3-TENENCIA-*",
          "Descomposición de Shapley anual (V16): sus componentes no tienen por qué sumar exactamente el cambio observado de la Estadística Continua de Población."))
 
 vc = [("Índice de precios de vivienda (INE), por comunidad", "V17-D3-VARIANZA-COMUN-IPV-CCAA"), ("Índice de precios de vivienda (INE), por provincia", "V17-D3-VARIANZA-COMUN-IPVA"),
@@ -535,7 +535,7 @@ pagina("II", "II. Por qué",
          "La versión con solo estimaciones propias deja el 100 % sin explicar: ningún diseño español supera las pruebas (documento final, parte V)."))
 
 fact = [
-    ("Formación de hogares (población y envejecimiento)", f"{mill(c('V17-D3-HOGARES-CAMBIO-2021-2026'))} millones de hogares nuevos en 2021-2026", "Alto", "Hecho contable", "a"),
+    ("Formación de hogares (población y envejecimiento)", f"{mill(c('V19-P8-HOGARES-CAMBIO-2021-2026'))} millones de hogares nuevos en 2021-2026", "Alto", "Hecho contable", "a"),
     ("Producción de viviendas", f"{mil(PROD)} al año frente a {mil(HOG_ANUAL)} hogares", "Alto", "Hecho y cota", "a"),
     ("Factores nacionales: renta, tipos, crédito", f"{n(c('V17-D3-VARIANZA-COMUN-IPV-CCAA'))} % de la variación es común", "Alto", "Descriptivo", "a"),
     ("Tipos de interés", f"Literatura: de {n(c('V18-B5-E7', 'min'))} a {n(c('V18-B5-E7', 'max'))} % del precio por +100 pb", "Medio", "Literatura; no medido en España", "m"),

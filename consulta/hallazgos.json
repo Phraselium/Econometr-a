@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2317,
+ "n": 2321,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -55988,6 +55988,102 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "-15,17 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P8-HOGARES-CAMBIO-2021-2026",
+   "enunciado": "Variación del número de hogares en viviendas familiares (ECP revisada)",
+   "cifra": 1222460.0,
+   "rango": null,
+   "unidad": "hogares",
+   "periodo": "1-1-2021 a 1-1-2026",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP355533, tabla 60131)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1.222.460 hogares",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P8-POB-CRECIMIENTO",
+   "enunciado": "Crecimiento de la población residente (ECP revisada), 1-1-2015 a 1-1-2026",
+   "cifra": 3192900.0,
+   "rango": null,
+   "unidad": "personas",
+   "periodo": "1-1-2015 a 1-1-2026",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP320, tabla 56934)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "3.192.900 personas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P8-RESIDUO-MIGRACION",
+   "enunciado": "Crecimiento no explicado por el saldo vegetativo (saldo migratorio exterior neto y ajustes estadísticos), ECP revisada",
+   "cifra": 4089678.0,
+   "rango": null,
+   "unidad": "personas",
+   "periodo": "2015-2025",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP320, tabla 56934); INE, Movimiento Natural de la Población (saldo vegetativo, V17-D3-SV-ACUMULADO)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "4.089.678 personas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P8-RESIDUO-PESO",
+   "enunciado": "Peso del residuo migratorio (más ajustes) en el crecimiento de la población, ECP revisada",
+   "cifra": 128.0866,
+   "rango": null,
+   "unidad": "% del crecimiento (puede superar 100)",
+   "periodo": "2015-2025",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Estadística Continua de Población, edición vigente el 2026-12-05 (serie ECP320, tabla 56934); INE, Movimiento Natural de la Población (saldo vegetativo, V17-D3-SV-ACUMULADO)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "128,1 % del crecimiento",
    "min_max": [
     null,
     null,

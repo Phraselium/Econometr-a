@@ -155,3 +155,47 @@ rellena la columna cuartil_sjr desde data/raw/v19/referencias/scimago_cuartiles_
 Crossref, 7 de revistas no indexadas en SJR 2025 y 2 DOI inexistentes, todos «cuartil no verificado». Con la regla del proyecto (DOI en
 Crossref y cuartil), Glaeser y Gyourko (2018, ref. 19), Saiz (2010, ref. 21) y Hsieh y Moretti (2019, ref. 23) pasan a **VERIFICADA
 (cuartil: aproximación SJR 2025)**; *Brick by Brick* vol. 2 (ref. 13) sigue con DOI verificado y sin cuartil (no es una revista).
+
+## Publicaciones nuevas incorporadas (K30, 2026-12-05)
+
+Búsqueda de publicaciones de 2026 que no estaban en docs/literatura.md, docs/v18/bib ni este fichero. Todas **NO VERIFICADA (URL
+comprobada)**: Crossref no es accesible desde la nube. Ninguna cifra suya entra en cifras_clave; el informe ejecutivo las cita en texto.
+
+**B. Banco de España**
+35. **Banco de España (2026). *Informe de Estabilidad Financiera, otoño de 2026*, cap. 1** (datos hasta el 18-11-2026), pp. 19-21.
+    https://www.bde.es/f/webbe/Secciones/Publicaciones/InformesBoletinesRevistas/InformesEstabilidadFinancera/26/IEF_2026_2_Cap1.pdf.
+    Precio de compraventa +12,2 % nominal y +8,7 % real interanual en 2026T2; 38 % de los municipios con subidas reales > 10 %; subidas
+    más concentradas que en el auge previo a 2008; obra nueva muy por debajo de la formación neta de hogares; LTP 76,9, LTV 67,1, LTI 4,3
+    y LSTI 23,5 en 2026 (máximos históricos 106,3, 71,2, 5,7 y 35,1); riesgo inmobiliario para la estabilidad financiera contenido; no da
+    una cifra de sobrevaloración. Son datos posteriores al tope de sellado de V18 (2026T2 incluido; publicados después de la etiqueta):
+    se citan como documento, no entran en ningún modelo. *Uso:* página de crédito del informe ejecutivo (misma lectura).
+
+**D. Instituciones españolas**
+36. **Defensor del Pueblo (2026). *La efectividad del derecho a una vivienda digna y adecuada. Un problema social crítico*** (3-11-2026;
+    35 recomendaciones). https://www.defensordelpueblo.es/wp-content/uploads/2026/11/Informe_Derecho_Vivienda.pdf. Leídas la presentación,
+    la introducción y el inicio del cap. II (hasta la p. 47); las recomendaciones (desde la p. 309) no se han leído. Cifras de documento con
+    fuente secundaria (OVS, CJE, BdE): vivienda social 3,3 % de los hogares; 5,7 millones de viviendas protegidas en 1962-2020, la mayoría
+    ya descalificadas; unas 13.000 protegidas iniciadas al año desde 2021. Sustituye a la ref. 17 (no leída). *Uso:* tabla de medidas
+    (recomendación de ampliar el parque público y protegido, sin estimación de efectos).
+
+**F. Documentos de trabajo**
+37. **Nguyen, H., Arulrajhan, A., Pizzinelli, C. y Shibata, I. (2026). «The Impact of House Prices on Internal Migration: Case of Spain».**
+    FMI, WP/2026/065. https://ideas.repec.org/p/imf/imfwpa/2026-065.html. Gravedad entre provincias 2007-2023, precio instrumentado con un
+    Bartik de llegadas de extranjeros: +10 % de precio en destino, −4 % de llegadas; +10 % en origen, +2,8 % de salidas; el alquiler pesa
+    más que la compra. *Uso:* concentración (P2) y mecanismo de Hsieh y Moretti en España. *Límite:* usa la inmigración como desplazador de
+    la demanda, igual que E3 de V18; si la exclusión del instrumento falla en E3, la duda se traslada.
+38. **Pérez García, L. (2026). «Effectiveness of Rent Controls: Evidence from Spain».** arXiv 2602.08631 (9-02-2026). Ya tenía ficha en
+    docs/v18/bib/topes/perezgarcia2026.md; se cita ahora en el informe ejecutivo. Cataluña 2024: menos contratos, moderación de la renta
+    menos robusta; el autor advierte de límites de datos. *Límite:* sin revisión por pares.
+39. **Hidalgo, A. y Velázquez, F. J. (2026). «The economic impacts of short-term rentals and regulations: A literature review».** Fedea,
+    DT 2026/02 (17-02-2026). https://documentos.fedea.net/documento/dt2026-02/texto. Revisión sistemática PRISMA (429 trabajos): las
+    viviendas de uso turístico elevan precios y, casi siempre, alquileres, con efectos concentrados cerca de los núcleos turísticos y en
+    oferta inelástica; inquilinos con los costes y propietarios con las ganancias; la regulación desplaza actividad a zonas menos reguladas.
+    *Uso:* página de factores (turismo).
+40. **Páscoa, J., Peralta, S. y Pereira dos Santos, J. (2026). «Touristification and the Unequal Incidence of Housing Shocks: Evidence from
+    Tax Records».** IZA DP 18666. https://docs.iza.org/dp18666.pdf. Lisboa y Oporto, no España. *Uso:* límite declarado: el proyecto no mide
+    la incidencia distributiva (quién gana y quién pierde) del turismo; la evidencia portuguesa sugiere que es muy desigual.
+
+**Limitaciones que añade esta revisión.** (1) La incidencia distributiva de la vivienda turística y de los topes no se ha medido en España
+con datos administrativos (refs. 39-40). (2) El canal vivienda → movilidad interior (ref. 37) no está en los diseños de V18. (3) Los datos de
+2026T3 del Banco de España (ref. 35) son posteriores al corte y no se han contrastado con los modelos.

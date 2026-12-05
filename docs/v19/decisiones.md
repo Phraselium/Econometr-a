@@ -171,3 +171,12 @@ data/raw/v19/ine_revisiones_20261205/, y src/v19/revisiones_ine.py emite V19-P8-
 sin cambios). El informe ejecutivo pasa a las P8; las V17-D3 se conservan (ERRATA). V19-P7-HOGARES-POR-VIVIENDA-2021-2025 sigue con la
 base pública (diferencia de 376 hogares, sin efecto en la cifra redondeada). No se adoptan datos posteriores al tope (IPV, EPA,
 hipotecas y compraventas de 2026T3, ECP de 1-4-2026 en adelante): abrirlos exigiría cambiar los topes de V18 y gastar validación sellada.
+
+## K30 (2026-12-05) · Publicaciones de 2026 en la bibliografía y el informe ejecutivo
+
+Orden del autor del 2026-12-05 («si hay nuevos estudios y publicaciones que incluir, limitaciones… hazlo»; tarjeta «Las dos cosas»).
+Se añaden seis publicaciones de 2026 (docs/v19/bibliografia_autoridad.md, refs. 35-40) y tres limitaciones. El informe ejecutivo las
+cita en texto, sin cifras propias de ellas (la regla de cifras_clave se mantiene): BdE IEF otoño 2026 en la página de crédito; FMI WP
+2026/065 en concentración; Fedea DT 2026/02 en factores; Pérez García (2026) y Defensor del Pueblo (2026) en medidas. Ninguna cifra de
+cifras_clave cambia. La reestimación con datos posteriores al corte queda pendiente de la decisión del autor sobre la evaluación sellada
+(docs/v18/plan_replicacion_adenda.md, 1.11): los datos mínimos de las 7 hipótesis son de 2027-2028.

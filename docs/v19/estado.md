@@ -23,6 +23,7 @@
 - 2026-12-05 · K27: informe ejecutivo v3 (31 páginas): densidad reequilibrada, cinco ciclos, España frente a la UE, sección «Lo que mide la econometría» (3 páginas), titularidad y zonas tensionadas. Artifact y PDF actualizados.
 - 2026-12-05 · K28: lectura independiente (tres lectores), página «Lo que cuesta entrar», movil.html; veredictos V17 corregidos como lectura de enunciados propios.
 - 2026-12-05 · K29: ECP revisada del INE adoptada (V19-P8-*, src/v19/revisiones_ine.py, ERRATA); sin datos posteriores al tope de sellado.
+- 2026-12-05 · K30: seis publicaciones de 2026 (BdE IEF otoño, Defensor del Pueblo, FMI WP 2026/065, Pérez García, Fedea DT 2026/02, IZA 18666) en bibliografía e informe; tres limitaciones.
 
 ## Siguiente (tareas del autor o de una sesión con acceso)
 - Revisar el informe ejecutivo v2 y comprobar los enlaces del anexo de fuentes desde un navegador (desde la nube no se pueden abrir).

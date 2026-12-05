@@ -82,6 +82,8 @@ REFS = [
          "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/IntervencionesPublicas/Subgobernador/Arc/IIPP-2026-07-03-nunez-es-or.pdf"),
         ("bde_do", "Khametshin, D., López Rodríguez, D. y Pérez García, L. (2024). El mercado del alquiler de vivienda residencial en España. Banco de España, Documentos Ocasionales 2432.",
          "https://repositorio.bde.es/bitstream/123456789/37872/1/do2432.pdf"),
+        ("bde_ief26", "Banco de España (2026). Informe de Estabilidad Financiera, otoño de 2026, cap. 1 (mercado inmobiliario y criterios de concesión).",
+         "https://www.bde.es/f/webbe/Secciones/Publicaciones/InformesBoletinesRevistas/InformesEstabilidadFinancera/26/IEF_2026_2_Cap1.pdf"),
         ("ecb_bsi", "Banco Central Europeo. Balance Sheet Items (BSI): saldo de préstamos a hogares para vivienda, España.", "https://data.ecb.europa.eu/data/datasets/BSI"),
     ]),
     ("C. Organismos internacionales y europeos", [
@@ -98,6 +100,8 @@ REFS = [
     ]),
     ("D. Instituciones españolas", [
         ("cnmc", "CNMC (2026). Estudio sobre el suelo y la vivienda, E/CNMC/001/25.", "https://www.cnmc.es/sites/default/files/6658260.pdf"),
+        ("dp26", "Defensor del Pueblo (2026). La efectividad del derecho a una vivienda digna y adecuada. Un problema social crítico (informe monográfico, 3-11-2026; 35 recomendaciones).",
+         "https://www.defensordelpueblo.es/wp-content/uploads/2026/11/Informe_Derecho_Vivienda.pdf"),
         ("miteco_pa", "MITECO (2018). Perfil Ambiental de España 2017, capítulo de suelo.",
          "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/publicaciones/02_05_suelo_pae2017_tcm30-498085.pdf"),
     ]),
@@ -125,6 +129,11 @@ REFS = [
     ("F. Documentos de trabajo", [
         ("gg2017", "Glaeser, E. y Gyourko, J. (2017). The Economic Implications of Housing Supply. NBER Working Paper 23833 (fórmula del coste mínimo de producción).", "https://www.nber.org/papers/w23833.pdf"),
         ("mgm2023", "Monràs, J. y García-Montalvo, J. (2023). The Effect of Second-Generation Rent Controls: New Evidence from Catalonia. FRBSF Working Paper 2023-28.", "https://doi.org/10.24148/wp2023-28"),
+        ("pg2026", "Pérez García, L. (2026). Effectiveness of Rent Controls: Evidence from Spain. arXiv 2602.08631 (sin revisión por pares).", "https://arxiv.org/abs/2602.08631"),
+        ("imf_wp26", "Nguyen, H., Arulrajhan, A., Pizzinelli, C. y Shibata, I. (2026). The Impact of House Prices on Internal Migration: Case of Spain. FMI, Working Paper 2026/065.",
+         "https://ideas.repec.org/p/imf/imfwpa/2026-065.html"),
+        ("fedea_str", "Hidalgo, A. y Velázquez, F. J. (2026). The economic impacts of short-term rentals and regulations: A literature review. Fedea, Documento de Trabajo 2026/02.",
+         "https://documentos.fedea.net/documento/dt2026-02/texto"),
     ]),
     ("G. Este proyecto", [
         ("repo", "Romero, B. Vivienda en España: base de evidencia reproducible. Cada cifra de este informe tiene un identificador en cifras_clave.csv y se reproduce sin red con make.",
@@ -153,7 +162,8 @@ CORTO = {
     "hv2016": "Hilber y Vermeulen (2016)", "sj2013": "Sánchez y Johansson (2013)", "go2013": "González y Ortega (2013)", "saiz2007": "Saiz (2007)",
     "glo2020": "Garcia-López et al. (2020)", "br2018": "Badarinza y Ramadorai (2018)", "dmq2019": "Diamond, McQuade y Qian (2019)",
     "jms2023": "Jofre-Monseny et al. (2023)", "khol2024": "Kholodilin (2024)", "kang2010": "Kangasharju (2010)", "gg2017": "Glaeser y Gyourko (2017)",
-    "mgm2023": "Monràs y García-Montalvo (2023)", "repo": "repositorio del proyecto", "docfinal": "documento final 2.0",
+    "mgm2023": "Monràs y García-Montalvo (2023)", "pg2026": "Pérez García (2026)", "imf_wp26": "Nguyen et al. (FMI, 2026)",
+    "fedea_str": "Hidalgo y Velázquez (Fedea, 2026)", "bde_ief26": "Banco de España, IEF otoño 2026", "dp26": "Defensor del Pueblo (2026)", "repo": "repositorio del proyecto", "docfinal": "documento final 2.0",
 }
 
 
@@ -379,8 +389,9 @@ pagina("I", "I. Qué ha pasado",
        f'<ul class="so"><li>El crédito crece un {n(c("V17-B5-CREDITO-TASA"), 1)} % al año; en 2005-2007, más del 20 %.</li>'
        f'<li>Al menos un {n(c("V17-B5-SIN-HIPOTECA-MIN"))} % de las compras de 2025 fue sin hipoteca: compras con ahorro o patrimonio previo, no con deuda, lo que también indica quién puede comprar.</li>'
        f'<li>Nivel alto, crédito contenido: «hay burbuja» y «no hay ningún desequilibrio» son las dos engañosas.</li></ul></div>',
-       F(["ecb_bsi", "ine_cnt", "bde_si", "imf"], "V19-P7-CREDITO-PIB-PICO, V17-B5-CREDITO-PIB, V17-B5-CREDITO-TASA, V17-B5-LTV80, V17-B5-DUDOSIDAD, V17-B5-SIN-HIPOTECA-MIN, V72-GSADF-ratios-bh",
-         "Media histórica y máximo según el Banco de España. El FMI recomienda vigilar los préstamos con LTV alto en las zonas de oferta rígida."))
+       F(["ecb_bsi", "ine_cnt", "bde_si", "imf", "bde_ief26"], "V19-P7-CREDITO-PIB-PICO, V17-B5-CREDITO-PIB, V17-B5-CREDITO-TASA, V17-B5-LTV80, V17-B5-DUDOSIDAD, V17-B5-SIN-HIPOTECA-MIN, V72-GSADF-ratios-bh",
+         "Media histórica y máximo según el Banco de España. El FMI recomienda vigilar los préstamos con LTV alto en las zonas de oferta rígida. "
+         "El Banco de España (IEF, otoño de 2026) llega a la misma lectura: precios por encima de su relación histórica con la renta y los tipos, criterios de concesión estables y riesgo para la estabilidad financiera contenido."))
 
 # ---------------- cinco ciclos (V8, V12)
 CICLOS = [("P1", "1995-2007", "Expansión"), ("P2", "2008-2013", "Crisis"), ("P3", "2014-2019", "Recuperación"), ("P4", "2020-2022", "Pandemia"), ("P5", "2022-2026", "Tipos y demografía")]
@@ -549,8 +560,8 @@ pagina("II", "II. Por qué",
        "Ningún factor por sí solo explica la subida: pesan la falta de viviendas frente a los hogares y los factores nacionales; los culpables habituales pesan poco a escala nacional",
        f'<table class="stack"><thead><tr><th>Factor</th><th>Qué muestran los datos</th><th>Peso en la subida nacional</th><th>Solidez de la evidencia</th></tr></thead><tbody>{tb}</tbody></table>'
        '<p class="note">El peso es una lectura de este informe a partir de las páginas anteriores y de la literatura (juicio experto), no una estimación. Los factores no son independientes: más empleo atrae población y eleva la renta a la vez.</p>',
-       F(["ine_ecp", "mivau_fo", "mivau_tx", "ine_vut", "catastro", "br2018", "glo2020"],
-         "V17-D3-*, V18-B5-E7, V18-B5-E9, V16-Q8-1, V17-AUD-DP-TUR-NAC-AUMENTO-2020-2024, V17-AUD-OT-COTA-GT-ALQUILER-PRIVADOS"))
+       F(["ine_ecp", "mivau_fo", "mivau_tx", "ine_vut", "catastro", "br2018", "glo2020", "fedea_str"],
+         "V19-P8-*, V17-D3-*, V18-B5-E7, V18-B5-E9, V16-Q8-1, V17-AUD-DP-TUR-NAC-AUMENTO-2020-2024, V17-AUD-OT-COTA-GT-ALQUILER-PRIVADOS"))
 
 # ================================================================== III. Dónde
 g = barras([("Aumento de la población, 2015-2025", c("V19-P5-CUOTA-POB-6AREAS"), "c1"), ("Aumento de los afiliados, 2015-2024", c("V19-P5-CUOTA-EMP-6AREAS"), "c1"),
@@ -582,9 +593,10 @@ g = barras([("2002-2007", c("V19-P2-CUOTA-TOP5-CREC-2002-2007"), "c2"), ("2014-2
 pagina("III", "III. Dónde", f"El empleo se concentra: las cinco provincias con más empleo se llevaron la mitad del empleo nuevo de 2019-2024, más que su peso",
        lado(g, [f"Su peso en el empleo total es del {n(c('V19-P2-CUOTA-TOP5-EMPLEO'), 1)} %; desde 2014 se llevan más empleo nuevo que ese peso.",
                 f"En 2014-2024 las provincias grandes crecieron más que las pequeñas (pendiente de Gibrat {n(c('V19-P2-GIBRAT-2014-2024'), 2)}, distinta de cero).",
-                "Según la literatura, la falta de vivienda en las ciudades más productivas frena la llegada de trabajadores y el crecimiento de todo el país."],
+                "Según la literatura, la falta de vivienda en las ciudades más productivas frena la llegada de trabajadores; un documento del FMI de 2026 lo encuentra también entre provincias españolas."],
             "Cuota de las cinco provincias con más empleo en el aumento del empleo de cada periodo, %"),
-       F(["ine_epa", "hm2019", "bde_do"], "V19-P2-CUOTA-TOP5-*, V19-P2-GIBRAT-2014-2024", "Asociación descriptiva (C4)."))
+       F(["ine_epa", "hm2019", "imf_wp26", "bde_do"], "V19-P2-CUOTA-TOP5-*, V19-P2-GIBRAT-2014-2024",
+         "Asociación descriptiva (C4). Nguyen et al. (FMI, 2026), con un instrumento de tipo Bartik: un precio más alto en la provincia de destino reduce la llegada desde otras provincias, más entre los nacidos fuera (documento de trabajo, sin revisión por pares)."))
 
 filas = []
 for x in SEIS:
@@ -673,8 +685,10 @@ pagina("IV", "IV. Qué funciona · Las medidas",
        "Ninguna medida tiene un efecto medido en España: la oferta donde hay presión es la mejor respaldada fuera, y los topes y las ayudas alivian a quien los recibe sin crear vivienda",
        f'<table class="stack"><thead><tr><th>Medida</th><th>Qué dice la evidencia</th><th>Efecto medido en España</th><th>Dónde encaja</th></tr></thead><tbody>{tb}</tbody></table>'
        '<p class="note">Resumen del texto corregido de la auditoría de V17 («después»), que V18 no cambia; detalle y veredictos sobre los enunciados del proyecto en el documento técnico, parte VII. No es una recomendación ni un juicio sobre quien propone cada medida. '
-       'No evaluados en este informe por falta de datos comparables: desahucios, ocupación y seguridad jurídica, paso al alquiler de temporada tras la Ley 12/2023, plazos de licencias, IVA y cesiones de suelo, y coste fiscal de la vivienda pública.</p>',
-       F(["mense", "khol2024", "jms2023", "mgm2023", "dmq2019", "kang2010", "oecd_ahd", "ine_censo"],
+       'No evaluados en este informe por falta de datos comparables: desahucios, ocupación y seguridad jurídica, paso al alquiler de temporada tras la Ley 12/2023, plazos de licencias, IVA y cesiones de suelo, y coste fiscal de la vivienda pública. '
+       'Posteriores a la auditoría: Pérez García (2026) halla en Cataluña, con los topes de 2024, menos contratos y una moderación de la renta menos robusta (sin revisión por pares); '
+       'el Defensor del Pueblo (noviembre de 2026) recomienda ampliar el parque público y protegido, sin estimar efectos.</p>',
+       F(["mense", "khol2024", "jms2023", "mgm2023", "pg2026", "dmq2019", "kang2010", "oecd_ahd", "ine_censo", "dp26"],
          "V18-B5-E6, V18-B5-E8, V18-E2-R1, V9-D1a-renta-att, V17-AUD-RA-AYU-TRASLACION-MEDIANA, V17-AUD-OT-PUB-*, B1-H6, V17-AUD-OT-COTA-GT-ALQUILER-PRIVADOS",
          "Detalle por fila en el documento final, parte VII."), "medidas")
 

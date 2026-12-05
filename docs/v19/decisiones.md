@@ -149,3 +149,15 @@ España frente a la UE-27 (CA-EU, mediana y percentil 75), y la sección «Lo qu
 p ajustado, clase y literatura; largo plazo, predicción y votos de V8; método y criterio de inclusión). Titularidad (V12-B5) y zonas
 tensionadas (V9-D1a, con pretendencias) entran en el debate y las medidas. Los p ajustados y los F se leen de
 output/v18/estimacion/*/resultado.json; ninguna cifra de cifras_clave cambia y no hay estimación nueva (C4 donde aplica).
+
+## K28 (2026-12-05) · Informe ejecutivo: lectura independiente, página humana y versión móvil
+
+Tres lectores independientes (progresista, liberal-conservador, no economista) revisaron la v3. Se aplicó lo que se sostiene sin cambiar
+datos: medidas de precio reconciliadas en una frase; déficit hasta 2024, hasta 2025 y atraso con emancipación; «de los 14,9 puntos…»;
+la migración como motor contable de hogares separada de «culpar a un grupo»; límites del Catastro; «el precio cubre el coste» en lugar de
+«rentable»; «referencia, no objetivo» para la media social de la UE; agilidad de planeamiento y licencias; temas no evaluados declarados;
+glosario. **Corrección de lectura:** los veredictos de V17 de la tabla de medidas se emiten sobre los enunciados anteriores del propio
+proyecto (columna «antes»), no sobre la medida; la v2-v3 los mostraba como veredicto sobre la medida (p. ej., «ayudas: incorrecta»). La tabla
+pasa a resumir el texto corregido («después») con una columna uniforme «efecto medido en España», y los veredictos del debate se rotulan
+como lectura de este informe sobre la afirmación pública. Ninguna cifra cambia. Nuevas: página «Lo que cuesta entrar» y movil.html (siete
+pantallas, mismas cifras de cifras_clave).

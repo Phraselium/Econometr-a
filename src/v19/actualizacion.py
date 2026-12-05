@@ -13,6 +13,7 @@ Idempotente: las filas añadidas llevan metodo_dato que empieza por «V19 K31»;
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -81,6 +82,49 @@ def paso_a(h: pd.DataFrame, corte: dict) -> tuple[pd.DataFrame, list[dict]]:
     return (pd.concat(nuevas, ignore_index=True) if nuevas else h.iloc[:0]), informe
 
 
+FILAS_B = OUT / "paso_b_filas.csv.gz"
+
+
+def paso_b(con: duckdb.DuckDBPyConnection, corte: dict, overlay: Path) -> tuple[pd.DataFrame, list[dict]]:
+    """Periodos nuevos (posteriores al último de la base y dentro del tope nuevo) de las claves de V18, tomados de una base
+    reconstruida aparte con las descargas de data/raw/v19/actualizacion_20261205 (src/v19/paso_b_overlay.sh). Solo se añaden en
+    las series (clave, desagregación y territorio) cuyo histórico común coincide EXACTAMENTE con la base; si el origen ha revisado
+    el pasado, la serie se deja como estaba (sin costuras entre ediciones) y se anota. Todo en duckdb (la base no cabe en pandas)."""
+    man = json.loads((RAIZ / "docs" / "v18" / "sellado_v18.json").read_text(encoding="utf-8"))
+    t = corte["tope_nuevo"]
+    claves = pd.DataFrame([k.split("|") for k in man["topes"] if not k.endswith("|D")], columns=["variable", "nivel", "frecuencia"])
+    claves["tope"] = claves.frecuencia.map(t)
+    con.register("claves", claves)
+    con.execute(f"CREATE OR REPLACE VIEW ov AS SELECT o.*, c.tope FROM read_parquet('{overlay.as_posix()}') o "
+                "JOIN claves c USING (variable, nivel, frecuencia)")
+    s = "variable, nivel, frecuencia, coalesce(desagregacion, '') AS d, territorio_codigo"
+    k = "variable, nivel, frecuencia, d, territorio_codigo"
+    con.execute(f"""CREATE OR REPLACE TEMP TABLE bb AS SELECT {s}, periodo, valor FROM base
+                    WHERE (variable, nivel, frecuencia) IN (SELECT (variable, nivel, frecuencia) FROM claves)""")
+    con.execute(f"""CREATE OR REPLACE TEMP TABLE estado AS
+        SELECT {k}, max(periodo) AS ult,
+               bool_and(o_valor IS NULL OR o_valor = valor OR abs(o_valor - valor) / greatest(abs(valor), 1e-300) < {TOL}) AS igual,
+               count(o_valor) AS n_comun
+        FROM (SELECT b.*, o.valor AS o_valor FROM bb b LEFT JOIN (SELECT {s}, periodo, valor FROM ov) o USING ({k}, periodo))
+        GROUP BY {k}""")
+    filas = con.execute(f"""SELECT o.* EXCLUDE (tope), e.igual FROM ov o JOIN estado e
+        ON o.variable = e.variable AND o.nivel = e.nivel AND o.frecuencia = e.frecuencia
+           AND coalesce(o.desagregacion, '') = e.d AND o.territorio_codigo = e.territorio_codigo
+        WHERE o.periodo > e.ult AND o.periodo <= o.tope AND e.n_comun > 0""").df()
+    bien = filas[filas.igual].drop(columns=["igual"]).sort_values(["variable", "nivel", "frecuencia", "territorio_codigo", "periodo"]).reset_index(drop=True)
+    rev = filas[~filas.igual]
+    bien = bien.assign(metodo_dato=MARCA + " paso B: periodo nuevo de la edición de 2026-12-05; histórico común idéntico ("
+                       + bien.metodo_dato.fillna("").astype(str) + ")")
+    informe = []
+    for (v, n, f), g in filas.groupby(["variable", "nivel", "frecuencia"]):
+        gb, gr = g[g.igual], g[~g.igual]
+        informe.append({"variable": v, "nivel": n, "frecuencia": f,
+                        "periodos_nuevos": ";".join(sorted(gb.periodo.astype(str).unique())), "filas": int(len(gb)),
+                        "territorios": int(gb.territorio_codigo.nunique()),
+                        "series_revisadas_sin_anadir": int(gr[["desagregacion", "territorio_codigo"]].drop_duplicates().shape[0])})
+    return bien, informe
+
+
 def main() -> int:
     corte = holdout.apertura_corte()
     if not corte:
@@ -94,8 +138,25 @@ def main() -> int:
     h = con.execute("SELECT * FROM base WHERE frecuencia IN ('A', 'T', 'M') AND variable IN (SELECT unnest(?))", [vs]).df()
     h["desagregacion"] = h.desagregacion.fillna("")
     a, inf_a = paso_a(h, corte)
+    del h
     cols = [r[0] for r in con.execute("DESCRIBE base").fetchall()]
     a = a.reindex(columns=cols)
+    # Paso B: se calcula con V19_OVERLAY_BASE (base reconstruida aparte) y se guarda; si no, se leen las filas guardadas
+
+    inf_b = []
+    if os.environ.get("V19_OVERLAY_BASE"):
+        b, inf_b = paso_b(con, corte, Path(os.environ["V19_OVERLAY_BASE"]))
+        OUT.mkdir(parents=True, exist_ok=True)
+        b.reindex(columns=cols).to_csv(FILAS_B, index=False)
+        pd.DataFrame(inf_b).to_csv(OUT / "anadidas_paso_b.csv", index=False)
+    if FILAS_B.exists():
+        b = pd.read_csv(FILAS_B, dtype={"territorio_codigo": str, "periodo": str, "desagregacion": str})
+        b["desagregacion"] = b.desagregacion.fillna("")
+    else:
+        b = pd.DataFrame(columns=cols)
+    a = pd.concat([a, b.reindex(columns=cols)], ignore_index=True)
+    # guarda de fuga v6: no se añade ninguna fila de unidades selladas (salvo las provincias abiertas por el autor)
+    a = pd.concat([holdout.excluir_sellados_v6_salvo_abiertas(g, "territorio_codigo", nv) for nv, g in a.groupby("nivel")], ignore_index=True)
     for c in ("muestra_sellada_v6", "posterior_prereg", "redistribuible"):
         a[c] = a[c].fillna(False).astype(bool)
     con.register("nuevas", a)
@@ -105,10 +166,12 @@ def main() -> int:
     tmp.replace(HECHOS)
     OUT.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(inf_a).to_csv(OUT / "anadidas.csv", index=False)
-    res = {"corte": corte["tope_nuevo"], "paso_a": {"series": len(inf_a), "filas": int(len(a))},
-           "paso_b": "pendiente de las descargas del PC del autor" if not NUEVO.exists() else "ver anadidas.csv"}
+    marca_b = a.metodo_dato.astype(str).str.contains("paso B", regex=False)
+    res = {"corte": corte["tope_nuevo"], "guarda": "sin filas de unidades selladas (holdout.excluir_sellados_v6_salvo_abiertas)",
+           "paso_a": {"series": len(inf_a), "filas": int((~marca_b).sum())},
+           "paso_b": {"filas": int(marca_b.sum()), "detalle": "anadidas_paso_b.csv"}}
     (OUT / "resumen.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"actualizacion: paso A, {len(inf_a)} series anuales y {len(a)} filas añadidas")
+    print(f"actualizacion: {len(a)} filas añadidas (paso A {int((~marca_b).sum())}; paso B {int(marca_b.sum())})")
     return 0
 
 

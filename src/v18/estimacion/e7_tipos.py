@@ -272,7 +272,8 @@ def sostenido_h12(M: pd.DataFrame, z: str = "z_med") -> dict:
     ctrl = ctrl_std(M)
     zv, xv = M[z].to_numpy(), M["dx_hip"].to_numpy()
     rp = lp_iv_ctrl(M["y_p"].to_numpy(), xv, zv, ctrl, 12, 4, 0)
-    lvl = M["hip"].to_numpy()
+    # misma muestra para las dos proyecciones (V19 K31: el tipo puede llegar un trimestre más lejos que el precio)
+    lvl = np.where(np.isnan(M["y_p"].to_numpy(dtype=float)), np.nan, M["hip"].to_numpy(dtype=float))
     rx = lp_iv_ctrl(lvl, xv, zv, ctrl, 12, 4, 0)
     n = rp["n"]
     zt = rp["zt"]

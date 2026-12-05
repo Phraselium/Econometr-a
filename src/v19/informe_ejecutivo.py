@@ -781,6 +781,9 @@ def est_json(mod, clave, campo):
     return float(json.loads((EST / mod / "resultado.json").read_text(encoding="utf-8"))["estimacion"][clave][campo])
 
 
+_K31 = pd.read_csv(RAIZ / "output" / "v19" / "reestimacion" / "comparacion.csv")
+K31_N, K31_T = int(_K31.cambia.astype(bool).sum()), len(_K31)
+assert not (_K31.clase_v18.fillna("") != _K31.clase_k31.fillna("")).any(), "K31: alguna clase cambia; revisar el texto del informe"
 CLASE = {"IDENTIFICADO": "id", "SUGESTIVO": "su", "ASOCIACIÓN": "as", "NO CONCLUYENTE": "nc", "NO ESTIMABLE": "ne"}
 # (factor, diseño, id de la estimación o None, p ajustado, clase, nota de la estimación, literatura)
 DIS = [
@@ -797,7 +800,7 @@ DIS = [
     ("Oferta nueva cercana", "Diferencias apiladas, València", None, None, "NO ESTIMABLE", f"MDE {n(c('V18-E6-R1'), 3)}: pocas secciones tratadas", lit("V18-B5-E6", 2)),
     ("Compradores no residentes", "Shift-share por origen", None, None, "NO ESTIMABLE", "menos de 10 choques efectivos", lit("V18-B5-E9", 1, True)),
     ("Recargo a las vacías", "Sin datos de aplicación", None, None, "NO ESTIMABLE", "falta el registro municipal del recargo", "—"),
-    ("Vivienda protegida", "IV provincial 2002-2024", None, None, "NO ESTIMABLE", f"F {n(est_json('e12', 'E12-A1', 'F'), 1)} y potencia insuficiente; en el valor tasado, +{n(c('V18-E12-A2'))} % con F {n(est_json('e12', 'E12-A2', 'F'), 1)} (asociación)", "—"),
+    ("Vivienda protegida", "IV provincial 2002-2024", None, None, "NO ESTIMABLE", f"F {n(est_json('e12', 'E12-A1', 'F'), 1)} y potencia insuficiente; en el valor tasado, +{n(c('V18-E12-A2'))} % con F {n(est_json('e12', 'E12-A2', 'F'), 1)} (asociación); con 2025, +{n(c('V19-K31-E12-A2'))} %", "—"),
 ]
 
 
@@ -830,7 +833,7 @@ pagina("", "Anexo técnico · Lo que mide la econometría",
        "Catorce diseños pre-registrados frente a la literatura: ninguno identifica un efecto en España y solo los topes de Cataluña dan una señal sugestiva",
        '<table class="fr"><thead><tr><th>Factor y diseño</th><th>Estimación propia e IC95 (centro = 0)</th><th>Valor [IC95] y unidad</th><th>p ajustado</th><th>Clase</th><th>Literatura (magnitud)</th></tr></thead><tbody>'
        + "".join(filas_e) + "</tbody></table>",
-       F(["repo", "docfinal", "glo2020", "mgm2023", "go2013", "mense"], "V18-E*, V18-F1-R1, V18-B5-E*; p ajustado: output/v18/estimacion/*/resultado.json",
+       F(["repo", "docfinal", "glo2020", "mgm2023", "go2013", "mense"], "V18-E*, V18-F1-R1, V18-B5-E*, V19-K31-E12-A2; p ajustado: output/v18/estimacion/*/resultado.json",
          "Clases del pre-registro de V18: IDENTIFICADO (diseño creíble que supera todas las pruebas), SUGESTIVO (alguna prueba débil no decisiva), ASOCIACIÓN (sin identificación), NO CONCLUYENTE (nulo que supera las pruebas), "
          "NO ESTIMABLE (faltan datos, fuerza o potencia, decidido antes de ver el resultado). p ajustado por Holm dentro de cada familia (BY en grandes tenedores); el BVAR y la renta se informan con bandas. "
          "Cada fila usa su propia escala: el gráfico solo enseña si el intervalo cruza el cero."), "econometria")
@@ -855,8 +858,11 @@ pagina("", "Anexo técnico · Lo que mide la econometría",
        f'a corto plazo, la elasticidad del precio a la renta es {n(c("V18-F1-R1"), 2)} ({n(c("V18-F1-R1", "min"), 2)} a {n(c("V18-F1-R1", "max"), 2)}).</li>'
        f'<li><b>Predicción.</b> El AR(4) no es superado; el ECM es peor de forma significativa (p de Holm {n(c("V8-OOS-c-ecm_v1-pholm"), 3)}). Por provincias, el mejor modelo reduce el error de la base más exigente un {n(100 * (1 - c("K1-RATIO-PROV_PRECIO_ANUAL")))} % en el precio anual, y en municipios no la mejora.</li>'
        f'<li><b>Atribución.</b> Con restricciones de signo (C3s), en ninguno de los diez casos se designa un factor; desde 2022 quedan {n(c("V8-QNA-pp-c-P5"), 1)} pp sin atribuir ({n(c("V8-QNA-pp-c-P5", "min"), 1)} a {n(c("V8-QNA-pp-c-P5", "max"), 1)}).</li></ul></div>',
-       F(["repo", "docfinal", "bde_si"], "V8-OOS-c-*, V8-VOTOS-*, V8-QNA-pp-c-P5, V18-F1-R1, K1-RATIO-PROV_PRECIO_ANUAL; cointegración: output/v18/estimacion/f_conjunto/resultado.json",
-         "Validación temporal en bloques con embargo y la misma muestra para todos los modelos; contraste de Diebold-Mariano frente al AR(4). Métodos que votan: SVAR con restricciones de signo, dominancia, LP-IV y contabilidad hogares-viviendas (V8)."))
+       F(["repo", "docfinal", "bde_si"], "V8-OOS-c-*, V8-VOTOS-*, V8-QNA-pp-c-P5, V18-F1-R1, K1-RATIO-PROV_PRECIO_ANUAL; cointegración: output/v18/estimacion/f_conjunto/resultado.json; reestimación: output/v19/reestimacion/comparacion.csv",
+         "Validación temporal en bloques con embargo y la misma muestra para todos los modelos; contraste de Diebold-Mariano frente al AR(4). Métodos que votan: SVAR con restricciones de signo, dominancia, LP-IV y contabilidad hogares-viviendas (V8). "
+         f"Actualización de diciembre de 2026 (V19 K31): con los datos publicados hasta 2026T3 (2025 en los anuales) se reestimaron los diseños con datos nuevos; cambian {K31_N} de {K31_T} cifras y ninguna de clase. "
+         "El valor tasado del MIVAU, los choques monetarios del BCE y el empleo provincial de Eurostat no tienen edición nueva, así que el precio, el BVAR y la oferta no cambian. "
+         "Con datos posteriores al corte, las 12 pruebas selladas de V15 y V18 quedan cerradas sin evaluar: ningún diseño puede ya pasar a efecto causal (C3) con estos datos."))
 
 pasos = [("Pregunta y diseño antes de los datos", "Cada diseño, sus pruebas y la regla de clasificación se fijan antes de estimar (pre-registros de V9, V15 y plan de replicación de V18); lo posterior se marca."),
          ("Muestra sellada", "Diez provincias y el último año quedan reservados para una evaluación única (src/holdout.py registra cada acceso); Madrid se abrió por decisión del autor."),

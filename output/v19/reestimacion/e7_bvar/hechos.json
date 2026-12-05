@@ -9,13 +9,13 @@
   "periodo": "2008Q1-2022Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -31,13 +31,13 @@
   "periodo": "2008Q1-2022Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -53,13 +53,13 @@
   "periodo": "2008Q1-2022Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -75,13 +75,13 @@
   "periodo": "2008Q1-2022Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -97,13 +97,13 @@
   "periodo": "2008Q1-2022Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -119,13 +119,13 @@
   "periodo": "2008Q1-2022Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -141,13 +141,13 @@
   "periodo": "2008Q1-2019Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -163,13 +163,13 @@
   "periodo": "2008Q1-2019Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -185,13 +185,13 @@
   "periodo": "2008Q1-2019Q4",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
@@ -204,20 +204,20 @@
   "min": -1.897,
   "max": 1.206,
   "unidad": "% de el precio nominal (valor tasado) por +100 pb del euríbor a 1 año en el impacto (BVAR recursivo; respuesta en nivel a 8 trimestres)",
-  "periodo": "2008Q1-2026Q3",
+  "periodo": "2008Q1-2026Q2",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "BVAR recursivo ampliado a 2026T3 (prior principal). BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q3 (66 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de precio a 8 trimestres: mediana -0.32, banda al 68 % [-1.90; 1.21], al 90 % [-2.98; 2.27]; probabilidad posterior de respuesta negativa 0.58. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-2 % por +100 pb del tipo hipotecario), razón 0.16; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
+  "nota": "BVAR recursivo ampliado a 2026T2 (prior principal). BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q2 (66 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de precio a 8 trimestres: mediana -0.32, banda al 68 % [-1.90; 1.21], al 90 % [-2.98; 2.27]; probabilidad posterior de respuesta negativa 0.58. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-2 % por +100 pb del tipo hipotecario), razón 0.16; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
  },
  {
   "id": "V18-E7-A1-cv",
@@ -226,20 +226,20 @@
   "min": -7.263,
   "max": 3.258,
   "unidad": "% de las compraventas por +100 pb del euríbor a 1 año en el impacto (BVAR recursivo; respuesta en nivel a 8 trimestres)",
-  "periodo": "2008Q1-2026Q3",
+  "periodo": "2008Q1-2026Q2",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "BVAR recursivo ampliado a 2026T3 (prior principal). BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q3 (66 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de compraventas a 8 trimestres: mediana -2.02, banda al 68 % [-7.26; 3.26], al 90 % [-11.17; 7.22]; probabilidad posterior de respuesta negativa 0.65. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): coherente con San Juan (2023) (-3 % por +100 pb del tipo hipotecario), razón 0.67; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
+  "nota": "BVAR recursivo ampliado a 2026T2 (prior principal). BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q2 (66 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de compraventas a 8 trimestres: mediana -2.02, banda al 68 % [-7.26; 3.26], al 90 % [-11.17; 7.22]; probabilidad posterior de respuesta negativa 0.65. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): coherente con San Juan (2023) (-3 % por +100 pb del tipo hipotecario), razón 0.67; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
  },
  {
   "id": "V18-E7-A1-vis",
@@ -248,20 +248,20 @@
   "min": -8.553,
   "max": 6.431,
   "unidad": "% de los visados de obra nueva por +100 pb del euríbor a 1 año en el impacto (BVAR recursivo; respuesta en nivel a 8 trimestres)",
-  "periodo": "2008Q1-2026Q3",
+  "periodo": "2008Q1-2026Q2",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "BVAR recursivo ampliado a 2026T3 (prior principal). BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q3 (66 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de visados a 8 trimestres: mediana -1.11, banda al 68 % [-8.55; 6.43], al 90 % [-14.09; 11.99]; probabilidad posterior de respuesta negativa 0.56. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-11 % por +100 pb del tipo hipotecario), razón 0.10; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
+  "nota": "BVAR recursivo ampliado a 2026T2 (prior principal). BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q2 (66 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de visados a 8 trimestres: mediana -1.11, banda al 68 % [-8.55; 6.43], al 90 % [-14.09; 11.99]; probabilidad posterior de respuesta negativa 0.56. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-11 % por +100 pb del tipo hipotecario), razón 0.10; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
  },
  {
   "id": "V18-E7-A1-v1",
@@ -270,20 +270,20 @@
   "min": -2.037,
   "max": 0.725,
   "unidad": "% de el precio nominal (valor tasado) por +100 pb del euríbor a 1 año en el impacto (BVAR recursivo; respuesta en nivel a 8 trimestres)",
-  "periodo": "2008Q1-2026Q3",
+  "periodo": "2008Q1-2026Q2",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "E7-A1 sin las filas de 2010T1-2013T4. BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q3 (50 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de precio a 8 trimestres: mediana -0.63, banda al 68 % [-2.04; 0.73], al 90 % [-3.06; 1.71]; probabilidad posterior de respuesta negativa 0.68. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-2 % por +100 pb del tipo hipotecario), razón 0.32; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
+  "nota": "E7-A1 sin las filas de 2010T1-2013T4. BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q2 (50 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de precio a 8 trimestres: mediana -0.63, banda al 68 % [-2.04; 0.73], al 90 % [-3.06; 1.71]; probabilidad posterior de respuesta negativa 0.68. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-2 % por +100 pb del tipo hipotecario), razón 0.32; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
  },
  {
   "id": "V18-E7-A1-v1-cv",
@@ -292,20 +292,20 @@
   "min": -7.983,
   "max": 1.87,
   "unidad": "% de las compraventas por +100 pb del euríbor a 1 año en el impacto (BVAR recursivo; respuesta en nivel a 8 trimestres)",
-  "periodo": "2008Q1-2026Q3",
+  "periodo": "2008Q1-2026Q2",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "E7-A1 sin las filas de 2010T1-2013T4. BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q3 (50 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de compraventas a 8 trimestres: mediana -3.03, banda al 68 % [-7.98; 1.87], al 90 % [-12.00; 5.50]; probabilidad posterior de respuesta negativa 0.74. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): coherente con San Juan (2023) (-3 % por +100 pb del tipo hipotecario), razón 1.01; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
+  "nota": "E7-A1 sin las filas de 2010T1-2013T4. BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q2 (50 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de compraventas a 8 trimestres: mediana -3.03, banda al 68 % [-7.98; 1.87], al 90 % [-12.00; 5.50]; probabilidad posterior de respuesta negativa 0.74. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): coherente con San Juan (2023) (-3 % por +100 pb del tipo hipotecario), razón 1.01; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
  },
  {
   "id": "V18-E7-A1-v1-vis",
@@ -314,19 +314,19 @@
   "min": -9.011,
   "max": 2.536,
   "unidad": "% de los visados de obra nueva por +100 pb del euríbor a 1 año en el impacto (BVAR recursivo; respuesta en nivel a 8 trimestres)",
-  "periodo": "2008Q1-2026Q3",
+  "periodo": "2008Q1-2026Q2",
   "cobertura": "nacional",
   "fuentes": [
-   "base:compraventas (INE ETDP) hasta 2026T3",
-   "base:p_tasado nominal (MIVAU) hasta 2026T3",
-   "base:visados (Fomento) hasta 2026T3: faltan 2016T2 y 2017T2",
-   "base:pib_vol_idx hasta 2026T3",
-   "base:inflacion_ipc_yoy hasta 2026T3",
-   "base:euribor_1y hasta 2026T3",
-   "base:credito_nuevo (flujo, no saldo) hasta 2026T3"
+   "base:compraventas (INE ETDP) hasta 2026T2",
+   "base:p_tasado nominal (MIVAU) hasta 2026T2",
+   "base:visados (Fomento) hasta 2026T2: faltan 2016T2 y 2017T2",
+   "base:pib_vol_idx hasta 2026T2",
+   "base:inflacion_ipc_yoy hasta 2026T2",
+   "base:euribor_1y hasta 2026T2",
+   "base:credito_nuevo (flujo, no saldo) hasta 2026T2"
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "E7-A1 sin las filas de 2010T1-2013T4. BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q3 (50 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de visados a 8 trimestres: mediana -3.22, banda al 68 % [-9.01; 2.54], al 90 % [-13.45; 7.12]; probabilidad posterior de respuesta negativa 0.71. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-11 % por +100 pb del tipo hipotecario), razón 0.29; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
+  "nota": "E7-A1 sin las filas de 2010T1-2013T4. BVAR(2) de 7 variables, prior de Minnesota (principal), muestra 2008Q1-2026Q2 (50 filas de regresión), identificación recursiva en el orden de San Juan (2023) con el euríbor sexto; respuesta de visados a 8 trimestres: mediana -3.22, banda al 68 % [-9.01; 2.54], al 90 % [-13.45; 7.12]; probabilidad posterior de respuesta negativa 0.71. Monte Carlo de las bandas: NO APTO: estimación solo informativa. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-11 % por +100 pb del tipo hipotecario), razón 0.29; unidad distinta: aquí +100 pb en el euríbor a 1 año en el impacto (el tipo hipotecario no está en el VAR) y flujo de crédito en lugar del saldo. Identificación recursiva sin variación externa: asociación condicionada al orden de las variables. Crédito: flujo (base:credito_nuevo), no el saldo de préstamos de vivienda de San Juan (R-27); IPC en lugar de IPCA; visados con huecos en 2016T2 y 2017T2 (filas omitidas). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]"
  }
 ]

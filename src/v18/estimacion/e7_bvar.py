@@ -23,7 +23,8 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import e7_bvar_lib as B  # noqa: E402
 import f_conjunto as F  # noqa: E402
-FIN_T = F.D.sellado.tope("p_tasado", "nacional", "T")   # 2026T2 en V18; corte nuevo con V19 K31
+# 2026T2 en V18. Con el corte nuevo de V19 K31, el tope o el último trimestre publicado del valor tasado si es anterior (el BVAR necesita las 7 series)
+FIN_T = min(F.D.sellado.tope("p_tasado", "nacional", "T"), str(F.D.base("p_tasado", "nacional", "T").periodo.max()))
 FIN_Q = FIN_T.replace("T", "Q")
 import f_datos as D  # noqa: E402
 import f_nucleo as N  # noqa: E402
@@ -69,7 +70,12 @@ def datos() -> pd.DataFrame:
     s = lambda v: D.trim_idx(D.base(v, "nacional", "T"))      # noqa: E731
     X = pd.DataFrame({"cv": 100 * np.log(s("compraventas")), "p": 100 * np.log(s("p_tasado")), "vis": 100 * np.log(s("visados")), "pib": 100 * np.log(s("pib_vol_idx")),
                       "ipc": s("inflacion_ipc_yoy"), "eur": s("euribor_1y"), "cred": 100 * np.log(s("credito_nuevo"))})
-    return X.reindex(pd.period_range("2008Q1", f"{FIN_Q}", freq="Q"))
+    X = X.reindex(pd.period_range("2008Q1", f"{FIN_Q}", freq="Q"))
+    # V19 K31: sin cola incompleta (si alguna serie aún no ha publicado el último trimestre del tope, la muestra acaba en el
+    # último trimestre completo; así ni la escala del prior usa datos que la regresión no usa). Con el corte de V18 no cambia nada.
+    while len(X) and X.iloc[-1].isna().any():
+        X = X.iloc[:-1]
+    return X
 
 
 def ajustar_spec(X: pd.DataFrame, ini: str, fin: str, prior: dict, omit=None, orden: list[int] | None = None, D_: int = 10000, seed: int = SEED, h_max: int = H_MAX) -> dict:

@@ -1,0 +1,11 @@
+variable,nivel,frecuencia,periodos_nuevos,filas,territorios,series_revisadas_sin_anadir
+compraventas,nacional,T,2026T3,1,1,0
+credito_nuevo,nacional,T,2026T3,1,1,0
+deflactor,nacional,T,,0,0,1
+euribor_1y,nacional,T,2026T3,1,1,0
+ipc_alquiler,nacional,T,2026T3,1,1,0
+ipv,ccaa,T,2026T3,17,17,0
+ipv,nacional,T,2026T3,1,1,0
+pib_vol_idx,nacional,T,,0,0,1
+pob_total,nacional,T,,0,0,1
+tipo_hip_bde,nacional,T,2026T3,1,1,0

@@ -2,7 +2,7 @@
  {
   "script": "e4_e10_e12.py",
   "exit": 0,
-  "segundos": 10,
+  "segundos": 12,
   "ultima_linea": "e4_e10_e12: {'e4': 2, 'e11': 2, 'e12': 9, 'e10': 13}"
  },
  {
@@ -14,16 +14,25 @@
  {
   "script": "e7_bvar.py",
   "exit": 0,
-  "segundos": 5,
+  "segundos": 6,
   "ultima_linea": "e7_bvar: 15 filas, 15 cifras; MC: NO APTO"
  },
  {
   "script": "e8_itp.py",
-  "exit": 1,
-  "segundos": 3,
-  "ultima_linea": "estimabilidad registrada: {'E8-R1': False, 'E8-R2': False, 'E8-A1': False, 'E8-A2': False}",
-  "error": [
-   "KeyError: 'E8-R1'"
-  ]
+  "exit": 0,
+  "segundos": 32,
+  "ultima_linea": "E8 hecho en 29 s"
+ },
+ {
+  "script": "e7_tipos.py",
+  "exit": 0,
+  "segundos": 121,
+  "ultima_linea": "e7_tipos: 30 filas, 25 cifras -> /home/user/econometr-a/output/v18/estimacion/e7"
+ },
+ {
+  "script": "f_conjunto.py",
+  "exit": 0,
+  "segundos": 469,
+  "ultima_linea": "f_conjunto: 47 filas, 44 cifras -> /home/user/econometr-a/output/v18/estimacion/f_conjunto"
  }
 ]

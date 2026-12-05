@@ -56,11 +56,11 @@ def escribir(OUT: Path, est: pd.DataFrame, tab: pd.DataFrame, diag: dict, clasif
     H.append(K.hecho("V18-E8-R1", "Cambio del log del valor tasado provincial a 4 trimestres por punto de variación del tipo general del ITP (Wald-DID de dosis continua)", r["coef"],
                      r["ic_aleat"][0], r["ic_aleat"][1], "log por punto del tipo general", "2007T1-" + K.FIN_VT_T, cob, FUENTES, cl["clase"], nota))
     for ident, texto, cober in (("E8-R2", "MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas provinciales mensuales (por punto)",
-                                 f"{int(ne.loc['E8-R2', 'n_unidades'])} provincias, 216 meses, {int(ne.loc['E8-R2', 'n_comunidades'])} comunidades"),
+                                 f"{int(ne.loc['E8-R2', 'n_unidades'])} provincias, {int(ne.loc['E8-R2', 'T'])} meses, {int(ne.loc['E8-R2', 'n_comunidades'])} comunidades"),
                                 ("E8-A2", "MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas municipales (por punto)",
-                                 f"{int(ne.loc['E8-A2', 'n_unidades'])} municipios grandes, 72 trimestres, {int(ne.loc['E8-A2', 'n_comunidades'])} comunidades")):
+                                 f"{int(ne.loc['E8-A2', 'n_unidades'])} municipios grandes, {int(ne.loc['E8-A2', 'T'])} trimestres, {int(ne.loc['E8-A2', 'n_comunidades'])} comunidades")):
         e = ne.loc[ident]
-        H.append(K.hecho(f"V18-{ident}", texto, e.mde80, None, None, "log por punto (MDE80)", "2007-2024", cober, FUENTES, "NO ESTIMABLE",
+        H.append(K.hecho(f"V18-{ident}", texto, e.mde80, None, None, "log por punto (MDE80)", f"2007-{2007 + (int(e['T']) - 1) // (12 if ident == 'E8-R2' else 4)}", cober, FUENTES, "NO ESTIMABLE",
                          f"NO ESTIMABLE por variación: MDE80 {f(e.mde80)} por punto mayor que el umbral {f(e.umbral)} ({e.referencia}); no se estima. Lo haría estimable: más comunidades con cambios "
                          "de tipo, más años de calendario o compraventas con menor ruido (Notariado o AEAT por tramo, tareas_autor punto 7)."))
     H.append(K.hecho("V18-E8-A1", "Primera etapa fiscal: recaudación del ITP por comunidad frente al cambio del tipo", None, None, None, "sin cifra", "—", "sin datos",

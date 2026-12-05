@@ -1,4 +1,4 @@
-# E7-R3 y E7-A1 · BVAR recursivo (réplica de San Juan, 2023 y ampliación a 2026T3)
+# E7-R3 y E7-A1 · BVAR recursivo (réplica de San Juan, 2023 y ampliación a 2026T2)
 
 *análisis V18; capa C4; pre-registro interno plan-replicacion-v18.*
 
@@ -7,7 +7,7 @@
 - **Validación previa de la herramienta.** Monte Carlo de la cobertura de las bandas del BVAR (output/v18/montecarlo/bvar): **NO APTO**. Condición en que falla: T=60|rho=0.97|nulo|compraventas: cobertura 68 % 0.987 fuera de [0.63; 0.73] (conservadora) / cobertura 90 % 1.000 fuera de [0.87; 0.93] (conservadora); T=60|rho=0.97|nulo|precio: cobertura 68 % 0.964 fuera de [0.63; 0.73] (conservadora) / cobertura 90 % 1.000 fuera de [0.87; 0.93] (conservadora); T=60|rho=0.97|nulo|visados: cobertura 68 % 0.988 fuera de [0.63; 0.73] (conservadora) / cobertura 90 % 1.000 fuera de [0.87; 0.93] (conservadora); T=60|rho=0.97|alternativa|compraventas: cobertura 90 % 0.952 fuera de [0.87; 0.93] (conservadora); T=60|rho=0.97|alternativa|precio: cobertura 68 % 0.016 f… Por eso la estimación se publica **solo como informativa**: las bandas no deben leerse como intervalos con cobertura conocida.
 
 - **E7-R3** (2008Q1-2022Q4, 52 filas): a 8 trimestres de +100 pb en el euríbor, precio -1.55 % (68 % [-2.28; -0.87], 90 % [-2.84; -0.38]), compraventas -4.83 % (68 % [-9.55; -0.45]), visados -6.63 % (68 % [-14.00; 0.63]). Referencia de San Juan: −2 %, −3 % y −11 % (intervalos al 68 %).
-- **E7-A1** (2008Q1-2026Q3, 66 filas): a 8 trimestres de +100 pb en el euríbor, precio -0.32 % (68 % [-1.90; 1.21], 90 % [-2.98; 2.27]), compraventas -2.02 % (68 % [-7.26; 3.26]), visados -1.11 % (68 % [-8.55; 6.43]). Referencia de San Juan: −2 %, −3 % y −11 % (intervalos al 68 %).
+- **E7-A1** (2008Q1-2026Q2, 66 filas): a 8 trimestres de +100 pb en el euríbor, precio -0.32 % (68 % [-1.90; 1.21], 90 % [-2.98; 2.27]), compraventas -2.02 % (68 % [-7.26; 3.26]), visados -1.11 % (68 % [-8.55; 6.43]). Referencia de San Juan: −2 %, −3 % y −11 % (intervalos al 68 %).
 
 - **Clase: ASOCIACIÓN** (tope fijado en el plan: identificación recursiva sin variación externa; fuera de la familia de Holm). Es una réplica de un resultado del Banco de España, y se dice. No hay p-valor: las bandas son de credibilidad.
 
@@ -31,12 +31,12 @@
 | E7-R3-v2 | variante | 2008Q1-2019Q4 | 40 | precio | -0.506 | -1.414 | 0.375 | -2.101 | 1.041 | 0.72 | principal | True | ASOCIACIÓN |
 | E7-R3-v2-cv | variante | 2008Q1-2019Q4 | 40 | compraventas | 0.407 | -4.118 | 5.234 | -8.062 | 9.391 | 0.46 | principal | True | ASOCIACIÓN |
 | E7-R3-v2-vis | variante | 2008Q1-2019Q4 | 40 | visados | -1.209 | -9.953 | 7.192 | -17.813 | 13.877 | 0.56 | principal | True | ASOCIACIÓN |
-| E7-A1 | principal | 2008Q1-2026Q3 | 66 | precio | -0.321 | -1.897 | 1.206 | -2.981 | 2.27 | 0.58 | principal | True | ASOCIACIÓN |
-| E7-A1-cv | principal | 2008Q1-2026Q3 | 66 | compraventas | -2.021 | -7.263 | 3.258 | -11.173 | 7.22 | 0.65 | principal | True | ASOCIACIÓN |
-| E7-A1-vis | principal | 2008Q1-2026Q3 | 66 | visados | -1.108 | -8.553 | 6.431 | -14.092 | 11.994 | 0.56 | principal | True | ASOCIACIÓN |
-| E7-A1-v1 | variante | 2008Q1-2026Q3 | 50 | precio | -0.634 | -2.037 | 0.725 | -3.062 | 1.711 | 0.68 | principal | True | ASOCIACIÓN |
-| E7-A1-v1-cv | variante | 2008Q1-2026Q3 | 50 | compraventas | -3.035 | -7.983 | 1.87 | -12.005 | 5.499 | 0.74 | principal | True | ASOCIACIÓN |
-| E7-A1-v1-vis | variante | 2008Q1-2026Q3 | 50 | visados | -3.219 | -9.011 | 2.536 | -13.455 | 7.123 | 0.71 | principal | True | ASOCIACIÓN |
+| E7-A1 | principal | 2008Q1-2026Q2 | 66 | precio | -0.321 | -1.897 | 1.206 | -2.981 | 2.27 | 0.58 | principal | True | ASOCIACIÓN |
+| E7-A1-cv | principal | 2008Q1-2026Q2 | 66 | compraventas | -2.021 | -7.263 | 3.258 | -11.173 | 7.22 | 0.65 | principal | True | ASOCIACIÓN |
+| E7-A1-vis | principal | 2008Q1-2026Q2 | 66 | visados | -1.108 | -8.553 | 6.431 | -14.092 | 11.994 | 0.56 | principal | True | ASOCIACIÓN |
+| E7-A1-v1 | variante | 2008Q1-2026Q2 | 50 | precio | -0.634 | -2.037 | 0.725 | -3.062 | 1.711 | 0.68 | principal | True | ASOCIACIÓN |
+| E7-A1-v1-cv | variante | 2008Q1-2026Q2 | 50 | compraventas | -3.035 | -7.983 | 1.87 | -12.005 | 5.499 | 0.74 | principal | True | ASOCIACIÓN |
+| E7-A1-v1-vis | variante | 2008Q1-2026Q2 | 50 | visados | -3.219 | -9.011 | 2.536 | -13.455 | 7.123 | 0.71 | principal | True | ASOCIACIÓN |
 
 
 ## Diagnósticos del pre-registro

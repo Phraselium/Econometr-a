@@ -28,12 +28,34 @@ from herr18 import honest_did as HON  # noqa: E402
 from herr18.conley import nucleo_bartlett  # noqa: E402
 
 ALCANCE_TERRITORIAL = "lectura con sellado.filtrar y holdout.excluir_sellados_v6"
-FIN_VT_T = sellado.tope("valor_tasado", "provincia", "T")              # 2026T2 en V18; corte nuevo con V19 K31
-FIN_CV_M = sellado.tope("compraventas", "provincia", "M")              # 2024-12 en V18
-FIN_TX_T = sellado.tope("trans_total", "municipio", "T")              # 2024T4 en V18 (Anexo C)
 FIN_A = int(sellado.tope("valor_tasado", "provincia", "A"))            # 2024 en V18
 SEMILLA = 20261010
 HECHOS = RAIZ / "data" / "base" / "hechos.parquet"
+
+
+def _ultimo_en_base(variable: str, nivel: str, frecuencia: str) -> str | None:
+    if not HECHOS.exists():
+        return None
+    p = pd.read_parquet(HECHOS, columns=["periodo"], filters=[("variable", "==", variable), ("nivel", "==", nivel), ("frecuencia", "==", frecuencia)])
+    return str(p.periodo.max()) if len(p) else None
+
+
+def _ultimo_en_raw(fichero: str) -> str | None:
+    f = RAIZ / "data" / "raw" / fichero
+    if not f.exists():
+        return None
+    return str(pd.read_csv(f, usecols=["periodo"], dtype=str).periodo.max()).replace("M", "-")
+
+
+def fin_ventana(tope: str, ultimo: str | None) -> str:
+    """Fin de una ventana atada al corte: el tope de sellado o, si los datos acaban antes (V19 K31: el origen aún no ha publicado
+    el periodo del tope nuevo), el último periodo con datos. Con el corte de V18 el tope nunca supera al último dato: no cambia nada."""
+    return tope if ultimo is None or ultimo >= tope else ultimo
+
+
+FIN_VT_T = fin_ventana(sellado.tope("valor_tasado", "provincia", "T"), _ultimo_en_base("valor_tasado", "provincia", "T"))  # 2026T2 en V18
+FIN_CV_M = fin_ventana(sellado.tope("compraventas", "provincia", "M"), _ultimo_en_raw("ine_v2_etdp_prov.csv"))           # 2024-12 en V18
+FIN_TX_T = fin_ventana(sellado.tope("trans_total", "municipio", "T"), _ultimo_en_base("trans_total", "municipio", "T"))   # 2024T4 en V18
 GEO = RAIZ / "data" / "base" / "geo" / "municipios.parquet"
 MC = RAIZ / "output" / "v18" / "montecarlo"
 WEBB = np.array([-np.sqrt(1.5), -1.0, -np.sqrt(0.5), np.sqrt(0.5), 1.0, np.sqrt(1.5)])

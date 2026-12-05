@@ -80,7 +80,9 @@ def sin_promocion() -> list[str]:
 
 
 LEE_DATOS = re.compile(r'data/(raw|processed|base)|"data"\s*/\s*"(raw|processed|base)"|HECHOS_BASE|territorios\.parquet')
-EXENTOS_FUGA = {"check_v17.py", "fase.py", "registro_subagentes.py"}
+# paso_b_overlay.py (V19 K31) solo copia el repositorio y los crudos nuevos a una carpeta aparte y ejecuta allí los constructores de
+# la base; no calcula ni publica nada, y las filas que acaban en la base pasan por la guarda de src/v19/actualizacion.py
+EXENTOS_FUGA = {"check_v17.py", "fase.py", "registro_subagentes.py", "paso_b_overlay.py"}
 DECLARACION = re.compile(r'^ALCANCE_TERRITORIAL\s*=\s*"(nacional|sin lectura de datos|reproduce publicado)"', re.M)
 
 

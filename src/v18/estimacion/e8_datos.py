@@ -138,10 +138,19 @@ def meses(ini: str, fin: str) -> list[str]:
     return [str(p) for p in pd.period_range(ini, fin, freq="M")]
 
 
+def sin_cola_vacia(w: pd.DataFrame) -> pd.DataFrame:
+    """Quita las últimas columnas sin ningún dato (V19 K31: periodo del tope nuevo aún no publicado). Con el corte de V18 no
+    hay ninguna: no cambia nada."""
+    while w.shape[1] and w.iloc[:, -1].isna().all():
+        w = w.iloc[:, :-1]
+    return w
+
+
 def panel_valor_tasado(provs: dict[str, str], ini: str = "2007T1", fin: str = K.FIN_VT_T) -> dict:
     s = K.leer_hechos("valor_tasado", "provincia", "T")
     per = trimestres_de(ini, fin)
-    w = K.ancho(s[s.territorio_codigo.isin(provs)], per)
+    w = sin_cola_vacia(K.ancho(s[s.territorio_codigo.isin(provs)], per))
+    per = list(w.columns)
     w = w.dropna()
     cods = list(w.index)
     return {"cod": np.array(cods), "Y": np.log(w.values), "cols": per, "ccaa": np.array([provs[c] for c in cods])}
@@ -156,7 +165,8 @@ def panel_compraventas(provs: dict[str, str], desglose: str = "usada", ini: str 
     t["valor"] = pd.to_numeric(t.valor, errors="coerce")
     t = K.filtrar(t, "territorio_codigo", "provincia", "periodo", "compraventas", "M")
     per = meses(ini, fin)
-    w = K.ancho(t[t.territorio_codigo.isin(provs)], per)
+    w = sin_cola_vacia(K.ancho(t[t.territorio_codigo.isin(provs)], per))
+    per = list(w.columns)
     w = w.dropna()
     w = w[(w > 0).all(axis=1)]
     cods = list(w.index)
@@ -166,6 +176,8 @@ def panel_compraventas(provs: dict[str, str], desglose: str = "usada", ini: str 
 def panel_poblacion(provs: dict[str, str], ini: int = 2007, fin: int = K.FIN_A) -> dict:
     s = K.leer_hechos("pob_total", "provincia", "A")
     per = [str(y) for y in range(ini, fin + 1)]
-    w = K.ancho(s[s.territorio_codigo.isin(provs)], per).dropna()
+    w = sin_cola_vacia(K.ancho(s[s.territorio_codigo.isin(provs)], per))
+    per = list(w.columns)
+    w = w.dropna()
     cods = list(w.index)
     return {"cod": np.array(cods), "Y": np.log(w.values), "cols": per, "ccaa": np.array([provs[c] for c in cods])}

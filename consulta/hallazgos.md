@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 70; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2288.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 79; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2297.
 
 ## Versión v4
 
@@ -2239,6 +2239,15 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 
 | id | enunciado | cifra | capa | periodo | origen |
 |---|---|---|---|---|---|
+| `V19-K31-E12-A1` | Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1) · reestimada con datos hasta el… | 6,45 viviendas libres iniciadas po… (-1,17 a 169,6) | C4 | 2002-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E12-A1-sin-atipicos` | Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1-sin-atipicos) · reestimada con da… | 12,26 viviendas libres iniciadas po… | C4 | 2002-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E12-A1-v1` | Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1-v1) · reestimada con datos hasta… | 4,44 viviendas libres iniciadas po… | C4 | 2002-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E12-A1-v2` | Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1-v2) · reestimada con datos hasta… | 6,74 viviendas libres iniciadas po… | C4 | 2002-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E12-A2` | Viviendas valor tasado: respuesta a la vivienda protegida calificada, IV provincial (E12-A2) · reestimada con datos hasta el cort… | 22,79 % del valor tasado real | C4 | 2003-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E12-A2-v1` | Viviendas valor tasado: respuesta a la vivienda protegida calificada, IV provincial (E12-A2-v1) · reestimada con datos hasta el c… | 22,93 % del valor tasado real | C4 | 2003-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E7-R1-cv` | Respuesta de las compraventas a un aumento de 100 pb del tipo hipotecario a 8 trimestres (E7-R1-cv) · reestimada con datos hasta… | -73,17 % de las compraventas por +10… | C4 | 2008Q1-2024Q3 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E8-A2` | MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas municipales (por punto) · reestimada con datos… | 0,195 log por punto | C4 | 2007-2026 | [hechos.json](../output/v19/hechos.json) |
+| `V19-K31-E8-R2` | MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas provinciales mensuales (por punto) · reestimad… | 0,079 log por punto | C4 | 2007-2026 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-ATRASO-CUOTA-Q-BAJO` | Parte del atraso de las provincias analizadas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (c… | 42,03 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-BRECHA-2041-RITMO-ACTUAL` | Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual desde 2026 (0 = cerrada antes) | 2.110.000 viviendas (1.920.000 a 2.370.000) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-BRECHA-2041-X2` | Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual desde 2026 (0 = cerrada antes) | 860.000 viviendas (670.000 a 1.110.000) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |

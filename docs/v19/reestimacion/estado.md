@@ -9,14 +9,14 @@ Orden del autor del 2026-12-05 (docs/v19/decisiones.md, K31). Topes nuevos en do
   muestra trimestral), E8 (valor tasado trimestral, compraventas, población y transacciones municipales), E12 (fin del panel anual) y F
   (fin trimestral). Con el corte de V18 dan exactamente lo mismo que V18.
 - src/v19/actualizacion.py, paso A: 2025 en 8 series anuales provinciales (media o suma exacta de sus trimestres): valor tasado,
-  iniciadas, terminadas, ocupados y parados de la EPA, IPC de alquiler, compraventas e hipotecas (389 filas).
+  iniciadas, terminadas, ocupados y parados de la EPA, IPC de alquiler, compraventas e hipotecas (324 filas sin unidades selladas).
 - Primeras reestimaciones (src/v19/reestimacion.py, output/v19/reestimacion/comparacion.csv): E12 con 2025 (N 874 → 912;
   E12-A1 6,51 → 6,45; E12-A2 22,1 → 22,8; clasificaciones sin cambios). E5 sin cambio: el empleo provincial de Eurostat termina en 2023.
 
+- Paso B (src/v19/paso_b_overlay.py) y reestimación completa: 9 de 108 cifras cambian, ninguna de clase (docs/v19/decisiones.md, K31 ·
+  Resultado). V19-K31-* en cifras_clave; nota en el anexo de econometría del informe ejecutivo.
+
 ## Siguiente
-- Descargas del PC del autor (scripts fetch_* del repositorio, FORCE=1) a data/raw/v19/actualizacion_20261205/ y paso B de
-  src/v19/actualizacion.py (2026T3 en las series trimestrales nacionales y provinciales).
-- Empleo provincial de Eurostat 2024 (src/v18/estimacion/e359_adquisicion.py) para E5.
-- E8: con el corte nuevo exige el valor tasado provincial de 2026T3 (hoy termina en 2026T2: E8-R1 no estimable hasta la descarga).
-- E2: Incasòl solo en el PC del autor; reestimar allí o dejarlo fuera con el motivo.
-- Después: comparación completa, ERRATA, cifras_clave (ids nuevos V19-K31-* o sustitución, decisión en K31) e informe.
+- E2 con Incasòl 2026T2 solo si el autor lo pide (revisión de 2026T1 en el origen; dato no redistribuible, en su PC).
+- Cuando el MIVAU publique el valor tasado de 2026T3 (y el BCE nuevos choques), repetir: `python src/v19/paso_b_overlay.py`,
+  `python src/v19/reestimacion.py`, `make v19`.

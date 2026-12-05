@@ -182,3 +182,45 @@ cita en texto, sin cifras propias de ellas (la regla de cifras_clave se mantiene
 2026/065 en concentración; Fedea DT 2026/02 en factores; Pérez García (2026) y Defensor del Pueblo (2026) en medidas. Ninguna cifra de
 cifras_clave cambia. La reestimación con datos posteriores al corte queda pendiente de la decisión del autor sobre la evaluación sellada
 (docs/v18/plan_replicacion_adenda.md, 1.11): los datos mínimos de las 7 hipótesis son de 2027-2028.
+
+## K31 (2026-12-05) · Apertura del corte temporal de V15 y V18 y reestimación con datos hasta 2026T3
+
+Orden del autor en dos tarjetas: «Sí: reestimar con datos a 2026T3» (22:08 UTC) y «Todo ahora» (22:11 UTC), ambas con la consecuencia
+escrita: las 7 hipótesis de la evaluación sellada de V18 (E1-A1, E2-A1, E3-A1, E3-A2, E3-A3, E5-R1, E6-R2) y las 5 de V15 (H1-H5) quedan
+**cerradas sin evaluación, en C4 de forma definitiva**. Ninguna podrá llegar a C3 con estos datos. Registro: docs/v19/apertura_corte.json
+y docs/v2/holdout_accesos.md (src/holdout.py: apertura_corte, registrar_apertura_corte; evaluate_v15 rechaza las cerradas).
+
+- **Topes nuevos, fijados antes de descargar ni ver datos:** 2026T3 (trimestral), 2025 (anual), 2026-09 (mensual); nunca por debajo del
+  tope de V18; las fechas únicas no cambian; ediciones hasta 2026-12-31. src/v18/sellado.tope los aplica con el manifiesto por defecto.
+- **Sin cambio:** exclusiones espaciales (provincias v6 salvo Madrid, bloques de V15 y V16); ventanas de los episodios históricos (E2 Ley
+  11/2020, E3 1998-2010, E6 cohortes, E8 ITP), que no dependen del corte.
+- **Qué se reestima:** las especificaciones cuya muestra termina en el tope (E1 si hay SERPAVI 2025, E2-A1 y E2-A2, E5, E6-R2 si hay
+  IPVA 2025, E7, E9, E12, F1-F3). Código de estimación sin cambios salvo el fin de la ventana; el resultado anterior se conserva y se
+  compara. Toda cifra de cifras_clave que cambie va a ERRATA.
+- **Dónde:** en el PC del autor (Remote Control): la base completa (data/base/hechos.parquet) y la red a INE, MIVAU y BdE solo están allí.
+
+### K31 · Resultado (2026-12-05, noche)
+
+- **Qué datos hay de verdad.** Las descargas del PC del autor (data/raw/v19/actualizacion_20261205, 38 ficheros) traen 2026T3 del INE
+  (IPV, compraventas, EPA, IPC de alquiler, CNT), del BdE y del BCE. NO hay edición nueva del MIVAU (valor tasado hasta 2026T2, visados y
+  obra hasta 2026-06: las 21 tablas del CDN son idénticas byte a byte; data/raw/v19/actualizacion_20261205/comprobacion_mivau_e359.csv),
+  ni de los choques monetarios de Jarociński y Karadi (2025-10 en la publicación vigente), ni del empleo provincial de Eurostat (2024), ni de
+  la renta de los hogares de la CNT para 2026T3, ni del IPVA (el de 2025 sale en 2027), ni de SERPAVI 2025.
+- **Paso A** (src/v19/actualizacion.py): 2025 en 8 series anuales provinciales por agregación exacta de sus trimestres (324 filas tras la guarda de fuga v6).
+- **Paso B** (src/v19/paso_b_overlay.py): los paneles y la base se reconstruyen en una copia aparte con los ficheros nuevos y solo se
+  añaden los periodos nuevos de las claves de V18 cuyo histórico común coincide exactamente con la base (16 filas tras la guarda de fuga v6, 2026T3 en IPV nacional
+  y de las CCAA no selladas, compraventas, crédito nuevo, euríbor, IPC de alquiler y tipo hipotecario). Las series que el origen ha revisado hacia
+  atrás (deflactor, PIB, población trimestral) NO se alargan: no se mezclan ediciones. Las filas quedan en
+  output/v19/actualizacion/paso_b_filas.csv.gz (versionado), así que la base se reproduce sin la copia.
+- **Ventanas.** Una ventana atada al corte termina en el tope o en el último periodo publicado si es anterior (E8: fin_ventana y
+  sin_cola_vacia; BVAR: fin = último trimestre del valor tasado y sin cola incompleta; E7 LP: las dos proyecciones de la razón a h = 12
+  en la misma muestra). Con el corte de V18 (V19_SIN_CORTE=1) E7, E7-BVAR y E8 se reproducen byte a byte.
+- **Resultado** (output/v19/reestimacion/comparacion.csv): cambian 9 de 108 cifras (E12 ×6 con 2025, E7-R1-cv, E8-R2 y E8-A2, dos MDE
+  que bajan sin llegar al umbral) y **ninguna cambia de clase**. E5, E7-A1 (BVAR), E7-R1 (precio), E8-R1 y F1-F3 no cambian.
+- **E2 (Incasòl)** no se reestima: la descarga del 2026-12-05 (en el PC del autor, fuera del repositorio; sha256 e70d9bfb…) añade 2026T2
+  pero revisa 2026T1 (de 686 rentas, 290 pasan a vacío y 32 se redondean); el dato no es redistribuible y la base de la nube no lo lleva.
+  E2-R1 tiene la ventana fija de la Ley 11/2020 (2019T1-2022T1) y no cambia; E2-A1 y E2-A2 son MDE (NO ESTIMABLE). Queda como tarea
+  del autor si quiere el trimestre (habría que tratar la revisión de 2026T1).
+- **cifras_clave.** Las V18-* no se sustituyen (son el resultado de V18 con su corte pre-registrado). Cada cifra que cambia entra como
+  V19-K31-<id> (src/v19/reestimacion_hechos.py, en `make v19`), con entrada en ERRATA.md (informativa: no es un error). El informe ejecutivo
+  cita la reestimación en el anexo de econometría.

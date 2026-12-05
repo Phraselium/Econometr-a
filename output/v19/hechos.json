@@ -1435,5 +1435,201 @@
   "ficha": "output/v19/informe.md#p8",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19); 1-1-2021 = 18.539.223; 1-1-2026 = 19.761.683; sustituye a V17-D3-HOGARES-CAMBIO-2021-2026 (1.222.836)"
+ },
+ {
+  "id": "V19-K31-E12-A1",
+  "indicador": "Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 6.452,
+  "min": -1.1654,
+  "max": 169.6476,
+  "unidad": "viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",
+  "periodo": "2002-2025",
+  "cobertura": "38 provincias",
+  "fuentes": [
+   "data/raw/mivau_v2_protegida.csv (calificaciones definitivas anuales de vivienda protegida, tabla 1.6, MIVAU)",
+   "data/raw/mivau_v2_iniciadas_terminadas_prov.csv (viviendas libres iniciadas)",
+   "data/raw/mivau_parque.csv (parque de viviendas)",
+   "base:valor_tasado provincial y base:deflactor (E12-A2)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E12-A1 con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E12-A1 = 6,507 (2002-2024) se conserva como resultado de V18. Clasificación: NO ESTIMABLE → NO ESTIMABLE. IV: libre iniciada frente a protegida, con obra libre 1991-1995 × año. 38 provincias no selladas × 24 años (2002-2025); mide la vivienda PROTEGIDA, no la pública (rótulo). 2SLS 6.452 (error típico agrupado por provincia 5.642; IC95 t[37] [-4.98; 17.88]); F efectivo (MOP) 7.89 (primera etapa π = 0.330); conjunto AR 95 % por cluster [-1.17; 169.65]; p AR en 0 = 0.106; p del WCR de Webb (B = 9999) del AR en 0 = 0.111; Driscoll-Kraay: error típico 2.837, p = 0.033 (NO APTO con T <= 30 (V18 montecarlo/driscoll_kraay)). MDE(β) 11.59 frente al umbral 1.604 (σ de y tras efectos, ya vista). I6 (etiqueta, no decide): no coherente con Chapelle (2015) (-1.604 (0,219), ficha NO VERIFICADA; estimando distinto: protegida, no pública), razón -4.02. NO ESTIMABLE por variación: MDE 11.59 > 1.604 Inferencia: AR por cluster APTO (V18 montecarlo/iv_debil); Webb con G = 38 (WCR de panel APTO con 30-39 clusters; V18 montecarlo/webb_twfe). Respuesta relativa entre provincias, sin el componente común (efectos de año). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E12-A1-sin-atipicos",
+  "indicador": "Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1-sin-atipicos) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 12.2551,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",
+  "periodo": "2002-2025",
+  "cobertura": "36 provincias",
+  "fuentes": [
+   "data/raw/mivau_v2_protegida.csv (calificaciones definitivas anuales de vivienda protegida, tabla 1.6, MIVAU)",
+   "data/raw/mivau_v2_iniciadas_terminadas_prov.csv (viviendas libres iniciadas)",
+   "data/raw/mivau_parque.csv (parque de viviendas)",
+   "base:valor_tasado provincial y base:deflactor (E12-A2)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E12-A1-sin-atipicos con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E12-A1-sin-atipicos = 12,41 (2002-2024) se conserva como resultado de V18. Clasificación: diagnóstico o variante (sin clase propia) → NO ESTIMABLE. A1 sin atípicos (02, 29). 36 provincias no selladas × 24 años (2002-2025); mide la vivienda PROTEGIDA, no la pública (rótulo). 2SLS 12.255 (error típico agrupado por provincia 11.022; IC95 t[35] [-10.12; 34.63]); F efectivo (MOP) 3.25 (primera etapa π = 0.266); conjunto AR 95 % por cluster toda la recta salvo (-100.27; -0.43): no acotado; p AR en 0 = 0.061; p del WCR de Webb (B = 9999) del AR en 0 = 0.026; Driscoll-Kraay: error típico 5.765, p = 0.044 (NO APTO con T <= 30 (V18 montecarlo/driscoll_kraay)). MDE(β) 18.62 frente al umbral 1.604 (σ de y tras efectos, ya vista). I6 (etiqueta, no decide): no coherente con Chapelle (2015) (-1.604 (0,219), ficha NO VERIFICADA; estimando distinto: protegida, no pública), razón -7.64.  Inferencia: AR por cluster APTO (V18 montecarlo/iv_debil); Webb con G = 36 (WCR de panel APTO con 30-39 clusters; V18 montecarlo/webb_twfe). Respuesta relativa entre provincias, sin el componente común (efectos de año). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E12-A1-v1",
+  "indicador": "Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1-v1) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 4.4394,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",
+  "periodo": "2002-2025",
+  "cobertura": "38 provincias",
+  "fuentes": [
+   "data/raw/mivau_v2_protegida.csv (calificaciones definitivas anuales de vivienda protegida, tabla 1.6, MIVAU)",
+   "data/raw/mivau_v2_iniciadas_terminadas_prov.csv (viviendas libres iniciadas)",
+   "data/raw/mivau_parque.csv (parque de viviendas)",
+   "base:valor_tasado provincial y base:deflactor (E12-A2)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E12-A1-v1 con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E12-A1-v1 = 4,491 (2002-2024) se conserva como resultado de V18. Clasificación: NO ESTIMABLE → NO ESTIMABLE. A1 sin el control de obra libre 1991-1995 × año. 38 provincias no selladas × 24 años (2002-2025); mide la vivienda PROTEGIDA, no la pública (rótulo). 2SLS 4.439 (error típico agrupado por provincia 5.300; IC95 t[37] [-6.30; 15.18]); F efectivo (MOP) 6.39 (primera etapa π = 0.335); conjunto AR 95 % por cluster toda la recta salvo (-93.87; -2.63): no acotado; p AR en 0 = 0.253; p del WCR de Webb (B = 9999) del AR en 0 = 0.321; Driscoll-Kraay: error típico 1.951, p = 0.032 (NO APTO con T <= 30 (V18 montecarlo/driscoll_kraay)). MDE(β) 11.26 frente al umbral 1.604 (σ de y tras efectos, ya vista). I6 (etiqueta, no decide): no coherente con Chapelle (2015) (-1.604 (0,219), ficha NO VERIFICADA; estimando distinto: protegida, no pública), razón -2.77.  Inferencia: AR por cluster APTO (V18 montecarlo/iv_debil); Webb con G = 38 (WCR de panel APTO con 30-39 clusters; V18 montecarlo/webb_twfe). Respuesta relativa entre provincias, sin el componente común (efectos de año). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E12-A1-v2",
+  "indicador": "Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1-v2) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 6.7404,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",
+  "periodo": "2002-2025",
+  "cobertura": "37 provincias",
+  "fuentes": [
+   "data/raw/mivau_v2_protegida.csv (calificaciones definitivas anuales de vivienda protegida, tabla 1.6, MIVAU)",
+   "data/raw/mivau_v2_iniciadas_terminadas_prov.csv (viviendas libres iniciadas)",
+   "data/raw/mivau_parque.csv (parque de viviendas)",
+   "base:valor_tasado provincial y base:deflactor (E12-A2)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E12-A1-v2 con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E12-A1-v2 = 6,772 (2002-2024) se conserva como resultado de V18. Clasificación: NO ESTIMABLE → NO ESTIMABLE. A1 sin Barcelona. 37 provincias no selladas × 24 años (2002-2025); mide la vivienda PROTEGIDA, no la pública (rótulo). 2SLS 6.740 (error típico agrupado por provincia 6.342; IC95 t[36] [-6.12; 19.60]); F efectivo (MOP) 6.49 (primera etapa π = 0.310); conjunto AR 95 % por cluster toda la recta salvo (-452.86; -1.56): no acotado; p AR en 0 = 0.125; p del WCR de Webb (B = 9999) del AR en 0 = 0.149; Driscoll-Kraay: error típico 3.163, p = 0.044 (NO APTO con T <= 30 (V18 montecarlo/driscoll_kraay)). MDE(β) 12.74 frente al umbral 1.604 (σ de y tras efectos, ya vista). I6 (etiqueta, no decide): no coherente con Chapelle (2015) (-1.604 (0,219), ficha NO VERIFICADA; estimando distinto: protegida, no pública), razón -4.20.  Inferencia: AR por cluster APTO (V18 montecarlo/iv_debil); Webb con G = 37 (WCR de panel APTO con 30-39 clusters; V18 montecarlo/webb_twfe). Respuesta relativa entre provincias, sin el componente común (efectos de año). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E12-A2",
+  "indicador": "Viviendas valor tasado: respuesta a la vivienda protegida calificada, IV provincial (E12-A2) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 22.789,
+  "min": null,
+  "max": null,
+  "unidad": "% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque",
+  "periodo": "2003-2025",
+  "cobertura": "33 provincias",
+  "fuentes": [
+   "data/raw/mivau_v2_protegida.csv (calificaciones definitivas anuales de vivienda protegida, tabla 1.6, MIVAU)",
+   "data/raw/mivau_v2_iniciadas_terminadas_prov.csv (viviendas libres iniciadas)",
+   "data/raw/mivau_parque.csv (parque de viviendas)",
+   "base:valor_tasado provincial y base:deflactor (E12-A2)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E12-A2 con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E12-A2 = 22,08 (2003-2024) se conserva como resultado de V18. Clasificación: ASOCIACIÓN → ASOCIACIÓN. IV: Δ ln valor tasado real frente a protegida. 33 provincias no selladas × 23 años (2003-2025); mide la vivienda PROTEGIDA, no la pública (rótulo). 2SLS 22.789 (error típico agrupado por provincia 12.771; IC95 t[32] [-3.22; 48.80]); F efectivo (MOP) 4.37 (primera etapa π = 0.307); conjunto AR 95 % por cluster toda la recta salvo (-70.88; 9.47): no acotado; p AR en 0 = 0.001; p del WCR de Webb (B = 9999) del AR en 0 = 0.000; Driscoll-Kraay: error típico 7.484, p = 0.006 (NO APTO con T <= 30 (V18 montecarlo/driscoll_kraay)). MDE(β) 19.54 frente al umbral sin referencia (δ no definido) (σ de y tras efectos, ya vista). Sin referencia en la misma unidad (Anexo B): I6 no aplicable. tope SUGESTIVO: la vivienda protegida no es la pública y la exclusión del instrumento de tendencia es discutible (Chapelle, 2015); F efectivo < 5 con AR no acotado: fallo decisivo (I2) Inferencia: AR por cluster APTO (V18 montecarlo/iv_debil); Webb con G = 33 (WCR de panel APTO con 30-39 clusters; V18 montecarlo/webb_twfe). Respuesta relativa entre provincias, sin el componente común (efectos de año). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E12-A2-v1",
+  "indicador": "Viviendas valor tasado: respuesta a la vivienda protegida calificada, IV provincial (E12-A2-v1) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 22.9342,
+  "min": null,
+  "max": null,
+  "unidad": "% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque",
+  "periodo": "2003-2025",
+  "cobertura": "32 provincias",
+  "fuentes": [
+   "data/raw/mivau_v2_protegida.csv (calificaciones definitivas anuales de vivienda protegida, tabla 1.6, MIVAU)",
+   "data/raw/mivau_v2_iniciadas_terminadas_prov.csv (viviendas libres iniciadas)",
+   "data/raw/mivau_parque.csv (parque de viviendas)",
+   "base:valor_tasado provincial y base:deflactor (E12-A2)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E12-A2-v1 con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E12-A2-v1 = 21,95 (2003-2024) se conserva como resultado de V18. Clasificación: ASOCIACIÓN → ASOCIACIÓN. A2 sin Barcelona. 32 provincias no selladas × 23 años (2003-2025); mide la vivienda PROTEGIDA, no la pública (rótulo). 2SLS 22.934 (error típico agrupado por provincia 14.985; IC95 t[31] [-7.63; 53.50]); F efectivo (MOP) 3.23 (primera etapa π = 0.282); conjunto AR 95 % por cluster toda la recta salvo (-44.43; 8.53): no acotado; p AR en 0 = 0.001; p del WCR de Webb (B = 9999) del AR en 0 = 0.000; Driscoll-Kraay: error típico 8.510, p = 0.013 (NO APTO con T <= 30 (V18 montecarlo/driscoll_kraay)). MDE(β) 19.84 frente al umbral sin referencia (δ no definido) (σ de y tras efectos, ya vista). Sin referencia en la misma unidad (Anexo B): I6 no aplicable.  Inferencia: AR por cluster APTO (V18 montecarlo/iv_debil); Webb con G = 32 (WCR de panel APTO con 30-39 clusters; V18 montecarlo/webb_twfe). Respuesta relativa entre provincias, sin el componente común (efectos de año). [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E7-R1-cv",
+  "indicador": "Respuesta de las compraventas a un aumento de 100 pb del tipo hipotecario a 8 trimestres (E7-R1-cv) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": -73.1705,
+  "min": null,
+  "max": null,
+  "unidad": "% de las compraventas por +100 pb del tipo (LP-IV)",
+  "periodo": "2008Q1-2024Q3",
+  "cobertura": "nacional",
+  "fuentes": [
+   "data/bib/replicacion/jarocinski_karadi2020/shocks_ecb_mpd_me_m.csv (Jarociński y Karadi 2020, actualizado con EA-MPD de Altavilla et al. 2019)",
+   "base:p_tasado (MIVAU) y base:deflactor hasta 2026T3",
+   "base:tipo_hip_bde y base:euribor_1y hasta 2026T3",
+   "base:pib_vol_idx y base:inflacion_ipc_yoy hasta 2026T3"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E7-R1-cv con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E7-R1-cv = -73,74 (2008Q1-2024Q2) se conserva como resultado de V18. Clasificación: NO ESTIMABLE → NO ESTIMABLE. análisis V18. LP-IV, compraventas (desde 2007), h = 8. 2SLS -73.17 (error típico NW h+1 284.39; EHW 354.14); F efectivo (EHW) 0.16; primera etapa π = -0.281 (signo contrario al esperado (cae el tipo ante una sorpresa restrictiva)); conjunto AR 95 % (EHW) toda la recta (no acotado); p AR en 0 = 0.776. MDE no detectable (potencia < 80 % en toda la rejilla) frente al umbral 3.0 (σ 21.21). LP-IV con Newey-West (h + 1): NO APTO en el Monte Carlo de V16 y de V18 (tamaño 0,07-0,115 con instrumento fuerte); AR aumentado con EHW, el único cercano al nominal bajo el nulo (0,049-0,069), con cobertura bajo la alternativa de 0,77-0,96 por la atenuación con T = 108 (10 %, 22 % y 38 % a h = 4, 8 y 12). Se publica con esa etiqueta y la clasificación no se apoya en ella. I6 (etiqueta, no decide): no coherente con San Juan (2023) (-3.0), razón 24.39. NO ESTIMABLE por variación: MDE no detectable (potencia < 80 % en toda la rejilla) > 3.0.  [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E8-A2",
+  "indicador": "MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas municipales (por punto) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 0.19453,
+  "min": null,
+  "max": null,
+  "unidad": "log por punto (MDE80)",
+  "periodo": "2007-2026",
+  "cobertura": "164 municipios grandes, 77 trimestres, 8 comunidades",
+  "fuentes": [
+   "intervenciones.csv de V16 (tipos generales del ITP, memorias del Ministerio de Hacienda: fuente secundaria, fechas sin contraste con el BOE)",
+   "MIVAU, valor tasado de vivienda libre por provincia",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E8-A2 con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E8-A2 = 0,2157 (2007-2024) se conserva como resultado de V18. Clasificación: NO ESTIMABLE → NO ESTIMABLE. NO ESTIMABLE por variación: MDE80 0.1945 por punto mayor que el umbral 0.0600 (Fritzsche y Vandrei: −6 % por pp en el volumen); no se estima. Lo haría estimable: más comunidades con cambios de tipo, más años de calendario o compraventas con menor ruido (Notariado o AEAT por tramo, tareas_autor punto 7).",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
+ },
+ {
+  "id": "V19-K31-E8-R2",
+  "indicador": "MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas provinciales mensuales (por punto) · reestimada con datos hasta el corte nuevo (V19 K31)",
+  "valor": 0.07868,
+  "min": null,
+  "max": null,
+  "unidad": "log por punto (MDE80)",
+  "periodo": "2007-2026",
+  "cobertura": "36 provincias, 235 meses, 8 comunidades",
+  "fuentes": [
+   "intervenciones.csv de V16 (tipos generales del ITP, memorias del Ministerio de Hacienda: fuente secundaria, fechas sin contraste con el BOE)",
+   "MIVAU, valor tasado de vivienda libre por provincia",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K31, orden del autor del 2026-12-05): misma especificación que V18-E8-R2 con el corte de datos abierto (2025 anual, 2026T3 trimestral, 2026-09 mensual; solo periodos publicados y sin revisar el pasado). V18-E8-R2 = 0,08945 (2007-2024) se conserva como resultado de V18. Clasificación: NO ESTIMABLE → NO ESTIMABLE. NO ESTIMABLE por variación: MDE80 0.0787 por punto mayor que el umbral 0.0600 (Fritzsche y Vandrei: −6 % por pp en el volumen); no se estima. Lo haría estimable: más comunidades con cambios de tipo, más años de calendario o compraventas con menor ruido (Notariado o AEAT por tramo, tareas_autor punto 7).",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-05",
+  "ficha": "output/v19/reestimacion/comparacion.csv"
  }
 ]

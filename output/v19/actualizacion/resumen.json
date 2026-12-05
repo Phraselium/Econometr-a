@@ -4,9 +4,13 @@
   "A": "2025",
   "M": "2026-09"
  },
+ "guarda": "sin filas de unidades selladas (holdout.excluir_sellados_v6_salvo_abiertas)",
  "paso_a": {
   "series": 8,
-  "filas": 389
+  "filas": 324
  },
- "paso_b": "pendiente de las descargas del PC del autor"
+ "paso_b": {
+  "filas": 16,
+  "detalle": "anadidas_paso_b.csv"
+ }
 }

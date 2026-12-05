@@ -24,6 +24,7 @@
 - 2026-12-05 · K28: lectura independiente (tres lectores), página «Lo que cuesta entrar», movil.html; veredictos V17 corregidos como lectura de enunciados propios.
 - 2026-12-05 · K29: ECP revisada del INE adoptada (V19-P8-*, src/v19/revisiones_ine.py, ERRATA); sin datos posteriores al tope de sellado.
 - 2026-12-05 · K30: seis publicaciones de 2026 (BdE IEF otoño, Defensor del Pueblo, FMI WP 2026/065, Pérez García, Fedea DT 2026/02, IZA 18666) en bibliografía e informe; tres limitaciones.
+- 2026-12-05 · K31: corte abierto (2026T3, 2025, 2026-09) por orden del autor; 12 pruebas selladas (V18 ×7, V15 ×5) cerradas sin evaluar. Base actualizada (paso A 324 filas, paso B 16) y V18 reestimado: 9 de 108 cifras cambian, ninguna de clase; V19-K31-* en cifras_clave e informe. MIVAU, choques BCE y Eurostat sin edición nueva. Detalle: docs/v19/reestimacion/estado.md.
 
 ## Siguiente (tareas del autor o de una sesión con acceso)
 - Revisar el informe ejecutivo v2 y comprobar los enlaces del anexo de fuentes desde un navegador (desde la nube no se pueden abrir).

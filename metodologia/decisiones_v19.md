@@ -126,4 +126,5 @@ jefatura; por eso el rango publicado excluye el saldo nulo y lo da en nota. Cale
 pasa a VERIFICADA; las que tienen DOI comprobado se marcan «DOI verificado; cuartil no verificado».
 
 **K25 (cuartil del año de publicación).** Por decisión del autor (2026-12-05), el cuartil es el SJR del año de publicación de cada
-artículo; para 2026, el SJR 2025 rotulado como aproximación; antes de 1999, «no disponible». src/v19/cuartiles.py, sin red.
+artículo; para 2026, el SJR 2025 rotulado como aproximación; antes de 1999, «no disponible». src/v19/cuartiles.py, sin red. Ampliación del mismo día, aceptada por el autor: si falta la tabla del año
+(o la revista no está indexada ese año), SJR 2025 rotulado «aproximación» con el motivo; no se descargan más tablas.

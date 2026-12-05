@@ -16,8 +16,9 @@
 
 - 2026-12-05 · V19.2, integración de las descargas (K20-K24): áreas oficiales del MIVAU (68 grandes áreas analizadas), capacidad del SIU con escenarios de densidad y ejecución, Red Natura 2000, escenarios migratorios del INE y EUROPOP2023 (P6), precio de la vivienda de hasta 5 años (P6) y verificación en Crossref (162 de 164 DOI). 55 cifras V19-* (43 + 12 P5). Zonas inundables del SNCZI integradas tras la descarga manual del autor: 5,6 % de la superficie de las seis mayores áreas a 100 años (cota inferior). Resultados: seis mayores áreas, 69 % del aumento de la población y 44 % del de las viviendas; 1,04 viviendas pendientes en el SIU por hogar nuevo (0,78-1,57); producción que cierra a 2041, 174.000-275.000 al año según la migración.
 
+- 2026-12-05 · Verificación bibliográfica cerrada (K24-K25): 162 de 164 DOI en Crossref; 144 con cuartil Scimago (32 del año de publicación, 112 con SJR 2025 como aproximación). Zonas inundables integradas.
+
 ## Siguiente (tareas del autor o de una sesión con acceso)
-- Cuartiles Scimago: descargar las tablas SJR de 1999, 2001-2003 y 2005-2020 (journalrank.php, desplegable de año, «Download data»), ejecutar data/raw/v19/_scripts/f3_scimago_anios.py en el PC del autor y luego src/v19/cuartiles.py (K25).
 - Lo pendiente del panel (sintesis.md, sección 3): veredictos de las partes II, VII y VIII; medidas fiscales de 2026 y coste público en la parte VII; tabla de efectos distributivos; ECV por quintil; escenarios migratorios de la AIReF.
 - Leer los originales marcados como no leídos (BdE IA 2025 cap. 2 completo, Semestre Europeo 2025-2026, OCDE Brick by Brick, FMI Article IV, Defensor del Pueblo 2026).
 - Coste de construcción por provincia con una fuente oficial o colegial (sustituiría la calibración K3).

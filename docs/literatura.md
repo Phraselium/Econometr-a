@@ -1,6 +1,6 @@
 # Revisión de literatura: vivienda, inmigración y desequilibrio en España
 
-Fecha de verificación: 2026-10-09. Convención: cada referencia fue contrastada en la web (Crossref, RePEc/IDEAS, editorial, repositorio de la institución o PDF original). Lo no comprobado se marca **NO VERIFICADA** o se indica "no verificado" junto a la cifra concreta. Las cifras de resultados proceden de resúmenes/abstracts o del texto original cuando se indica; ninguna se ha completado de memoria.
+Fecha de verificación: 2026-10-09. **Actualización V19.2 (2026-12-05):** el estado vigente de DOI y cuartil de cada referencia está en docs/v19/verificacion_referencias.csv (Crossref desde el PC del autor; cuartil SJR del año de publicación o, si falta esa tabla, SJR 2025 como aproximación rotulada); prevalece sobre las marcas «cuartil no verificado» de este fichero. Convención: cada referencia fue contrastada en la web (Crossref, RePEc/IDEAS, editorial, repositorio de la institución o PDF original). Lo no comprobado se marca **NO VERIFICADA** o se indica "no verificado" junto a la cifra concreta. Las cifras de resultados proceden de resúmenes/abstracts o del texto original cuando se indica; ninguna se ha completado de memoria.
 
 ## Discrepancias detectadas respecto a la lista de partida
 

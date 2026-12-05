@@ -66,13 +66,13 @@ Ninguna cifra se ha completado de memoria: donde no se leyó el original, la fic
 ## E. Literatura académica revisada por pares
 
 ### Precio frente a coste: cuándo construir alivia el precio
-19. **Glaeser, E. y Gyourko, J. (2018). «The Economic Implications of Housing Supply».** *Journal of Economic Perspectives* 32(1), 3-30. DOI 10.1257/jep.32.1.3 (sin consulta a Crossref). Ya en docs/literatura.md. Criterio que usa V19: el precio por encima de 1,25 veces el coste mínimo de producción indica oferta restringida; por debajo del coste, construir no es rentable y la vivienda existente se deprecia. NO VERIFICADA (URL comprobada: https://econpapers.repec.org/RePEc:aea:jecper:v:32:y:2018:i:1:p:3-30).
+19. **Glaeser, E. y Gyourko, J. (2018). «The Economic Implications of Housing Supply».** *Journal of Economic Perspectives* 32(1), 3-30. DOI 10.1257/jep.32.1.3 (sin consulta a Crossref). Ya en docs/literatura.md. Criterio que usa V19: el precio por encima de 1,25 veces el coste mínimo de producción indica oferta restringida; por debajo del coste, construir no es rentable y la vivienda existente se deprecia. VERIFICADA (DOI en Crossref; Q1, aproximación SJR 2025; V19.2).
 20. **Glaeser, E. y Gyourko, J. (2005). «Urban Decline and Durable Housing».** *Journal of Political Economy* 113(2). Ya en docs/literatura.md: en 1990 cerca del 60 % de las viviendas unifamiliares en propiedad de las ciudades centrales del Medio Oeste valían menos que su coste de construcción. *Uso:* la oferta es elástica al alza y rígida a la baja (P1).
-21. **Saiz, A. (2010). «The Geographic Determinants of Housing Supply».** *Quarterly Journal of Economics* 125(3). DOI 10.1162/qjec.2010.125.3.1253, en la caché de Crossref de V18 (docs/v18/bib/crossref_cache.json). *Uso:* la elasticidad es menor donde el suelo es escaso.
+21. **Saiz, A. (2010). «The Geographic Determinants of Housing Supply».** *Quarterly Journal of Economics* 125(3). DOI 10.1162/qjec.2010.125.3.1253, en la caché de Crossref de V18 (docs/v18/bib/crossref_cache.json). VERIFICADA (Q1, aproximación SJR 2025; V19.2). *Uso:* la elasticidad es menor donde el suelo es escaso.
 22. **Mense, A. (2025).** VERIFICADA según el documento final (parte IV; ficha en docs/v18/bib, E6): −0,192 de elasticidad del alquiler respecto a la oferta nueva cercana. *Uso:* orden de magnitud de lo que alivia construir en el alquiler (parte IV).
 
 ### Concentración del empleo, movilidad y vivienda
-23. **Hsieh, C.-T. y Moretti, E. (2019). «Housing Constraints and Spatial Misallocation».** *American Economic Journal: Macroeconomics* 11(2), 1-39. DOI 10.1257/mac.20170388 (visto en la editorial). NO VERIFICADA. *Uso:* las restricciones de vivienda en las ciudades más productivas impiden que el empleo se desplace hacia ellas y reducen el crecimiento agregado; marco de P2.
+23. **Hsieh, C.-T. y Moretti, E. (2019). «Housing Constraints and Spatial Misallocation».** *American Economic Journal: Macroeconomics* 11(2), 1-39. DOI 10.1257/mac.20170388. VERIFICADA (DOI en Crossref; Q1, aproximación SJR 2025; V19.2). *Uso:* las restricciones de vivienda en las ciudades más productivas impiden que el empleo se desplace hacia ellas y reducen el crecimiento agregado; marco de P2.
 24. **Ganong, P. y Shoag, D. (2017). «Why Has Regional Income Convergence in the U.S. Declined?».** *Journal of Urban Economics* 102, 76-90. NO VERIFICADA (URL comprobada: https://econpapers.repec.org/RePEc:eee:juecon:v:102:y:2017:i:c:p:76-90). Citado en docs/v18/bib. *Uso:* cuando el precio de la vivienda sube en las zonas ricas, la migración hacia ellas se frena y la convergencia regional se detiene; marco de P3.
 25. **Diamond, R. (2016). «The Determinants and Welfare Implications of US Workers' Diverging Location Choices by Skill: 1980-2000».** *American Economic Review* 106(3). NO VERIFICADA (sin consulta en V19). *Uso:* concentración de la demanda cualificada en pocas ciudades y su efecto sobre los precios locales.
 26. **Duranton, G. y Puga, D. (2023). «Urban Growth and Its Aggregate Implications».** *Econometrica* 91(6). NO VERIFICADA (sin consulta en V19). *Uso:* crecimiento de las ciudades con costes de congestión y oferta de vivienda; por qué la concentración no se corrige sola.
@@ -148,9 +148,10 @@ Estado que resulta para las referencias de este fichero con DOI: Glaeser y Gyour
 proyecto (DOI y cuartil) ninguna pasa todavía a VERIFICADA. Pendiente del autor: anotar a mano el cuartil SJR de cada revista en la columna
 cuartil_sjr del CSV.
 
-**Cuartiles (decisión del autor, 2026-12-05: cuartil Scimago del año de publicación).** src/v19/cuartiles.py rellena la columna
-cuartil_sjr desde el extracto data/raw/v19/referencias/scimago_cuartiles_referencias.csv. Con las tablas SJR 2021-2025 descargadas:
-35 referencias con cuartil (31 Q1 y 4 Q2; 3 de ellas de 2026 con el SJR 2025 como aproximación rotulada); 34 anteriores a 1999 sin
-cuartil posible (Scimago empieza en 1999); 11 sin ISSN en Crossref; 78 pendientes de las tablas SJR de 1999, 2001-2003 y 2005-2020.
-Las referencias 13, 19, 21 y 23 de este fichero siguen «cuartil no verificado» hasta tener las tablas de 2010, 2018 y 2019 (la 13 no tiene ISSN).
-
+**Cuartiles (decisiones del autor, 2026-12-05).** Primero se eligió el cuartil Scimago del año de publicación; después, para no
+descargar 20 tablas más, el autor aceptó usar el SJR 2025 como aproximación rotulada cuando falta la tabla del año. src/v19/cuartiles.py
+rellena la columna cuartil_sjr desde data/raw/v19/referencias/scimago_cuartiles_referencias.csv (tablas SJR 2021-2025). Resultado sobre
+164 DOI: 144 con cuartil (133 Q1, 10 Q2 y 1 Q3), de ellos 32 con el SJR de su año y 112 con el SJR 2025 como aproximación; 11 sin ISSN en
+Crossref, 7 de revistas no indexadas en SJR 2025 y 2 DOI inexistentes, todos «cuartil no verificado». Con la regla del proyecto (DOI en
+Crossref y cuartil), Glaeser y Gyourko (2018, ref. 19), Saiz (2010, ref. 21) y Hsieh y Moretti (2019, ref. 23) pasan a **VERIFICADA
+(cuartil: aproximación SJR 2025)**; *Brick by Brick* vol. 2 (ref. 13) sigue con DOI verificado y sin cuartil (no es una revista).

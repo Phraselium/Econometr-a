@@ -2,10 +2,10 @@
 
 Lee data/raw/v19/referencias/scimago_cuartiles_referencias.csv (extracto de las tablas anuales de Scimago descargadas a mano)
 y rellena la columna cuartil_sjr de docs/v19/verificacion_referencias.csv:
-- «Qn (SJR AAAA)» si hay tabla del año de publicación;
-- artículos de 2026: cuartil de 2025, rotulado «aproximación: SJR 2025» (Scimago aún no publica 2026);
-- anteriores a 1999: «cuartil no disponible para el año de publicación» (Scimago empieza en 1999);
-- resto: «cuartil no verificado (falta la tabla SJR AAAA)» o «… (revista no indexada en SJR AAAA)».
+- «Qn (SJR AAAA)» si hay tabla del año de publicación y la revista está indexada ese año;
+- si no (año sin tabla en el proyecto, anterior a 1999 o 2026): cuartil SJR 2025 rotulado «aproximación» con el motivo
+  (decisión del autor del 2026-12-05: no descargar más tablas);
+- sin ISSN o revista no indexada en 2025: «cuartil no verificado».
 Sin red. Escribe solo docs/v19/verificacion_referencias.csv.
 """
 from __future__ import annotations
@@ -17,6 +17,7 @@ import pandas as pd
 RAIZ = Path(__file__).resolve().parents[2]
 EXTRACTO = RAIZ / "data/raw/v19/referencias/scimago_cuartiles_referencias.csv"
 VERIF = RAIZ / "docs/v19/verificacion_referencias.csv"
+ALCANCE_TERRITORIAL = "sin lectura de datos"   # solo bibliografía (Scimago y Crossref); guarda de fuga v6 de check_v17
 PRIMER_ANIO_SJR = 1999
 ULTIMO_ANIO_SJR = 2025
 
@@ -37,21 +38,23 @@ def main() -> int:
             out.append("cuartil no verificado")
             continue
         a = int(r.anio)
-        aprox = a > ULTIMO_ANIO_SJR
-        a_sjr = ULTIMO_ANIO_SJR if aprox else a
-        if a < PRIMER_ANIO_SJR:
-            out.append("cuartil no disponible para el año de publicación (Scimago empieza en 1999)")
-        elif not norm(r.issn):
+        if not norm(r.issn):
             out.append("cuartil no verificado (sin ISSN en Crossref)")
-        elif a_sjr not in anios:
-            out.append(f"cuartil no verificado (falta la tabla SJR {a_sjr})")
+            continue
+        hit = []
+        if a in anios:
+            hit = [q[(a, i)] for i in norm(r.issn) if (a, i) in q.index]
+        if hit:
+            out.append(f"{sorted(hit)[0]} (SJR {a})")
+            continue
+        # Sin tabla del año (o revista no indexada ese año): SJR del último año disponible, rotulado como aproximación (decisión del autor)
+        hit = [q[(ULTIMO_ANIO_SJR, i)] for i in norm(r.issn) if (ULTIMO_ANIO_SJR, i) in q.index]
+        if hit:
+            motivo = ("Scimago empieza en 1999" if a < PRIMER_ANIO_SJR else f"Scimago aún no publica {a}" if a > ULTIMO_ANIO_SJR
+                      else f"sin tabla SJR {a} en el proyecto" if a not in anios else f"revista no indexada en SJR {a}")
+            out.append(f"{sorted(hit)[0]} (aproximación: SJR {ULTIMO_ANIO_SJR}; {motivo})")
         else:
-            hit = [q[(a_sjr, i)] for i in norm(r.issn) if (a_sjr, i) in q.index]
-            if not hit:
-                out.append(f"cuartil no verificado (revista no indexada en SJR {a_sjr})")
-            else:
-                best = sorted(hit)[0]
-                out.append(f"{best} (aproximación: SJR {a_sjr}; Scimago aún no publica {a})" if aprox else f"{best} (SJR {a_sjr})")
+            out.append(f"cuartil no verificado (revista no indexada en SJR {ULTIMO_ANIO_SJR})")
     v["cuartil_sjr"] = out
     v.to_csv(VERIF, index=False, lineterminator="\n")
     print(pd.Series(out).str.split(" ").str[0].value_counts().to_string())

@@ -1033,7 +1033,7 @@ Cada pre-registro es interno: lo fija un commit de la rama de desarrollo y una e
 
 ## Anexo F. Fuentes por autoridad y nivel (V19)
 
-Lista completa, con enlaces, estado de verificación y uso de cada fuente, en docs/v19/bibliografia_autoridad.md. Se ordena primero por autoridad (quién firma y qué control tiene) y, dentro de cada bloque, por nivel (internacional, europeo, nacional, regional). La autoridad no sustituye a la evidencia: un documento oficial puede dar una cifra sin un diseño que la respalde, y se indica cuando ocurre. En V19.2 se consultaron en Crossref los 164 DOI del proyecto: 162 existen y 2 no (Holm 1979 y un documento de trabajo de MESVAL, ya anotados). Los cuartiles de Scimago no se pudieron comprobar, de modo que las referencias con DOI figuran como «DOI verificado; cuartil no verificado» y las que no tienen DOI, como NO VERIFICADAS con la URL comprobada.
+Lista completa, con enlaces, estado de verificación y uso de cada fuente, en docs/v19/bibliografia_autoridad.md. Se ordena primero por autoridad (quién firma y qué control tiene) y, dentro de cada bloque, por nivel (internacional, europeo, nacional, regional). La autoridad no sustituye a la evidencia: un documento oficial puede dar una cifra sin un diseño que la respalde, y se indica cuando ocurre. En V19.2 se consultaron en Crossref los 164 DOI del proyecto: 162 existen y 2 no (Holm 1979 y un documento de trabajo de MESVAL, ya anotados). El cuartil de Scimago es el del año de publicación cuando el proyecto tiene esa tabla (2021-2025) y, si no, el de 2025 rotulado como aproximación: 144 referencias lo tienen. Las que no tienen DOI figuran como NO VERIFICADAS con la URL comprobada.
 
 | Autoridad | Fuentes principales para la parte IV bis |
 |---|---|

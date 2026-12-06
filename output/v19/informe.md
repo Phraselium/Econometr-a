@@ -318,6 +318,34 @@ Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), 
 - V19-P9-BARRIOS-VALENCIA-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024: 1.609 veces.
 - V19-P9-BARRIOS-VALENCIA-P10: Alquiler mediano por m², percentil 10 de las secciones, València, 2024: 6.2444 €/m² al mes.
 - V19-P9-BARRIOS-VALENCIA-P90: Alquiler mediano por m², percentil 90 de las secciones, València, 2024: 10.0473 €/m² al mes.
+<a id="p10"></a>
+## P10. Capacidad de oferta: mano de obra, antigüedad del parque, desplazamientos y segunda residencia
+
+Descriptivo (C4), sin estimación, desde data/raw/v19/k39_20261206 (descargas oficiales del 2026-12-06, con manifiesto). Las reposiciones potenciales y la escala del plan estatal son calibraciones con supuestos declarados, no previsiones.
+
+- Edad media aproximada de los ocupados de la construcción, 2025 (min: 2008): 45,0 años (38,1-43,8)
+- Ocupados de la construcción con menos de 30 años, % (2025; min: 2008): 10,8 % de los ocupados del sector (25,2-15,1)
+- Ocupados de la construcción con 50 años o más, % (2025; min: 2008): 38,0 % de los ocupados del sector (17,5-35,8)
+- Ocupados de la construcción con nacionalidad extranjera, % (2025; min: 2015; max: todas las ramas): 25,3 % de los ocupados del sector (13,5-15,7)
+- Parte del aumento de ocupados de la construcción 2015-2025 con nacionalidad extranjera: 53,0 % del aumento (53,0-70,0)
+- Vacantes en la construcción, media trimestral 2025 (min: 2016; max: máximo anual): 6.449,2 puestos vacantes (1.718,5-7.171,0)
+- Viviendas familiares en edificios construidos antes de 1961 (Censo 2021): 5.104.633,0 viviendas (3.049.983,0-—)
+- Viviendas familiares en edificios construidos en 1961-1980 (Censo 2021): 7.938.844,0 viviendas
+- Viviendas al año que cumplen 80-100 años de vida en 2026-2040 (todas las familiares): 86.073,4 viviendas/año (52.776,4-119.370,4)
+- Viviendas principales al año que cumplen 80-100 años de vida en 2026-2040: 57.158,9 viviendas/año (30.731,2-83.586,6)
+- Personas que dedican 40 minutos o más al día a ir al trabajo o al estudio, España: 43,7 % de quienes se desplazan
+- Personas que dedican 40 minutos o más al día a desplazarse, municipio de Madrid (min y max: municipios de más de 50.000 habitantes del área): 65,0 % de quienes se desplazan (50,0-66,1)
+- Personas que dedican 40 minutos o más al día a desplazarse, municipio de Barcelona (min y max: municipios de más de 50.000 habitantes del área): 61,2 % de quienes se desplazan (42,3-64,9)
+- Personas que dedican 40 minutos o más al día a desplazarse, municipios de Guadalajara y Toledo (min y max: cada uno): 36,6 % de quienes se desplazan (35,5-37,7)
+- Personas que dedican 40 minutos o más al día a desplazarse, municipio central de otras siete grandes áreas (mediana; min y max): 47,3 % de quienes se desplazan (40,5-51,4)
+- Hogares residentes con segunda residencia (ECEPOV 2021): 2.916.000,0 hogares
+- Segundas residencias de hogares residentes situadas en otra comunidad autónoma, %: 34,4 % de los hogares con segunda residencia
+- Hogares con segunda residencia que la usan 60 días o más al año, %: 41,1 % de los hogares con segunda residencia
+- Segundas residencias de hogares residentes sobre las viviendas no principales del Censo 2021: 36,1 %
+- Viviendas al año que pagaría la parte de construcción y adquisición del Plan Estatal 2026-2030 si cubriera el coste completo de construir (90 m², sin suelo): 4.525,3 viviendas/año (3.782,5-5.656,6)
+- Coste de construcción de una vivienda de 90 m² construidos, sin suelo: 123.750,0 euros (99.000,0-148.050,0)
+
+Detalle: p10_mano_obra.csv, p10_parque_antiguedad.csv, p10_desplazamientos_areas.csv, p10_desplazamientos_resumen.csv.
 
 ## Límites
 

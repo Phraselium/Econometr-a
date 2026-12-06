@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 209; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2427.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 230; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2448.
 
 ## Versión v4
 
@@ -2317,6 +2317,27 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P1-X3-RAMPA-FUERA-NO-PRINCIPAL-10` | Brecha a 1-1-2041 con el triple gradual si un 10 % de lo nuevo va a uso no principal | 60.000 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-X3-RAMPA-FUERA-RAMPA-RETRASADA-2` | Brecha a 1-1-2041 con el triple gradual si la subida empieza y termina dos años más tarde | 80.000 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-X3-RAMPA-FUERA-REPOSICION-015` | Brecha a 1-1-2041 con el triple gradual con una reposición del 0,15 % del parque al año (la central es el 0,026 %) | 200.000 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-CONSTR-50-Y-MAS` | Ocupados de la construcción con 50 años o más, % (2025; min: 2008) | 37,98 % de los ocupados del sector | C4 | 2008-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-CONSTR-AUMENTO-EXTRANJERA` | Parte del aumento de ocupados de la construcción 2015-2025 con nacionalidad extranjera | 53,01 % del aumento | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-CONSTR-EDAD-MEDIA` | Edad media aproximada de los ocupados de la construcción, 2025 (min: 2008) | 44,97 años | C4 | 2008-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-CONSTR-EXTRANJERA` | Ocupados de la construcción con nacionalidad extranjera, % (2025; min: 2015; max: todas las ramas) | 25,26 % de los ocupados del sector | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-CONSTR-MENOS-30` | Ocupados de la construcción con menos de 30 años, % (2025; min: 2008) | 10,78 % de los ocupados del sector | C4 | 2008-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-CONSTR-VACANTES` | Vacantes en la construcción, media trimestral 2025 (min: 2016; max: máximo anual) | 6.449 puestos vacantes | C4 | 2016-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-DESPL-40MIN-BARCELONA` | Personas que dedican 40 minutos o más al día a desplazarse, municipio de Barcelona (min y max: municipios de más de 50.000 habita… | 61,24 % de quienes se desplazan | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-DESPL-40MIN-ESPANA` | Personas que dedican 40 minutos o más al día a ir al trabajo o al estudio, España | 43,73 % de quienes se desplazan | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-DESPL-40MIN-GUADALAJARA-TOLEDO` | Personas que dedican 40 minutos o más al día a desplazarse, municipios de Guadalajara y Toledo (min y max: cada uno) | 36,61 % de quienes se desplazan | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-DESPL-40MIN-MADRID` | Personas que dedican 40 minutos o más al día a desplazarse, municipio de Madrid (min y max: municipios de más de 50.000 habitante… | 64,97 % de quienes se desplazan | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-DESPL-40MIN-OTRAS-AREAS` | Personas que dedican 40 minutos o más al día a desplazarse, municipio central de otras siete grandes áreas (mediana; min y max) | 47,35 % de quienes se desplazan | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-PARQUE-1961-1980` | Viviendas familiares en edificios construidos en 1961-1980 (Censo 2021) | 7.938.844 viviendas | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-PARQUE-ANTES-1961` | Viviendas familiares en edificios construidos antes de 1961 (Censo 2021) | 5.104.633 viviendas | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-PEV-COSTE-VIVIENDA` | Coste de construcción de una vivienda de 90 m² construidos, sin suelo | 123.750 euros (99.000 a 148.050) | C4 | 2025T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-PEV-VIVIENDAS-ANIO` | Viviendas al año que pagaría la parte de construcción y adquisición del Plan Estatal 2026-2030 si cubriera el coste completo de c… | 4.525 viviendas/año (3.783 a 5.657) | C4 | 2026-2030 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-REPOSICION-POTENCIAL` | Viviendas al año que cumplen 80-100 años de vida en 2026-2040 (todas las familiares) | 86.073 viviendas/año (52.776 a 119.370) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-REPOSICION-POTENCIAL-PRINCIPALES` | Viviendas principales al año que cumplen 80-100 años de vida en 2026-2040 | 57.159 viviendas/año (30.731 a 83.587) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-SEGUNDA-RESIDENCIA-60DIAS` | Hogares con segunda residencia que la usan 60 días o más al año, % | 41,07 % de los hogares con segunda… | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-SEGUNDA-RESIDENCIA-HOGARES` | Hogares residentes con segunda residencia (ECEPOV 2021) | 2.916.000 hogares | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-SEGUNDA-RESIDENCIA-OTRA-CCAA` | Segundas residencias de hogares residentes situadas en otra comunidad autónoma, % | 34,39 % de los hogares con segunda… | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-SEGUNDA-RESIDENCIA-SOBRE-NO-PRINCIPALES` | Segundas residencias de hogares residentes sobre las viviendas no principales del Censo 2021 | 36,06 % | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-HOGARES-TOP5-DEFICIT` | Cuota de los hogares nuevos proyectados en las cinco provincias analizadas con más déficit | 48,16 % | C4 | 2026-2030 (min = 2036-2040; max = obser… | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-TOP5-CREC-2002-2007` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2002-2007 | 41,56 % | C4 | 2002-2007 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-TOP5-CREC-2014-2019` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2014-2019 | 43,65 % | C4 | 2014-2019 | [hechos.json](../output/v19/hechos.json) |

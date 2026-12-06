@@ -4339,5 +4339,406 @@
   "ficha": "output/v19/informe.md#p9",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P10-CONSTR-EDAD-MEDIA",
+  "indicador": "Edad media aproximada de los ocupados de la construcción, 2025 (min: 2008)",
+  "valor": 44.9677,
+  "min": 38.117,
+  "max": 43.8144,
+  "unidad": "años",
+  "periodo": "2008-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta de Población Activa: ocupados por grupo de edad y rama de actividad (tabla 65124)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); marcas de clase de los grupos de edad; min: 2008; max: todas las ramas en 2025"
+ },
+ {
+  "id": "V19-P10-CONSTR-MENOS-30",
+  "indicador": "Ocupados de la construcción con menos de 30 años, % (2025; min: 2008)",
+  "valor": 10.781,
+  "min": 25.2076,
+  "max": 15.0509,
+  "unidad": "% de los ocupados del sector",
+  "periodo": "2008-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta de Población Activa: ocupados por grupo de edad y rama de actividad (tabla 65124)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); min: construcción en 2008; max: todas las ramas en 2025"
+ },
+ {
+  "id": "V19-P10-CONSTR-50-Y-MAS",
+  "indicador": "Ocupados de la construcción con 50 años o más, % (2025; min: 2008)",
+  "valor": 37.9788,
+  "min": 17.4633,
+  "max": 35.8178,
+  "unidad": "% de los ocupados del sector",
+  "periodo": "2008-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta de Población Activa: ocupados por grupo de edad y rama de actividad (tabla 65124)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); min: construcción en 2008; max: todas las ramas en 2025"
+ },
+ {
+  "id": "V19-P10-CONSTR-EXTRANJERA",
+  "indicador": "Ocupados de la construcción con nacionalidad extranjera, % (2025; min: 2015; max: todas las ramas)",
+  "valor": 25.2614,
+  "min": 13.4657,
+  "max": 15.7002,
+  "unidad": "% de los ocupados del sector",
+  "periodo": "2015-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta de Población Activa: ocupados por nacionalidad y sector económico (tabla 65127)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); sin contar la doble nacionalidad"
+ },
+ {
+  "id": "V19-P10-CONSTR-AUMENTO-EXTRANJERA",
+  "indicador": "Parte del aumento de ocupados de la construcción 2015-2025 con nacionalidad extranjera",
+  "valor": 53.013,
+  "min": 53.013,
+  "max": 69.9573,
+  "unidad": "% del aumento",
+  "periodo": "2015-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta de Población Activa: ocupados por nacionalidad y sector económico (tabla 65127)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); aumento 456 miles; extranjera 242; doble nacionalidad 77; max: con la doble nacionalidad"
+ },
+ {
+  "id": "V19-P10-CONSTR-VACANTES",
+  "indicador": "Vacantes en la construcción, media trimestral 2025 (min: 2016; max: máximo anual)",
+  "valor": 6449.25,
+  "min": 1718.5,
+  "max": 7171.0,
+  "unidad": "puestos vacantes",
+  "periodo": "2016-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta Trimestral de Coste Laboral: vacantes por secciones de actividad (tabla 6048)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); max en 2024; 4.2 % de las vacantes de la economía"
+ },
+ {
+  "id": "V19-P10-PARQUE-ANTES-1961",
+  "indicador": "Viviendas familiares en edificios construidos antes de 1961 (Censo 2021)",
+  "valor": 5104633.0,
+  "min": 3049983.0,
+  "max": null,
+  "unidad": "viviendas",
+  "periodo": "2021",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Censo de Población y Viviendas 2021: viviendas por año de construcción del edificio (tabla 59516)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); 19.9 % de las de año conocido; min: solo principales (3049983)"
+ },
+ {
+  "id": "V19-P10-PARQUE-1961-1980",
+  "indicador": "Viviendas familiares en edificios construidos en 1961-1980 (Censo 2021)",
+  "valor": 7938844.0,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas",
+  "periodo": "2021",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Censo de Población y Viviendas 2021: viviendas por año de construcción del edificio (tabla 59516)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); 30.9 % de las de año conocido"
+ },
+ {
+  "id": "V19-P10-REPOSICION-POTENCIAL",
+  "indicador": "Viviendas al año que cumplen 80-100 años de vida en 2026-2040 (todas las familiares)",
+  "valor": 86073.4417,
+  "min": 52776.45,
+  "max": 119370.4333,
+  "unidad": "viviendas/año",
+  "periodo": "2026-2040",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Censo de Población y Viviendas 2021: viviendas por año de construcción del edificio (tabla 59516)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibracion",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); supuesto de vida útil de 80 y 100 años; reparto uniforme dentro de cada tramo del Censo; no es una previsión de derribos"
+ },
+ {
+  "id": "V19-P10-REPOSICION-POTENCIAL-PRINCIPALES",
+  "indicador": "Viviendas principales al año que cumplen 80-100 años de vida en 2026-2040",
+  "valor": 57158.9,
+  "min": 30731.2,
+  "max": 83586.6,
+  "unidad": "viviendas/año",
+  "periodo": "2026-2040",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Censo de Población y Viviendas 2021: viviendas por año de construcción del edificio (tabla 59516)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibracion",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); mismos supuestos; solo viviendas principales"
+ },
+ {
+  "id": "V19-P10-DESPL-40MIN-ESPANA",
+  "indicador": "Personas que dedican 40 minutos o más al día a ir al trabajo o al estudio, España",
+  "valor": 43.7325,
+  "min": null,
+  "max": null,
+  "unidad": "% de quienes se desplazan",
+  "periodo": "2021",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta de Características Esenciales de la Población y las Viviendas 2021: tiempo diario de desplazamiento (tablas 55351 y 55379)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P10-DESPL-40MIN-MADRID",
+  "indicador": "Personas que dedican 40 minutos o más al día a desplazarse, municipio de Madrid (min y max: municipios de más de 50.000 habitantes del área)",
+  "valor": 64.9666,
+  "min": 50.0491,
+  "max": 66.1066,
+  "unidad": "% de quienes se desplazan",
+  "periodo": "2021",
+  "cobertura": "Área urbana de Madrid",
+  "fuentes": [
+   "INE, Encuesta de Características Esenciales de la Población y las Viviendas 2021: tiempo diario de desplazamiento (tablas 55351 y 55379)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); periferia (más de 50.000 habitantes, ponderada): 59.0 %"
+ },
+ {
+  "id": "V19-P10-DESPL-40MIN-BARCELONA",
+  "indicador": "Personas que dedican 40 minutos o más al día a desplazarse, municipio de Barcelona (min y max: municipios de más de 50.000 habitantes del área)",
+  "valor": 61.2423,
+  "min": 42.2734,
+  "max": 64.873,
+  "unidad": "% de quienes se desplazan",
+  "periodo": "2021",
+  "cobertura": "Área urbana de Barcelona",
+  "fuentes": [
+   "INE, Encuesta de Características Esenciales de la Población y las Viviendas 2021: tiempo diario de desplazamiento (tablas 55351 y 55379)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); periferia (más de 50.000 habitantes, ponderada): 53.1 %"
+ },
+ {
+  "id": "V19-P10-DESPL-40MIN-GUADALAJARA-TOLEDO",
+  "indicador": "Personas que dedican 40 minutos o más al día a desplazarse, municipios de Guadalajara y Toledo (min y max: cada uno)",
+  "valor": 36.6062,
+  "min": 35.4727,
+  "max": 37.7306,
+  "unidad": "% de quienes se desplazan",
+  "periodo": "2021",
+  "cobertura": "Guadalajara y Toledo (municipios)",
+  "fuentes": [
+   "INE, Encuesta de Características Esenciales de la Población y las Viviendas 2021: tiempo diario de desplazamiento (tablas 55351 y 55379)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); ponderado por personas que se desplazan"
+ },
+ {
+  "id": "V19-P10-DESPL-40MIN-OTRAS-AREAS",
+  "indicador": "Personas que dedican 40 minutos o más al día a desplazarse, municipio central de otras siete grandes áreas (mediana; min y max)",
+  "valor": 47.3464,
+  "min": 40.4611,
+  "max": 51.4343,
+  "unidad": "% de quienes se desplazan",
+  "periodo": "2021",
+  "cobertura": "Valencia, Sevilla, Málaga, Bilbao, Zaragoza, Murcia y Oviedo",
+  "fuentes": [
+   "INE, Encuesta de Características Esenciales de la Población y las Viviendas 2021: tiempo diario de desplazamiento (tablas 55351 y 55379)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P10-SEGUNDA-RESIDENCIA-HOGARES",
+  "indicador": "Hogares residentes con segunda residencia (ECEPOV 2021)",
+  "valor": 2916000.0,
+  "min": null,
+  "max": null,
+  "unidad": "hogares",
+  "periodo": "2021",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, ECEPOV 2021: hogares con segunda residencia, lugar y días de uso (tablas 56590, 56607 y 56611)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); 15.5 % de los hogares; 36.1 % de las 8087092 viviendas no principales del Censo 2021 (cota: un hogar puede tener más de una)"
+ },
+ {
+  "id": "V19-P10-SEGUNDA-RESIDENCIA-OTRA-CCAA",
+  "indicador": "Segundas residencias de hogares residentes situadas en otra comunidad autónoma, %",
+  "valor": 34.3918,
+  "min": null,
+  "max": null,
+  "unidad": "% de los hogares con segunda residencia",
+  "periodo": "2021",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, ECEPOV 2021: hogares con segunda residencia, lugar y días de uso (tablas 56590, 56607 y 56611)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); en el extranjero: 2.7 %; en la misma provincia: 47.6 %"
+ },
+ {
+  "id": "V19-P10-SEGUNDA-RESIDENCIA-60DIAS",
+  "indicador": "Hogares con segunda residencia que la usan 60 días o más al año, %",
+  "valor": 41.0695,
+  "min": null,
+  "max": null,
+  "unidad": "% de los hogares con segunda residencia",
+  "periodo": "2021",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, ECEPOV 2021: hogares con segunda residencia, lugar y días de uso (tablas 56590, 56607 y 56611)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P10-SEGUNDA-RESIDENCIA-SOBRE-NO-PRINCIPALES",
+  "indicador": "Segundas residencias de hogares residentes sobre las viviendas no principales del Censo 2021",
+  "valor": 36.0575,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2021",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, ECEPOV 2021: hogares con segunda residencia, lugar y días de uso (tablas 56590, 56607 y 56611)",
+   "INE, Censo 2021 (tabla 59516)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); cota inferior: la encuesta cuenta hogares, no viviendas"
+ },
+ {
+  "id": "V19-P10-PEV-VIVIENDAS-ANIO",
+  "indicador": "Viviendas al año que pagaría la parte de construcción y adquisición del Plan Estatal 2026-2030 si cubriera el coste completo de construir (90 m², sin suelo)",
+  "valor": 4525.2525,
+  "min": 3782.5059,
+  "max": 5656.5657,
+  "unidad": "viviendas/año",
+  "periodo": "2026-2030",
+  "cobertura": "España",
+  "fuentes": [
+   "Real Decreto del Plan Estatal de Vivienda 2026-2030 (Consejo de Ministros de 21-04-2026; reparto de 28-04-2026): 7.000 millones de euros, al menos un 40 % para construcción y adquisición",
+   "Coste de construcción por contrata de la regla precio-coste (UVE, IVE y APCE; juicio experto)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibracion",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); 560 millones de euros al año (40 % de 7.000 en 5 años, mínimo del plan); coste 1375 €/m² (1100-1645); con suelo o con ayudas parciales cambia el número; escala, no previsión"
+ },
+ {
+  "id": "V19-P10-PEV-COSTE-VIVIENDA",
+  "indicador": "Coste de construcción de una vivienda de 90 m² construidos, sin suelo",
+  "valor": 123750.0,
+  "min": 99000.0,
+  "max": 148050.0,
+  "unidad": "euros",
+  "periodo": "2024",
+  "cobertura": "España",
+  "fuentes": [
+   "Coste de construcción por contrata de la regla precio-coste (UVE, IVE y APCE; juicio experto)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibracion",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p10",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); supuesto de superficie declarado"
  }
 ]

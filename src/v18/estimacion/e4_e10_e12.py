@@ -608,6 +608,11 @@ def modulo_e10(out: Path, reps: dict) -> Modulo:
     return m, S, d
 
 
+def mun_no_sellados() -> str:
+    """K37: «municipios no sellados» solo excluye v6 cuando los bloques de V15 y V16 están abiertos para los modelos."""
+    return "municipios no sellados en v6 (V15 y V16 abiertos, V19 K37)" if D.sellado.v15_v16_abiertos_modelos() else "municipios no sellados"
+
+
 def finalizar_e10(m: Modulo, S: dict, d: pd.DataFrame) -> dict:
     ps = {k: s["w"]["p_webb"] for k, s in S.items()}
     bh = {}
@@ -620,7 +625,7 @@ def finalizar_e10(m: Modulo, S: dict, d: pd.DataFrame) -> dict:
         unidad = "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio" if k.startswith("E10-A1") else ""
         y_txt = "ln del alquiler por m² (SERPAVI vivienda colectiva) 2024" if s["y"] == "ln_alq_2024" else "Δ ln del alquiler por m² 2019-2024"
         cf, mo = s["conley"], s["moran"]
-        nota = (f"{s['desc']}. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. {s['N']} municipios no sellados en {s['provincias']} provincias, "
+        nota = (f"{s['desc']}. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. {s['N']} {mun_no_sellados()} en {s['provincias']} provincias, "
                 f"resultado {y_txt}. MCO con efectos de provincia: coeficiente {s['beta']:.4f} (error típico agrupado por provincia {s['se_cr1']:.4f}; IC95 t[{s['G'] - 1}] [{s['ic95'][0]:.4f}; {s['ic95'][1]:.4f}]); "
                 f"p del WCR de Webb (B = {s['w']['B']}) = {s['w']['p_webb']:.3f}; error típico de Conley a 10 km {cf['se_conley']:.4f} ({cf['vecinos_medios_en_el_corte']:.1f} vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); "
                 f"Moran de los residuos (8 vecinos) I = {mo['I']} (p = {mo['p_permutacion']}). MDE {s['mde']['mde_gamma']:.4f} (sin referencia: diagnóstico, sin umbral). "
@@ -635,7 +640,7 @@ def finalizar_e10(m: Modulo, S: dict, d: pd.DataFrame) -> dict:
     n_vars = [S[f"E10-A1{suf}-v{i}"]["beta"] for suf in ("", "-d") for i in (1, 2, 3, 4)]
     signo = {suf: float(np.mean([np.sign(S[f"E10-A1{suf}-v{i}"]["beta"]) == np.sign(S[f"E10-A1{suf}"]["beta"]) for i in (1, 2, 3, 4)])) for suf in ("", "-d")}
     res = {"rama": "v18/estimacion/e10", "pregunta": "¿Se asocia el peso de los grandes tenedores (titulares de más de 10 inmuebles) con el alquiler municipal por m² (nivel 2024 y variación 2019-2024)? Asociación transversal, sin variación exógena (E10-A1)",
-           "capa": "C4", "datos": "SERPAVI municipal (vivienda colectiva), titularidad del Catastro 2024 (cota inferior), ADRH 2023 y población 2024 vía src/v18/sellado.filtrar; municipios no sellados",
+           "capa": "C4", "datos": "SERPAVI municipal (vivienda colectiva), titularidad del Catastro 2024 (cota inferior), ADRH 2023 y población 2024 vía src/v18/sellado.filtrar; " + mun_no_sellados(),
            "N": {k: s["N"] for k, s in S.items()}, "metodo": "MCO con efectos de provincia; error agrupado por provincia con WCR de Webb (9.999); Conley a 10 km; Moran de los residuos; BY en variantes; MDE como diagnóstico",
            "estimacion": {k: {"coef": num(s["beta"]), "ic95_t": [num(s["ic95"][0]), num(s["ic95"][1])], "p_webb": num(s["w"]["p_webb"]), "q_BY": num(bh.get(k))} for k, s in S.items()},
            "ic95": {k: [num(s["ic95"][0]), num(s["ic95"][1])] for k, s in S.items()}, "p_ajustado": {"metodo": "fuera de la familia de Holm (tope ASOCIACIÓN, adenda 1.7); BY (10 %) en las variantes de cada resultado", "valores": {k: num(v) for k, v in bh.items()}},
@@ -684,7 +689,7 @@ def main(rapido: bool = False, salida: Path | None = None) -> dict:
     sd_ = S10["E10-A1-d"]
     informe_modelo(m10, r10, "E10 · Grandes tenedores y alquiler municipal (asociación transversal)",
                    [f"**E10-X1** NO ESTIMABLE (tres cortes de titularidad; tarea del autor: puntos 9, 10, 7 y 6).",
-                    f"**E10-A1** ({s['N']} municipios no sellados, {s['G']} provincias): coeficiente {100 * s['beta']:.3f} % del alquiler por m² por punto de viviendas de grandes tenedores (IC95 t [{100 * s['ic95'][0]:.3f}; {100 * s['ic95'][1]:.3f}]; p Webb {s['w']['p_webb']:.3f}; Conley 10 km {100 * s['conley']['se_conley']:.3f}).",
+                    f"**E10-A1** ({s['N']} {mun_no_sellados()}, {s['G']} provincias): coeficiente {100 * s['beta']:.3f} % del alquiler por m² por punto de viviendas de grandes tenedores (IC95 t [{100 * s['ic95'][0]:.3f}; {100 * s['ic95'][1]:.3f}]; p Webb {s['w']['p_webb']:.3f}; Conley 10 km {100 * s['conley']['se_conley']:.3f}).",
                     f"**E10-A1-d** (variación 2019-2024, {sd_['N']} municipios): {100 * sd_['beta']:.3f} (IC95 t [{100 * sd_['ic95'][0]:.3f}; {100 * sd_['ic95'][1]:.3f}]; p Webb {sd_['w']['p_webb']:.3f}).",
                     "**ASOCIACIÓN** (tope): sin variación exógena y con el orden temporal invertido. El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio). " + r10["diagnosticos"]["datos_parciales_v17"] + "."],
                    ["id", "estado", "N", "G", "resultado", "regresor", "coef", "se_cr1", "ic95_lo", "ic95_hi", "p_webb", "se_conley_10km", "moran_I", "moran_p", "q_BY", "mde", "clasificacion_v18"])

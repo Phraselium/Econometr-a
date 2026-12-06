@@ -1,0 +1,29 @@
+[
+ {
+  "script": "e1_turismo.py",
+  "env": {
+   "V19_SIN_CORTE": "1"
+  },
+  "exit": 0,
+  "segundos": 121,
+  "ultima_linea": "[  118s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e1"
+ },
+ {
+  "script": "e2_topes.py+e2_robustez.py",
+  "env": {
+   "V19_SIN_CORTE": "1"
+  },
+  "exit": 0,
+  "segundos": 87,
+  "ultima_linea": "E2 robustez B6 hecha en 22 s"
+ },
+ {
+  "script": "e6_obra_nueva.py",
+  "env": {
+   "V19_SIN_CORTE": "1"
+  },
+  "exit": 0,
+  "segundos": 15,
+  "ultima_linea": "[   11s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e6"
+ }
+]

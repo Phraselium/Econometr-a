@@ -34,6 +34,43 @@ def md(df: pd.DataFrame) -> str:
     return "\n".join(out)
 
 
+def lectura_r1(cl1: dict) -> str:
+    """K37: lectura del hecho de E1-R1 a partir del TOST y de las razones de la clase (no un texto fijo)."""
+    t, d = cl1["info"]["tost"], E.DELTA["E1-R1"]
+    dd = f"{d:.3f}".replace(".", ",")
+    acota = (f"coeficiente acotado entre −{dd} y +{dd} por pp (TOST: IC90 {f(t['ic90'][0], 5)}; {f(t['ic90'][1], 5)})" if t["equivalente"]
+             else f"coeficiente no acotado a ±{dd} por pp (TOST: IC90 {f(t['ic90'][0], 5)}; {f(t['ic90'][1], 5)})")
+    cambian = cl1["info"]["robustez"].get("b4_cambio_signo") or []
+    if cambian:
+        por = "el cambio de signo en la prueba B4 de " + " y ".join(cambian)
+    else:
+        por = "; ".join(cl1["decisivos"] or (cl1["debiles"] + cl1["topes"])) or "los criterios I1-I8"
+    return f"Lectura: {acota}; clase {cl1['clase']} por {por}."
+
+
+def miles(n: int) -> str:
+    return f"{int(n):,}".replace(",", ".")
+
+
+def cobertura_bcn(B: pd.DataFrame, P: dict) -> dict:
+    """K37: cobertura de Barcelona calculada (secciones antes y después del filtro territorial, barrios y distritos fuera), no fija."""
+    n_tot, n_sel = P["n_secciones"]["08019"]
+    fuera = [n.split(" (")[0] for c, n in D.SELLADAS_BCN.items() if bool(D.sellado.mascara_v15_v16(pd.Series([c + "001"]), "seccion").iloc[0])]
+    if fuera:
+        dist = (", ".join(fuera[:-1]) + " y " + fuera[-1]) if len(fuera) > 1 else fuera[0]
+        txt = f"{n_sel} de las {miles(n_tot)} secciones de Barcelona (sin {dist}, sellados en V15 y V16), en {B.barrio.nunique()} barrios"
+    else:
+        txt = f"{n_sel} de las {miles(n_tot)} secciones de Barcelona (bloques de V15 y V16 abiertos para los modelos, V19 K37), en {B.barrio.nunique()} barrios"
+    return {"txt": txt, "n_tot": n_tot, "n_sel": n_sel, "barrios": int(B.barrio.nunique()), "abiertos": not fuera}
+
+
+def otras_ciudades(P: dict) -> str:
+    """K37: secciones de las otras cuatro ciudades antes y después del filtro territorial, calculadas."""
+    nom = {"46250": "València", "41091": "Sevilla", "29067": "Málaga", "03014": "Alicante"}
+    partes = [f"{nom[c]} ({P['n_secciones'][c][1]} de {P['n_secciones'][c][0]}{' secciones tras el sellado' if i == 0 else ''})" for i, c in enumerate(nom) if c in P["n_secciones"]]
+    return ", ".join(partes[:-1]) + " y " + partes[-1]
+
+
 def textos_r1(R1: dict, cl1: dict, e1: dict, holm: dict) -> dict:
     """Fragmentos del informe cuando E1-R1 supera la estimabilidad (con E1-R1 NO ESTIMABLE el informe no cambia)."""
     r1, g1 = R1["r"], R1["diag"]
@@ -77,8 +114,10 @@ def escribir(OUT: Path, B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est
     sd3 = R3["sd"]
     aud = P["aud_hut"]
     n_att = P["n_atractivos"]
-    cob = (f"769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; {B.cod_seccion.nunique()} con SERPAVI; "
-           "viviendas del Censo 2021 como denominador")
+    cb = cobertura_bcn(B, P)     # K37: calculada, no fija
+    fuera_bcn = (f"Las {cb['n_tot'] - cb['n_sel']} secciones selladas no se usan (ni sus puntos del registro)" if cb["n_tot"] > cb["n_sel"]
+                 else "No queda ninguna sección fuera por el sellado (K37)")
+    cob = f"{cb['txt']}; {B.cod_seccion.nunique()} con SERPAVI; viviendas del Censo 2021 como denominador"
 
     # ---------------------------------------------------------------- hechos
     H = []
@@ -106,7 +145,7 @@ def escribir(OUT: Path, B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est
     cl1 = out["clases"].get("E1-R1")
     if R1 is None:
         H.append(K.hecho("V18-E1-R1", "Barrios de Barcelona cuyo stock de viviendas turísticas cambia al menos un 10 % entre el primer y el último valor anual (mínimo de datos de E1-R1)", float(e1["n_barrios_cambian"]), None, None,
-                         "barrios (mínimo 20)", "2018-2024", "48 barrios no sellados; stock por barrio a partir de los puntos del registro", FUENTES, "NO ESTIMABLE",
+                         "barrios (mínimo 20)", "2018-2024", f"{cb['barrios']} barrios{'' if cb['abiertos'] else ' no sellados'}; stock por barrio a partir de los puntos del registro", FUENTES, "NO ESTIMABLE",
                          f"NO ESTIMABLE por datos: {e1['minimo_datos']}. Con ese mínimo la especificación no se estima ni entra en Holm; su MDE80 sería {f(e1['mde80'], 4)} por pp (umbral 0,038). Lo haría estimable: "
                          "más variación del stock entre barrios (periodo posterior a 2024) o la serie reconstruida de licencias con bajas."))
     else:
@@ -115,7 +154,7 @@ def escribir(OUT: Path, B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est
                  f"CR1 con t({r1['G'] - 1}) por barrio (p {f(r1['p_principal'], 4)}; Webb 9.999: {f(r1['_res']['p_webb'], 4)}); p corregido por el tamaño del Monte Carlo de este diseño ({f(R1['tam'], 3)}) y tras Holm: {f(holm['E1-R1'], 4)}. "
                  f"Estimabilidad: {e1['minimo_datos']}; MDE80 {f(e1['mde80'], 4)} frente a 0,038. Placebo de adelanto (HUT en t+1 con la de t): p = {f(g1['placebo_adelanto']['p'], 3)}. "
                  f"Referencia de Segú (2018), 0,038 por pp (NO VERIFICADA): razón {f(r1['razon_ref'], 2)}, etiqueta {'coherente' if r1['coherente_ref'] else 'no coherente'} (no interviene en la clase). "
-                 f"Tope SUGESTIVO de la especificación. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. E1-R1 no tiene réplica ciega: su clase es provisional hasta I8.")
+                 f"Tope SUGESTIVO de la especificación. {lectura_r1(cl1)} E1-R1 no tiene réplica ciega: su clase es provisional hasta I8.")
         H.append(K.hecho("V18-E1-R1", "Coeficiente de la densidad de viviendas turísticas (licencias HUT por 100 viviendas, por pp) sobre el log del alquiler mediano SERPAVI por sección, Barcelona, con tendencias por barrio",
                          r1["coef"], r1["ic95"][0], r1["ic95"][1], "log por pp de densidad HUT (por 100 viviendas)", r1["ventana"],
                          f"{r1['n_unidades']} secciones no selladas de Barcelona en {r1['G']} barrios, {r1['n']} observaciones", FUENTES, cl1["clase"], nota1))
@@ -225,10 +264,10 @@ Código: `src/v18/estimacion/e1_turismo.py` (+ `e1_adquisicion.py`, `e1_datos.py
 - Ninguna estimación IDENTIFICADO: no hay contradicción con una conclusión publicada (parada G no activada).
 
 ## 2. Datos y sellado
-- **Barcelona.** {cob}. Las 299 secciones selladas no se usan (ni sus puntos del registro): de los puntos del registro en 2018T4 se asignan a secciones no selladas {aud['2018T4']['en_secciones_no_selladas']} de {aud['2018T4']['filas_fichero']} ({100 * aud['2018T4']['en_secciones_no_selladas'] / aud['2018T4']['filas_fichero']:.1f} %). Quedan los distritos de Ciutat Vella y l'Eixample, que concentran las licencias.
+- **Barcelona.** {cob}. {fuera_bcn}: de los puntos del registro en 2018T4 se asignan a secciones no selladas {aud['2018T4']['en_secciones_no_selladas']} de {aud['2018T4']['filas_fichero']} ({100 * aud['2018T4']['en_secciones_no_selladas'] / aud['2018T4']['filas_fichero']:.1f} %). Quedan los distritos de Ciutat Vella y l'Eixample, que concentran las licencias.
 - **HUT.** El registro del Ajuntament trae coordenadas por licencia; cada punto se asigna a la sección INE que lo contiene (data/manual/v11/bcn_hut_trimestral; cortes de 2018T2 y de 4T de 2018 a 2024). El valor anual es el corte más cercano al 31 de diciembre (regla 1.3): en esos años es el de 4T. La densidad es HUT por 100 viviendas del Censo 2021 por sección. La asignación por punto sustituye a la agregación por barrio de la base (la base solo tiene series por barrio desde 2023): desviación D2.
 - **SERPAVI** (VC, €/m²): {int(B[B.anio == 2011].y.notna().sum())} secciones en 2011 y {int(B[B.anio == 2024].y.notna().sum())} en 2024; todas las lecturas con `sellado.filtrar` (tope 2024).
-- **Otras ciudades.** València (422 de 588 secciones tras el sellado), Sevilla (416 de 522), Málaga (356 de 435) y Alicante (196 de 246). INE-VUT por sección (media anual 2021-2024).
+- **Otras ciudades.** {otras_ciudades(P)}. INE-VUT por sección (media anual 2021-2024).
 - **Atractivos, ayuntamientos, hospitales y universidades** de OpenStreetMap (extractos regionales de 2026-10-19; atractivos: Barcelona {n_att.get('08019', 136)}, València {n_att['46250']}, Sevilla {n_att['41091']}, Málaga {n_att['29067']}, Alicante {n_att['03014']}); **Google Trends** «airbnb» (término) en ES-CT, una descarga; **noches** de Eurostat por NUTS3; correspondencia sección-barrio de Open Data BCN. Todas con la marca `posterior_prereg` y manifiesto en data/raw/v18/_manifest_e1e6.csv.
 
 Auditoría del geocodificado del registro HUT (puntos del fichero, con coordenadas y asignados a secciones no selladas):

@@ -1,12 +1,5 @@
 [
  {
-  "script": "e4_e10_e12.py",
-  "env": {},
-  "exit": 0,
-  "segundos": 16,
-  "ultima_linea": "e4_e10_e12: {'e4': 2, 'e11': 2, 'e12': 9, 'e10': 13}"
- },
- {
   "script": "e5_oferta.py",
   "env": {},
   "exit": 0,
@@ -53,24 +46,31 @@
   "ultima_linea": "E2 hecho en 72 s"
  },
  {
-  "script": "e2_topes.py+e2_robustez.py",
-  "env": {},
-  "exit": 0,
-  "segundos": 109,
-  "ultima_linea": "E2 robustez B6 hecha en 26 s"
- },
- {
   "script": "e1_turismo.py",
   "env": {},
   "exit": 0,
-  "segundos": 172,
-  "ultima_linea": "[  169s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e1"
+  "segundos": 184,
+  "ultima_linea": "[  181s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e1"
+ },
+ {
+  "script": "e2_topes.py+e2_robustez.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 95,
+  "ultima_linea": "E2 robustez B6 hecha en 23 s"
+ },
+ {
+  "script": "e4_e10_e12.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 12,
+  "ultima_linea": "e4_e10_e12: {'e4': 2, 'e11': 2, 'e12': 9, 'e10': 13}"
  },
  {
   "script": "e6_obra_nueva.py",
   "env": {},
   "exit": 0,
-  "segundos": 37,
+  "segundos": 38,
   "ultima_linea": "[   34s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e6"
  }
 ]

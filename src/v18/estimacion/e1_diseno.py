@@ -176,6 +176,7 @@ def adrh_ln(cods) -> pd.DataFrame:
 def construir(osm: pd.DataFrame, trends: pd.Series) -> dict:
     """Paneles de E1: Barcelona (con HUT, barrio y ADRH) y las otras cuatro ciudades (INE-VUT), más las auditorías de cobertura."""
     B = panel_largo("08019", osm, trends)
+    n_bcn = (B.attrs.get("n_total"), B.attrs.get("n_tras_sellado"))     # K37: antes de los merges, que pierden attrs
     B, aud = añadir_hut(B)
     B["hut_exp"] = hut_expediente(B)
     B = B.merge(adrh_ln(B.cod_seccion.unique()), on=["cod_seccion", "anio"], how="left")
@@ -190,4 +191,4 @@ def construir(osm: pd.DataFrame, trends: pd.Series) -> dict:
     C["barrio"] = C.cod_distrito
     BC = B.copy()
     return {"B": B, "C": C, "BC": BC, "aud_hut": aud, "centros": {c: (otras[c].attrs.get("centro") if c in otras else None) for c in D.CIUDADES}, "n_atractivos": {c: otras[c].attrs.get("n_atractivos") for c in otras},
-            "n_secciones": {**{c: (otras[c].attrs.get("n_total"), otras[c].attrs.get("n_tras_sellado")) for c in otras}, "08019": (B.attrs.get("n_total"), B.attrs.get("n_tras_sellado"))}}
+            "n_secciones": {**{c: (otras[c].attrs.get("n_total"), otras[c].attrs.get("n_tras_sellado")) for c in otras}, "08019": n_bcn}}

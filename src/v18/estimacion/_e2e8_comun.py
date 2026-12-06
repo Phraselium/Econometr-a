@@ -325,7 +325,8 @@ ORDEN = {"ASOCIACIÓN": 0, "SUGESTIVO": 1, "IDENTIFICADO": 2}
 def clasificar(i: dict) -> dict:
     """Clasificación V18 con I1-I8 revisados (adenda 1.1 y 1.2). I8 (réplica ciega) queda pendiente: se rotula.
     Claves: estimable, coprincipal, p_holm, coef, ic90, delta, pretend_p, roth_ok, placebo_fecha, placebo_resultado, robustez,
-    inferencia_banda, topes (lista), debiles_extra (lista), nulo_sin_sugestivo (K7: un no significativo sin I1-I5 es ASOCIACIÓN, no SUGESTIVO)."""
+    inferencia_banda, topes (lista), debiles_extra (lista), nulo_sin_sugestivo (K7: un no significativo sin I1-I5 es ASOCIACIÓN, no SUGESTIVO;
+    True por defecto desde K37, porque K7 es general), placebo_fecha_no_aplica (K37: placebo de fecha no aplicable al diseño, no cuenta)."""
     if not i.get("estimable", True):
         return {"clase": "NO ESTIMABLE", "razones": [i.get("motivo_no_estimable", "")], "debiles": [], "decisivos": [], "topes": []}
     if i.get("coprincipal"):
@@ -340,7 +341,9 @@ def clasificar(i: dict) -> dict:
     if i.get("roth_ok") is False:
         deb.append("potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|")
     pf = i.get("placebo_fecha")
-    if pf is not None and np.isfinite(pf.get("p", np.nan)):
+    if i.get("placebo_fecha_no_aplica"):        # K37: no aplicable al diseño (I4 de la adenda 1.2), declarado de forma explícita
+        pass
+    elif pf is not None and np.isfinite(pf.get("p", np.nan)):
         if pf["p"] < 0.05 and pf.get("mismo_signo") and abs(pf["coef"]) >= 0.5 * abs(i["coef"]):
             dec.append("placebo de fecha significativo, del mismo signo y de al menos la mitad del efecto")
         elif pf["p"] <= 0.10:
@@ -378,7 +381,7 @@ def clasificar(i: dict) -> dict:
             clase = "IDENTIFICADO (efecto nulo acotado)" if (valido and not topes) else "SUGESTIVO (efecto nulo acotado)"
         elif valido:
             clase = "NO CONCLUYENTE (sin potencia)"
-        elif i.get("nulo_sin_sugestivo"):
+        elif i.get("nulo_sin_sugestivo", True):     # K37: K7 (decisiones.md, 2026-10-20) es general: por defecto
             # K7 (B6, ronda 1): no existe «SUGESTIVO sin significación»; un resultado no significativo que no supera I1-I5 es ASOCIACIÓN
             clase = "ASOCIACIÓN"
         else:

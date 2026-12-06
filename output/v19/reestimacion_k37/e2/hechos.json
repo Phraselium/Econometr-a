@@ -7,7 +7,7 @@
   "max": -0.02981,
   "unidad": "log (diferencia entre regulados y controles, posterior frente a previo)",
   "periodo": "2019T1-2022T1",
-  "cobertura": "59 municipios regulados por la Ley 11/2020 y 112 controles de Cataluña, panel trimestral equilibrado 2019T1-2022T1 sin Barcelona ciudad; sin los municipios sellados en v6, V15 y V16",
+  "cobertura": "59 municipios regulados por la Ley 11/2020 y 112 controles de Cataluña, panel trimestral equilibrado 2019T1-2022T1 sin Barcelona ciudad; sin los municipios sellados en v6 (bloques de V15 y V16 abiertos para los modelos, V19 K37)",
   "fuentes": [
    "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
    "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
@@ -106,7 +106,7 @@
   ],
   "capa": "C4",
   "clasificacion_v18": "NO ESTIMABLE",
-  "nota": "NO ESTIMABLE: no alcanza el mínimo de 10 municipios tratados no sellados con 3 trimestres posteriores por cohorte; Bizkaia y Gipuzkoa están sellados en su mayoría. Lo haría estimable: más trimestres de EMAL tras 2025 y los municipios sellados en la evaluación diferida."
+  "nota": "NO ESTIMABLE: no alcanza el mínimo de 10 municipios tratados no sellados con 3 trimestres posteriores por cohorte; con los bloques de V15 y V16 abiertos (K37) hay 11 municipios tratados, pero las cohortes de 2025 y 2026 no tienen aún 3 trimestres posteriores. Lo haría estimable: más trimestres de EMAL tras 2025."
  },
  {
   "id": "V18-E2-A3",

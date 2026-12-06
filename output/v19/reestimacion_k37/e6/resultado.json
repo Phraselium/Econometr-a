@@ -435,13 +435,18 @@
     "cambio_signo": false,
     "frac_mismo_signo": 0.8,
     "solape_ic": true,
-    "n_variantes": 5
+    "n_variantes": 5,
+    "b4_cambio_signo": [],
+    "b4_no_realizables": [
+     "vivienda unifamiliar"
+    ]
    },
    "tamano_mc_cr1": 0.0585,
    "razon_con_referencia": -0.15688630293070224,
    "clasificacion_razones": [
-    "potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|",
-    "placebo de resultado sin dato en el repositorio"
+    "prueba B4 no realizable: vivienda unifamiliar",
+    "placebo de resultado sin dato en el repositorio",
+    "tope SUGESTIVO por la potencia de Roth: el sesgo implicado por la pendiente detectable supera |referencia|/2 = 0,031 (adenda 1.2, I3)"
    ]
   }
  },

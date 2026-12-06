@@ -456,7 +456,8 @@ def tamano_mc(herramienta: str, escenario_contiene: str, inferencia_contiene: st
 def clasificar(i: dict) -> dict:
     """Clasificación V18 con I1-I8 revisados (adenda 1.1 y 1.2). I8 (réplica ciega) queda pendiente: se rotula.
     Claves: estimable, motivo_no_estimable, coprincipal, p_holm, tost{equivalente}, F_eff, ar_acotado, pretend_p, roth_ok, placebo_fecha_p,
-    placebo_resultado_p, robustez{cambio_signo, frac_mismo_signo, solape_ic}, inferencia_banda, topes, debiles_extra, tope_max."""
+    placebo_resultado_p, robustez{cambio_signo, frac_mismo_signo, solape_ic}, inferencia_banda, topes, debiles_extra, tope_max,
+    nulo_sin_sugestivo (K7: un no significativo sin I1-I5 es ASOCIACIÓN, no SUGESTIVO; True por defecto desde K37)."""
     if not i.get("estimable", True):
         return {"clase": "NO ESTIMABLE", "razones": [i.get("motivo_no_estimable", "")], "debiles": [], "decisivos": [], "topes": []}
     if i.get("coprincipal"):
@@ -521,6 +522,8 @@ def clasificar(i: dict) -> dict:
         clase = "IDENTIFICADO (efecto nulo acotado)" if (valido and not topes) else "SUGESTIVO (efecto nulo acotado)"
     elif valido:
         clase = "NO CONCLUYENTE (sin potencia)"
+    elif i.get("nulo_sin_sugestivo", True):     # K37: K7 (decisiones.md, 2026-10-20) es general: no existe «SUGESTIVO sin significación»
+        clase = "ASOCIACIÓN"
     else:
         clase = "SUGESTIVO"
     tm = i.get("tope_max")

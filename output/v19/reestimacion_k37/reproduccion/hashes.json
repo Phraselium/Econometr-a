@@ -1,0 +1,50 @@
+{
+ "e1": {
+  "hechos_reproducido_sha256": "de6034feecd491407b1aacc89c5aec009ac063edf1fb2aac2bd332c2291a6134",
+  "hechos_v18_sha256": "de6034feecd491407b1aacc89c5aec009ac063edf1fb2aac2bd332c2291a6134",
+  "identico": true,
+  "cifras_distintas": [],
+  "cifras_distintas_fuera_de_incasol": []
+ },
+ "e2": {
+  "hechos_reproducido_sha256": "740f654c15cf17c6c6c297869a5eee06e4ee9b640e3f08e83596c34f64202052",
+  "hechos_v18_sha256": "7503fa60f3c6cbc6f9b0758f0d6b772b893f3116c7b9f7d88fb9d7e9bb29f245",
+  "identico": false,
+  "cifras_distintas": [
+   {
+    "id": "V18-E2-A1",
+    "campos": [
+     "valor"
+    ],
+    "v18": {
+     "valor": 0.040822
+    },
+    "reproducido": {
+     "valor": null
+    },
+    "depende_de_la_edicion_de_incasol": true
+   },
+   {
+    "id": "V18-E2-A4",
+    "campos": [
+     "valor"
+    ],
+    "v18": {
+     "valor": 0.044404
+    },
+    "reproducido": {
+     "valor": 0.04327
+    },
+    "depende_de_la_edicion_de_incasol": true
+   }
+  ],
+  "cifras_distintas_fuera_de_incasol": []
+ },
+ "e6": {
+  "hechos_reproducido_sha256": "e50a0288ae36cc8025e79d68ff71af64c64aa24650bc70334e9c498e41e4417d",
+  "hechos_v18_sha256": "e50a0288ae36cc8025e79d68ff71af64c64aa24650bc70334e9c498e41e4417d",
+  "identico": true,
+  "cifras_distintas": [],
+  "cifras_distintas_fuera_de_incasol": []
+ }
+}

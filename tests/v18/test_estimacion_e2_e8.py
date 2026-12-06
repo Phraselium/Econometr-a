@@ -197,10 +197,12 @@ def test_clasificar_identificado_sugestivo_y_ascociacion():
     assert K.clasificar(_info(inferencia_banda="no fiable"))["clase"] == "ASOCIACIÓN"
 
 
-def test_k7_no_significativo_sin_i1_i5_es_asociacion_solo_con_la_opcion():
-    """K7 (B6): no existe «SUGESTIVO sin significación»; con la opción, un no significativo que no supera I1-I5 es ASOCIACIÓN."""
+def test_k7_no_significativo_sin_i1_i5_es_asociacion_por_defecto():
+    """K7 (B6): no existe «SUGESTIVO sin significación»; un no significativo que no supera I1-I5 es ASOCIACIÓN. Desde K37 es el valor por defecto
+    (K7 es general); la lectura anterior solo queda con nulo_sin_sugestivo=False."""
     debil = _info(p_holm=0.5, roth_ok=False)
-    assert K.clasificar(debil)["clase"] == "SUGESTIVO"                                  # lectura anterior (E1 y E6 no usan la opción)
+    assert K.clasificar(debil)["clase"] == "ASOCIACIÓN"                                 # K37: por defecto
+    assert K.clasificar(debil | {"nulo_sin_sugestivo": False})["clase"] == "SUGESTIVO"  # lectura anterior, solo explícita
     assert K.clasificar(debil | {"nulo_sin_sugestivo": True})["clase"] == "ASOCIACIÓN"
     assert K.clasificar(_info(p_holm=0.5) | {"nulo_sin_sugestivo": True})["clase"] == "NO CONCLUYENTE (sin potencia)"
     assert K.clasificar(_info(p_holm=0.07, roth_ok=False) | {"nulo_sin_sugestivo": True})["clase"] == "SUGESTIVO"     # significación entre 0,05 y 0,10

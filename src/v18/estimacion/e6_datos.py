@@ -78,10 +78,15 @@ def secciones_provincia() -> pd.DataFrame:
     g = gpd.read_parquet(D.GEO)
     g = g[g.cod_provincia == "46"][["cod_seccion", "cod_distrito", "cod_municipio", "geometry"]].reset_index(drop=True)
     n0 = len(g)
-    g = g[~D.sellado.mascara_v15_v16(g.cod_seccion.astype(str), "seccion").values]
+    fuera = D.sellado.mascara_v15_v16(g.cod_seccion.astype(str), "seccion").values
+    # K37: recuentos de lo que queda fuera, para el informe (en lugar de cifras fijas)
+    vlc = (g.cod_municipio == "46250").values
+    excl = {"vlc_total": int(vlc.sum()), "vlc_fuera": int((vlc & fuera).sum()), "municipios_fuera": int(g.loc[fuera & ~vlc, "cod_municipio"].nunique())}
+    g = g[~fuera]
     g = D.holdout.excluir_sellados_v6(g, "cod_seccion", "seccion").reset_index(drop=True)
     gp = g.to_crs(25830)
     g.attrs["n_total"], g.attrs["n_tras_sellado"] = n0, len(g)
+    g.attrs["exclusiones"] = excl
     c = gp.geometry.representative_point()
     g["x"], g["y"] = c.x.values, c.y.values
     g["geom25830"] = gp.geometry.values

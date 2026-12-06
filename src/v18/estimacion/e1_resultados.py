@@ -25,13 +25,16 @@ def _anexo():
 
 
 def robustez(coef: float, ic: tuple, variantes: list[dict], diag: list[dict]) -> dict:
-    """I5: mismo signo en las pruebas B4 que aplican (diag) y en ≥ 80 % de las variantes enumeradas; IC95 de cada variante comparable solapa con el de la principal."""
-    cambio = any(np.isfinite(d["coef"]) and d["coef"] * coef < 0 for d in diag)
+    """I5: mismo signo en las pruebas B4 que aplican (diag) y en ≥ 80 % de las variantes enumeradas; IC95 de cada variante comparable y de cada B4 hecha solapa con el de la principal.
+    K37: las B4 entran también en el solapamiento; una B4 sin coeficiente finito es «no realizable» (prueba débil en la clasificación). Cada B4 puede llevar «nombre»."""
+    hechas = [d for d in diag if np.isfinite(d["coef"])]
+    cambian = [d.get("nombre", "B4") for d in hechas if d["coef"] * coef < 0]
     vs = [v for v in variantes if np.isfinite(v["coef"])]
     frac = float(np.mean([v["coef"] * coef > 0 for v in vs])) if vs else np.nan
-    comp = [v for v in vs if v.get("comparable", True)]
+    comp = [v for v in vs if v.get("comparable", True)] + [d for d in hechas if np.all(np.isfinite(np.asarray(d["ic95"], dtype=float)))]
     solape = all((v["ic95"][0] <= ic[1] and v["ic95"][1] >= ic[0]) for v in comp) if comp else None
-    return {"cambio_signo": bool(cambio), "frac_mismo_signo": frac, "solape_ic": solape, "n_variantes": len(vs)}
+    return {"cambio_signo": bool(cambian), "frac_mismo_signo": frac, "solape_ic": solape, "n_variantes": len(vs), "b4_cambio_signo": cambian,
+            "b4_no_realizables": [d.get("nombre", "B4") for d in diag if not np.isfinite(d["coef"])]}
 
 
 def clasificar(info: dict) -> dict:
@@ -64,7 +67,7 @@ def estimar_r1(B: pd.DataFrame, e: dict, rng, A: dict) -> dict:
         except Exception as ex:  # noqa: BLE001
             var[suf] = {"error": str(ex)[:80]}
     diag = E.r1_diagnosticos(B, r, rng)
-    return {"r": r, "var": var, "diag": diag, "tam": float(e.get("tamano_nominal", 0.045))}
+    return {"r": r, "var": var, "diag": diag, "tam": float(e["tamano_nominal"])}     # K37: el tamaño del Monte Carlo es obligatorio (sin valor por defecto)
 
 
 def clasificar_r1(R1: dict, p_holm: float) -> dict:
@@ -72,11 +75,15 @@ def clasificar_r1(R1: dict, p_holm: float) -> dict:
     pretendencias; R1 no es un estudio de eventos: sin placebo de fecha ni potencia de Roth. Placebo de resultado sin dato (desviación C5). Tope SUGESTIVO (plan 1.1 f). Sin «SUGESTIVO sin significación» (K7)."""
     r, g, tam = R1["r"], R1["diag"], R1["tam"]
     vs = [{"coef": v["coef"], "ic95": v["ic95"], "comparable": True} for v in R1["var"].values() if "coef" in v]
-    rob = robustez(r["coef"], r["ic95"], vs, [g["medida_y_mes"], g["medida_y_vu"], g["sin_atipicos"]])
+    b4 = [{**g["medida_y_mes"], "nombre": "€/mes de vivienda colectiva"}, {**g["medida_y_vu"], "nombre": "vivienda unifamiliar"}, {**g["sin_atipicos"], "nombre": "sin atípicos"}]
+    rob = robustez(r["coef"], r["ic95"], vs, b4)
     info = {"estimable": True, "coprincipal": False, "p_holm": p_holm, "coef": r["coef"], "tost": K.tost(r["coef"], r["se"], E.DELTA["E1-R1"], r["G"] - 1),
-            "pretend_p": g["placebo_adelanto"]["p"], "roth_ok": None, "placebo_fecha": {"p": np.nan, "coef": np.nan, "mismo_signo": None, "nota": "no aplica: R1 no es un estudio de eventos"},
+            "pretend_p": g["placebo_adelanto"]["p"], "roth_ok": None,
+            "placebo_fecha_no_aplica": "R1 no es un estudio de eventos (plan 1.1 d)",       # K37: clave explícita en lugar de un p NaN
+            "texto_cambio_signo": "cambio de signo en una prueba B4 (" + ", ".join(rob["b4_cambio_signo"]) + ")",
             "placebo_resultado": "no disponible", "robustez": rob, "inferencia_banda": K.banda_mc(tam), "topes": [TOPE_R1], "nulo_sin_sugestivo": True,
-            "debiles_extra": [] if 0.04 <= tam <= 0.06 else ["inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: %.3f)" % tam]}
+            "debiles_extra": ([] if 0.04 <= tam <= 0.06 else ["inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: %.3f)" % tam])
+            + (["prueba B4 no realizable: " + ", ".join(rob["b4_no_realizables"])] if rob["b4_no_realizables"] else [])}     # K37: B4 no realizable = prueba débil
     cl = clasificar(info)
     cl["info"] = info
     return cl

@@ -1,7 +1,7 @@
 # V18 · E1 · Vivienda turística (Barcelona con registro HUT y SERPAVI; otras ciudades no selladas)
 
 **Análisis V18; capa C4; pre-registro interno plan-replicacion-v18.** Nivel de evidencia EXPLORATORIO. La clasificación V18 va en el campo `clasificacion_v18` y no cambia la capa. I8: la réplica ciega de E1-R4 se hizo y, con la lectura de la ficha de K8 bis, coincide con la principal (output/v18/replica/e1_r4); E1-R3 no tiene réplica ciega y su clase es provisional hasta I8.
-Código: `src/v18/estimacion/e1_turismo.py` (+ `e1_adquisicion.py`, `e1_datos.py`, `e1_diseno.py`, `e1_estim.py`, `e1_mde.py`, `e1_nucleo.py`, `e1_resultados.py`, `e1_salidas.py`); SEED 20261010; sin red en la estimación; 169 s.
+Código: `src/v18/estimacion/e1_turismo.py` (+ `e1_adquisicion.py`, `e1_datos.py`, `e1_diseno.py`, `e1_estim.py`, `e1_mde.py`, `e1_nucleo.py`, `e1_resultados.py`, `e1_salidas.py`); SEED 20261010; sin red en la estimación; 181 s.
 
 ## 1. Resumen
 - **Lo que supera la estimabilidad (adenda 1.3)**: E1-R1 (efectos fijos con tendencias por barrio, 2018-2024), E1-R3 (estudio de eventos de dosis, 2011-2019) y E1-R4 (Sagrada Família), más la coprincipal E1-P-H3 (H3 de V15 en la muestra V18).
@@ -14,10 +14,10 @@ Código: `src/v18/estimacion/e1_turismo.py` (+ `e1_adquisicion.py`, `e1_datos.py
 - Ninguna estimación IDENTIFICADO: no hay contradicción con una conclusión publicada (parada G no activada).
 
 ## 2. Datos y sellado
-- **Barcelona.** 769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador. Las 299 secciones selladas no se usan (ni sus puntos del registro): de los puntos del registro en 2018T4 se asignan a secciones no selladas 9555 de 9581 (99.7 %). Quedan los distritos de Ciutat Vella y l'Eixample, que concentran las licencias.
+- **Barcelona.** 1068 de las 1.068 secciones de Barcelona (bloques de V15 y V16 abiertos para los modelos, V19 K37), en 73 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador. No queda ninguna sección fuera por el sellado (K37): de los puntos del registro en 2018T4 se asignan a secciones no selladas 9555 de 9581 (99.7 %). Quedan los distritos de Ciutat Vella y l'Eixample, que concentran las licencias.
 - **HUT.** El registro del Ajuntament trae coordenadas por licencia; cada punto se asigna a la sección INE que lo contiene (data/manual/v11/bcn_hut_trimestral; cortes de 2018T2 y de 4T de 2018 a 2024). El valor anual es el corte más cercano al 31 de diciembre (regla 1.3): en esos años es el de 4T. La densidad es HUT por 100 viviendas del Censo 2021 por sección. La asignación por punto sustituye a la agregación por barrio de la base (la base solo tiene series por barrio desde 2023): desviación D2.
 - **SERPAVI** (VC, €/m²): 1052 secciones en 2011 y 1061 en 2024; todas las lecturas con `sellado.filtrar` (tope 2024).
-- **Otras ciudades.** València (422 de 588 secciones tras el sellado), Sevilla (416 de 522), Málaga (356 de 435) y Alicante (196 de 246). INE-VUT por sección (media anual 2021-2024).
+- **Otras ciudades.** València (588 de 588 secciones tras el sellado), Sevilla (522 de 522), Málaga (435 de 435) y Alicante (246 de 246). INE-VUT por sección (media anual 2021-2024).
 - **Atractivos, ayuntamientos, hospitales y universidades** de OpenStreetMap (extractos regionales de 2026-10-19; atractivos: Barcelona 136, València 51, Sevilla 65, Málaga 58, Alicante 33); **Google Trends** «airbnb» (término) en ES-CT, una descarga; **noches** de Eurostat por NUTS3; correspondencia sección-barrio de Open Data BCN. Todas con la marca `posterior_prereg` y manifiesto en data/raw/v18/_manifest_e1e6.csv.
 
 Auditoría del geocodificado del registro HUT (puntos del fichero, con coordenadas y asignados a secciones no selladas):
@@ -42,7 +42,7 @@ MDE80: R = 2.000 réplicas, SEED 20261010; el ruido se remuestrea por barrio de 
 | E1-R2 | 1061 | 7422 | 72 | primera etapa y instrumento reales; F efectivo publicado (no es un criterio de estimabilidad) | — | 0.0380 | NO ESTIMABLE |
 | E1-A1 | 1703 | 6658 | 49 | primera etapa y instrumento reales; F efectivo publicado (no es un criterio de estimabilidad) | 0.0413 | 0.0380 | NO ESTIMABLE |
 | E1-R3 | 1060 | 9506 | 71 | dosis de 2018T2 con variación entre secciones y barrios | 0.0054 | 0.0692 | estimable |
-| E1-R4 | 95 | 855 | 7 | radio 22/25 y anillo 55/70 secciones no selladas (mínimo 75 % en cada uno) | 0.0304 | 0.1000 | estimable |
+| E1-R4 | 95 | 855 | 7 | radio 25/25 y anillo 70/70 secciones no selladas (mínimo 75 % en cada uno) | 0.0304 | 0.1000 | estimable |
 | E1-R2-v5 | 1061 | 3174 | 72 | primera etapa y instrumento reales; F efectivo publicado (no es un criterio de estimabilidad) | 0.0868 | 0.0380 | NO ESTIMABLE |
 
 Primera etapa de las especificaciones con instrumento y de sus variantes, **sin el resultado** (ln SERPAVI sustituido por 0): F efectivo de Montiel Olea-Pflueger y coeficiente.
@@ -99,7 +99,7 @@ Coeficiente de E1-R3 por desviación típica de la dosis (1.820 pp): 0.0112 (EE 
 - Placebo de adelanto (HUT en t+1 con la HUT de t como control, sin 2024): -0.00021, p = 0.668 (n = 6361). En R1 hace el papel de la prueba de pretendencias de la clasificación (plan 1.1 f: ASOCIACIÓN si p < 0,01; superada si p > 0,10). R1 no es un estudio de eventos: no hay placebo de fecha ni potencia de Roth.
 - Medida alternativa del resultado (por pp): €/mes de vivienda colectiva 0.0008 (IC95 -0.0000; 0.0017); vivienda unifamiliar -0.0119 (IC95 -0.0189; -0.0048). Fianzas por barrio: no existen en abierto (desviación D6).
 - Sin atípicos (1 % superior de exposición y 1 % extremo de la variación del resultado; 22 secciones): 0.00059 (IC95 -0.00030; 0.00147).
-- Variantes enumeradas con el mismo signo: 0.89 de 9; IC95 solapados con el principal: True; cambio de signo en una prueba B4: True.
+- Variantes enumeradas con el mismo signo: 0.89 de 9; IC95 solapados con el principal: False; cambio de signo en una prueba B4: True.
 - Inferencia: CR1 con t(71) por barrio (tamaño del Monte Carlo de este diseño 0.052); Webb 9.999 p = 0.1401; EE de Conley a 1 km 0.00024 y a 2 km 0.00024 (CR1: 0.00043).
 - Equivalencia (TOST, δ = 0,019 por pp): IC90 (-0.00009; 0.00134), dentro de ±0,019.
 - I de Moran de los residuos medios por sección (5 vecinos): I = 0.026, p unilateral 0.016.
@@ -156,7 +156,7 @@ Coeficiente de E1-R3 por desviación típica de la dosis (1.820 pp): 0.0112 (EE 
 | 0.5 | (-0.0354; 0.0372) | False | válido pero conservador; informativo |
 | 1.0 | (-0.0656; 0.0694) | False | válido pero conservador; informativo |
 
-- Geometría: radio 22 de 25 secciones no selladas (0.88) y anillo 55 de 70 (0.79): se cumple el 75 % de la adenda 1.5. 7 barrios, 4 con tratadas.
+- Geometría: radio 25 de 25 secciones no selladas (1.00) y anillo 70 de 70 (1.00): se cumple el 75 % de la adenda 1.5. 7 barrios, 4 con tratadas.
 - Réplica ciega (B6, K8 y K8 bis): 693 era el número de observaciones (77 secciones × 9 años), no de secciones; el control principal ya era el anillo de 500-1.000 m y «resto de Barcelona» es E1-R4-v1. La réplica da 21 y 56 secciones (0801902055 está a 499,7 m del templo con la geometría del INE y a 507,3 m con la del Ajuntament). La diferencia entre las dos estimaciones era una lectura de la ficha: según K8 bis la principal es la diferencia en diferencias sin los adelantos de 2011-2012 como regresores (coeficiente 0.0015); los adelantos quedan como diagnóstico de pretendencias y su estimación con ellos pasa a la variante E1-R4-v3 (estudio de eventos con adelantos): -0.0001, IC90 de Webb (-0.0194; 0.0349). Cuando la ficha admite dos lecturas con clases distintas se toma la más prudente.
 - Medida alternativa: €/mes 0.0121; vivienda unifamiliar —. Moran de los residuos: I = -0.063, p unilateral 0.811.
 
@@ -184,8 +184,8 @@ Benjamini-Yekutieli al 10 % dentro de cada identificador. E1-R3 y E1-R4 con CR1 
 | E1-R4-v3 | [E] estudio de eventos con adelantos de 2011-2012 como regresores | 855 | -0.0001 | -0.0246 | 0.0397 | 0.9898 | 0.9905 | 1.0000 |
 
 ## 7. Clasificación (I1-I8 revisados)
-- **E1-R1: ASOCIACIÓN.** Fallos decisivos: cambio de signo en una prueba de robustez. Pruebas débiles: placebo de resultado sin dato en el repositorio. Topes: tope de la especificación: SUGESTIVO (efectos fijos con tendencias por barrio, sin instrumento; la exogeneidad estricta no se contrasta; plan 1.1 f). Sin réplica ciega: clase provisional hasta I8.
-- **E1-R3: ASOCIACIÓN.** Fallos decisivos: pretendencias p = 0.000 < 0,01; placebo de fecha significativo, del mismo signo y de al menos la mitad del efecto. Pruebas débiles: inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: 0.070). Topes: tope de la especificación: SUGESTIVO (sin instrumento; la exogeneidad estricta no se contrasta).
+- **E1-R1: ASOCIACIÓN.** Fallos decisivos: cambio de signo en una prueba B4 (vivienda unifamiliar). Pruebas débiles: placebo de resultado sin dato en el repositorio; IC95 de alguna robustez no solapa con el principal. Topes: tope de la especificación: SUGESTIVO (efectos fijos con tendencias por barrio, sin instrumento; la exogeneidad estricta no se contrasta; plan 1.1 f). Sin réplica ciega: clase provisional hasta I8.
+- **E1-R3: ASOCIACIÓN.** Fallos decisivos: pretendencias p = 0.000 < 0,01; placebo de fecha significativo, del mismo signo y de al menos la mitad del efecto. Pruebas débiles: inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: 0.070); IC95 de alguna robustez no solapa con el principal. Topes: tope de la especificación: SUGESTIVO (sin instrumento; la exogeneidad estricta no se contrasta).
 - **E1-R4: SUGESTIVO (efecto nulo acotado).** Fallos decisivos: —. Pruebas débiles: potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|; mismo signo en 33% de las variantes enumeradas (< 80 %). Topes: tope de la especificación: SUGESTIVO (un solo grupo tratado: la Sagrada Família).
 - E1-P-H3, coprincipal: no se clasifica; su cifra publicada (V15) se muestra al lado.
 - I6 como etiqueta: Segú (2018), IV lineal, por pp de densidad: 0,038 (0,012), ficha NO VERIFICADA (adenda, anexo B). E1-R3: razón 0.16, no coherente. La magnitud difiere de la referencia por la medida (licencias HUT, no anuncios activos), por SERPAVI (contratos vigentes declarados: stock, que diluye el cambio) y por el periodo (2014-2019, con la dosis medida en 2018T2). No interviene en la clase ni en B5.

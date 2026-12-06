@@ -121,7 +121,9 @@ def estimar_r1(d1: pd.DataFrame, secs: pd.DataFrame, rng, B: dict, reg) -> dict:
         if len(c["datos"]) and c["datos"].tr.sum() > 0 and (c["datos"].tr == 0).any():
             dv = E.preparar(c["datos"], secs)
             try:
-                out["variantes"][suf] = E.estimar(dv)
+                rv = E.estimar(dv)
+                # K37: con muy pocas unidades el coeficiente sale no finito: la variante es NO ESTIMABLE (y, si es una B4, no realizable)
+                out["variantes"][suf] = rv if np.isfinite(rv.get("coef", np.nan)) else {"no_estimable": "coeficiente no finito", "n": rv.get("n", 0)}
             except Exception as e:  # noqa: BLE001
                 out["variantes"][suf] = {"error": str(e)[:80]}
     da = E.sin_atipicos(d1)
@@ -140,14 +142,23 @@ def clasificar_r1(est: dict, tam: float) -> dict:
     p_i7 = K.p_corr(r["p_t"], tam)
     holm = K.holm_familia({"E6-R1": p_i7})
     vs = [{"coef": v["coef"], "ic95": v["ic95"], "comparable": True} for v in var.values() if "coef" in v]
-    b4 = [est["sin_atipicos"]] + [var[s] for s in ("v1", "v3") if s in var and "coef" in var[s]]
+    # K37: las tres B4 con nombre; una B4 sin estimación (variante NO ESTIMABLE o sin datos) entra como no realizable (prueba débil)
+    b4 = [{"coef": est["sin_atipicos"]["coef"], "ic95": est["sin_atipicos"]["ic95"], "nombre": "sin atípicos"}]
+    for s, nombre in (("v1", "vivienda unifamiliar"), ("v3", "sin València ciudad")):
+        v = var.get(s) or {}
+        b4.append({"coef": v.get("coef", np.nan), "ic95": v.get("ic95", (np.nan, np.nan)), "nombre": nombre})
     from e1_resultados import robustez
     rob = robustez(r["coef"], r["ic95"], vs, b4)
+    # K37: la potencia de Roth no superada es un tope SUGESTIVO (adenda 1.2, I3), no una prueba débil
+    roth = bool(pre["sesgo_post"] < E.DELTA_R1) if np.isfinite(pre["sesgo_post"]) else None
+    topes = [] if roth is not False else ["tope SUGESTIVO por la potencia de Roth: el sesgo implicado por la pendiente detectable supera |referencia|/2 = 0,031 (adenda 1.2, I3)"]
     info = {"estimable": True, "coprincipal": False, "p_holm": holm["E6-R1"], "coef": r["coef"], "tost": K.tost(r["coef"], r["se"], E.DELTA_R1, r["G"] - 1), "pretend_p": pre["p"],
-            "roth_ok": bool(pre["sesgo_post"] < E.DELTA_R1) if np.isfinite(pre["sesgo_post"]) else None,
+            "roth_ok": None, "roth_superado": roth, "b4": b4,
+            "texto_cambio_signo": "cambio de signo en una prueba B4 (" + ", ".join(rob["b4_cambio_signo"]) + ")",
             "placebo_fecha": {"p": pf["p"], "coef": pf["coef"], "mismo_signo": bool(pf["coef"] * r["coef"] > 0)}, "placebo_resultado": "no disponible", "robustez": rob,
-            "inferencia_banda": K.banda_mc(tam), "topes": [], "nulo_sin_sugestivo": True,
-            "debiles_extra": [] if 0.04 <= tam <= 0.06 else ["inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: %.3f)" % tam]}
+            "inferencia_banda": K.banda_mc(tam), "topes": topes, "nulo_sin_sugestivo": True,
+            "debiles_extra": ([] if 0.04 <= tam <= 0.06 else ["inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: %.3f)" % tam])
+            + (["prueba B4 no realizable: " + ", ".join(rob["b4_no_realizables"])] if rob["b4_no_realizables"] else [])}     # K37: B4 no realizable = prueba débil
     cl = K.clasificar(info)
     cl["info"] = info
     cl["p_i7"], cl["p_holm"], cl["tam"] = p_i7, holm["E6-R1"], tam

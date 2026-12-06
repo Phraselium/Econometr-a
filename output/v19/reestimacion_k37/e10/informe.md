@@ -5,7 +5,7 @@
 ## Lectura
 
 - **E10-X1** NO ESTIMABLE (tres cortes de titularidad; tarea del autor: puntos 9, 10, 7 y 6).
-- **E10-A1** (1817 municipios no sellados, 38 provincias): coeficiente 1.166 % del alquiler por m² por punto de viviendas de grandes tenedores (IC95 t [0.225; 2.108]; p Webb 0.014; Conley 10 km 0.269).
+- **E10-A1** (1817 municipios no sellados en v6 (V15 y V16 abiertos, V19 K37), 38 provincias): coeficiente 1.166 % del alquiler por m² por punto de viviendas de grandes tenedores (IC95 t [0.225; 2.108]; p Webb 0.014; Conley 10 km 0.269).
 - **E10-A1-d** (variación 2019-2024, 1607 municipios): 0.172 (IC95 t [-0.261; 0.604]; p Webb 0.470).
 - **ASOCIACIÓN** (tope): sin variación exógena y con el orden temporal invertido. El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio). V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica.
 
@@ -102,14 +102,14 @@
  },
  "conley_10km": {
   "E10-A1": {
-   "se_conley": 0.002692004486179645,
-   "t": 4.332681049417372,
+   "se_conley": 0.002692004486179565,
+   "t": 4.332681049417502,
    "vecinos_medios_en_el_corte": 4.7352779306549255,
    "var_positiva": true
   },
   "E10-A1-d": {
-   "se_conley": 0.001407852201570167,
-   "t": 1.2184308172051859,
+   "se_conley": 0.0014078522015701818,
+   "t": 1.2184308172051739,
    "vecinos_medios_en_el_corte": 4.738021157436217,
    "var_positiva": true
   }

@@ -3,24 +3,24 @@ E10-prereg,E10-X1,Réplica de McCarthy (Irlanda) con entrada de grandes tenedore
 E10-prereg,E10-A1,"MCO: ln_alq_2024 ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"principal; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.016; σ de y tras efectos (ya visto); N=1817; G=38"
 E10,E10-A1,ln_alq_2024 ~ pct10,2019,2024,1817,,,,,0.0116635968222171,0.013701370137013702,G=38; Webb B=9999; Conley 10 km se=0.0027
 E10-prereg,E10-A1-d,"MCO: d_ln_alq ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"principal; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.006; σ de y tras efectos (ya visto); N=1607; G=38"
-E10,E10-A1-d,d_ln_alq ~ pct10,2019,2024,1607,,,,,0.0017153705084632586,0.47024702470247026,G=38; Webb B=9999; Conley 10 km se=0.0014
+E10,E10-A1-d,d_ln_alq ~ pct10,2019,2024,1607,,,,,0.0017153705084632597,0.47024702470247026,G=38; Webb B=9999; Conley 10 km se=0.0014
 E10-prereg,E10-A1-v1,"MCO: ln_alq_2024 ~ pctpj + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.020; σ de y tras efectos (ya visto); N=1817; G=38"
-E10,E10-A1-v1,ln_alq_2024 ~ pctpj,2019,2024,1817,,,,,0.027191812702476694,0.0,G=38; Webb B=9999; Conley 10 km se=0.0024
+E10,E10-A1-v1,ln_alq_2024 ~ pctpj,2019,2024,1817,,,,,0.0271918127024767,0.0,G=38; Webb B=9999; Conley 10 km se=0.0024
 E10-prereg,E10-A1-v2,"MCO: ln_alq_2024 ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.016; σ de y tras efectos (ya visto); N=1816; G=38"
-E10,E10-A1-v2,ln_alq_2024 ~ pct10,2019,2024,1816,,,,,0.011679214522917898,0.014301430143014302,G=38; Webb B=9999; Conley 10 km se=0.0027
+E10,E10-A1-v2,ln_alq_2024 ~ pct10,2019,2024,1816,,,,,0.011679214522917892,0.014301430143014302,G=38; Webb B=9999; Conley 10 km se=0.0027
 E10-prereg,E10-A1-v3,"MCO: ln_alq_2024 ~ pct10 + — + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.019; σ de y tras efectos (ya visto); N=1817; G=38"
-E10,E10-A1-v3,ln_alq_2024 ~ pct10,2019,2024,1817,,,,,0.021173928994273776,0.0,G=38; Webb B=9999; Conley 10 km se=0.0032
+E10,E10-A1-v3,ln_alq_2024 ~ pct10,2019,2024,1817,,,,,0.02117392899427378,0.0,G=38; Webb B=9999; Conley 10 km se=0.0032
 E10-prereg,E10-A1-v4,"MCO: ln_alq_2024 ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.021; σ de y tras efectos (ya visto); N=534; G=38"
-E10,E10-A1-v4,ln_alq_2024 ~ pct10,2019,2024,534,,,,,-0.0013526519741847724,0.8583858385838584,G=38; Webb B=9999; Conley 10 km se=0.0047
+E10,E10-A1-v4,ln_alq_2024 ~ pct10,2019,2024,534,,,,,-0.0013526519741848054,0.8583858385838584,G=38; Webb B=9999; Conley 10 km se=0.0047
 E10-prereg,E10-A1-vF,"MCO: ln_alq_2024 ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"holgura; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.017; σ de y tras efectos (ya visto); N=1698; G=36"
-E10,E10-A1-vF,ln_alq_2024 ~ pct10,2019,2024,1698,,,,,0.012783331650514713,0.006100610061006101,G=36; Webb B=9999; Conley 10 km se=0.0027
+E10,E10-A1-vF,ln_alq_2024 ~ pct10,2019,2024,1698,,,,,0.012783331650514722,0.006100610061006101,G=36; Webb B=9999; Conley 10 km se=0.0027
 E10-prereg,E10-A1-d-v1,"MCO: d_ln_alq ~ pctpj + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.006; σ de y tras efectos (ya visto); N=1607; G=38"
-E10,E10-A1-d-v1,d_ln_alq ~ pctpj,2019,2024,1607,,,,,0.004752822480732011,0.0067006700670067,G=38; Webb B=9999; Conley 10 km se=0.0011
+E10,E10-A1-d-v1,d_ln_alq ~ pctpj,2019,2024,1607,,,,,0.004752822480732012,0.0067006700670067,G=38; Webb B=9999; Conley 10 km se=0.0011
 E10-prereg,E10-A1-d-v2,"MCO: d_ln_alq ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.006; σ de y tras efectos (ya visto); N=1606; G=38"
-E10,E10-A1-d-v2,d_ln_alq ~ pct10,2019,2024,1606,,,,,0.001729920657152546,0.47224722472247227,G=38; Webb B=9999; Conley 10 km se=0.0014
+E10,E10-A1-d-v2,d_ln_alq ~ pct10,2019,2024,1606,,,,,0.0017299206571525457,0.47224722472247227,G=38; Webb B=9999; Conley 10 km se=0.0014
 E10-prereg,E10-A1-d-v3,"MCO: d_ln_alq ~ pct10 + — + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.005; σ de y tras efectos (ya visto); N=1607; G=38"
-E10,E10-A1-d-v3,d_ln_alq ~ pct10,2019,2024,1607,,,,,0.0007333702943752729,0.7225722572257226,G=38; Webb B=9999; Conley 10 km se=0.0013
+E10,E10-A1-d-v3,d_ln_alq ~ pct10,2019,2024,1607,,,,,0.0007333702943752741,0.7225722572257226,G=38; Webb B=9999; Conley 10 km se=0.0013
 E10-prereg,E10-A1-d-v4,"MCO: d_ln_alq ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"variante; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.005; σ de y tras efectos (ya visto); N=533; G=38"
-E10,E10-A1-d-v4,d_ln_alq ~ pct10,2019,2024,533,,,,,0.000871015476899349,0.598959895989599,G=38; Webb B=9999; Conley 10 km se=0.0013
+E10,E10-A1-d-v4,d_ln_alq ~ pct10,2019,2024,533,,,,,0.0008710154768993451,0.598959895989599,G=38; Webb B=9999; Conley 10 km se=0.0013
 E10-prereg,E10-A1-d-vF,"MCO: d_ln_alq ~ pct10 + ln_renta+ln_pob + FE provincia; cluster provincia (Webb), Conley 10 km",2019,2024,0,,,,,,,"holgura; sin referencia ni δ (Anexo B): el MDE se publica como diagnóstico, sin umbral; MDE=0.007; σ de y tras efectos (ya visto); N=1488; G=36"
 E10,E10-A1-d-vF,d_ln_alq ~ pct10,2019,2024,1488,,,,,0.0017843134476391998,0.47224722472247227,G=36; Webb B=9999; Conley 10 km se=0.0015

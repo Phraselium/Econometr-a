@@ -7,7 +7,7 @@
   "max": 0.008267,
   "unidad": "log por pp de densidad HUT (por 100 viviendas)",
   "periodo": "2011-2019",
-  "cobertura": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+  "cobertura": "1068 de las 1.068 secciones de Barcelona (bloques de V15 y V16 abiertos para los modelos, V19 K37), en 73 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
   "fuentes": [
    "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
    "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
@@ -26,7 +26,7 @@
   "max": 0.047013,
   "unidad": "log (diferencia entre radio y anillo, posterior frente a 2013)",
   "periodo": "2011-2019",
-  "cobertura": "25 secciones en el radio y 70 en el anillo, no selladas; el anillo conserva 55 de 70 secciones",
+  "cobertura": "25 secciones en el radio y 70 en el anillo, no selladas; el anillo conserva 70 de 70 secciones",
   "fuentes": [
    "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
    "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
@@ -73,7 +73,7 @@
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "Coeficiente de la densidad HUT (licencias por 100 viviendas del Censo 2021) con efectos fijos de sección y de año y tendencias lineales por barrio, sin controles variables en el tiempo (adenda R-27); CR1 con t(71) por barrio (p 0.1494; Webb 9.999: 0.1401); p corregido por el tamaño del Monte Carlo de este diseño (0.052) y tras Holm: 0.4719. Estimabilidad: barrios con cambio >= 10 % del stock HUT 2018-2024: 26 (mínimo 20); MDE80 0.0017 frente a 0,038. Placebo de adelanto (HUT en t+1 con la de t): p = 0.668. Referencia de Segú (2018), 0,038 por pp (NO VERIFICADA): razón 0.02, etiqueta no coherente (no interviene en la clase). Tope SUGESTIVO de la especificación. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. E1-R1 no tiene réplica ciega: su clase es provisional hasta I8."
+  "nota": "Coeficiente de la densidad HUT (licencias por 100 viviendas del Censo 2021) con efectos fijos de sección y de año y tendencias lineales por barrio, sin controles variables en el tiempo (adenda R-27); CR1 con t(71) por barrio (p 0.1494; Webb 9.999: 0.1401); p corregido por el tamaño del Monte Carlo de este diseño (0.052) y tras Holm: 0.4719. Estimabilidad: barrios con cambio >= 10 % del stock HUT 2018-2024: 26 (mínimo 20); MDE80 0.0017 frente a 0,038. Placebo de adelanto (HUT en t+1 con la de t): p = 0.668. Referencia de Segú (2018), 0,038 por pp (NO VERIFICADA): razón 0.02, etiqueta no coherente (no interviene en la clase). Tope SUGESTIVO de la especificación. Lectura: coeficiente acotado entre −0,019 y +0,019 por pp (TOST: IC90 -0.00009; 0.00134); clase ASOCIACIÓN por el cambio de signo en la prueba B4 de vivienda unifamiliar. E1-R1 no tiene réplica ciega: su clase es provisional hasta I8."
  },
  {
   "id": "V18-E1-R2",
@@ -83,7 +83,7 @@
   "max": null,
   "unidad": "F efectivo (MOP)",
   "periodo": "2018-2024",
-  "cobertura": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+  "cobertura": "1068 de las 1.068 secciones de Barcelona (bloques de V15 y V16 abiertos para los modelos, V19 K37), en 73 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
   "fuentes": [
    "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
    "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",

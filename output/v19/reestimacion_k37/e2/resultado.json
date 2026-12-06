@@ -2,7 +2,7 @@
  "rama": "v18/estimacion/e2",
  "pregunta": "¿Se asocian la Ley 11/2020 (topes al alquiler en Cataluña) y las zonas tensionadas de 2024 con la renta y el número de contratos nuevos de alquiler?",
  "capa": "C4",
- "datos": "Incasòl trimestral 2019T1-2026T1 y anual 2007-2025 por municipio; lista de la Ley 11/2020; sepe, padrón e idescat como controles; sin unidades selladas (v6, V15, V16)",
+ "datos": "Incasòl trimestral 2019T1-2026T1 y anual 2007-2025 por municipio; lista de la Ley 11/2020; sepe, padrón e idescat como controles; sin unidades selladas de v6 (V15 y V16 abiertos, V19 K37)",
  "N": {
   "E2-R1": 171,
   "E2-R1c": 241

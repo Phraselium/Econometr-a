@@ -59,11 +59,46 @@ def filas_estimadas(fila, est: dict, dec: dict, cuentas: dict) -> None:
     for suf, dim, desc, _ in O.VARIANTES_R1:
         tr, co, txt = _resumen_cuentas(cuentas[f"E6-R1-{suf}"])
         v = var.get(suf)
-        if v is None or "coef" not in v:
+        if v is not None and "no_estimable" in v:      # K37: coeficiente no finito
+            fila(f"E6-R1-{suf}", "variante", f"NO ESTIMABLE ({v['no_estimable']} con {tr} tratadas y {co} controles)", f"[{dim}] {desc}", tratadas=tr, controles=co, clase="NO ESTIMABLE",
+                 nota=f"recuento de pilas (tratadas/controles): {txt}")
+        elif v is None or "coef" not in v:
             fila(f"E6-R1-{suf}", "variante", f"no estimada ({v['error'] if v else 'sin tratadas o sin controles'})", f"[{dim}] {desc}", tratadas=tr, controles=co, clase="", nota=f"recuento de pilas (tratadas/controles): {txt}")
         else:
             fila(f"E6-R1-{suf}", "variante", "estimada", f"[{dim}] {desc}", tratadas=v["n_tratadas"], controles=v["n_controles"], G=v["G"], clase="", n_obs=v["n"], coef=v["coef"], se=v["se"],
                  ic95_lo=v["ic95"][0], ic95_hi=v["ic95"][1], p_cr1=v["p_t"], q_by=qs[suf], nota=f"recuento de pilas (tratadas/controles): {txt}")
+
+
+ETIQUETA_I = (("Roth", "I3"), ("pretendencias", "I3"), ("placebo", "I4"), ("B4", "I5"), ("variantes", "I5"), ("robustez", "I5"))
+
+
+def lectura_r1(est: dict) -> str:
+    """K37: lectura del hecho de E6-R1 a partir de p, IC95 y las razones de la clase (no un texto fijo)."""
+    r, cl = est["r"], est["clase"]
+    if cl["p_holm"] >= 0.05 and r["ic95"][0] <= 0 <= r["ic95"][1]:
+        rel = f"sin relación detectable (p tras Holm {f(cl['p_holm'], 3)}; el IC95 incluye el cero)"
+    else:
+        rel = f"relación estimada de {f(r['coef'])} (p tras Holm {f(cl['p_holm'], 3)})"
+    if cl["decisivos"]:
+        por = "por " + "; ".join(cl["decisivos"])
+    else:
+        fallos = cl["debiles"] + cl["topes"]
+        ies = sorted({i for t in fallos for k, i in ETIQUETA_I if k in t})
+        por = (f"porque el diseño no supera {', '.join(ies) or 'I1-I5'} ({'; '.join(fallos)})" + (" (K7)" if cl["clase"] == "ASOCIACIÓN" else "")) if fallos else "con I1-I5 superados"
+    return f"Lectura: {rel}; clase {cl['clase']} {por}."
+
+
+def texto_b4(est: dict, cuentas: dict) -> str:
+    """K37: cada prueba B4 de E6-R1 con su coeficiente, o «no realizable» con el motivo (no un sí/no de cambio de signo)."""
+    r, partes = est["r"], []
+    for b in est["clase"]["info"]["b4"]:
+        if np.isfinite(b["coef"]):
+            partes.append(f"{b['nombre']} {f(b['coef'])} ({'mismo signo' if b['coef'] * r['coef'] > 0 else 'CAMBIO DE SIGNO'})")
+        else:
+            suf = {"vivienda unifamiliar": "v1", "sin València ciudad": "v3"}.get(b["nombre"])
+            tr, co, _ = _resumen_cuentas(cuentas[f"E6-R1-{suf}"]) if suf else (None, None, None)
+            partes.append(f"{b['nombre']}: no realizable" + (f" (coeficiente no finito con {tr} tratadas y {co} controles; prueba débil)" if suf else " (prueba débil)"))
+    return "; ".join(partes)
 
 
 def hecho_estimado(est: dict, dec: dict, cob: str) -> dict:
@@ -72,7 +107,7 @@ def hecho_estimado(est: dict, dec: dict, cob: str) -> dict:
             f"media de k = 0..3 (k = 0 es T+1). CR1 con t({r['G'] - 1}) por sección del edificio: p {f(r['p_t'], 4)} (Webb 9.999: {f(r['p_webb'], 4)}); p corregido por el tamaño del Monte Carlo ({f(cl['tam'], 3)}) y tras Holm "
             f"(familia E6 con un contraste estimado): {f(cl['p_holm'], 4)}. Estimabilidad: {dec['n_tr']} tratadas y {dec['n_co']} de control, MDE80 {f(dec['mde']['mde80'], 4)} frente a 0,062. "
             f"Pretendencias (k = −4..−1): p = {f(ev['pretend']['p'], 3)}; placebo de fecha (T falso 3 años antes): p = {f(pf['p'], 3)}. Referencia de Asquith et al. («cerca frente a cerca», −0,062, año DISCREPANTE): "
-            f"razón {f(r['razon_ref'], 2)}, etiqueta {'coherente' if r['coherente_ref'] else 'no coherente'} (no interviene en la clase). Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. {I8_EST}.")
+            f"razón {f(r['razon_ref'], 2)}, etiqueta {'coherente' if r['coherente_ref'] else 'no coherente'} (no interviene en la clase). {lectura_r1(est)} {I8_EST}.")
     return K.hecho("V18-E6-R1", "Coeficiente medio (k = 0..3) de un edificio de 20 viviendas o más terminado en 2015-2018 sobre el log del alquiler mediano SERPAVI de las secciones contiguas, provincia de València",
                    r["coef"], r["ic95"][0], r["ic95"][1], "log", "2011-2024", cob, FUENTES, cl["clase"], nota)
 
@@ -93,7 +128,7 @@ def actualizar_resultado(res: dict, est: dict, dec: dict) -> None:
     res["notas"] = res["notas"].replace(I8, I8_EST)
 
 
-def textos_estimada(est: dict, dec: dict) -> dict:
+def textos_estimada(est: dict, dec: dict, cuentas: dict) -> dict:
     r, cl, ev, pf, mde = est["r"], est["clase"], est["ev"], est["placebo_fecha"], dec["mde"]
     pre, rb, tost = ev["pretend"], cl["info"]["robustez"], cl["info"]["tost"]
     evt = pd.DataFrame({"k": ev["ev"]["anios"], "coef": [f(x) for x in ev["ev"]["b"]], "ee": [f(x) for x in np.sqrt(np.diag(ev["ev"]["V"]))]})
@@ -121,7 +156,7 @@ Estudio de eventos (referencia k = −5):
 
 {md(evt)}
 
-- Adelantos k = −4..−1 (contraste conjunto): p = {f(pre['p'], 3)}. Pendiente previa detectable al 80 % (Roth): {f(pre['pendiente_detectable'], 4)}; sesgo implicado en k = 0..3: {f(pre['sesgo_post'], 4)} frente a |referencia|/2 = 0,031: {'superado' if cl['info']['roth_ok'] else 'no superado (prueba débil)'}.
+- Adelantos k = −4..−1 (contraste conjunto): p = {f(pre['p'], 3)}. Pendiente previa detectable al 80 % (Roth): {f(pre['pendiente_detectable'], 4)}; sesgo implicado en k = 0..3: {f(pre['sesgo_post'], 4)} frente a |referencia|/2 = 0,031: {'superado' if cl['info']['roth_superado'] else 'no superado (tope SUGESTIVO, adenda 1.2 I3)'}.
 - Placebo de fecha (T falso 3 años antes, solo periodo previo): {f(pf['coef'])}, p = {f(pf['p'], 3)}.
 - Honest DiD (re-referenciado a k = −1; informativo, como en E1):
 
@@ -130,7 +165,7 @@ Estudio de eventos (referencia k = −5):
 - Placebo de resultado (población de 65 años o más por sección): sin dato en el repositorio (desviación C5); cuenta como prueba débil.
 - Sin atípicos (1 % extremo de la variación del resultado por unidad × pila): {f(sa['coef'])} (IC95 {f(sa['ic95'][0])}; {f(sa['ic95'][1])}).
 - Equivalencia (TOST, δ = 0,031): IC90 ({f(tost['ic90'][0])}; {f(tost['ic90'][1])}), {'dentro' if tost['equivalente'] else 'no dentro'} de ±0,031.
-- Robustez (I5): variantes con el mismo signo {f(rb['frac_mismo_signo'], 2)} de {rb['n_variantes']}; IC95 solapados {rb['solape_ic']}; cambio de signo en una prueba B4 (sin València ciudad, vivienda unifamiliar, sin atípicos): {rb['cambio_signo']}.
+- Robustez (I5): variantes con el mismo signo {f(rb['frac_mismo_signo'], 2)} de {rb['n_variantes']}; IC95 de variantes y B4 hechas solapados con el principal: {rb['solape_ic']}. Pruebas B4: {texto_b4(est, cuentas)}.
 
 Variantes enumeradas (anexo A):
 
@@ -145,6 +180,9 @@ def escribir(OUT: Path, B: dict, secs: pd.DataFrame, c1: dict, d1: pd.DataFrame,
     mde, mde10 = dec["mde"], dec["mde_10k"]
     umbral = dec["umbral"]
     n_sec, n_tot = secs.attrs["n_tras_sellado"], secs.attrs["n_total"]
+    ex = secs.attrs["exclusiones"]      # K37: exclusiones calculadas
+    txt_excl = (f"quedan {n_sec} tras excluir los bloques sellados de V15 y V16 ({ex['vlc_fuera']} de las {ex['vlc_total']} secciones de València ciudad y los {ex['municipios_fuera']} municipios sellados de la provincia)"
+                if ex["vlc_fuera"] or ex["municipios_fuera"] else f"quedan {n_sec}: los bloques de V15 y V16 están abiertos para los modelos (V19 K37)")
     q = B["edif"]
     # ---------------------------------------------------------------- tabla.csv y mde.csv
     filas = []
@@ -224,7 +262,7 @@ def escribir(OUT: Path, B: dict, secs: pd.DataFrame, c1: dict, d1: pd.DataFrame,
     var = pd.DataFrame([{"id": k, "tratadas": _resumen_cuentas(v)[0], "controles": _resumen_cuentas(v)[1], "por pila (tratadas/controles)": _resumen_cuentas(v)[2]} for k, v in cuentas.items()])
     mde_t = pd.DataFrame([{"id": "E6-R1", "tratadas": dec["n_tr"], "controles": dec["n_co"], "clusters": mde["G"], "MDE80 (R = 2.000)": f(mde["mde80"], 4), "nominal": f(mde["mde80_nominal"], 4),
                            "corregido por tamaño": f(mde["mde80_corregido_tamano"], 4), "R = 10.000": f(mde10["mde80"], 4), "umbral": f(umbral, 3), "decisión": "estimable" if dec["ok"] else "NO ESTIMABLE"}])
-    t6 = textos_estimada(est, dec) if est is not None else {
+    t6 = textos_estimada(est, dec, cuentas) if est is not None else {
         "ninguna": f"""- **Ninguna especificación de E6 supera la estimabilidad previa (adenda 1.3)**; no se estima ningún coeficiente y no hay cifra de efecto que difundir. Se publican los recuentos, el MDE y lo que falta.""",
         "r1": f"""- **E6-R1** (cohortes 2015-2018, secciones contiguas sin la propia, edificios de 20 viviendas o más): {dec['n_tr']} secciones tratadas y {dec['n_co']} de control (mínimo 30 y 30: se cumple), pero **MDE80 = {f(mde['mde80'], 4)}** frente al umbral 0,062 (|−0,062| de Asquith, Mast y Reed, «cerca frente a cerca», año de la ficha DISCREPANTE). Supera el umbral por {f(mde['mde80'] - umbral, 4)} (una diferencia de unas dos milésimas del umbral) y se mantiene con R = 10.000 (MDE80 {f(mde10['mde80'], 4)}); con el valor crítico nominal en lugar del corregido por tamaño sería {f(mde['mde80_nominal'], 4)}. La regla de la adenda es «MDE ≤ referencia» con R = 2.000 y el valor crítico corregido por tamaño cuando el tamaño se aparta del 5 %: aquí el tamaño nominal del CR1 es {f(mde['tamano_nominal'], 3)}. Se aplica la regla, no el matiz: NO ESTIMABLE por variación.""",
         "sin_est": f"""- Sin estimación del resultado no hay clase que pueda ser IDENTIFICADO ni contradicción con lo publicado (parada G no activada).""",
@@ -244,7 +282,7 @@ Código: `src/v18/estimacion/e6_obra_nueva.py` (+ `e6_datos.py`, `e6_diseno.py`,
 {t6['sin_est']}
 
 ## 2. Datos y sellado
-- **Secciones.** {n_tot} secciones INE de la provincia de València; quedan {n_sec} tras excluir los bloques sellados de V15 y V16 (166 de las 588 secciones de València ciudad y los 101 municipios sellados de la provincia). La provincia 46 no está sellada en v6.
+- **Secciones.** {n_tot} secciones INE de la provincia de València; {txt_excl}. La provincia 46 no está sellada en v6.
 - **Edificios.** Microdatos del Catastro (INSPIRE, 92 municipios de la provincia, descarga de 2026-08-21; microdatos no versionados, agregados en data/raw/v11/catastro_inspire): {len(q)} edificios residenciales con año de construcción en 2011-2024 y en secciones no selladas. Cada edificio se asigna a la sección INE 2025 que contiene su centro; el año es el fin de obra del Catastro y mide solo edificios que siguen en pie.
 - **Sellado y exposición.** La exposición a edificios de secciones selladas no es observable: se excluyen las unidades con alguna sección contigua sellada ({c1['contaminadas']} de {n_sec}). Las pilas usan solo edificios de secciones no selladas.
 - **SERPAVI** (VC, €/m²): {int(B['sp']['VC'].notna().any(axis=1).sum())} secciones de la provincia no selladas con algún año; todas las lecturas con `sellado.filtrar` (tope 2024).

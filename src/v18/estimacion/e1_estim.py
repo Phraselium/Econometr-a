@@ -123,17 +123,17 @@ def r1_diagnosticos(P: pd.DataFrame, r: dict, rng) -> dict:
     """Pruebas B4 de R1: placebo de adelanto (HUT en t+1), sin extremos (exposición y resultado), medida del resultado (€/mes, VU), Moran de los residuos."""
     d = r["_d"]
     out = {}
-    dd = d.sort_values(["cod_seccion", "anio"]).copy()
-    dd["hut_lead"] = dd.groupby("cod_seccion").hut.shift(-1)
-    # el adelanto en 2024 es HUT de 2025 (ventana de estimación hasta 2024): se pierde ese año
-    dl = dd.dropna(subset=["hut_lead"]).copy()
+    # K37: adelanto por año + 1 con un merge por (sección, año), no con shift (un hueco en la serie de una sección emparejaría años no consecutivos).
+    # El adelanto en 2024 es la HUT de 2025 (fuera de la ventana de estimación hasta 2024): se pierde ese año
+    hut = P[P.anio.isin(VENTANA_R)][["cod_seccion", "anio", "hut"]].dropna().drop_duplicates(["cod_seccion", "anio"])
+    lead = hut.assign(anio=hut.anio - 1).rename(columns={"hut": "hut_lead"})
+    dl = d.merge(lead, on=["cod_seccion", "anio"], how="inner").sort_values(["cod_seccion", "anio"]).reset_index(drop=True)
     dl["u"], dl["t"] = pd.factorize(dl.cod_seccion)[0], pd.factorize(dl.anio)[0]
     ex = np.hstack([N.tendencias(dl.barrio, dl.anio), dl[["hut"]].values])
     pl = N.ajustar(dl, "y", "hut_lead", extra=ex)
     out["placebo_adelanto"] = {"coef": pl["coef"], "se": pl["se"], "p": pl["p_t"], "n": pl["n"], "mismo_signo": bool(pl["coef"] * r["coef"] > 0)}
     # medida alternativa del resultado: €/mes (VC) y vivienda unifamiliar (VU)
     for nombre, col in (("y_mes", "y_mes"), ("y_vu", "y_vu")):
-        s = P.dropna(subset=[col, "hut"]) if False else None
         dm = muestra(P, VENTANA_R, [col, "hut"])
         rr = N.ajustar(dm.rename(columns={col: "yy"}), "yy", "hut", extra=extra_trend(dm, "lineal"))
         out[f"medida_{nombre}"] = {"coef": rr["coef"], "ic95": rr["ic_t"], "p": rr["p_t"], "n": rr["n"], "mismo_signo": bool(rr["coef"] * r["coef"] > 0)}
@@ -380,7 +380,7 @@ def sf_geometria() -> dict:
     x, y = c.x.values, c.y.values
     tx, ty = D.proyectar([D.TEMPLO["sagrada_familia"][0]], [D.TEMPLO["sagrada_familia"][1]], 25831)
     g["dist_sf"] = np.sqrt((x - tx[0]) ** 2 + (y - ty[0]) ** 2) / 1000.0
-    g["sellada"] = g.cod_distrito.isin(set(D.SELLADAS_BCN))
+    g["sellada"] = D.sellado.mascara_v15_v16(g.cod_seccion.astype(str), "seccion").values     # K37: la máscara (vacía con los bloques abiertos), no la lista fija de distritos
     return g.drop(columns="geometry")
 
 

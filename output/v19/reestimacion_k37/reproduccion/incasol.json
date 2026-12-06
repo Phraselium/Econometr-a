@@ -1,0 +1,37 @@
+{
+ "edicion_usada": {
+  "fecha_descarga": "2026-12-06",
+  "filas": 47541,
+  "edicion": "Socrata qww9-bvhh (rowsUpdatedAt 1793610041)",
+  "periodo": "('2007', 'gener-desembre')–('2026', 'gener-març')",
+  "sha256_manifiesto": "d2562dc890fb0f7c1b9d3733ccb7921c0830ed5f11873f4126e5bdfabeee26e5",
+  "sha256_fichero": "d2562dc890fb0f7c1b9d3733ccb7921c0830ed5f11873f4126e5bdfabeee26e5",
+  "notas": "filas=47541; periodos_nuevos_vs_v3=[('2026', 'abril-juny'), ('2026', 'gener-juny')]; columna posterior_prereg"
+ },
+ "edicion_v18": {
+  "fecha_descarga": "2026-10-14",
+  "filas": 46105,
+  "edicion": "Socrata qww9-bvhh (rowsUpdatedAt 1785409817)",
+  "sha256": "8a3931f8678d4da12b927954d42b878783ef808b82b606a8dc11d948d3fe829c",
+  "recuperable": false,
+  "nota": "Socrata solo sirve la edición vigente; el fichero de V18 no se versionó (Incasòl no es redistribuible)"
+ },
+ "recuento_2026T1_edicion_usada": {
+  "K37 (bloques de V15 y V16 abiertos)": {
+   "municipios_catalanes_con_dato_2026T1": 36,
+   "referencia_2025T4": 320,
+   "referencia_2024T1": 343,
+   "panel_E2_A1_municipios": 28,
+   "panel_E2_A1_tratados": 26,
+   "panel_E2_A1_nunca_tratados": 2
+  },
+  "V19_SIN_CORTE=1 (bloques fuera, como V18)": {
+   "municipios_catalanes_con_dato_2026T1": 29,
+   "referencia_2025T4": 260,
+   "referencia_2024T1": 283,
+   "panel_E2_A1_municipios": 21,
+   "panel_E2_A1_tratados": 20,
+   "panel_E2_A1_nunca_tratados": 1
+  }
+ }
+}

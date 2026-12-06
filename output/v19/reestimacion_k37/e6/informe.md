@@ -12,7 +12,7 @@ Código: `src/v18/estimacion/e6_obra_nueva.py` (+ `e6_datos.py`, `e6_diseno.py`,
 - E6-R1 está en otra unidad que la estimación propia designada (E6-R2) y no entra en B5 (adenda 1.9). Ninguna estimación IDENTIFICADO contradice lo publicado (parada G no activada).
 
 ## 2. Datos y sellado
-- **Secciones.** 1830 secciones INE de la provincia de València; quedan 1830 tras excluir los bloques sellados de V15 y V16 (166 de las 588 secciones de València ciudad y los 101 municipios sellados de la provincia). La provincia 46 no está sellada en v6.
+- **Secciones.** 1830 secciones INE de la provincia de València; quedan 1830: los bloques de V15 y V16 están abiertos para los modelos (V19 K37). La provincia 46 no está sellada en v6.
 - **Edificios.** Microdatos del Catastro (INSPIRE, 92 municipios de la provincia, descarga de 2026-08-21; microdatos no versionados, agregados en data/raw/v11/catastro_inspire): 11798 edificios residenciales con año de construcción en 2011-2024 y en secciones no selladas. Cada edificio se asigna a la sección INE 2025 que contiene su centro; el año es el fin de obra del Catastro y mide solo edificios que siguen en pie.
 - **Sellado y exposición.** La exposición a edificios de secciones selladas no es observable: se excluyen las unidades con alguna sección contigua sellada (0 de 1830). Las pilas usan solo edificios de secciones no selladas.
 - **SERPAVI** (VC, €/m²): 1606 secciones de la provincia no selladas con algún año; todas las lecturas con `sellado.filtrar` (tope 2024).
@@ -66,7 +66,7 @@ Estudio de eventos (referencia k = −5):
 | 2 | 0.0214 | 0.0275 |
 | 3 | 0.0053 | 0.0265 |
 
-- Adelantos k = −4..−1 (contraste conjunto): p = 0.218. Pendiente previa detectable al 80 % (Roth): 0.0146; sesgo implicado en k = 0..3: 0.0951 frente a |referencia|/2 = 0,031: no superado (prueba débil).
+- Adelantos k = −4..−1 (contraste conjunto): p = 0.218. Pendiente previa detectable al 80 % (Roth): 0.0146; sesgo implicado en k = 0..3: 0.0951 frente a |referencia|/2 = 0,031: no superado (tope SUGESTIVO, adenda 1.2 I3).
 - Placebo de fecha (T falso 3 años antes, solo periodo previo): 0.0054, p = 0.746.
 - Honest DiD (re-referenciado a k = −1; informativo, como en E1):
 
@@ -79,20 +79,20 @@ Estudio de eventos (referencia k = −5):
 - Placebo de resultado (población de 65 años o más por sección): sin dato en el repositorio (desviación C5); cuenta como prueba débil.
 - Sin atípicos (1 % extremo de la variación del resultado por unidad × pila): 0.0149 (IC95 -0.0294; 0.0591).
 - Equivalencia (TOST, δ = 0,031): IC90 (-0.0303; 0.0498), no dentro de ±0,031.
-- Robustez (I5): variantes con el mismo signo 0.80 de 5; IC95 solapados True; cambio de signo en una prueba B4 (sin València ciudad, vivienda unifamiliar, sin atípicos): False.
+- Robustez (I5): variantes con el mismo signo 0.80 de 5; IC95 de variantes y B4 hechas solapados con el principal: True. Pruebas B4: sin atípicos 0.0149 (mismo signo); vivienda unifamiliar: no realizable (coeficiente no finito con 4 tratadas y 8 controles; prueba débil); sin València ciudad 0.0086 (mismo signo).
 
 Variantes enumeradas (anexo A):
 
 | id | resultado | tratadas | controles | coef | IC95 | p CR1 |
 |---|---|---|---|---|---|---|
-| E6-R1-v1 | [M] SERPAVI de vivienda unifamiliar | 4 | 3 | — | (—; —) | — |
-| E6-R1-v2 | [E] fecha de evento = terminación − 2 | 65 | 55 | -0.0944 | (-0.1776; -0.0111) | 0.0273 |
-| E6-R1-v3 | [U] sin València ciudad | 39 | 50 | 0.0086 | (-0.0725; 0.0896) | 0.8310 |
-| E6-R1-v4 | [U] con la sección propia | 74 | 159 | 0.0153 | (-0.0331; 0.0638) | 0.5300 |
-| E6-R1-v5 | [C] cerca frente a lejos (contiguas de segundo orden) | 66 | 143 | 0.0152 | (-0.0147; 0.0451) | 0.3039 |
-| E6-R1-v6 | [U] umbral de 10 viviendas | 37 | 105 | 0.0036 | (-0.0590; 0.0663) | 0.9084 |
+| E6-R1-v1 | [M] SERPAVI de vivienda unifamiliar | — | — | — | — | — |
+| E6-R1-v2 | [E] fecha de evento = terminación − 2 | 65.0 | 55.0 | -0.0944 | (-0.1776; -0.0111) | 0.0273 |
+| E6-R1-v3 | [U] sin València ciudad | 39.0 | 50.0 | 0.0086 | (-0.0725; 0.0896) | 0.8310 |
+| E6-R1-v4 | [U] con la sección propia | 74.0 | 159.0 | 0.0153 | (-0.0331; 0.0638) | 0.5300 |
+| E6-R1-v5 | [C] cerca frente a lejos (contiguas de segundo orden) | 66.0 | 143.0 | 0.0152 | (-0.0143; 0.0447) | 0.2978 |
+| E6-R1-v6 | [U] umbral de 10 viviendas | 37.0 | 105.0 | 0.0036 | (-0.0590; 0.0663) | 0.9084 |
 
-**Clasificación E6-R1: ASOCIACIÓN.** Fallos decisivos: —. Pruebas débiles: potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|; placebo de resultado sin dato en el repositorio. Topes: —. E6-R1 no tiene réplica ciega: su clase es provisional hasta I8.
+**Clasificación E6-R1: ASOCIACIÓN.** Fallos decisivos: —. Pruebas débiles: prueba B4 no realizable: vivienda unifamiliar; placebo de resultado sin dato en el repositorio. Topes: tope SUGESTIVO por la potencia de Roth: el sesgo implicado por la pendiente detectable supera |referencia|/2 = 0,031 (adenda 1.2, I3). E6-R1 no tiene réplica ciega: su clase es provisional hasta I8.
 
 ## 5. E6-R2 (Mense, 2025): NO ESTIMABLE
 - la API de AEMET OpenData exige una clave personal (alta con correo electrónico del autor); la consulta sin clave, hecha el 2026-10-20 desde esta sesión, devuelve una respuesta vacía. Sin la lluvia de AEMET, E6-R2 es NO ESTIMABLE (plan 1.6, X1); no se sustituye por otra fuente (ERA5, Open-Meteo) sin orden expresa del autor.

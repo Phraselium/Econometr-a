@@ -316,6 +316,19 @@ def prueba_e(d: dict) -> tuple[list[dict], dict]:
 
 
 # --------------------------------------------------------------------------------------------- salidas
+def ic_cero(hi: float) -> str:
+    """K37: lectura del límite superior del IC95 (calculada, no fija)."""
+    if hi >= 0:
+        return "con IC95 que incluye el cero"
+    return "con IC95 que casi llega a cero" if hi > -0.005 else f"con IC95 que no llega a cero (límite superior {f(hi)})"
+
+
+def principal_r1c() -> dict:
+    """K37: controles y coeficiente de la E2-R1c principal, leídos de la tabla de E2 de esta misma pasada (no fijos)."""
+    t = pd.read_csv(OUT / "tabla.csv").set_index("id").loc["E2-R1c"]
+    return {"n": int(t["n_controles"]), "coef": f"{float(t['coef']):+.4f}".replace(".", ",")}
+
+
 def lectura(ia: dict, ib: dict, ic_: dict, id_: dict, ie: dict, filas: list[dict]) -> list[str]:
     t = {f_["id"]: f_ for f_ in filas}
     L = []
@@ -334,7 +347,7 @@ def lectura(ia: dict, ib: dict, ic_: dict, id_: dict, ie: dict, filas: list[dict
     b = [t[f"E2-R1-B6b-{i}"] for i in (1, 2, 3, 4)]
     L.append("(b) Covariables por trimestre: " + "; ".join(f"{x['id'][6:]} {x['coef']:+.4f} (IC95 {f(x['ic95_lo'])}; {f(x['ic95_hi'])}; p Webb {f(x['p_webb'])})" for x in b)
              + f"; principal {ib['coef']:+.4f}. HUT × trimestre deja el coeficiente en {b[0]['coef']:+.4f} (por debajo de −0,03); ln(población) × trimestre lo reduce a {b[1]['coef']:+.4f} "
-             f"({'no queda' if b[1]['coef'] >= -0.03 else 'queda'} por debajo de −0,03, criterio de la ronda), con IC95 que casi llega a cero.")
+             f"({'no queda' if b[1]['coef'] >= -0.03 else 'queda'} por debajo de −0,03, criterio de la ronda), {ic_cero(b[1]['ic95_hi'])}.")
     c = [t[f"E2-R1-B6c-{i}"] for i in (1, 2, 3)]
     pl = {i: ic_[f"B6c-{i}"] for i in (4, 5, 6)}
     L.append("(c) Controles emparejados: " + "; ".join(f"{x['id'][6:]} {x['coef']:+.4f} (p Webb {f(x['p_webb'])}; pretendencias p = {ic_[x['id'][6:]]['pretend_p']:.2f})" for x in c)
@@ -343,11 +356,12 @@ def lectura(ia: dict, ib: dict, ic_: dict, id_: dict, ie: dict, filas: list[dict
              "(lo que, si se revierte, sesgaría hacia un coeficiente más negativo); el emparejamiento por ese crecimiento no reduce el coeficiente.")
     L.append("(d) SDID: " + "; ".join(f"{k_} τ = {v['tau']:+.4f} (Conley-Taber p = {v['p_ct']:.3f}, mínimo posible 0,001; razón de variabilidad previa {v['razon_var']:.2f}, {v['interc']}; "
                                       f"donantes efectivos {v['n_ef']:.0f} de {v['n_co']}; DiD simple {v['did']:+.4f})" for k_, v in id_.items())
-             + ". Los pesos de unidad quedan casi uniformes (la regularización de ζ es fuerte con 49 tratados): SDID reproduce al DiD y no cambia la lectura; la dependencia del control (hallazgo 5) se aborda mejor con B6c.")
+             + f". Los pesos de unidad quedan casi uniformes (la regularización de ζ es fuerte con {t['E2-R1-B6d-1']['n_tratados']} tratados): SDID reproduce al DiD y no cambia la lectura; la dependencia del control (hallazgo 5) se aborda mejor con B6c.")
     if "E2-R1c-v1" in ie["res"]:
         r, r0 = ie["res"]["E2-R1c-v1"], ie["res"]["E2-R1c-v1-ref"]
+        r1c = principal_r1c()
         L.append(f"(e) E2-R1c-v1: {r['coef']:+.4f} (IC95 {f(r['ic_cr1'][0])}; {f(r['ic_cr1'][1])}; p Webb {f(r['p_webb'])}); en la misma muestra con la población como denominador {r0['coef']:+.4f} "
-                 f"(p Webb {f(r0['p_webb'])}); la R1c principal, con 156 controles, da +0,0173. Criterio de AD-E2 (caída ≥ 5 % con p < 0,05): {'se cumple' if r['cae5'] else 'no se cumple'}, pero el IC95 incluye caídas "
+                 f"(p Webb {f(r0['p_webb'])}); la R1c principal, con {r1c['n']} controles, da {r1c['coef']}. Criterio de AD-E2 (caída ≥ 5 % con p < 0,05): {'se cumple' if r['cae5'] else 'no se cumple'}, pero el IC95 incluye caídas "
                  f"mayores que 5 % (hasta {r['ic_cr1'][0]:+.3f}): no se descarta el desvío a la temporada o a no depositar la fianza. {ie['est']['nota']}.")
     else:
         L.append(f"(e) E2-R1c-v1: NO ESTIMABLE ({ie['est']['nota']}).")

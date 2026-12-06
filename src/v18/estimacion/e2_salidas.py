@@ -28,6 +28,20 @@ FRASE_K9 = ("Entre 2020T4 y 2022T1, la renta media de los contratos nuevos regis
             "registro y el mismo episodio. Clase V18: SUGESTIVO; capa del proyecto C4.")
 
 
+def sellado_textos() -> dict:
+    """K37: frases de cobertura según el estado de los bloques de V15 y V16 (abiertos para los modelos o no), calculadas con el manifiesto de sellado."""
+    abiertos = K.sellado.v15_v16_abiertos_modelos()
+    if abiertos:
+        return {"sin": "sin los municipios sellados en v6 (bloques de V15 y V16 abiertos para los modelos, V19 K37)", "datos": "sin unidades selladas de v6 (V15 y V16 abiertos, V19 K37)",
+                "cat": "Los bloques de V15 y V16 están abiertos para los modelos (V19 K37): no queda fuera ningún municipio catalán", "abiertos": True}
+    man = K.sellado.cargar()
+    mu = K.sellado._lista(man, "municipio", "v15") | K.sellado._lista(man, "municipio", "v16")
+    prov = {"08": "Barcelona", "25": "Lleida", "43": "Tarragona", "17": "Girona"}
+    n = {p: sum(m.zfill(5).startswith(p) for m in mu) for p in prov}
+    cat = f"Los bloques de V15 y V16 dejan fuera {sum(n.values())} municipios catalanes ({', '.join(f'{prov[p]} {n[p]}' for p in prov)}; adenda 1.5)"
+    return {"sin": "sin los municipios sellados en v6, V15 y V16", "datos": "sin unidades selladas (v6, V15, V16)", "cat": cat, "abiertos": False}
+
+
 def f(x, n=4):
     return "—" if x is None or (isinstance(x, float) and not np.isfinite(x)) else f"{x:.{n}f}"
 
@@ -50,8 +64,9 @@ def escribir(OUT: Path, d: dict, est: pd.DataFrame, tab: pd.DataFrame, diag: dic
 
     # ---------------------------------------------------------------- hechos
     H = []
+    ST = sellado_textos()     # K37: cobertura calculada
     cob_r1 = (f"{int(t.loc['E2-R1', 'n_tratados'])} municipios regulados por la Ley 11/2020 y {int(t.loc['E2-R1', 'n_controles'])} controles de Cataluña, "
-              "panel trimestral equilibrado 2019T1-2022T1 sin Barcelona ciudad; sin los municipios sellados en v6, V15 y V16")
+              f"panel trimestral equilibrado 2019T1-2022T1 sin Barcelona ciudad; {ST['sin']}")
     nota_r1 = (f"Coeficiente de Reg × Post con efectos fijos de municipio y de trimestre; inferencia de Webb por municipio (9.999 réplicas, p con valor crítico corregido "
                f"por el tamaño de Monte Carlo 0,071), p tras Holm {f(t.loc['E2-R1', 'p_holm'], 5)}. Razón con la referencia de Jofre-Monseny et al. (2023, −0,045): {f(razon, 2)} "
                f"(etiqueta coherente, razón en [1/3; 3]). Pretendencias p = {f(r1['evento']['p_pretend'], 3)}; reversión en 2022T2-2023T4: {f(r1['reversion']['coef_reversion'])}. "
@@ -84,8 +99,10 @@ def escribir(OUT: Path, d: dict, est: pd.DataFrame, tab: pd.DataFrame, diag: dic
                          "Sin resultado que difundir (la ampliación A1 estaba marcada provisional). Lo haría estimable: más trimestres posteriores a 2024 o más municipios nunca tratados."))
     H.append(K.hecho("V18-E2-A2", "Zonas tensionadas fuera de Cataluña (País Vasco, EMAL): recuento de municipios tratados con datos", float(ne.loc["E2-A2", "n_tratados"]), None, None,
                      "municipios", "2016T1-2025T4", ne.loc["E2-A2", "minimo_datos"], FUENTES + ["EMAL (Gobierno Vasco)"], "NO ESTIMABLE",
-                     "NO ESTIMABLE: no alcanza el mínimo de 10 municipios tratados no sellados con 3 trimestres posteriores por cohorte; Bizkaia y Gipuzkoa están sellados en su mayoría. "
-                     "Lo haría estimable: más trimestres de EMAL tras 2025 y los municipios sellados en la evaluación diferida."))
+                     "NO ESTIMABLE: no alcanza el mínimo de 10 municipios tratados no sellados con 3 trimestres posteriores por cohorte; "
+                     + (f"con los bloques de V15 y V16 abiertos (K37) hay {int(ne.loc['E2-A2', 'n_tratados'])} municipios tratados, pero las cohortes de 2025 y 2026 no tienen aún 3 trimestres posteriores. "
+                        "Lo haría estimable: más trimestres de EMAL tras 2025." if ST["abiertos"] else
+                        "Bizkaia y Gipuzkoa están sellados en su mayoría. Lo haría estimable: más trimestres de EMAL tras 2025 y los municipios sellados en la evaluación diferida.")))
     H.append(K.hecho("V18-E2-A3", "Desplazamiento a la venta: compraventas municipales por 1.000 habitantes, controles disponibles en la serie municipal de MIVAU", float(ne.loc["E2-A3", "n_controles"]),
                      None, None, "municipios de control", "2016-2022", ne.loc["E2-A3", "minimo_datos"], FUENTES + ["MIVAU (compraventas por municipio >25.000 habitantes)"], "NO ESTIMABLE",
                      "NO ESTIMABLE: la serie municipal de MIVAU solo trae municipios grandes y casi todos los catalanes están regulados (2 controles). Lo haría estimable: compraventas "
@@ -100,7 +117,7 @@ def escribir(OUT: Path, d: dict, est: pd.DataFrame, tab: pd.DataFrame, diag: dic
     est_d = {k: float(v) for k, v in t[t.estado == "estimada"].coef.dropna().items()}
     res = {
         "rama": "v18/estimacion/e2", "pregunta": "¿Se asocian la Ley 11/2020 (topes al alquiler en Cataluña) y las zonas tensionadas de 2024 con la renta y el número de contratos nuevos de alquiler?",
-        "capa": "C4", "datos": "Incasòl trimestral 2019T1-2026T1 y anual 2007-2025 por municipio; lista de la Ley 11/2020; sepe, padrón e idescat como controles; sin unidades selladas (v6, V15, V16)",
+        "capa": "C4", "datos": "Incasòl trimestral 2019T1-2026T1 y anual 2007-2025 por municipio; lista de la Ley 11/2020; sepe, padrón e idescat como controles; " + ST["datos"],
         "N": {"E2-R1": int(t.loc["E2-R1", "n_tratados"] + t.loc["E2-R1", "n_controles"]), "E2-R1c": int(t.loc["E2-R1c", "n_tratados"] + t.loc["E2-R1c", "n_controles"])},
         "metodo": "TWFE con efectos fijos de municipio y trimestre, CR1 y wild cluster bootstrap de Webb por municipio, aleatorización, Conley 10 km, estudio de eventos, Honest DiD (M̄ = 0 informativo), CS para la coprincipal V9-D1b",
         "estimacion": {"E2-R1": float(t.loc["E2-R1", "coef"]), "E2-R1c": float(t.loc["E2-R1c", "coef"]), "E2-P-D1b": float(t.loc["E2-P-D1b", "coef"]),
@@ -170,12 +187,12 @@ def escribir(OUT: Path, d: dict, est: pd.DataFrame, tab: pd.DataFrame, diag: dic
 - **E2-R1 (principal)**: coeficiente de Reg × Post sobre el log de la renta media de contratos nuevos = **{f(t.loc['E2-R1','coef'])}** (IC95 de Webb {f(t.loc['E2-R1','ic95_lo'])}; {f(t.loc['E2-R1','ic95_hi'])}; p tras Holm {f(t.loc['E2-R1','p_holm'], 5)}). Clase V18: **{cls['E2-R1']['clase']}**. Razón con la referencia (−0,045 de Jofre-Monseny et al., 2023): {f(razon, 2)}, etiqueta «coherente» (razón en [1/3; 3]; no interviene en la clase).
 - **E2-R1c (contratos por 1.000 habitantes)**: {f(t.loc['E2-R1c','coef'])} (IC95 {f(t.loc['E2-R1c','ic95_lo'])}; {f(t.loc['E2-R1c','ic95_hi'])}), sin significación (p Holm {f(t.loc['E2-R1c','p_holm'], 3)}). Clase V18: **{cls['E2-R1c']['clase']}**; el TOST con δ = 0,05 {'se cumple' if clasif['E2-R1c']['info']['tost']['equivalente'] else 'no se cumple'} (IC90 {f(clasif['E2-R1c']['info']['tost']['ic90'][0])}; {f(clasif['E2-R1c']['info']['tost']['ic90'][1])}).
 - **Reversión** tras la STC 37/2022 (2022T2-2023T4): coeficiente {f(r1['reversion']['coef_reversion'])} (p {f(r1['reversion']['p_reversion'], 3)}): el nivel vuelve al previo; no se aplica el tope de la adenda.
-- **No estimables por variación o por datos**: E2-A1 (MDE {f(ne.loc['E2-A1','mde80'])} > 0,0298), E2-A2 (6 municipios tratados con EMAL no sellados), E2-A3 (2 controles), E2-A4 (MDE {f(ne.loc['E2-A4','mde80'])} > 0,027), E2-R2, E2-R2s, E2-R2-X1 y E2-A5 (datos). La ampliación A1 («provisional, sin difundir») no se estima: no hay cifra que difundir.
+- **No estimables por variación o por datos**: E2-A1 (MDE {f(ne.loc['E2-A1','mde80'])} > 0,0298), E2-A2 ({int(ne.loc['E2-A2', 'n_tratados'])} municipios tratados con EMAL{'' if ST['abiertos'] else ' no sellados'}{', sin 3 trimestres posteriores en todas las cohortes' if ne.loc['E2-A2', 'n_tratados'] >= 10 else ''}), E2-A3 ({int(ne.loc['E2-A3', 'n_controles'])} controles), E2-A4 (MDE {f(ne.loc['E2-A4','mde80'])} > 0,027), E2-R2, E2-R2s, E2-R2-X1 y E2-A5 (datos). La ampliación A1 («provisional, sin difundir») no se estima: no hay cifra que difundir.
 - Ninguna estimación IDENTIFICADO: no hay contradicción con una conclusión publicada (parada G no activada).
 
 ## 2. Qué se ha leído y qué queda fuera (sellado)
 - Toda serie pasa por `sellado.filtrar` (tope temporal de docs/v18/sellado_v18.json y exclusión de unidades de v6, V15 y V16) y por `holdout.excluir_sellados_v6`. No se lee `data/sealed` ni se ejecuta ningún `evaluate_*`.
-- Cataluña no tiene provincia sellada en v6. Los bloques de V15 y V16 dejan fuera 176 municipios catalanes (Barcelona 83, Lleida 86, Tarragona 7, Girona 0; adenda 1.5): de los 61 de la Ley 11/2020 quedan {len(d['ley'] & set(d['cT'].index))} con Incasòl trimestral.
+- Cataluña no tiene provincia sellada en v6. {ST['cat']}: de los 61 de la Ley 11/2020 quedan {len(d['ley'] & set(d['cT'].index))} con Incasòl trimestral.
 - Barcelona ciudad (08019), que tiene distritos sellados, queda fuera de la principal (criterio de JMS) y entra en la variante v2: el total municipal de esa ciudad es una fuga declarada (adenda 1.5).
 - Incasòl público: trimestral solo desde 2019T1 (anual desde 2007); la ventana de JMS (2016T1-2022T1) no existe en nuestros datos y la principal es 2019T1-2022T1 (adenda R-1).
 

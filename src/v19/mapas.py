@@ -51,7 +51,7 @@ def base(variable: str, nivel: str, frecuencia: str, desag: str | None = None) -
         d = d[d.desagregacion.fillna("") == desag]
     d = holdout.excluir_sellados_v6_salvo_abiertas(d, "territorio_codigo", nivel)   # Madrid (28) abierta por el autor
     if nivel in sellado.ANCHO:
-        d = d[~sellado.mascara_v15_v16(d.territorio_codigo, nivel)]
+        d = d[~sellado.mascara_v15_v16_descriptiva(d.territorio_codigo, nivel)]
     try:
         t = sellado.tope(variable, nivel, frecuencia)
         return d[d.periodo.astype(str) <= t]
@@ -411,6 +411,9 @@ def flujos() -> None:
     media = float(obs.loc[ult - 3:ult].mean())
     U.hecho("P9-FLUJO-MEDIA-RECIENTE", f"Llegadas netas desde el extranjero, media anual {ult - 3}-{ult}", media, None, None, "personas al año", f"{ult - 3}-{ult}", "España", fu_o,
             "hecho", "sin rango", "p9")
+    for a0, a1 in ((2008, 2013), (2014, 2019)):   # K34: la misma serie para los ciclos de la pág. de ciclos (revisión independiente)
+        U.hecho(f"P9-FLUJO-MEDIA-{a0}-{a1}", f"Llegadas netas desde el extranjero, media anual {a0}-{a1}", float(obs.loc[a0:a1].mean()), None, None, "personas al año",
+                f"{a0}-{a1}", "España", fu_o, "hecho", "sin rango", "p9")
     U.hecho("P9-FLUJO-MINIMO-CRISIS", "Llegadas netas desde el extranjero en el peor año de la crisis de 2008-2014", float(obs.loc[2008:2015].min()), None, None, "personas",
             str(int(obs.loc[2008:2015].idxmin())), "España", fu_o, "hecho", "sin rango", "p9", "negativo: se fueron más de las que llegaron")
     for a in (2026, 2030, 2035, 2040):

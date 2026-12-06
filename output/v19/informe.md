@@ -9,11 +9,11 @@ Análisis a posteriori, contable y descriptivo, hecho después de ver los datos 
 
 | Producción objetivo | Viviendas/año | Cierre, desde 2026 (atraso central) | Cierre con rampa | Atraso mínimo (desde 2026) | Atraso máximo (desde 2026) | Central menos vacías (desde 2026) |
 |---|---|---|---|---|---|---|
-| 1,0 veces la actual | 83.700 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | después de 2041 |
-| 1,5 veces la actual | 125.551 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | después de 2041 |
-| 2,0 veces la actual | 167.401 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | después de 2041 |
-| 2,5 veces la actual | 209.251 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | 2036 |
-| 3,0 veces la actual | 251.102 | 2038 | después de 2041 | 2037 | 2040 | 2032 |
+| 1,0 veces la actual | 97.315 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | después de 2041 |
+| 1,5 veces la actual | 145.972 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | después de 2041 |
+| 2,0 veces la actual | 194.630 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | 2038 |
+| 2,5 veces la actual | 243.288 | 2039 | después de 2041 | 2038 | después de 2041 | 2033 |
+| 3,0 veces la actual | 291.945 | 2036 | 2039 | 2034 | 2037 | 2030 |
 
 Rampa: la producción actual hasta 2027 (lo terminado en esos años ya está visado o en obra) y subida lineal hasta el objetivo en 2031.
 
@@ -26,12 +26,12 @@ Niveles absolutos (la base de producción difiere entre fuentes: 83.700 al año 
 | 250.000 | 2038 | después de 2041 |
 | 300.000 | 2035 | 2039 |
 
-Rejilla de incertidumbre, triple constante (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2034 y después de 2041; 11 combinaciones no cierran antes de 2041.
+Rejilla de incertidumbre, triple constante (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2033 y después de 2041; 1 combinaciones no cierran antes de 2041.
 
-Rejilla de incertidumbre, triple rampa (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2038 y después de 2041; 21 combinaciones no cierran antes de 2041.
+Rejilla de incertidumbre, triple rampa (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2036 y después de 2041; 11 combinaciones no cierran antes de 2041.
 
-Hogares nuevos proyectados por el INE: 1.024.156 en 2026-2030, 696.381 en 2031-2035 y 463.511 en 2036-2040. Reposición anual (v5.1, central): 6.941. Producción actual (2024-2025, V17): 83.700. El margen entre la producción actual y los hogares nuevos más la reposición en 2040 es de 580 viviendas: el año en que el flujo cae por debajo de la producción actual queda indeterminado.
-Producción anual constante que cierra la brecha central: a 1-1-2031, 427.571; a 1-1-2036, 286.894; a 1-1-2041, 224.477.
+Hogares nuevos proyectados por el INE: 1.024.156 en 2026-2030, 696.381 en 2031-2035 y 463.511 en 2036-2040. Reposición anual (v5.1, central): 6.941. Producción actual (2024-2025, libres + protegidas): 97.315. El margen entre la producción actual y los hogares nuevos más la reposición en 2040 es de 14.194 viviendas: el año en que el flujo cae por debajo de la producción actual queda indeterminado.
+Producción anual constante que cierra la brecha central: a 1-1-2031, 438.307; a 1-1-2036, 292.262; a 1-1-2041, 228.055.
 
 **Criterio de precio.** Se compara el valor tasado medio de 2024 con el coste mínimo de producción de Glaeser y Gyourko (2018): (construcción + suelo) x 1,17, con el suelo en el 20 % de la suma. Construcción por contrata de 1.100 a 1.645 €/m² (central 1.375; juicio experto). Bandas del original: por debajo de 0,75, claramente por debajo del coste; de 0,75 a 1,25, el precio no es distinto del coste; por encima de 1,25, el precio supera el coste. El valor tasado medio mezcla obra nueva y usada y pueblos con capitales: es una aproximación al precio de la obra nueva.
 
@@ -90,7 +90,7 @@ Producción anual constante que cierra la brecha central: a 1-1-2031, 427.571; a
 | Zamora | 1.395 | 152 | -116 | 2034 | 2030 | 826 | 0,41 | claramente por debajo del coste (< 0,75) |
 | Soria | 517 | 457 | 1.259 | 2028 | 2026 | 962 | 0,48 | claramente por debajo del coste (< 0,75) |
 
-Municipios de más de 25.000 habitantes con dato (provincias analizadas, cruzados por código INE; 43 fuera por estar en bloques sellados de V15 o V16 y 21 sin código): 212. claramente por debajo del coste (< 0,75): 99; en torno al coste (0,75-1,25): 84; por encima del coste (1,25-2): 25; muy por encima del coste (> 2): 4. Detalle en p1_umbral_municipal.csv.
+Municipios de más de 25.000 habitantes con dato (provincias analizadas, cruzados por código INE; 0 fuera por estar en bloques sellados de V15 o V16 y 21 sin código): 255. claramente por debajo del coste (< 0,75): 120; en torno al coste (0,75-1,25): 100; por encima del coste (1,25-2): 31; muy por encima del coste (> 2): 4. Detalle en p1_umbral_municipal.csv.
 Parte del atraso provincial en provincias por debajo de 0,75: 41,4 %; en provincias por encima de 1,25: 32,0 %.
 
 <a id="p2"></a>
@@ -129,60 +129,60 @@ Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende d
 <a id="p4"></a>
 ## P4. ¿Se agota el suelo?
 
-Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: 3.367.153.
-Solares (parcelas urbanas vacantes) en las provincias analizadas de territorio común: 2,8 % entre 2012 y 2026. Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial 1.690 (percentiles 10 y 90: 418 y 14.378). Un solar es una parcela, no un número de viviendas.
+Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: 3.420.832.
+Solares (parcelas urbanas vacantes) en las provincias analizadas de territorio común: 4,1 % entre 2012 y 2026. Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial 2.168 (percentiles 10 y 90: 545 y 19.011). Un solar es una parcela, no un número de viviendas.
 Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo subió más que la vivienda en 26 de 40 provincias analizadas con dato. Es la señal económica de escasez de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.
 
 | Provincia | Solares 2012 | Solares 2026 | Variación (%) | Solares por mil hogares nuevos | Suelo, variación (%) | Valor tasado, variación (%) |
 |---|---|---|---|---|---|---|
 | Madrid | 116.827 | 99.820 | -14,6 | 254 | — | 45,8 |
 | Melilla | 747 | 941 | 26,0 | 312 | — | — |
-| Alicante/Alacant | 60.439 | 50.650 | -16,2 | 329 | 36,5 | 22,4 |
-| Málaga | 44.470 | 41.159 | -7,4 | 370 | 31,6 | 46,9 |
-| Cádiz | 21.652 | 18.788 | -13,2 | 407 | 26,9 | 19,1 |
-| Valencia/València | 76.192 | 64.167 | -15,8 | 422 | 15,0 | 29,3 |
-| Barcelona | 115.154 | 98.875 | -14,1 | 451 | -15,1 | 33,8 |
+| Alicante/Alacant | 84.574 | 71.601 | -15,3 | 465 | 36,5 | 22,4 |
 | Ceuta | 740 | 818 | 10,5 | 500 | — | — |
-| Castellón/Castelló | 33.197 | 26.877 | -19,0 | 562 | -6,2 | 6,4 |
+| Málaga | 62.650 | 57.458 | -8,3 | 517 | 31,6 | 46,9 |
+| Barcelona | 142.045 | 122.064 | -14,1 | 557 | -15,1 | 33,8 |
 | Balears, Illes | 49.778 | 43.531 | -12,5 | 630 | — | 47,8 |
+| Cádiz | 33.628 | 29.251 | -13,0 | 634 | 26,9 | 19,1 |
+| Valencia/València | 114.268 | 97.372 | -14,8 | 640 | 15,0 | 29,3 |
 | Murcia | 102.169 | 86.346 | -15,5 | 706 | — | 7,6 |
 | Almería | 41.447 | 43.125 | 4,0 | 731 | 1,7 | 8,9 |
-| Tarragona | 67.472 | 55.340 | -18,0 | 732 | 2,7 | 15,4 |
-| Huelva | 17.142 | 17.271 | 0,8 | 746 | -4,0 | 12,6 |
-| Sevilla | 51.952 | 42.630 | -17,9 | 811 | 2,7 | 18,5 |
+| Tarragona | 68.056 | 55.904 | -17,9 | 740 | 2,7 | 15,4 |
+| Castellón/Castelló | 50.353 | 43.872 | -12,9 | 918 | -6,2 | 6,4 |
 | Girona | 63.125 | 53.348 | -15,5 | 941 | 28,4 | 20,7 |
-| Granada | 59.567 | 52.642 | -11,6 | 1.036 | 4,6 | 17,4 |
-| Lleida | 22.955 | 21.914 | -4,5 | 1.055 | 7,1 | 7,9 |
 | Palmas, Las | 59.407 | 58.461 | -1,6 | 1.072 | 38,2 | 29,2 |
 | Zaragoza | 38.936 | 39.057 | 0,3 | 1.100 | -3,7 | 16,2 |
-| Albacete | 17.190 | 17.737 | 3,2 | 1.376 | 12,5 | 2,7 |
-| Toledo | 81.204 | 69.294 | -14,7 | 1.428 | 7,1 | 15,0 |
-| Cantabria | 29.675 | 28.699 | -3,3 | 1.448 | — | 6,1 |
-| Valladolid | 21.947 | 21.992 | 0,2 | 1.632 | 16,7 | 12,3 |
+| Huelva | 27.401 | 26.353 | -3,8 | 1.138 | -4,0 | 12,6 |
+| Sevilla | 71.884 | 60.148 | -16,3 | 1.144 | 2,7 | 18,5 |
+| Granada | 68.404 | 60.493 | -11,6 | 1.191 | 4,6 | 17,4 |
+| Lleida | 34.148 | 33.949 | -0,6 | 1.634 | 7,1 | 7,9 |
 | Santa Cruz de Tenerife | 81.492 | 79.738 | -2,2 | 1.748 | 33,8 | 32,5 |
 | Rioja, La | 32.060 | 31.756 | -0,9 | 1.867 | — | 8,5 |
-| Córdoba | 27.218 | 24.682 | -9,3 | 1.959 | 3,5 | -2,1 |
-| Ciudad Real | 30.071 | 26.852 | -10,7 | 2.278 | 16,6 | -7,9 |
+| Toledo | 111.521 | 96.952 | -13,1 | 1.998 | 7,1 | 15,0 |
+| Albacete | 26.406 | 26.776 | 1,4 | 2.077 | 12,5 | 2,7 |
+| Valladolid | 30.555 | 30.433 | -0,4 | 2.259 | 16,7 | 12,3 |
+| Córdoba | 32.495 | 29.816 | -8,2 | 2.366 | 3,5 | -2,1 |
+| Cantabria | 50.288 | 48.895 | -2,8 | 2.467 | — | 6,1 |
 | Huesca | 21.265 | 24.169 | 13,7 | 2.482 | 30,8 | 3,7 |
-| Badajoz | 31.754 | 29.537 | -7,0 | 2.672 | 11,5 | 4,0 |
+| Ciudad Real | 38.280 | 34.600 | -9,6 | 2.936 | 16,6 | -7,9 |
 | Guadalajara | 74.275 | 66.735 | -10,2 | 3.032 | 2,9 | 24,1 |
-| Burgos | 42.415 | 43.438 | 2,4 | 3.731 | 23,9 | 2,8 |
-| Cuenca | 31.521 | 31.399 | -0,4 | 4.922 | 20,8 | -3,2 |
+| Badajoz | 41.643 | 38.429 | -7,7 | 3.476 | 11,5 | 4,0 |
+| Burgos | 70.338 | 72.192 | 2,6 | 6.200 | 23,9 | 2,8 |
 | Teruel | 23.484 | 22.623 | -3,7 | 6.295 | 9,4 | 1,2 |
-| Segovia | 38.563 | 40.834 | 5,9 | 6.321 | 26,1 | 8,7 |
+| Cuenca | 41.429 | 41.240 | -0,5 | 6.465 | 20,8 | -3,2 |
+| Segovia | 40.648 | 43.227 | 6,3 | 6.691 | 26,1 | 8,7 |
 | Asturias | 69.670 | 90.087 | 29,3 | 6.721 | — | 5,7 |
-| Salamanca | 33.715 | 34.499 | 2,3 | 7.375 | 38,7 | 0,4 |
-| Cáceres | 27.036 | 25.979 | -3,9 | 7.998 | 34,1 | 1,0 |
-| Coruña, A | 201.074 | 221.289 | 10,1 | 8.198 | 39,6 | 12,9 |
-| Jaén | 46.151 | 37.091 | -19,6 | 8.742 | 10,8 | -1,7 |
-| Ávila | 36.577 | 34.952 | -4,4 | 10.735 | 22,6 | 4,6 |
-| Pontevedra | 156.471 | 213.458 | 36,4 | 10.841 | 43,1 | 14,7 |
-| Soria | 24.550 | 26.707 | 8,8 | 11.477 | 30,0 | -12,6 |
-| Lugo | 41.138 | 77.848 | 89,2 | 21.149 | 14,8 | 12,4 |
-| Ourense | 63.541 | 150.628 | 137,1 | 21.989 | -25,8 | -1,0 |
-| León | 125.321 | 125.536 | 0,2 | 42.013 | -0,8 | -0,8 |
-| Palencia | 19.516 | 21.674 | 11,1 | inf | 15,1 | -8,8 |
-| Zamora | 45.822 | 52.590 | 14,8 | inf | 49,1 | -7,8 |
+| Coruña, A | 203.672 | 231.171 | 13,5 | 8.564 | 39,6 | 12,9 |
+| Salamanca | 42.729 | 44.354 | 3,8 | 9.481 | 38,7 | 0,4 |
+| Jaén | 51.563 | 41.453 | -19,6 | 9.770 | 10,8 | -1,7 |
+| Cáceres | 38.852 | 37.924 | -2,4 | 11.676 | 34,1 | 1,0 |
+| Ávila | 40.226 | 38.426 | -4,5 | 11.802 | 22,6 | 4,6 |
+| Pontevedra | 180.905 | 263.157 | 45,5 | 13.366 | 43,1 | 14,7 |
+| Soria | 31.938 | 34.996 | 9,6 | 15.039 | 30,0 | -12,6 |
+| Lugo | 61.407 | 104.092 | 69,5 | 28.278 | 14,8 | 12,4 |
+| Ourense | 93.263 | 213.768 | 129,2 | 31.207 | -25,8 | -1,0 |
+| León | 142.614 | 142.273 | -0,2 | 47.615 | -0,8 | -0,8 |
+| Palencia | 19.960 | 22.509 | 12,8 | inf | 15,1 | -8,8 |
+| Zamora | 47.997 | 56.690 | 18,1 | inf | 49,1 | -7,8 |
 
 <a id="p6"></a>
 ## P6. Robustez: escenarios migratorios y precio de la vivienda reciente
@@ -191,26 +191,26 @@ Hogares de cada escenario: los del escenario central del INE multiplicados por l
 
 | Fuente | Escenario | Forma | Hogares nuevos 2026-2040 | Cierre con el triple | Brecha 2041 con el triple | Brecha 2041 al ritmo actual | Producción que cierra en 2041 |
 |---|---|---|---|---|---|---|---|
-| INE 2026-2075 | Central | constante | 2.184.048 | 2038 | 0 | 2.110.000 | 224.477 |
-| INE 2026-2075 | Central | rampa | 2.184.048 | después de 2041 | 190.000 | 2.110.000 | 224.477 |
-| INE 2026-2075 | Saldo migratorio nulo | constante | -699.609 | 2029 | 0 | 0 | 32.233 |
-| INE 2026-2075 | Saldo migratorio nulo | rampa | -699.609 | 2032 | 0 | 0 | 32.233 |
-| INE 2026-2075 | Saldo migratorio bajo | constante | 1.671.890 | 2036 | 0 | 1.600.000 | 190.333 |
-| INE 2026-2075 | Saldo migratorio bajo | rampa | 1.671.890 | 2039 | 0 | 1.600.000 | 190.333 |
-| INE 2026-2075 | Saldo migratorio alto | constante | 2.696.352 | después de 2041 | 110.000 | 2.620.000 | 258.630 |
-| INE 2026-2075 | Saldo migratorio alto | rampa | 2.696.352 | después de 2041 | 700.000 | 2.620.000 | 258.630 |
-| INE 2026-2075 | Fecundidad y saldo migratorio bajos | constante | 1.429.641 | 2036 | 0 | 1.360.000 | 174.183 |
-| INE 2026-2075 | Fecundidad y saldo migratorio bajos | rampa | 1.429.641 | 2038 | 0 | 1.360.000 | 174.183 |
-| INE 2026-2075 | Fecundidad y saldo migratorio altos | constante | 2.941.833 | después de 2041 | 360.000 | 2.870.000 | 274.996 |
-| INE 2026-2075 | Fecundidad y saldo migratorio altos | rampa | 2.941.833 | después de 2041 | 940.000 | 2.870.000 | 274.996 |
-| EUROPOP2023 | BSL | constante | 2.184.048 | 2038 | 0 | 2.110.000 | 224.477 |
-| EUROPOP2023 | BSL | rampa | 2.184.048 | después de 2041 | 190.000 | 2.110.000 | 224.477 |
-| EUROPOP2023 | NMIGR | constante | 333.985 | 2032 | 0 | 260.000 | 101.139 |
-| EUROPOP2023 | NMIGR | rampa | 333.985 | 2035 | 0 | 260.000 | 101.139 |
-| EUROPOP2023 | LMIGR | constante | 1.338.322 | 2034 | 0 | 1.270.000 | 168.095 |
-| EUROPOP2023 | LMIGR | rampa | 1.338.322 | 2037 | 0 | 1.270.000 | 168.095 |
-| EUROPOP2023 | HMIGR | constante | 3.038.532 | después de 2041 | 460.000 | 2.970.000 | 281.442 |
-| EUROPOP2023 | HMIGR | rampa | 3.038.532 | después de 2041 | 1.040.000 | 2.970.000 | 281.442 |
+| INE 2026-2075 | Central | constante | 2.184.048 | 2036 | 0 | 1.960.000 | 228.055 |
+| INE 2026-2075 | Central | rampa | 2.184.048 | 2039 | 0 | 1.960.000 | 228.055 |
+| INE 2026-2075 | Saldo migratorio nulo | constante | -699.609 | 2029 | 0 | 0 | 35.812 |
+| INE 2026-2075 | Saldo migratorio nulo | rampa | -699.609 | 2031 | 0 | 0 | 35.812 |
+| INE 2026-2075 | Saldo migratorio bajo | constante | 1.671.890 | 2034 | 0 | 1.450.000 | 193.912 |
+| INE 2026-2075 | Saldo migratorio bajo | rampa | 1.671.890 | 2037 | 0 | 1.450.000 | 193.912 |
+| INE 2026-2075 | Saldo migratorio alto | constante | 2.696.352 | 2037 | 0 | 2.470.000 | 262.209 |
+| INE 2026-2075 | Saldo migratorio alto | rampa | 2.696.352 | después de 2041 | 240.000 | 2.470.000 | 262.209 |
+| INE 2026-2075 | Fecundidad y saldo migratorio bajos | constante | 1.429.641 | 2034 | 0 | 1.210.000 | 177.762 |
+| INE 2026-2075 | Fecundidad y saldo migratorio bajos | rampa | 1.429.641 | 2037 | 0 | 1.210.000 | 177.762 |
+| INE 2026-2075 | Fecundidad y saldo migratorio altos | constante | 2.941.833 | 2039 | 0 | 2.720.000 | 278.574 |
+| INE 2026-2075 | Fecundidad y saldo migratorio altos | rampa | 2.941.833 | después de 2041 | 480.000 | 2.720.000 | 278.574 |
+| EUROPOP2023 | BSL | constante | 2.184.048 | 2036 | 0 | 1.960.000 | 228.055 |
+| EUROPOP2023 | BSL | rampa | 2.184.048 | 2039 | 0 | 1.960.000 | 228.055 |
+| EUROPOP2023 | NMIGR | constante | 333.985 | 2031 | 0 | 110.000 | 104.718 |
+| EUROPOP2023 | NMIGR | rampa | 333.985 | 2034 | 0 | 110.000 | 104.718 |
+| EUROPOP2023 | LMIGR | constante | 1.338.322 | 2033 | 0 | 1.120.000 | 171.674 |
+| EUROPOP2023 | LMIGR | rampa | 1.338.322 | 2036 | 0 | 1.120.000 | 171.674 |
+| EUROPOP2023 | HMIGR | constante | 3.038.532 | 2040 | 0 | 2.820.000 | 285.021 |
+| EUROPOP2023 | HMIGR | rampa | 3.038.532 | después de 2041 | 580.000 | 2.820.000 | 285.021 |
 
 Lectura: el año en que construir deja de ser la solución depende sobre todo del saldo migratorio. Con saldo bajo, el triple cierra la brecha antes de 2041; con saldo alto, no.
 
@@ -223,37 +223,37 @@ Precio de la vivienda reciente (libre de hasta 5 años, 2024) sobre el coste mí
 
 | Área | Municipios | % población excluida | Población 2025 | Δ población 2015-2025 | Δ afiliados 2015-2024 | Δ viviendas 2015-2025 | Viviendas por 100 hab. nuevos | Solares 2026 | Hogares nuevos 2026-2040 | Precio/coste mínimo | Incompleta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Fuera de las grandes áreas urbanas | 5904 | 23 | 11.519.935 | 343.479 | 475.499 | 254.131 | 74 | 1.784.745 | 505.720 | — | sí |
+| Fuera de las grandes áreas urbanas | 7373 | 0 | 14.915.161 | 393.190 | 558.611 | 316.804 | 81 | 2.228.444 | 634.803 | — | no |
 | Área de Madrid | 52 | 0 | 6.615.528 | 626.291 | 864.321 | 149.212 | 24 | 58.891 | 364.173 | 1,74 | no |
-| Área de Barcelona | 144 | 8 | 5.016.453 | 387.429 | 465.329 | 76.850 | 20 | 80.141 | 183.617 | 1,52 | sí |
-| Área de Sevilla | 7 | 23 | 1.032.698 | 14.423 | 120.042 | 20.278 | 141 | 12.118 | 27.464 | 0,95 | sí |
-| Área de Málaga | 7 | 5 | 1.003.444 | 80.101 | 128.337 | 20.960 | 26 | 17.002 | 62.286 | 1,31 | sí |
-| Área de Valencia | 2 | 44 | 931.720 | 65.424 | 125.087 | 11.491 | 18 | 7.529 | 51.361 | 1,04 | sí |
+| Área de Barcelona | 165 | 0 | 5.443.218 | 413.490 | 493.354 | 84.204 | 20 | 88.289 | 199.238 | 1,50 | no |
+| Área de Valencia | 45 | 0 | 1.673.963 | 132.916 | 204.266 | 18.929 | 14 | 22.703 | 92.277 | 0,95 | no |
+| Área de Sevilla | 24 | 0 | 1.335.028 | 30.415 | 137.428 | 26.339 | 87 | 19.402 | 35.504 | 0,93 | no |
+| Área de Málaga | 8 | 0 | 1.055.898 | 89.420 | 130.413 | 22.411 | 25 | 18.311 | 65.542 | 1,32 | no |
+| Área de Bilbao | 36 | 0 | 915.422 | 13.805 | 51.192 | — | — | — | 21.468 | 1,35 | no |
 | Área de Central De Asturias | 18 | 0 | 799.515 | -17.987 | 35.933 | 11.240 | — | 34.485 | 10.301 | 0,75 | no |
 | Área de Zaragoza | 15 | 0 | 777.594 | 37.109 | 65.431 | 14.164 | 38 | 11.852 | 27.826 | 0,87 | no |
+| Área de Alicante - Elche | 6 | 0 | 767.189 | 76.189 | 91.653 | 14.325 | 19 | 12.657 | 58.247 | — | no |
 | Área de Murcia | 10 | 0 | 704.814 | 59.716 | 88.336 | -5.045 | -8 | 40.100 | 54.245 | 0,61 | no |
-| Área de Alicante - Elche | 2 | 20 | 611.778 | 55.818 | 80.719 | 11.322 | 20 | 8.670 | 46.448 | — | sí |
+| Área de La Bahía De Cádiz | 6 | 0 | 640.296 | -1.800 | 49.027 | 8.922 | — | 9.185 | 23.500 | 0,87 | no |
 | Área de Palma De Mallorca | 8 | 0 | 592.055 | 50.854 | 66.189 | 10.929 | 21 | 11.305 | 33.064 | — | no |
 | Área de Vigo - Pontevedra | 14 | 0 | 589.379 | 3.781 | 39.951 | 10.651 | 282 | 74.255 | 12.264 | 0,86 | no |
-| Área de Bilbao | 5 | 36 | 585.669 | 5.994 | 36.098 | — | — | — | 13.735 | 1,32 | sí |
 | Área de Granada | 31 | 0 | 550.974 | 27.050 | 53.790 | 10.623 | 39 | 22.294 | 29.690 | 0,98 | no |
 | Área de Las Palmas De Gran Canaria | 4 | 0 | 544.034 | 6.554 | 56.173 | 10.441 | 159 | 13.034 | 25.417 | — | no |
-| Área de La Bahía De Cádiz | 4 | 21 | 507.786 | -4.466 | 40.300 | 7.873 | — | 6.989 | 18.637 | 0,86 | sí |
 | Área de Santa Cruz De Tenerife - La Laguna | 6 | 0 | 456.155 | 20.734 | 57.925 | 8.616 | 42 | 19.471 | 19.229 | — | no |
 | Área de A Coruña | 10 | 0 | 431.318 | 21.388 | 38.637 | 6.085 | 28 | 23.040 | 10.252 | 0,99 | no |
 | Área de Tarragona - Reus | 16 | 0 | 417.569 | 39.279 | 32.083 | 5.431 | 14 | 10.830 | 36.073 | 0,79 | no |
+| Área de Donostia/San Sebastián | 13 | 0 | 417.290 | 10.872 | 28.156 | — | — | — | 10.475 | — | no |
 | Área de Valladolid | 17 | 0 | 416.097 | 9.465 | 27.173 | 7.101 | 75 | 13.248 | 10.601 | 0,77 | no |
 | Área de Pamplona | 18 | 0 | 376.994 | 29.781 | 34.337 | — | — | — | 19.667 | 1,18 | no |
+| Área de Castellón De La Plana | 6 | 0 | 329.552 | 24.506 | 27.686 | 561 | 2 | 11.183 | 25.110 | — | no |
+| Área de Santander - Torrelavega | 8 | 0 | 328.620 | 4.804 | 18.982 | 3.679 | 77 | 10.488 | 10.964 | 0,94 | no |
 | Área de Córdoba | 1 | 0 | 323.262 | -4.100 | 27.042 | 12.157 | — | 5.153 | 5.276 | 0,72 | no |
-| Área de Santander - Torrelavega | 7 | 2 | 322.316 | 4.205 | 18.494 | 3.669 | 87 | 9.720 | 10.754 | 0,94 | sí |
-| Área de Vitoria/Gasteiz | 1 | 0 | 260.699 | 16.781 | 17.039 | — | — | — | 11.695 | — | no |
-| Área de Castellón De La Plana | 3 | 27 | 242.165 | 17.690 | 22.465 | -69 | -0 | 6.304 | 18.452 | — | sí |
 
-Seis mayores áreas: 51,8 % del aumento de la población, 49,0 % del de los afiliados y 37,1 % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: 25 en esas áreas y 48 en el resto.
+Seis mayores áreas: 52,3 % del aumento de la población, 48,8 % del de los afiliados y 33,8 % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: 23 en esas áreas y 52 en el resto.
 Lectura: la demanda se concentra en las grandes áreas en mayor proporción que la vivienda nueva. Es una descripción, no un efecto. Fuera de las grandes áreas pesan las segundas residencias y los municipios que pierden población, que inflan las viviendas por habitante nuevo.
 Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2025 sobre la del valor tasado 2015-2024, columna viv_sobre_precio de p5_areas.csv; no es una elasticidad, porque precio y cantidad se mueven a la vez.
-Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis mayores áreas con cobertura: 1,16 (con ejecución del 75 %: 0,87; con densidad un 50 % mayor: 1,74). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.
-Red Natura 2000: 17,8 % de la superficie de las seis mayores áreas (media de áreas). Zona inundable a 100 años (SNCZI): 5,5 % (cota inferior: el SNCZI solo cubre los tramos estudiados). Las dos capas se solapan en parte y no se restan del SIU, que no da la localización de cada sector.
+Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis mayores áreas con cobertura: 1,12 (con ejecución del 75 %: 0,84; con densidad un 50 % mayor: 1,68). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.
+Red Natura 2000: 16,6 % de la superficie de las seis mayores áreas (media de áreas). Zona inundable a 100 años (SNCZI): 6,3 % (cota inferior: el SNCZI solo cubre los tramos estudiados). Las dos capas se solapan en parte y no se restan del SIU, que no da la localización de cada sector.
 Detalle: p5_areas.csv y p5_municipios_area.csv.
 <a id="p7"></a>
 ## P7. Series nacionales del informe ejecutivo
@@ -261,7 +261,7 @@ Detalle: p5_areas.csv y p5_municipios_area.csv.
 Descriptivo (C4), sin estimación: resume con identificador lo que dibuja el informe ejecutivo (output/v19/informe_ejecutivo). Topes de sellado de V18; último periodo 2026T2.
 
 - Valor tasado: 2.355 €/m² en 2026T2, 12,1 % frente a 2008T1 en nominal y -15,2 % en real (deflactor del PIB).
-- Viviendas terminadas: mínimo de 35.382 en 2014; 2,97 hogares nuevos por vivienda terminada en 2021-2025.
+- Viviendas terminadas: mínimo de 44.630 en 2016; 2,61 hogares nuevos por vivienda terminada en 2021-2025.
 - Crédito para vivienda sobre el PIB: máximo de 61,8 % en 2010T2; 30,3 % en 2026T2.
 - Eurostat (2015=100): España 101 %, zona del euro 59 % hasta 2026T2.
 
@@ -290,6 +290,8 @@ Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), 
 - V19-P9-EU-ESPANA-KIS: Empleo en servicios intensivos en conocimiento, España, 2025: 38.0 % del empleo.
 - V19-P9-EU-MADRID-PIB-HAB: PIB por habitante en paridad de poder de compra, Comunidad de Madrid, 2024 (UE = 100): 125.0627 índice UE-27 = 100.
 - V19-P9-FLUJO-MEDIA-RECIENTE: Llegadas netas desde el extranjero, media anual 2022-2025: 652084.75 personas al año.
+- V19-P9-FLUJO-MEDIA-2008-2013: Llegadas netas desde el extranjero, media anual 2008-2013: -25161.6667 personas al año.
+- V19-P9-FLUJO-MEDIA-2014-2019: Llegadas netas desde el extranjero, media anual 2014-2019: 157057.8333 personas al año.
 - V19-P9-FLUJO-MINIMO-CRISIS: Llegadas netas desde el extranjero en el peor año de la crisis de 2008-2014: -251531.0 personas.
 - V19-P9-FLUJO-PROY-2026: Llegadas netas desde el extranjero en la proyección del INE, 2026: 615376.0 personas.
 - V19-P9-FLUJO-PROY-2030: Llegadas netas desde el extranjero en la proyección del INE, 2030: 499649.0 personas.
@@ -306,17 +308,17 @@ Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), 
 - V19-P9-PROV-TOP5-PESO-EMPLEO-2015: Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025: 49.5981 % del empleo.
 - V19-P9-MAD-POB-CAPITAL: Crecimiento de la población 2015-2025: Madrid (municipio): 11.6085 %.
 - V19-P9-MAD-POB-RESTO-PROVINCIA: Crecimiento de la población 2015-2025: resto de la provincia de Madrid: 10.1759 %.
-- V19-P9-MAD-POB-GUADALAJARA-TOLEDO: Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo: 9.7584 %.
+- V19-P9-MAD-POB-GUADALAJARA-TOLEDO: Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo: 9.4132 %.
 - V19-P9-MAD-PENDIENTES-CAPITAL: Viviendas pendientes en el planeamiento por hogar nuevo previsto 2026-2040, Madrid (municipio): 0.8191 viviendas por hogar nuevo.
-- V19-P9-BARRIOS-MADRID-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024: 1.8002 veces.
-- V19-P9-BARRIOS-MADRID-P10: Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024: 10.1234 €/m² al mes.
-- V19-P9-BARRIOS-MADRID-P90: Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024: 18.2241 €/m² al mes.
-- V19-P9-BARRIOS-BARCELONA-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024: 1.3605 veces.
-- V19-P9-BARRIOS-BARCELONA-P10: Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024: 11.8394 €/m² al mes.
-- V19-P9-BARRIOS-BARCELONA-P90: Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024: 16.1075 €/m² al mes.
-- V19-P9-BARRIOS-VALENCIA-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024: 1.5602 veces.
-- V19-P9-BARRIOS-VALENCIA-P10: Alquiler mediano por m², percentil 10 de las secciones, València, 2024: 6.4922 €/m² al mes.
-- V19-P9-BARRIOS-VALENCIA-P90: Alquiler mediano por m², percentil 90 de las secciones, València, 2024: 10.1293 €/m² al mes.
+- V19-P9-BARRIOS-MADRID-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024: 1.7733 veces.
+- V19-P9-BARRIOS-MADRID-P10: Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024: 10.1486 €/m² al mes.
+- V19-P9-BARRIOS-MADRID-P90: Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024: 17.9961 €/m² al mes.
+- V19-P9-BARRIOS-BARCELONA-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024: 1.3982 veces.
+- V19-P9-BARRIOS-BARCELONA-P10: Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024: 11.2963 €/m² al mes.
+- V19-P9-BARRIOS-BARCELONA-P90: Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024: 15.7948 €/m² al mes.
+- V19-P9-BARRIOS-VALENCIA-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024: 1.609 veces.
+- V19-P9-BARRIOS-VALENCIA-P10: Alquiler mediano por m², percentil 10 de las secciones, València, 2024: 6.2444 €/m² al mes.
+- V19-P9-BARRIOS-VALENCIA-P90: Alquiler mediano por m², percentil 90 de las secciones, València, 2024: 10.0473 €/m² al mes.
 
 ## Límites
 

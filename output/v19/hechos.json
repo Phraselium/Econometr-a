@@ -1,10 +1,49 @@
 [
  {
+  "id": "V19-P1-PROD-ACTUAL",
+  "indicador": "Producción de partida de los escenarios: viviendas terminadas libres (fin de obra) y protegidas (calificaciones definitivas), media 2024-2025",
+  "valor": 97315.0,
+  "min": 83700.5,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2024-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, fin de obra (tabla 32101000)",
+   "MIVAU, vivienda protegida (tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K34: min = solo libres (V17-D3-PROD-ACTUAL)"
+ },
+ {
+  "id": "V19-P1-HUECO-HOGARES",
+  "indicador": "Hogares formados entre el 1-10-2025 (fin del atraso de v5.1) y el 1-1-2026 (inicio de la proyección del INE), sumados al atraso inicial",
+  "valor": 53679.0,
+  "min": null,
+  "max": null,
+  "unidad": "hogares",
+  "periodo": "2025T4-2026T1",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, ECP (hogares, tabla 60131)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K34"
+ },
+ {
   "id": "V19-P1-BRECHA-2041-RITMO-ACTUAL",
   "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual desde 2026 (0 = cerrada antes)",
-  "valor": 2110000.0,
-  "min": 1920000.0,
-  "max": 2370000.0,
+  "valor": 1960000.0,
+  "min": 1770000.0,
+  "max": 2220000.0,
   "unidad": "viviendas",
   "periodo": "2026-2041",
   "cobertura": "España (52 provincias)",
@@ -18,14 +57,14 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p1",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); producción constante 83.700 viviendas/año; min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar"
+  "nota": "a posteriori (V19); producción constante 97.315 viviendas/año; min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar"
  },
  {
   "id": "V19-P1-BRECHA-2041-X2",
   "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual desde 2026 (0 = cerrada antes)",
-  "valor": 860000.0,
-  "min": 670000.0,
-  "max": 1110000.0,
+  "valor": 500000.0,
+  "min": 310000.0,
+  "max": 760000.0,
   "unidad": "viviendas",
   "periodo": "2026-2041",
   "cobertura": "España (52 provincias)",
@@ -39,14 +78,14 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p1",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); producción constante 167.401 viviendas/año; min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar"
+  "nota": "a posteriori (V19); producción constante 194.630 viviendas/año; min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar"
  },
  {
   "id": "V19-P1-BRECHA-2041-X2-5",
   "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2.5 veces lo actual desde 2026 (0 = cerrada antes)",
-  "valor": 230000.0,
-  "min": 40000.0,
-  "max": 480000.0,
+  "valor": 0.0,
+  "min": 0.0,
+  "max": 30000.0,
   "unidad": "viviendas",
   "periodo": "2026-2041",
   "cobertura": "España (52 provincias)",
@@ -60,13 +99,34 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p1",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); producción constante 209.251 viviendas/año; min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar"
+  "nota": "a posteriori (V19); producción constante 243.288 viviendas/año; min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar"
  },
  {
   "id": "V19-P1-CIERRE-X3",
   "indicador": "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual desde 2026",
-  "valor": 2038.0,
-  "min": 2037.0,
+  "valor": 2036.0,
+  "min": 2034.0,
+  "max": 2037.0,
+  "unidad": "año natural",
+  "periodo": "2026-2041",
+  "cobertura": "España (52 provincias)",
+  "fuentes": [
+   "INE Proyección de Hogares 2026-2041 (tabla 54562)",
+   "v5.1 T3 (atraso y reposición)",
+   "V17 D3 (producción 2024-2025)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p1",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); min-max: atraso mínimo y máximo de v5.1; en la rejilla de incertidumbre (27 combinaciones), cierre desde 2033 y 1 sin cierre antes de 2041"
+ },
+ {
+  "id": "V19-P1-CIERRE-X3-RAMPA",
+  "indicador": "Año en que se cerraría la brecha de vivienda (España) con el triple gradual (la actual hasta 2027, subida lineal hasta 2031)",
+  "valor": 2039.0,
+  "min": 2038.0,
   "max": 2040.0,
   "unidad": "año natural",
   "periodo": "2026-2041",
@@ -81,14 +141,14 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p1",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); min-max: atraso mínimo y máximo de v5.1; en la rejilla de incertidumbre (27 combinaciones), cierre desde 2034 y 11 sin cierre antes de 2041"
+  "nota": "a posteriori (V19); K34; min-max: atraso mínimo y máximo de v5.1 (vacío si no cierra); en la rejilla (27 combinaciones), 11 sin cierre antes de 2041"
  },
  {
   "id": "V19-P1-BRECHA-2041-X3-RAMPA",
   "indicador": "Brecha de vivienda que quedaría a 1-1-2041 (España) si la producción sube al triple con una rampa (la actual hasta 2027, subida lineal hasta 2031; 0 = cerrada antes)",
-  "valor": 190000.0,
+  "valor": 0.0,
   "min": 0.0,
-  "max": 440000.0,
+  "max": 0.0,
   "unidad": "viviendas",
   "periodo": "2026-2041",
   "cobertura": "España (52 provincias)",
@@ -107,7 +167,7 @@
  {
   "id": "V19-P1-CIERRE-X3-NO-CIERRA",
   "indicador": "Combinaciones de la rejilla de incertidumbre en las que el triple desde 2026 no cierra la brecha antes de 2041",
-  "valor": 40.7407,
+  "valor": 3.7037,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -128,7 +188,7 @@
  {
   "id": "V19-P1-CIERRE-X3-RAMPA-NO-CIERRA",
   "indicador": "Combinaciones de la rejilla de incertidumbre en las que el triple con la rampa no cierra la brecha antes de 2041",
-  "valor": 77.7778,
+  "valor": 40.7407,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -149,7 +209,7 @@
  {
   "id": "V19-P1-CIERRE-X2-5-VACIAS",
   "indicador": "Año de cierre produciendo 2.5 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
-  "valor": 2036.0,
+  "valor": 2033.0,
   "min": null,
   "max": null,
   "unidad": "año natural",
@@ -171,7 +231,7 @@
  {
   "id": "V19-P1-CIERRE-X3-VACIAS",
   "indicador": "Año de cierre produciendo 3 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
-  "valor": 2032.0,
+  "valor": 2030.0,
   "min": null,
   "max": null,
   "unidad": "año natural",
@@ -231,7 +291,7 @@
  {
   "id": "V19-P1-PROD-CIERRE-2031",
   "indicador": "Producción anual constante que cerraría la brecha central a 1 de enero de 2031",
-  "valor": 427570.83,
+  "valor": 438306.63,
   "min": null,
   "max": null,
   "unidad": "viviendas/año",
@@ -252,7 +312,7 @@
  {
   "id": "V19-P1-PROD-CIERRE-2036",
   "indicador": "Producción anual constante que cerraría la brecha central a 1 de enero de 2036",
-  "valor": 286893.85,
+  "valor": 292261.75,
   "min": null,
   "max": null,
   "unidad": "viviendas/año",
@@ -273,7 +333,7 @@
  {
   "id": "V19-P1-PROD-CIERRE-2041",
   "indicador": "Producción anual constante que cerraría la brecha central a 1 de enero de 2041",
-  "valor": 224476.8567,
+  "valor": 228055.4567,
   "min": null,
   "max": null,
   "unidad": "viviendas/año",
@@ -294,7 +354,7 @@
  {
   "id": "V19-P1-NECESIDAD-ACUM-2041",
   "indicador": "Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041",
-  "valor": 3370000.0,
+  "valor": 3420000.0,
   "min": null,
   "max": null,
   "unidad": "viviendas",
@@ -442,12 +502,12 @@
  {
   "id": "V19-P1-MUN-Q-SOBRE-GG",
   "indicador": "Municipios de más de 25.000 habitantes (provincias analizadas, sin bloques sellados de V15 y V16) con valor tasado 2024 por encima de 1,25 veces el coste mínimo (coste central)",
-  "valor": 29.0,
-  "min": 14.0,
-  "max": 73.0,
+  "valor": 35.0,
+  "min": 15.0,
+  "max": 88.0,
   "unidad": "municipios",
   "periodo": "2024",
-  "cobertura": "212 municipios con dato",
+  "cobertura": "255 municipios con dato",
   "fuentes": [
    "MIVAU valor tasado, municipios de más de 25.000 habitantes",
    "UVE, IVE y APCE (2025-2026), costes de construcción",
@@ -463,12 +523,12 @@
  {
   "id": "V19-P1-MUN-Q-BAJO-075",
   "indicador": "Municipios de más de 25.000 habitantes con valor tasado 2024 por debajo de 0,75 veces el coste mínimo (coste central)",
-  "valor": 99.0,
-  "min": 63.0,
-  "max": 125.0,
+  "valor": 120.0,
+  "min": 75.0,
+  "max": 150.0,
   "unidad": "municipios",
   "periodo": "2024",
-  "cobertura": "212 municipios con dato",
+  "cobertura": "255 municipios con dato",
   "fuentes": [
    "MIVAU valor tasado, municipios de más de 25.000 habitantes",
    "UVE, IVE y APCE (2025-2026), costes de construcción",
@@ -697,7 +757,7 @@
  {
   "id": "V19-P4-SOLARES-VAR",
   "indicador": "Variación del número de solares (suelo urbano vacante) en las provincias analizadas de territorio común, 2012-2026",
-  "valor": 2.76,
+  "valor": 4.0662,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -716,7 +776,7 @@
  {
   "id": "V19-P4-SOLARES-TOTAL",
   "indicador": "Solares (parcelas urbanas vacantes) en 2026 en las provincias analizadas de territorio común",
-  "valor": 2587583.0,
+  "valor": 3092393.0,
   "min": null,
   "max": null,
   "unidad": "solares",
@@ -755,9 +815,9 @@
  {
   "id": "V19-P6-PROD-CIERRE-2041-MIGR",
   "indicador": "Producción anual constante que cerraría la brecha central a 1-1-2041 según el escenario de población del INE",
-  "valor": 224476.8567,
-  "min": 174183.0293,
-  "max": 274995.8731,
+  "valor": 228055.4567,
+  "min": 177761.6293,
+  "max": 278574.4731,
   "unidad": "viviendas/año",
   "periodo": "2026-2040",
   "cobertura": "España",
@@ -772,7 +832,7 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p6",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); hogares de cada escenario = hogares del escenario central × población del escenario / población central (tamaño medio del hogar fijo); min-max: escenarios con saldo bajo o alto, solo o con fecundidad; con saldo migratorio nulo: 32.233; EUROPOP2023 sin migración: 101.139"
+  "nota": "a posteriori (V19); hogares de cada escenario = hogares del escenario central × población del escenario / población central (tamaño medio del hogar fijo); min-max: escenarios con saldo bajo o alto, solo o con fecundidad; con saldo migratorio nulo: 35.812; EUROPOP2023 sin migración: 104.718"
  },
  {
   "id": "V19-P6-HOGARES-2026-2040-MIGR",
@@ -797,7 +857,7 @@
  {
   "id": "V19-P6-CIERRE-X3-SALDO-BAJO",
   "indicador": "Año de cierre de la brecha central produciendo tres veces lo actual desde 2026 con el saldo migratorio bajo del INE",
-  "valor": 2036.0,
+  "valor": 2034.0,
   "min": null,
   "max": null,
   "unidad": "año natural",
@@ -814,12 +874,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p6",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); hogares de cada escenario = hogares del escenario central × población del escenario / población central (tamaño medio del hogar fijo); con la rampa: 2039"
+  "nota": "a posteriori (V19); hogares de cada escenario = hogares del escenario central × población del escenario / población central (tamaño medio del hogar fijo); con la rampa: 2037"
  },
  {
   "id": "V19-P6-BRECHA-2041-X3-SALDO-ALTO",
   "indicador": "Brecha que quedaría a 1-1-2041 produciendo tres veces lo actual desde 2026 con el saldo migratorio alto del INE (0 = cerrada antes)",
-  "valor": 110000.0,
+  "valor": 0.0,
   "min": null,
   "max": null,
   "unidad": "viviendas",
@@ -836,7 +896,7 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p6",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); hogares de cada escenario = hogares del escenario central × población del escenario / población central (tamaño medio del hogar fijo); con la rampa: 700.000; redondeada a decenas de millar"
+  "nota": "a posteriori (V19); hogares de cada escenario = hogares del escenario central × población del escenario / población central (tamaño medio del hogar fijo); con la rampa: 240.000; redondeada a decenas de millar"
  },
  {
   "id": "V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA",
@@ -1031,7 +1091,7 @@
  {
   "id": "V19-P5-CUOTA-POB-6AREAS",
   "indicador": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, 2015-2025",
-  "valor": 51.8031,
+  "valor": 52.3315,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -1048,12 +1108,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025)"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025)"
  },
  {
   "id": "V19-P5-CUOTA-EMP-6AREAS",
   "indicador": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de los afiliados del territorio analizado, diciembre de 2015 a diciembre de 2024",
-  "valor": 48.9714,
+  "valor": 48.7673,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -1070,12 +1130,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025); afiliados por municipio de la cuenta de cotización, cota inferior (celdas de menos de cinco sin dato)"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025); afiliados por municipio de la cuenta de cotización, cota inferior (celdas de menos de cinco sin dato)"
  },
  {
   "id": "V19-P5-CUOTA-VIV-6AREAS",
   "indicador": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territorio común), 2015-2025",
-  "valor": 37.0748,
+  "valor": 33.8088,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -1092,12 +1152,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025)"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025)"
  },
  {
   "id": "V19-P5-VIV-POR-100-HAB-6AREAS",
   "indicador": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2015-2025",
-  "valor": 25.0961,
+  "valor": 23.295,
   "min": null,
   "max": null,
   "unidad": "viviendas por 100 habitantes",
@@ -1114,12 +1174,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025); en el resto del territorio analizado: 48"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025); en el resto del territorio analizado: 52"
  },
  {
   "id": "V19-P5-VIV-POR-100-HAB-RESTO",
   "indicador": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025",
-  "valor": 48.3123,
+  "valor": 52.0518,
   "min": null,
   "max": null,
   "unidad": "viviendas por 100 habitantes",
@@ -1136,12 +1196,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025)"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025)"
  },
  {
   "id": "V19-P5-CUOTA-SOLARES-6AREAS",
   "indicador": "Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026)",
-  "valor": 8.1918,
+  "valor": 6.753,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -1158,12 +1218,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025); un solar es una parcela, no una capacidad en viviendas"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025); un solar es una parcela, no una capacidad en viviendas"
  },
  {
   "id": "V19-P5-CUOTA-HOGARES-6AREAS",
   "indicador": "Cuota de las seis mayores áreas urbanas analizadas en los hogares nuevos proyectados 2026-2040 (reparto municipal propio)",
-  "valor": 36.4786,
+  "valor": 35.6044,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -1181,17 +1241,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025); hogares de la provincia repartidos por población municipal de 2025"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025); hogares de la provincia repartidos por población municipal de 2025"
  },
  {
   "id": "V19-P5-SIU-PENDIENTES-6AREAS",
   "indicador": "Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, seis mayores áreas urbanas con cobertura del SIU de al menos el 80 % de su población",
-  "valor": 1.1617,
-  "min": 0.8713,
-  "max": 1.7425,
+  "valor": 1.1225,
+  "min": 0.8418,
+  "max": 1.6837,
   "unidad": "cociente",
   "periodo": "SIU 2026; 2026-2040",
-  "cobertura": "6 de las seis mayores áreas: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias",
+  "cobertura": "6 de las seis mayores áreas: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao",
   "fuentes": [
    "INE padrón (cifras oficiales)",
    "Seguridad Social, afiliados por municipio",
@@ -1204,7 +1264,7 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025); min: solo se ejecuta el 75 % de lo previsto; max: densidad un 50 % mayor; sin el atraso acumulado"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025); min: solo se ejecuta el 75 % de lo previsto; max: densidad un 50 % mayor; sin el atraso acumulado"
  },
  {
   "id": "V19-P5-SIU-PENDIENTES-MADRID",
@@ -1232,7 +1292,7 @@
  {
   "id": "V19-P5-SIU-PENDIENTES-BARCELONA",
   "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Barcelona",
-  "valor": 0.7086,
+  "valor": 0.7282,
   "min": null,
   "max": null,
   "unidad": "cociente",
@@ -1253,9 +1313,32 @@
   "nota": "a posteriori (V19); sin el atraso acumulado"
  },
  {
+  "id": "V19-P5-SIU-PENDIENTES-VALENCIA",
+  "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Valencia",
+  "valor": 0.8491,
+  "min": null,
+  "max": null,
+  "unidad": "cociente",
+  "periodo": "SIU 2026; 2026-2040",
+  "cobertura": "Área de Valencia",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
+   "MIVAU, Sistema de Información Urbana (datos de 26-11-2026)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); sin el atraso acumulado"
+ },
+ {
   "id": "V19-P5-SIU-PENDIENTES-SEVILLA",
   "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Sevilla",
-  "valor": 4.1534,
+  "valor": 3.9765,
   "min": null,
   "max": null,
   "unidad": "cociente",
@@ -1278,7 +1361,7 @@
  {
   "id": "V19-P5-SIU-PENDIENTES-MALAGA",
   "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Málaga",
-  "valor": 1.7983,
+  "valor": 1.7891,
   "min": null,
   "max": null,
   "unidad": "cociente",
@@ -1299,14 +1382,14 @@
   "nota": "a posteriori (V19); sin el atraso acumulado"
  },
  {
-  "id": "V19-P5-SIU-PENDIENTES-VALENCIA",
-  "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Valencia",
-  "valor": 0.3362,
+  "id": "V19-P5-SIU-PENDIENTES-BILBAO",
+  "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Bilbao",
+  "valor": 1.2171,
   "min": null,
   "max": null,
   "unidad": "cociente",
   "periodo": "SIU 2026; 2026-2040",
-  "cobertura": "Área de Valencia",
+  "cobertura": "Área de Bilbao",
   "fuentes": [
    "INE padrón (cifras oficiales)",
    "Seguridad Social, afiliados por municipio",
@@ -1368,6 +1451,29 @@
   "nota": "a posteriori (V19); sin el atraso acumulado"
  },
  {
+  "id": "V19-P5-SIU-PENDIENTES-ALICANTEELCHE",
+  "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Alicante - Elche",
+  "valor": 1.1999,
+  "min": null,
+  "max": null,
+  "unidad": "cociente",
+  "periodo": "SIU 2026; 2026-2040",
+  "cobertura": "Área de Alicante - Elche",
+  "fuentes": [
+   "INE padrón (cifras oficiales)",
+   "Seguridad Social, afiliados por municipio",
+   "Catastro, estadística de bienes urbanos",
+   "MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
+   "MIVAU, Sistema de Información Urbana (datos de 26-11-2026)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p5",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); sin el atraso acumulado"
+ },
+ {
   "id": "V19-P5-SIU-PENDIENTES-MURCIA",
   "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Murcia",
   "valor": 4.5093,
@@ -1391,60 +1497,14 @@
   "nota": "a posteriori (V19); sin el atraso acumulado"
  },
  {
-  "id": "V19-P5-SIU-PENDIENTES-ALICANTEELCHE",
-  "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Alicante - Elche",
-  "valor": 0.6239,
-  "min": null,
-  "max": null,
-  "unidad": "cociente",
-  "periodo": "SIU 2026; 2026-2040",
-  "cobertura": "Área de Alicante - Elche",
-  "fuentes": [
-   "INE padrón (cifras oficiales)",
-   "Seguridad Social, afiliados por municipio",
-   "Catastro, estadística de bienes urbanos",
-   "MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
-   "MIVAU, Sistema de Información Urbana (datos de 26-11-2026)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "juicio experto (calibración)",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p5",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); sin el atraso acumulado"
- },
- {
-  "id": "V19-P5-SIU-PENDIENTES-PALMADEMALLORCA",
-  "indicador": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Palma De Mallorca",
-  "valor": 0.3573,
-  "min": null,
-  "max": null,
-  "unidad": "cociente",
-  "periodo": "SIU 2026; 2026-2040",
-  "cobertura": "Área de Palma De Mallorca",
-  "fuentes": [
-   "INE padrón (cifras oficiales)",
-   "Seguridad Social, afiliados por municipio",
-   "Catastro, estadística de bienes urbanos",
-   "MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
-   "MIVAU, Sistema de Información Urbana (datos de 26-11-2026)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "juicio experto (calibración)",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p5",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); sin el atraso acumulado"
- },
- {
   "id": "V19-P5-SIU-AREAS-BAJO-1",
   "indicador": "Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-2040",
-  "valor": 11.0,
-  "min": 8.0,
-  "max": 15.0,
+  "valor": 9.0,
+  "min": 4.0,
+  "max": 14.0,
   "unidad": "áreas",
   "periodo": "SIU 2026; 2026-2040",
-  "cobertura": "82 grandes áreas con cobertura del SIU de al menos el 80 %",
+  "cobertura": "85 grandes áreas con cobertura del SIU de al menos el 80 %",
   "fuentes": [
    "INE padrón (cifras oficiales)",
    "Seguridad Social, afiliados por municipio",
@@ -1457,17 +1517,17 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025); el SIU no cuenta el suelo urbano consolidado (solares y rehabilitación); min: densidad un 50 % mayor que la planeada; max: solo se ejecuta el 75 % de lo previsto; los hogares nuevos no incluyen el atraso acumulado"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025); el SIU no cuenta el suelo urbano consolidado (solares y rehabilitación); min: densidad un 50 % mayor que la planeada; max: solo se ejecuta el 75 % de lo previsto; los hogares nuevos no incluyen el atraso acumulado"
  },
  {
   "id": "V19-P5-SIU-PENDIENTES-ESPANA",
   "indicador": "Viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU, municipios analizados",
-  "valor": 6151125.0,
+  "valor": 7152405.0,
   "min": null,
   "max": null,
   "unidad": "viviendas",
   "periodo": "SIU 2026",
-  "cobertura": "3346 municipios analizados con dato en el SIU",
+  "cobertura": "4374 municipios analizados con dato en el SIU",
   "fuentes": [
    "MIVAU, Sistema de Información Urbana (datos de 26-11-2026)"
   ],
@@ -1481,7 +1541,7 @@
  {
   "id": "V19-P5-NATURA-6AREAS",
   "indicador": "Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000",
-  "valor": 17.78,
+  "valor": 16.6264,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -1499,12 +1559,12 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025)"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025)"
  },
  {
   "id": "V19-P5-INUNDABLE-6AREAS",
   "indicador": "Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI)",
-  "valor": 5.5332,
+  "valor": 6.2627,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -1522,7 +1582,7 @@
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p5",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (13 % de la población de 2025); zona de flujo preferente: 2,7 %; 0 en un municipio significa que no tiene tramos estudiados en el SNCZI, no que no tenga riesgo: es una cota inferior"
+  "nota": "a posteriori (V19); áreas: MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); seis mayores por población: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao; cuotas sobre el territorio analizado, que excluye las provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 (0 % de la población de 2025); zona de flujo preferente: 2,9 %; 0 en un municipio significa que no tiene tramos estudiados en el SNCZI, no que no tenga riesgo: es una cota inferior"
  },
  {
   "id": "V19-P7-VT-NOMINAL",
@@ -1603,15 +1663,75 @@
  },
  {
   "id": "V19-P7-TERMINADAS-MIN",
-  "indicador": "Viviendas terminadas en el año mínimo de la serie (2014)",
-  "valor": 35382.0,
+  "indicador": "Viviendas terminadas, libres y protegidas, en el año mínimo de la serie (2016)",
+  "valor": 44630.0,
   "min": null,
   "max": null,
   "unidad": "viviendas",
-  "periodo": "2014",
+  "periodo": "2016",
   "cobertura": "España",
   "fuentes": [
-   "MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)"
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-MEDIA-2005-2007",
+  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2005-2007",
+  "valor": 632431.0,
+  "min": 568683.6667,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2005-2007",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K34: libres + protegidas; min = solo libres (sensibilidad)"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-MEDIA-2024-2025",
+  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2024-2025",
+  "valor": 97315.0,
+  "min": 83700.5,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2024-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K34: libres + protegidas; min = solo libres (sensibilidad)"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025",
+  "indicador": "Viviendas libres terminadas, media anual 2021-2025 (sensibilidad)",
+  "valor": 82380.0,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2021-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)"
   ],
   "capa": "C4",
   "lectura_v17": "hecho",
@@ -1623,7 +1743,7 @@
  {
   "id": "V19-P7-HOGARES-POR-VIVIENDA-2021-2025",
   "indicador": "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)",
-  "valor": 2.9688,
+  "valor": 2.6117,
   "min": null,
   "max": null,
   "unidad": "hogares por vivienda",
@@ -1631,33 +1751,34 @@
   "cobertura": "España",
   "fuentes": [
    "INE, Encuesta Continua de Población (hogares, tabla 60131)",
-   "MIVAU, certificados de fin de obra"
+   "MIVAU, certificados de fin de obra y calificaciones definitivas de vivienda protegida"
   ],
   "capa": "C4",
   "lectura_v17": "hecho",
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p7",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); hogares 1.222.836; terminadas 411.900; sin reposición ni vivienda secundaria"
+  "nota": "a posteriori (V19); hogares 1.222.836; terminadas 468.223; sin reposición ni vivienda secundaria"
  },
  {
   "id": "V19-P7-TERMINADAS-MEDIA-2021-2025",
-  "indicador": "Viviendas terminadas, media anual 2021-2025 (misma ventana que los hogares nuevos)",
-  "valor": 82380.0,
+  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos)",
+  "valor": 93644.6,
   "min": null,
   "max": null,
   "unidad": "viviendas/año",
   "periodo": "2021-2025",
   "cobertura": "España",
   "fuentes": [
-   "MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)"
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
   ],
   "capa": "C4",
   "lectura_v17": "hecho",
   "fecha_dato": "2026-07-01",
   "ficha": "output/v19/informe.md#p7",
   "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026"
+  "nota": "a posteriori (V19); K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026; K34: libres + protegidas"
  },
  {
   "id": "V19-P7-CREDITO-PIB-PICO",
@@ -2201,6 +2322,44 @@
   "nota": "a posteriori (V19)"
  },
  {
+  "id": "V19-P9-FLUJO-MEDIA-2008-2013",
+  "indicador": "Llegadas netas desde el extranjero, media anual 2008-2013",
+  "valor": -25161.6667,
+  "min": null,
+  "max": null,
+  "unidad": "personas al año",
+  "periodo": "2008-2013",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-FLUJO-MEDIA-2014-2019",
+  "indicador": "Llegadas netas desde el extranjero, media anual 2014-2019",
+  "valor": 157057.8333,
+  "min": null,
+  "max": null,
+  "unidad": "personas al año",
+  "periodo": "2014-2019",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
   "id": "V19-P9-FLUJO-MINIMO-CRISIS",
   "indicador": "Llegadas netas desde el extranjero en el peor año de la crisis de 2008-2014",
   "valor": -251531.0,
@@ -2507,7 +2666,7 @@
  {
   "id": "V19-P9-MAD-POB-GUADALAJARA-TOLEDO",
   "indicador": "Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo",
-  "valor": 9.7584,
+  "valor": 9.4132,
   "min": null,
   "max": null,
   "unidad": "%",
@@ -2546,12 +2705,12 @@
  {
   "id": "V19-P9-BARRIOS-MADRID-P90-P10",
   "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024",
-  "valor": 1.8002,
+  "valor": 1.7733,
   "min": null,
   "max": null,
   "unidad": "veces",
   "periodo": "2024",
-  "cobertura": "Madrid, 2073 secciones con dato",
+  "cobertura": "Madrid, 2397 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2565,12 +2724,12 @@
  {
   "id": "V19-P9-BARRIOS-MADRID-P10",
   "indicador": "Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024",
-  "valor": 10.1234,
+  "valor": 10.1486,
   "min": null,
   "max": null,
   "unidad": "€/m² al mes",
   "periodo": "2024",
-  "cobertura": "Madrid, 2073 secciones con dato",
+  "cobertura": "Madrid, 2397 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2584,12 +2743,12 @@
  {
   "id": "V19-P9-BARRIOS-MADRID-P90",
   "indicador": "Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024",
-  "valor": 18.2241,
+  "valor": 17.9961,
   "min": null,
   "max": null,
   "unidad": "€/m² al mes",
   "periodo": "2024",
-  "cobertura": "Madrid, 2073 secciones con dato",
+  "cobertura": "Madrid, 2397 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2603,12 +2762,12 @@
  {
   "id": "V19-P9-BARRIOS-BARCELONA-P90-P10",
   "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024",
-  "valor": 1.3605,
+  "valor": 1.3982,
   "min": null,
   "max": null,
   "unidad": "veces",
   "periodo": "2024",
-  "cobertura": "Barcelona, 769 secciones con dato",
+  "cobertura": "Barcelona, 1065 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2622,12 +2781,12 @@
  {
   "id": "V19-P9-BARRIOS-BARCELONA-P10",
   "indicador": "Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024",
-  "valor": 11.8394,
+  "valor": 11.2963,
   "min": null,
   "max": null,
   "unidad": "€/m² al mes",
   "periodo": "2024",
-  "cobertura": "Barcelona, 769 secciones con dato",
+  "cobertura": "Barcelona, 1065 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2641,12 +2800,12 @@
  {
   "id": "V19-P9-BARRIOS-BARCELONA-P90",
   "indicador": "Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024",
-  "valor": 16.1075,
+  "valor": 15.7948,
   "min": null,
   "max": null,
   "unidad": "€/m² al mes",
   "periodo": "2024",
-  "cobertura": "Barcelona, 769 secciones con dato",
+  "cobertura": "Barcelona, 1065 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2660,12 +2819,12 @@
  {
   "id": "V19-P9-BARRIOS-VALENCIA-P90-P10",
   "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024",
-  "valor": 1.5602,
+  "valor": 1.609,
   "min": null,
   "max": null,
   "unidad": "veces",
   "periodo": "2024",
-  "cobertura": "València, 419 secciones con dato",
+  "cobertura": "València, 580 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2679,12 +2838,12 @@
  {
   "id": "V19-P9-BARRIOS-VALENCIA-P10",
   "indicador": "Alquiler mediano por m², percentil 10 de las secciones, València, 2024",
-  "valor": 6.4922,
+  "valor": 6.2444,
   "min": null,
   "max": null,
   "unidad": "€/m² al mes",
   "periodo": "2024",
-  "cobertura": "València, 419 secciones con dato",
+  "cobertura": "València, 580 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],
@@ -2698,12 +2857,12 @@
  {
   "id": "V19-P9-BARRIOS-VALENCIA-P90",
   "indicador": "Alquiler mediano por m², percentil 90 de las secciones, València, 2024",
-  "valor": 10.1293,
+  "valor": 10.0473,
   "min": null,
   "max": null,
   "unidad": "€/m² al mes",
   "periodo": "2024",
-  "cobertura": "València, 419 secciones con dato",
+  "cobertura": "València, 580 secciones con dato",
   "fuentes": [
    "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
   ],

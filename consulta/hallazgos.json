@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2384,
+ "n": 2392,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -3576,7 +3576,7 @@
    "min_max": [
     -8.57,
     9.34,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3600,7 +3600,7 @@
    "min_max": [
     -0.45,
     4.2,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3624,7 +3624,7 @@
    "min_max": [
     5.25,
     21.1,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3648,7 +3648,7 @@
    "min_max": [
     -1.2,
     5.15,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3672,7 +3672,7 @@
    "min_max": [
     -0.75,
     0.5,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3696,7 +3696,7 @@
    "min_max": [
     23.95,
     28.35,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3720,7 +3720,7 @@
    "min_max": [
     -3.35,
     2.2,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3744,7 +3744,7 @@
    "min_max": [
     9.5,
     27.8,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3768,7 +3768,7 @@
    "min_max": [
     16.87,
     60.91,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3792,7 +3792,7 @@
    "min_max": [
     3.1,
     6.0,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3816,7 +3816,7 @@
    "min_max": [
     -0.61,
     2.79,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3840,7 +3840,7 @@
    "min_max": [
     3.0,
     5.23,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3864,7 +3864,7 @@
    "min_max": [
     -4.05,
     1.2,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3888,7 +3888,7 @@
    "min_max": [
     67.85,
     84.15,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3912,7 +3912,7 @@
    "min_max": [
     -4.2,
     0.2,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -3936,7 +3936,7 @@
    "min_max": [
     5.0,
     7.65,
-    "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)"
+    "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)"
    ]
   },
   {
@@ -54629,10 +54629,10 @@
   {
    "id": "V19-P1-BRECHA-2041-RITMO-ACTUAL",
    "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual desde 2026 (0 = cerrada antes)",
-   "cifra": 2110000.0,
+   "cifra": 1960000.0,
    "rango": [
-    1920000.0,
-    2370000.0
+    1770000.0,
+    2220000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54646,20 +54646,20 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.110.000 viviendas (1.920.000 a 2.370.000)",
+   "cifra_texto": "1.960.000 viviendas (1.770.000 a 2.220.000)",
    "min_max": [
-    1920000.0,
-    2370000.0,
+    1770000.0,
+    2220000.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-BRECHA-2041-X2",
    "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual desde 2026 (0 = cerrada antes)",
-   "cifra": 860000.0,
+   "cifra": 500000.0,
    "rango": [
-    670000.0,
-    1110000.0
+    310000.0,
+    760000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54673,20 +54673,20 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "860.000 viviendas (670.000 a 1.110.000)",
+   "cifra_texto": "500.000 viviendas (310.000 a 760.000)",
    "min_max": [
-    670000.0,
-    1110000.0,
+    310000.0,
+    760000.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-BRECHA-2041-X2-5",
    "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2.5 veces lo actual desde 2026 (0 = cerrada antes)",
-   "cifra": 230000.0,
+   "cifra": 0.0,
    "rango": [
-    40000.0,
-    480000.0
+    0.0,
+    30000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54700,20 +54700,20 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "230.000 viviendas (40.000 a 480.000)",
+   "cifra_texto": "0 viviendas (0 a 30.000)",
    "min_max": [
-    40000.0,
-    480000.0,
+    0.0,
+    30000.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-BRECHA-2041-X3-RAMPA",
    "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) si la producción sube al triple con una rampa (la actual hasta 2027, subida lineal hasta 2031; 0 = cerrada antes)",
-   "cifra": 190000.0,
+   "cifra": 0.0,
    "rango": [
     0.0,
-    440000.0
+    0.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54727,17 +54727,17 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "190.000 viviendas (0 a 440.000)",
+   "cifra_texto": "0 viviendas",
    "min_max": [
     0.0,
-    440000.0,
+    0.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-CIERRE-X2-5-VACIAS",
    "enunciado": "Año de cierre produciendo 2.5 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
-   "cifra": 2036.0,
+   "cifra": 2033.0,
    "rango": null,
    "unidad": "año natural",
    "periodo": "2026-2041",
@@ -54751,7 +54751,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.036 año natural",
+   "cifra_texto": "2.033 año natural",
    "min_max": [
     null,
     null,
@@ -54761,9 +54761,60 @@
   {
    "id": "V19-P1-CIERRE-X3",
    "enunciado": "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual desde 2026",
-   "cifra": 2038.0,
+   "cifra": 2036.0,
    "rango": [
+    2034.0,
+    2037.0
+   ],
+   "unidad": "año natural",
+   "periodo": "2026-2041",
+   "ambito": "España (52 provincias)",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.036 año natural (2.034 a 2.037)",
+   "min_max": [
+    2034.0,
     2037.0,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P1-CIERRE-X3-NO-CIERRA",
+   "enunciado": "Combinaciones de la rejilla de incertidumbre en las que el triple desde 2026 no cierra la brecha antes de 2041",
+   "cifra": 3.7037,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2026-2041",
+   "ambito": "España (52 provincias)",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "3,7 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-CIERRE-X3-RAMPA",
+   "enunciado": "Año en que se cerraría la brecha de vivienda (España) con el triple gradual (la actual hasta 2027, subida lineal hasta 2031)",
+   "cifra": 2039.0,
+   "rango": [
+    2038.0,
     2040.0
    ],
    "unidad": "año natural",
@@ -54778,16 +54829,16 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.038 año natural (2.037 a 2.040)",
+   "cifra_texto": "2.039 año natural (2.038 a 2.040)",
    "min_max": [
-    2037.0,
+    2038.0,
     2040.0,
     "rango"
    ]
   },
   {
-   "id": "V19-P1-CIERRE-X3-NO-CIERRA",
-   "enunciado": "Combinaciones de la rejilla de incertidumbre en las que el triple desde 2026 no cierra la brecha antes de 2041",
+   "id": "V19-P1-CIERRE-X3-RAMPA-NO-CIERRA",
+   "enunciado": "Combinaciones de la rejilla de incertidumbre en las que el triple con la rampa no cierra la brecha antes de 2041",
    "cifra": 40.7407,
    "rango": null,
    "unidad": "%",
@@ -54810,33 +54861,9 @@
    ]
   },
   {
-   "id": "V19-P1-CIERRE-X3-RAMPA-NO-CIERRA",
-   "enunciado": "Combinaciones de la rejilla de incertidumbre en las que el triple con la rampa no cierra la brecha antes de 2041",
-   "cifra": 77.7778,
-   "rango": null,
-   "unidad": "%",
-   "periodo": "2026-2041",
-   "ambito": "España (52 provincias)",
-   "mercado": "no aplica",
-   "capa": "C4",
-   "metodo": "ver ficha de origen",
-   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
-   "ruta": "output/v19/hechos.json",
-   "version": "v19",
-   "estado": "vigente",
-   "tipo": "cifra",
-   "fecha_dato": "2026-07-01",
-   "cifra_texto": "77,78 %",
-   "min_max": [
-    null,
-    null,
-    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
-   ]
-  },
-  {
    "id": "V19-P1-CIERRE-X3-VACIAS",
    "enunciado": "Año de cierre produciendo 3 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
-   "cifra": 2032.0,
+   "cifra": 2030.0,
    "rango": null,
    "unidad": "año natural",
    "periodo": "2026-2041",
@@ -54850,7 +54877,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.032 año natural",
+   "cifra_texto": "2.030 año natural",
    "min_max": [
     null,
     null,
@@ -54906,16 +54933,40 @@
    ]
   },
   {
+   "id": "V19-P1-HUECO-HOGARES",
+   "enunciado": "Hogares formados entre el 1-10-2025 (fin del atraso de v5.1) y el 1-1-2026 (inicio de la proyección del INE), sumados al atraso inicial",
+   "cifra": 53679.0,
+   "rango": null,
+   "unidad": "hogares",
+   "periodo": "2025T4-2026T1",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, ECP (hogares, tabla 60131)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "53.679 hogares",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P1-MUN-Q-BAJO-075",
    "enunciado": "Municipios de más de 25.000 habitantes con valor tasado 2024 por debajo de 0,75 veces el coste mínimo (coste central)",
-   "cifra": 99.0,
+   "cifra": 120.0,
    "rango": [
-    63.0,
-    125.0
+    75.0,
+    150.0
    ],
    "unidad": "municipios",
    "periodo": "2024",
-   "ambito": "212 municipios con dato",
+   "ambito": "255 municipios con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -54925,24 +54976,24 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "99 municipios (63 a 125)",
+   "cifra_texto": "120 municipios (75 a 150)",
    "min_max": [
-    63.0,
-    125.0,
+    75.0,
+    150.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-MUN-Q-SOBRE-GG",
    "enunciado": "Municipios de más de 25.000 habitantes (provincias analizadas, sin bloques sellados de V15 y V16) con valor tasado 2024 por encima de 1,25 veces el coste mínimo (coste central)",
-   "cifra": 29.0,
+   "cifra": 35.0,
    "rango": [
-    14.0,
-    73.0
+    15.0,
+    88.0
    ],
    "unidad": "municipios",
    "periodo": "2024",
-   "ambito": "212 municipios con dato",
+   "ambito": "255 municipios con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -54952,17 +55003,17 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "29 municipios (14 a 73)",
+   "cifra_texto": "35 municipios (15 a 88)",
    "min_max": [
-    14.0,
-    73.0,
+    15.0,
+    88.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-NECESIDAD-ACUM-2041",
    "enunciado": "Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041",
-   "cifra": 3370000.0,
+   "cifra": 3420000.0,
    "rango": null,
    "unidad": "viviendas",
    "periodo": "2026-2040",
@@ -54976,7 +55027,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "3.370.000 viviendas",
+   "cifra_texto": "3.420.000 viviendas",
    "min_max": [
     null,
     null,
@@ -54984,9 +55035,33 @@
    ]
   },
   {
+   "id": "V19-P1-PROD-ACTUAL",
+   "enunciado": "Producción de partida de los escenarios: viviendas terminadas libres (fin de obra) y protegidas (calificaciones definitivas), media 2024-2025",
+   "cifra": 97315.0,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2024-2025",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, fin de obra (tabla 32101000); MIVAU, vivienda protegida (tabla 31306000)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "97.315 viviendas/año",
+   "min_max": [
+    83700.5,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P1-PROD-CIERRE-2031",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1 de enero de 2031",
-   "cifra": 427570.83,
+   "cifra": 438306.63,
    "rango": null,
    "unidad": "viviendas/año",
    "periodo": "2026-2030",
@@ -55000,7 +55075,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "427.571 viviendas/año",
+   "cifra_texto": "438.307 viviendas/año",
    "min_max": [
     null,
     null,
@@ -55010,7 +55085,7 @@
   {
    "id": "V19-P1-PROD-CIERRE-2036",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1 de enero de 2036",
-   "cifra": 286893.85,
+   "cifra": 292261.75,
    "rango": null,
    "unidad": "viviendas/año",
    "periodo": "2026-2035",
@@ -55024,7 +55099,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "286.894 viviendas/año",
+   "cifra_texto": "292.262 viviendas/año",
    "min_max": [
     null,
     null,
@@ -55034,7 +55109,7 @@
   {
    "id": "V19-P1-PROD-CIERRE-2041",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1 de enero de 2041",
-   "cifra": 224476.8567,
+   "cifra": 228055.4567,
    "rango": null,
    "unidad": "viviendas/año",
    "periodo": "2026-2040",
@@ -55048,7 +55123,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "224.477 viviendas/año",
+   "cifra_texto": "228.055 viviendas/año",
    "min_max": [
     null,
     null,
@@ -55484,7 +55559,7 @@
   {
    "id": "V19-P4-SOLARES-TOTAL",
    "enunciado": "Solares (parcelas urbanas vacantes) en 2026 en las provincias analizadas de territorio común",
-   "cifra": 2587583.0,
+   "cifra": 3092393.0,
    "rango": null,
    "unidad": "solares",
    "periodo": "2026",
@@ -55498,7 +55573,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.587.583 solares",
+   "cifra_texto": "3.092.393 solares",
    "min_max": [
     null,
     null,
@@ -55508,7 +55583,7 @@
   {
    "id": "V19-P4-SOLARES-VAR",
    "enunciado": "Variación del número de solares (suelo urbano vacante) en las provincias analizadas de territorio común, 2012-2026",
-   "cifra": 2.76,
+   "cifra": 4.0662,
    "rango": null,
    "unidad": "%",
    "periodo": "2012-2026",
@@ -55522,7 +55597,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2,76 %",
+   "cifra_texto": "4,07 %",
    "min_max": [
     null,
     null,
@@ -55532,7 +55607,7 @@
   {
    "id": "V19-P5-CUOTA-EMP-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de los afiliados del territorio analizado, diciembre de 2015 a diciembre de 2024",
-   "cifra": 48.9714,
+   "cifra": 48.7673,
    "rango": null,
    "unidad": "%",
    "periodo": "2015-2024",
@@ -55546,7 +55621,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "48,97 %",
+   "cifra_texto": "48,77 %",
    "min_max": [
     null,
     null,
@@ -55556,7 +55631,7 @@
   {
    "id": "V19-P5-CUOTA-HOGARES-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en los hogares nuevos proyectados 2026-2040 (reparto municipal propio)",
-   "cifra": 36.4786,
+   "cifra": 35.6044,
    "rango": null,
    "unidad": "%",
    "periodo": "2026-2040",
@@ -55570,7 +55645,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "36,48 %",
+   "cifra_texto": "35,6 %",
    "min_max": [
     null,
     null,
@@ -55580,7 +55655,7 @@
   {
    "id": "V19-P5-CUOTA-POB-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, 2015-2025",
-   "cifra": 51.8031,
+   "cifra": 52.3315,
    "rango": null,
    "unidad": "%",
    "periodo": "2015-2025",
@@ -55594,7 +55669,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "51,8 %",
+   "cifra_texto": "52,33 %",
    "min_max": [
     null,
     null,
@@ -55604,7 +55679,7 @@
   {
    "id": "V19-P5-CUOTA-SOLARES-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026)",
-   "cifra": 8.1918,
+   "cifra": 6.753,
    "rango": null,
    "unidad": "%",
    "periodo": "2026",
@@ -55618,7 +55693,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "8,19 %",
+   "cifra_texto": "6,75 %",
    "min_max": [
     null,
     null,
@@ -55628,7 +55703,7 @@
   {
    "id": "V19-P5-CUOTA-VIV-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territorio común), 2015-2025",
-   "cifra": 37.0748,
+   "cifra": 33.8088,
    "rango": null,
    "unidad": "%",
    "periodo": "2015-2025",
@@ -55642,7 +55717,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "37,07 %",
+   "cifra_texto": "33,81 %",
    "min_max": [
     null,
     null,
@@ -55652,7 +55727,7 @@
   {
    "id": "V19-P5-INUNDABLE-6AREAS",
    "enunciado": "Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI)",
-   "cifra": 5.5332,
+   "cifra": 6.2627,
    "rango": null,
    "unidad": "%",
    "periodo": "SNCZI (capas vigentes en 2026)",
@@ -55666,7 +55741,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "5,53 %",
+   "cifra_texto": "6,26 %",
    "min_max": [
     null,
     null,
@@ -55676,7 +55751,7 @@
   {
    "id": "V19-P5-NATURA-6AREAS",
    "enunciado": "Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000",
-   "cifra": 17.78,
+   "cifra": 16.6264,
    "rango": null,
    "unidad": "%",
    "periodo": "2024",
@@ -55690,7 +55765,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "17,78 %",
+   "cifra_texto": "16,63 %",
    "min_max": [
     null,
     null,
@@ -55700,14 +55775,14 @@
   {
    "id": "V19-P5-SIU-AREAS-BAJO-1",
    "enunciado": "Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-2040",
-   "cifra": 11.0,
+   "cifra": 9.0,
    "rango": [
-    8.0,
-    15.0
+    4.0,
+    14.0
    ],
    "unidad": "áreas",
    "periodo": "SIU 2026; 2026-2040",
-   "ambito": "82 grandes áreas con cobertura del SIU de al menos el 80 %",
+   "ambito": "85 grandes áreas con cobertura del SIU de al menos el 80 %",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55717,24 +55792,24 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "11 áreas (8 a 15)",
+   "cifra_texto": "9 áreas (4 a 14)",
    "min_max": [
-    8.0,
-    15.0,
+    4.0,
+    14.0,
     "rango"
    ]
   },
   {
    "id": "V19-P5-SIU-PENDIENTES-6AREAS",
    "enunciado": "Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, seis mayores áreas urbanas con cobertura del SIU de al menos el 80 % de su población",
-   "cifra": 1.1617,
+   "cifra": 1.1225,
    "rango": [
-    0.8713,
-    1.7425
+    0.8418,
+    1.6837
    ],
    "unidad": "cociente",
    "periodo": "SIU 2026; 2026-2040",
-   "ambito": "6 de las seis mayores áreas: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias",
+   "ambito": "6 de las seis mayores áreas: Área de Madrid, Área de Barcelona, Área de Valencia, Área de Sevilla, Área de Málaga, Área de Bilbao",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55744,17 +55819,17 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1,16 cociente (0,871 a 1,74)",
+   "cifra_texto": "1,12 cociente (0,842 a 1,68)",
    "min_max": [
-    0.8713,
-    1.7425,
+    0.8418,
+    1.6837,
     "rango"
    ]
   },
   {
    "id": "V19-P5-SIU-PENDIENTES-ALICANTEELCHE",
    "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Alicante - Elche",
-   "cifra": 0.6239,
+   "cifra": 1.1999,
    "rango": null,
    "unidad": "cociente",
    "periodo": "SIU 2026; 2026-2040",
@@ -55768,7 +55843,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,624 cociente",
+   "cifra_texto": "1,2 cociente",
    "min_max": [
     null,
     null,
@@ -55778,7 +55853,7 @@
   {
    "id": "V19-P5-SIU-PENDIENTES-BARCELONA",
    "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Barcelona",
-   "cifra": 0.7086,
+   "cifra": 0.7282,
    "rango": null,
    "unidad": "cociente",
    "periodo": "SIU 2026; 2026-2040",
@@ -55792,7 +55867,31 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,709 cociente",
+   "cifra_texto": "0,728 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-BILBAO",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Bilbao",
+   "cifra": 1.2171,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Bilbao",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,22 cociente",
    "min_max": [
     null,
     null,
@@ -55826,11 +55925,11 @@
   {
    "id": "V19-P5-SIU-PENDIENTES-ESPANA",
    "enunciado": "Viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU, municipios analizados",
-   "cifra": 6151125.0,
+   "cifra": 7152405.0,
    "rango": null,
    "unidad": "viviendas",
    "periodo": "SIU 2026",
-   "ambito": "3346 municipios analizados con dato en el SIU",
+   "ambito": "4374 municipios analizados con dato en el SIU",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55840,7 +55939,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "6.151.125 viviendas",
+   "cifra_texto": "7.152.405 viviendas",
    "min_max": [
     null,
     null,
@@ -55874,7 +55973,7 @@
   {
    "id": "V19-P5-SIU-PENDIENTES-MALAGA",
    "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Málaga",
-   "cifra": 1.7983,
+   "cifra": 1.7891,
    "rango": null,
    "unidad": "cociente",
    "periodo": "SIU 2026; 2026-2040",
@@ -55888,7 +55987,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1,8 cociente",
+   "cifra_texto": "1,79 cociente",
    "min_max": [
     null,
     null,
@@ -55920,33 +56019,9 @@
    ]
   },
   {
-   "id": "V19-P5-SIU-PENDIENTES-PALMADEMALLORCA",
-   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Palma De Mallorca",
-   "cifra": 0.3573,
-   "rango": null,
-   "unidad": "cociente",
-   "periodo": "SIU 2026; 2026-2040",
-   "ambito": "Área de Palma De Mallorca",
-   "mercado": "no aplica",
-   "capa": "C4",
-   "metodo": "ver ficha de origen",
-   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
-   "ruta": "output/v19/hechos.json",
-   "version": "v19",
-   "estado": "vigente",
-   "tipo": "cifra",
-   "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,357 cociente",
-   "min_max": [
-    null,
-    null,
-    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
-   ]
-  },
-  {
    "id": "V19-P5-SIU-PENDIENTES-SEVILLA",
    "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Sevilla",
-   "cifra": 4.1534,
+   "cifra": 3.9765,
    "rango": null,
    "unidad": "cociente",
    "periodo": "SIU 2026; 2026-2040",
@@ -55960,7 +56035,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "4,15 cociente",
+   "cifra_texto": "3,98 cociente",
    "min_max": [
     null,
     null,
@@ -55970,7 +56045,7 @@
   {
    "id": "V19-P5-SIU-PENDIENTES-VALENCIA",
    "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Valencia",
-   "cifra": 0.3362,
+   "cifra": 0.8491,
    "rango": null,
    "unidad": "cociente",
    "periodo": "SIU 2026; 2026-2040",
@@ -55984,7 +56059,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,336 cociente",
+   "cifra_texto": "0,849 cociente",
    "min_max": [
     null,
     null,
@@ -56018,7 +56093,7 @@
   {
    "id": "V19-P5-VIV-POR-100-HAB-6AREAS",
    "enunciado": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2015-2025",
-   "cifra": 25.0961,
+   "cifra": 23.295,
    "rango": null,
    "unidad": "viviendas por 100 habitantes",
    "periodo": "2015-2025",
@@ -56032,7 +56107,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "25,1 viviendas por 100 habitantes",
+   "cifra_texto": "23,3 viviendas por 100 habitantes",
    "min_max": [
     null,
     null,
@@ -56042,7 +56117,7 @@
   {
    "id": "V19-P5-VIV-POR-100-HAB-RESTO",
    "enunciado": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025",
-   "cifra": 48.3123,
+   "cifra": 52.0518,
    "rango": null,
    "unidad": "viviendas por 100 habitantes",
    "periodo": "2015-2025",
@@ -56056,7 +56131,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "48,31 viviendas por 100 habitantes",
+   "cifra_texto": "52,05 viviendas por 100 habitantes",
    "min_max": [
     null,
     null,
@@ -56162,7 +56237,7 @@
   {
    "id": "V19-P6-BRECHA-2041-X3-SALDO-ALTO",
    "enunciado": "Brecha que quedaría a 1-1-2041 produciendo tres veces lo actual desde 2026 con el saldo migratorio alto del INE (0 = cerrada antes)",
-   "cifra": 110000.0,
+   "cifra": 0.0,
    "rango": null,
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -56176,7 +56251,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "110.000 viviendas",
+   "cifra_texto": "0 viviendas",
    "min_max": [
     null,
     null,
@@ -56186,7 +56261,7 @@
   {
    "id": "V19-P6-CIERRE-X3-SALDO-BAJO",
    "enunciado": "Año de cierre de la brecha central produciendo tres veces lo actual desde 2026 con el saldo migratorio bajo del INE",
-   "cifra": 2036.0,
+   "cifra": 2034.0,
    "rango": null,
    "unidad": "año natural",
    "periodo": "2026-2041",
@@ -56200,7 +56275,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.036 año natural",
+   "cifra_texto": "2.034 año natural",
    "min_max": [
     null,
     null,
@@ -56237,10 +56312,10 @@
   {
    "id": "V19-P6-PROD-CIERRE-2041-MIGR",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1-1-2041 según el escenario de población del INE",
-   "cifra": 224476.8567,
+   "cifra": 228055.4567,
    "rango": [
-    174183.0293,
-    274995.8731
+    177761.6293,
+    278574.4731
    ],
    "unidad": "viviendas/año",
    "periodo": "2026-2040",
@@ -56254,10 +56329,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "224.477 viviendas/año (174.183 a 274.996)",
+   "cifra_texto": "228.055 viviendas/año (177.762 a 278.574)",
    "min_max": [
-    174183.0293,
-    274995.8731,
+    177761.6293,
+    278574.4731,
     "rango"
    ]
   },
@@ -56384,7 +56459,7 @@
   {
    "id": "V19-P7-HOGARES-POR-VIVIENDA-2021-2025",
    "enunciado": "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)",
-   "cifra": 2.9688,
+   "cifra": 2.6117,
    "rango": null,
    "unidad": "hogares por vivienda",
    "periodo": "2021-2025",
@@ -56392,13 +56467,13 @@
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "INE, Encuesta Continua de Población (hogares, tabla 60131); MIVAU, certificados de fin de obra",
+   "fuente": "INE, Encuesta Continua de Población (hogares, tabla 60131); MIVAU, certificados de fin de obra y calificaciones definitivas de vivienda protegida",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2,97 hogares por vivienda",
+   "cifra_texto": "2,61 hogares por vivienda",
    "min_max": [
     null,
     null,
@@ -56502,17 +56577,17 @@
    ]
   },
   {
-   "id": "V19-P7-TERMINADAS-MEDIA-2021-2025",
-   "enunciado": "Viviendas terminadas, media anual 2021-2025 (misma ventana que los hogares nuevos)",
+   "id": "V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025",
+   "enunciado": "Viviendas libres terminadas, media anual 2021-2025 (sensibilidad)",
    "cifra": 82380.0,
    "rango": null,
    "unidad": "viviendas/año",
    "periodo": "2021-2025",
    "ambito": "España",
-   "mercado": "compra",
+   "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "fuente": "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
@@ -56526,23 +56601,95 @@
    ]
   },
   {
-   "id": "V19-P7-TERMINADAS-MIN",
-   "enunciado": "Viviendas terminadas en el año mínimo de la serie (2014)",
-   "cifra": 35382.0,
+   "id": "V19-P7-TERMINADAS-MEDIA-2005-2007",
+   "enunciado": "Viviendas terminadas, libres y protegidas, media anual 2005-2007",
+   "cifra": 632431.0,
    "rango": null,
-   "unidad": "viviendas",
-   "periodo": "2014",
+   "unidad": "viviendas/año",
+   "periodo": "2005-2007",
    "ambito": "España",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
-   "fuente": "MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "fuente": "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000); MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)",
    "ruta": "output/v19/hechos.json",
    "version": "v19",
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "35.382 viviendas",
+   "cifra_texto": "632.431 viviendas/año",
+   "min_max": [
+    568683.6667,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-TERMINADAS-MEDIA-2021-2025",
+   "enunciado": "Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos)",
+   "cifra": 93644.6,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2021-2025",
+   "ambito": "España",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000); MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "93.645 viviendas/año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-TERMINADAS-MEDIA-2024-2025",
+   "enunciado": "Viviendas terminadas, libres y protegidas, media anual 2024-2025",
+   "cifra": 97315.0,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2024-2025",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000); MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "97.315 viviendas/año",
+   "min_max": [
+    83700.5,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-TERMINADAS-MIN",
+   "enunciado": "Viviendas terminadas, libres y protegidas, en el año mínimo de la serie (2016)",
+   "cifra": 44630.0,
+   "rango": null,
+   "unidad": "viviendas",
+   "periodo": "2016",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000); MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "44.630 viviendas",
    "min_max": [
     null,
     null,
@@ -56744,11 +56891,11 @@
   {
    "id": "V19-P9-BARRIOS-BARCELONA-P10",
    "enunciado": "Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024",
-   "cifra": 11.8394,
+   "cifra": 11.2963,
    "rango": null,
    "unidad": "€/m² al mes",
    "periodo": "2024",
-   "ambito": "Barcelona, 769 secciones con dato",
+   "ambito": "Barcelona, 1065 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56758,7 +56905,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "11,84 €/m² al mes",
+   "cifra_texto": "11,3 €/m² al mes",
    "min_max": [
     null,
     null,
@@ -56768,11 +56915,11 @@
   {
    "id": "V19-P9-BARRIOS-BARCELONA-P90",
    "enunciado": "Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024",
-   "cifra": 16.1075,
+   "cifra": 15.7948,
    "rango": null,
    "unidad": "€/m² al mes",
    "periodo": "2024",
-   "ambito": "Barcelona, 769 secciones con dato",
+   "ambito": "Barcelona, 1065 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56782,7 +56929,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "16,11 €/m² al mes",
+   "cifra_texto": "15,79 €/m² al mes",
    "min_max": [
     null,
     null,
@@ -56792,11 +56939,11 @@
   {
    "id": "V19-P9-BARRIOS-BARCELONA-P90-P10",
    "enunciado": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024",
-   "cifra": 1.3605,
+   "cifra": 1.3982,
    "rango": null,
    "unidad": "veces",
    "periodo": "2024",
-   "ambito": "Barcelona, 769 secciones con dato",
+   "ambito": "Barcelona, 1065 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56806,7 +56953,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1,36 veces",
+   "cifra_texto": "1,4 veces",
    "min_max": [
     null,
     null,
@@ -56816,11 +56963,11 @@
   {
    "id": "V19-P9-BARRIOS-MADRID-P10",
    "enunciado": "Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024",
-   "cifra": 10.1234,
+   "cifra": 10.1486,
    "rango": null,
    "unidad": "€/m² al mes",
    "periodo": "2024",
-   "ambito": "Madrid, 2073 secciones con dato",
+   "ambito": "Madrid, 2397 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56830,7 +56977,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "10,12 €/m² al mes",
+   "cifra_texto": "10,15 €/m² al mes",
    "min_max": [
     null,
     null,
@@ -56840,11 +56987,11 @@
   {
    "id": "V19-P9-BARRIOS-MADRID-P90",
    "enunciado": "Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024",
-   "cifra": 18.2241,
+   "cifra": 17.9961,
    "rango": null,
    "unidad": "€/m² al mes",
    "periodo": "2024",
-   "ambito": "Madrid, 2073 secciones con dato",
+   "ambito": "Madrid, 2397 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56854,7 +57001,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "18,22 €/m² al mes",
+   "cifra_texto": "18 €/m² al mes",
    "min_max": [
     null,
     null,
@@ -56864,11 +57011,11 @@
   {
    "id": "V19-P9-BARRIOS-MADRID-P90-P10",
    "enunciado": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024",
-   "cifra": 1.8002,
+   "cifra": 1.7733,
    "rango": null,
    "unidad": "veces",
    "periodo": "2024",
-   "ambito": "Madrid, 2073 secciones con dato",
+   "ambito": "Madrid, 2397 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56878,7 +57025,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1,8 veces",
+   "cifra_texto": "1,77 veces",
    "min_max": [
     null,
     null,
@@ -56888,11 +57035,11 @@
   {
    "id": "V19-P9-BARRIOS-VALENCIA-P10",
    "enunciado": "Alquiler mediano por m², percentil 10 de las secciones, València, 2024",
-   "cifra": 6.4922,
+   "cifra": 6.2444,
    "rango": null,
    "unidad": "€/m² al mes",
    "periodo": "2024",
-   "ambito": "València, 419 secciones con dato",
+   "ambito": "València, 580 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56902,7 +57049,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "6,49 €/m² al mes",
+   "cifra_texto": "6,24 €/m² al mes",
    "min_max": [
     null,
     null,
@@ -56912,11 +57059,11 @@
   {
    "id": "V19-P9-BARRIOS-VALENCIA-P90",
    "enunciado": "Alquiler mediano por m², percentil 90 de las secciones, València, 2024",
-   "cifra": 10.1293,
+   "cifra": 10.0473,
    "rango": null,
    "unidad": "€/m² al mes",
    "periodo": "2024",
-   "ambito": "València, 419 secciones con dato",
+   "ambito": "València, 580 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56926,7 +57073,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "10,13 €/m² al mes",
+   "cifra_texto": "10,05 €/m² al mes",
    "min_max": [
     null,
     null,
@@ -56936,11 +57083,11 @@
   {
    "id": "V19-P9-BARRIOS-VALENCIA-P90-P10",
    "enunciado": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024",
-   "cifra": 1.5602,
+   "cifra": 1.609,
    "rango": null,
    "unidad": "veces",
    "periodo": "2024",
-   "ambito": "València, 419 secciones con dato",
+   "ambito": "València, 580 secciones con dato",
    "mercado": "alquiler",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -56950,7 +57097,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1,56 veces",
+   "cifra_texto": "1,61 veces",
    "min_max": [
     null,
     null,
@@ -57143,6 +57290,54 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "10 puesto",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-FLUJO-MEDIA-2008-2013",
+   "enunciado": "Llegadas netas desde el extranjero, media anual 2008-2013",
+   "cifra": -25161.6667,
+   "rango": null,
+   "unidad": "personas al año",
+   "periodo": "2008-2013",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "-25.162 personas al año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-FLUJO-MEDIA-2014-2019",
+   "enunciado": "Llegadas netas desde el extranjero, media anual 2014-2019",
+   "cifra": 157057.8333,
+   "rango": null,
+   "unidad": "personas al año",
+   "periodo": "2014-2019",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "157.058 personas al año",
    "min_max": [
     null,
     null,
@@ -57368,7 +57563,7 @@
   {
    "id": "V19-P9-MAD-POB-GUADALAJARA-TOLEDO",
    "enunciado": "Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo",
-   "cifra": 9.7584,
+   "cifra": 9.4132,
    "rango": null,
    "unidad": "%",
    "periodo": "2015-2025",
@@ -57382,7 +57577,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "9,76 %",
+   "cifra_texto": "9,41 %",
    "min_max": [
     null,
     null,

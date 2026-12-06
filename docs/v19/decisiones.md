@@ -279,3 +279,17 @@ Orden del autor: corregir diez incoherencias sin cambiar la tesis ni rehacer el 
   - DOI de De la Roca y Puga (Crossref bloqueado desde la nube);
   - afiliados hasta 2025;
   - mapas provinciales de población (2015-2024) y de terminadas por habitante (2015-2023), por el último dato de la base.
+
+## K34 (2026-12-06) · Revisión independiente: 16 correcciones aprobadas por el autor
+- Origen: cinco revisores independientes (síntesis en la carpeta del proyecto, revision_independiente/00_sintesis.md). 30 de 33 magnitudes se reprodujeron a ciegas. El autor aprobó las 16 correcciones (A-P) y las de fuentes tal como se propusieron.
+- Decisiones del autor:
+  - Producción de referencia = viviendas terminadas libres + protegidas (MIVAU 32101000 y 31306000). La serie solo de libres queda como mínimo declarado (V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025, min de V19-P1-PROD-ACTUAL).
+  - Municipios de los bloques sellados de V15/V16: abiertos SOLO para lo descriptivo (docs/v19/apertura_municipios_v15_v16.json, acceso registrado en docs/v2/holdout_accesos.md). src/v18/sellado.mascara_v15_v16_descriptiva sustituye a mascara_v15_v16 en areas_suelo, mapas y umbral_concentracion.
+- Cambios de método:
+  - Escenarios: el atraso suma el trimestre de hogares 2025T4→2026T1 que faltaba (V19-P1-HUECO-HOGARES).
+  - Producción necesaria a 10 años unificada con los supuestos del objetivo de 2041 (V19-P1-PROD-CIERRE-2036).
+  - Serie migratoria única por periodo (Estadística de Migraciones; la expansión 2003-2007 se rotula como otra fuente).
+  - Mediana de la UE leída de cobertura; min/max de CA-EU son los percentiles 25 y 75 (sentido_min_max corregido).
+- Mensajes que cambian (antes → después): «casi triplicar» → «más que duplicar» (×2,3 cierra en 2041); triple gradual «deja unas 190.000» → «cierra hacia 2039, no antes de 2041 en el 41 % de las combinaciones»; «tres hogares por vivienda» → «más de dos y medio»; «séptima parte» → «sexta parte» de 2005-2007; seis áreas = Madrid, Barcelona, Valencia, Sevilla, Málaga y Bilbao (34 % de las viviendas nuevas); el suelo apenas cubre los hogares nuevos en Madrid, Barcelona y Valencia (Alicante pasa a 1,20).
+- Fuentes: 62 numeradas, todas citadas; altas mivau_prot, ine_ipva, ine_ipc, gva, notariado, registradores, Phillips, Shi y Yu (2015, DOI comprobado en Crossref); bajas sin cita.
+- conciliacion.py: 39 magnitudes, 0 discrepancias. Sin ERRATA (nada compartido aún).

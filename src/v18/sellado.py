@@ -103,6 +103,22 @@ def mascara_v15_v16(codigo: pd.Series, nivel: str, manifiesto: dict | str | Path
     return pd.Series(False, index=codigo.index)
 
 
+APERTURA_V15_V16 = RAIZ / "docs" / "v19" / "apertura_municipios_v15_v16.json"   # V19 K34: orden del autor del 2026-12-06
+
+
+def v15_v16_abiertos_descriptivo() -> bool:
+    """V19 K34: el autor abrió los municipios y distritos de los bloques sellados de V15 y V16 para las cifras descriptivas (C4) del
+    informe ejecutivo. Las estimaciones y evaluaciones de V15, V16 y V18 siguen usando mascara_v15_v16 y filtrar sin cambios."""
+    return APERTURA_V15_V16.exists()
+
+
+def mascara_v15_v16_descriptiva(codigo: pd.Series, nivel: str) -> pd.Series:
+    """Como mascara_v15_v16, pero vacía (ninguna unidad fuera) si el autor abrió los bloques para lo descriptivo (K34)."""
+    if v15_v16_abiertos_descriptivo():
+        return pd.Series(False, index=codigo.index)
+    return mascara_v15_v16(codigo, nivel)
+
+
 def _territorio(df: pd.DataFrame, col: str, nivel: str, man: dict) -> pd.DataFrame:
     if nivel in SIN_TERRITORIO:
         return df

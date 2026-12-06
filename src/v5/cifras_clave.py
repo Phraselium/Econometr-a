@@ -29,7 +29,7 @@ SENTIDO_MIN_MAX = {
     "V16-Q8-4": "min y max = mínimo y máximo anual de 2022-2024 (contexto; no es un rango del valor de 2025)",
     "V16-Q9-gp": "rango",   # el p de Q9-g (min = max = valor), antes que la clave de su estadístico
     "V16-Q9-g": "min = max = valor crítico bootstrap del 95 %; valor = estadístico GSADF observado",
-    "CA-EU-": "min = mediana de la UE-27; max = percentil 75 de la UE-27 (referencia, no rango del valor)",
+    "CA-EU-": "min = percentil 25 de la UE-27; max = percentil 75 de la UE-27; la mediana va en cobertura (referencia, no rango del valor)",
     "R1B-G-": "min = valor crítico al 95 %; max = estadístico observado (GSADF)",
     "R1B-S-": "min = umbral de referencia; max = valor observado (Cinelli-Hazlett)",
     "m2_pip_": "valor = PIP con prior uniforme; min y max = PIP en el núcleo y con prior beta-binomial (variantes, no rango)",

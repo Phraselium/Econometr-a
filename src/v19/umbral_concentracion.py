@@ -49,6 +49,12 @@ OUT = RAIZ / "output" / "v19"
 SEED = 20261010
 HORIZONTE = 2041
 ESCENARIOS = {"ritmo_actual": 1.0, "x1_5": 1.5, "x2": 2.0, "x2_5": 2.5, "x3": 3.0}
+_PR = pd.read_csv(RAIZ / "data/raw/mivau_v2_protegida.csv")
+_PR = _PR[_PR.serie == "prot_definitiva_anual_nacional"].set_index("periodo").valor
+PROTEGIDAS_2024_2025 = float(_PR.loc[["2024", "2025"]].mean())   # K34: calificaciones definitivas de vivienda protegida (MIVAU, tabla 31306000)
+_EH = pd.read_csv(RAIZ / "data/raw/ine_hogares_60131.csv")
+_EH = _EH[_EH.nombre == "Total Nacional. Total. Hogares en viviendas familiares. Número."].set_index("periodo").valor
+HUECO_HOGARES = float(_EH.loc["2026T1"] - _EH.loc["2025T4"])   # K34: hogares formados entre 1-10-2025 y 1-1-2026 (ECP)
 NIVELES_ABS = (150_000, 200_000, 250_000, 300_000)
 # Topes de sellado (K7): último año que se lee de cada serie (docs/v18/sellado_v18.json).
 ANIO_EPA = int(sellado.tope("ocupados_epa", "provincia", "A"))          # 2024
@@ -171,7 +177,7 @@ def valor_tasado_municipal(p: pd.DataFrame) -> pd.DataFrame:
     sin_codigo = int(m.drop_duplicates("territorio").cod_mun.isna().sum())
     m = holdout.excluir_sellados_v6_salvo_abiertas(m[m.cod_mun.notna()], "cod_prov", "provincia")
     antes = m.cod_mun.nunique()
-    m = m[~sellado.mascara_v15_v16(m.cod_mun, "municipio")]
+    m = m[~sellado.mascara_v15_v16_descriptiva(m.cod_mun, "municipio")]
     g = m.groupby(["cod_prov", "cod_mun", "territorio"]).valor.agg(["mean", "count"]).reset_index()
     g = g[g["count"] == 4].rename(columns={"mean": "valor_tasado", "territorio": "municipio"}).drop(columns="count")
     for s_, c in COSTE_EJECUCION.items():
@@ -230,8 +236,10 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
     dHn = incrementos(nac_h)
     nn = pd.read_csv(RAIZ / "output/v5_1/T3/tablas/necesidad_nacional.csv")
     esc = pd.read_csv(RAIZ / "output/v17/d3/escenarios_produccion_5_10_anios.csv")
-    q_actual = float(esc.produccion_actual_2024_2025.iloc[0])
-    A = {s: float(nn.loc[nn.componente == "A", s].iloc[0]) for s in ("min", "central", "max")}
+    q_libres = float(esc.produccion_actual_2024_2025.iloc[0])
+    q_actual = q_libres + PROTEGIDAS_2024_2025   # K34: libres + protegidas, la misma oferta que descuenta el atraso de v5.1
+    # K34: el atraso de v5.1 mide los hogares hasta 2025T4 (1-10-2025) y la proyección del INE empieza el 1-1-2026; se suma el trimestre intermedio (ECP)
+    A = {s: float(nn.loc[nn.componente == "A", s].iloc[0]) + HUECO_HOGARES for s in ("min", "central", "max")}
     R = float(nn.loc[nn.componente == "R", "central"].iloc[0]) / 10.0
     M = float(nn.loc[nn.componente == "M", "central"].iloc[0])   # vacías movilizables en zonas con presión (v5.1, central)
     filas_nac = []
@@ -441,9 +449,9 @@ def p4(p: pd.DataFrame, proy: pd.DataFrame) -> dict:
     c = pd.read_csv(RAIZ / "data/raw/v4/catastro_solares_municipios.csv.gz", dtype={"cod_mun": str})
     c["anio"] = c.anio.astype(str)
     c["cod_mun"] = c.cod_mun.str.zfill(5)
-    abiertas = c[c.cod_mun.str[:2].isin(holdout.provincias_abiertas_v6()) & (c.anio <= sellado.tope("catastro_solares", "municipio", "A"))]
-    c = sellado.filtrar(c, "cod_mun", "municipio", "anio", "catastro_solares", "A")   # v6, V15, V16 y tope
-    c = pd.concat([c, abiertas[~sellado.mascara_v15_v16(abiertas.cod_mun, "municipio")]])   # V19.2: provincias abiertas
+    c = c[c.anio <= sellado.tope("catastro_solares", "municipio", "A")]   # tope de V18
+    c = holdout.excluir_sellados_v6_salvo_abiertas(c, "cod_mun", "municipio")   # v6 (todas abiertas desde K33)
+    c = c[~sellado.mascara_v15_v16_descriptiva(c.cod_mun, "municipio")]   # V15/V16 (abiertos para lo descriptivo, K34)
     c["cod_prov"] = c.cod_mun.str[:2]
     sol = c.groupby(["cod_prov", "anio"]).uu_solar.sum().unstack()
     a0, a1 = "2012", str(ANIO_SOLARES)
@@ -482,6 +490,11 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
     fu_p = ["INE Proyección de Hogares 2026-2041 (tabla 54562)", "v5.1 T3 (atraso y reposición)", "V17 D3 (producción 2024-2025)"]
     nac = r1["nac"]
     cons = nac[nac.forma == "constante"]
+    hecho("P1-PROD-ACTUAL", "Producción de partida de los escenarios: viviendas terminadas libres (fin de obra) y protegidas (calificaciones definitivas), media 2024-2025",
+          r1["q_actual"], r1["q_actual"] - PROTEGIDAS_2024_2025, None, "viviendas/año", "2024-2025", "España", ["MIVAU, fin de obra (tabla 32101000)", "MIVAU, vivienda protegida (tabla 31306000)"],
+          "hecho", "sin rango", "p1", "K34: min = solo libres (V17-D3-PROD-ACTUAL)")
+    hecho("P1-HUECO-HOGARES", "Hogares formados entre el 1-10-2025 (fin del atraso de v5.1) y el 1-1-2026 (inicio de la proyección del INE), sumados al atraso inicial",
+          HUECO_HOGARES, None, None, "hogares", "2025T4-2026T1", "España", ["INE, ECP (hogares, tabla 60131)"], "hecho", "sin rango", "p1", "K34")
     for esc in ("ritmo_actual", "x2", "x2_5"):
         x = cons[cons.escenario == esc].set_index("atraso")
         hecho(f"P1-BRECHA-2041-{esc.upper().replace('_', '-')}", f"Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo {ESCENARIOS[esc]:g} veces lo actual desde 2026 (0 = cerrada antes)",
@@ -495,6 +508,10 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
           "juicio experto (calibración)", "rango", "p1", f"min-max: atraso mínimo y máximo de v5.1; en la rejilla de incertidumbre ({len(g)} combinaciones), "
           f"cierre desde {int(g.min())} y {int(g.isna().sum())} sin cierre antes de 2041")
     rp = nac[(nac.forma == "rampa") & (nac.escenario == "x3")].set_index("atraso")
+    gr = rej[rej.forma == "rampa"].anio_cierre
+    hecho("P1-CIERRE-X3-RAMPA", f"Año en que se cerraría la brecha de vivienda (España) con el triple gradual (la actual hasta {RAMPA_INICIO}, subida lineal hasta {RAMPA_FIN})",
+          rp.loc["central", "anio_cierre"], rp.loc["min", "anio_cierre"], rp.loc["max", "anio_cierre"], "año natural", "2026-2041", "España (52 provincias)", fu_p,
+          "juicio experto (calibración)", "rango", "p1", f"K34; min-max: atraso mínimo y máximo de v5.1 (vacío si no cierra); en la rejilla ({len(gr)} combinaciones), {int(gr.isna().sum())} sin cierre antes de 2041")
     hecho("P1-BRECHA-2041-X3-RAMPA", f"Brecha de vivienda que quedaría a 1-1-2041 (España) si la producción sube al triple con una rampa (la actual hasta {RAMPA_INICIO}, subida lineal hasta {RAMPA_FIN}; 0 = cerrada antes)",
           r4(rp.loc["central", "brecha_2041"]), r4(rp.loc["min", "brecha_2041"]), r4(rp.loc["max", "brecha_2041"]), "viviendas", "2026-2041", "España (52 provincias)", fu_p,
           "juicio experto (calibración)", "rango", "p1", "min-max: atraso mínimo y máximo de v5.1; redondeada a decenas de millar")
@@ -716,7 +733,7 @@ def informe(r1: dict, r2: dict, r4_: dict, r6: dict) -> None:
         L.append(f"\nRejilla de incertidumbre, triple {forma} ({len(g)} combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): "
                  f"cierre entre {anio(g.min())} y {anio(g.max() if g.notna().all() else None)}; {int(g.isna().sum())} combinaciones no cierran antes de 2041.")
     L += ["", f"Hogares nuevos proyectados por el INE: {fmt(r1['quinq']['2026-2030'])} en 2026-2030, {fmt(r1['quinq']['2031-2035'])} en 2031-2035 "
-          f"y {fmt(r1['quinq']['2036-2040'])} en 2036-2040. Reposición anual (v5.1, central): {fmt(r1['R'])}. Producción actual (2024-2025, V17): {fmt(r1['q_actual'])}. "
+          f"y {fmt(r1['quinq']['2036-2040'])} en 2036-2040. Reposición anual (v5.1, central): {fmt(r1['R'])}. Producción actual (2024-2025, libres + protegidas): {fmt(r1['q_actual'])}. "
           f"El margen entre la producción actual y los hogares nuevos más la reposición en 2040 es de {fmt(r1['margen_flujo'])} viviendas: el año en que el flujo cae "
           "por debajo de la producción actual queda indeterminado.",
           "Producción anual constante que cierra la brecha central: " + "; ".join(f"a 1-1-{m}, {fmt(q)}" for m, q in r1["prod_cierre"].items()) + ".",

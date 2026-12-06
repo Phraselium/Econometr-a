@@ -1,0 +1,7 @@
+{
+ "descripcion": "Municipios, distritos y secciones de los bloques espaciales sellados de V15 y V16, abiertos para las cifras descriptivas (C4) del informe ejecutivo. Las estimaciones y evaluaciones confirmatorias siguen excluyéndolos (sellado.mascara_v15_v16, sellado.filtrar).",
+ "utc": "2026-12-06T10:38:43Z",
+ "alcance": "descriptivo (C4): src/v19/areas_suelo.py, umbral_concentracion.py, mapas.py",
+ "orden_autor": "Respuesta del autor a la pregunta «¿Abrimos también los municipios de los bloques V15/V16 para lo descriptivo?»: «Abrirlos» (2026-12-06, 10:38 UTC).",
+ "motivo": "La revisión independiente mostró que la exclusión dejaba fuera el 13 % de la población, el área de Bilbao entera y el 44 % de la de València, mientras el informe decía que entraban todas las provincias."
+}

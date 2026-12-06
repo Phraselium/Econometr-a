@@ -47,14 +47,17 @@ def test_calendario_coherente():
 
 
 def test_topes_de_sellado_v18():
-    """V19.1 (K7): EPA y valor tasado no pasan del tope de sellado de V18; municipios sin bloques sellados de V15 y V16."""
+    """V19.1 (K7): EPA y valor tasado no pasan del tope de sellado de V18. Municipios: sin bloques V15/V16
+    salvo la apertura descriptiva que ordenó el autor (K34, docs/v19/apertura_municipios_v15_v16.json)."""
     from v18 import sellado
     e = pd.read_csv(OUT / "p2_empleo_provincial.csv")
     tope = int(sellado.tope("ocupados_epa", "provincia", "A"))
     anios = [int(c.split("_")[1]) for c in e.columns if c.startswith("ocupados_")]
     assert max(anios) <= tope
     m = pd.read_csv(OUT / "p1_umbral_municipal.csv", dtype={"cod_mun": str})
-    assert not sellado.mascara_v15_v16(m.cod_mun, "municipio").any()
+    assert not sellado.mascara_v15_v16_descriptiva(m.cod_mun, "municipio").any()
+    if not sellado.v15_v16_abiertos_descriptivo():
+        assert not sellado.mascara_v15_v16(m.cod_mun, "municipio").any()
     r = json.loads((OUT / "resultado.json").read_text(encoding="utf-8"))
     assert r["diagnosticos"]["anio_precio"] <= int(sellado.tope("valor_tasado", "provincia", "A"))
 

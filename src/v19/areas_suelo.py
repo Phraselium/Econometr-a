@@ -56,7 +56,7 @@ def municipios() -> pd.DataFrame:
                       "lon": shapely.get_x(c), "lat": shapely.get_y(c)})
     m["cod_prov"] = m.cod_mun.str[:2]
     m["excluido"] = ~m.index.isin(holdout.excluir_sellados_v6_salvo_abiertas(m, "cod_mun", "municipio").index) | \
-        sellado.mascara_v15_v16(m.cod_mun, "municipio")
+        sellado.mascara_v15_v16_descriptiva(m.cod_mun, "municipio")
     return m
 
 

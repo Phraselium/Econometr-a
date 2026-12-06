@@ -69,6 +69,13 @@ def main() -> int:
                                   compraventas=("compraventas", "sum"))
     anual.loc[~completos.reindex(anual.index, fill_value=False), ["terminadas", "visados", "compraventas"]] = None
     anual["hogares_nuevos_ecp"] = 1000 * anual.hogares_ecp.diff()
+    # K34 (orden del autor, 2026-12-06): producción = libres (fin de obra) + protegidas (calificaciones definitivas), la misma
+    # definición de oferta que descuenta el déficit (v5.1); las libres solas quedan como sensibilidad
+    pr = pd.read_csv(RAIZ / "data" / "raw" / "mivau_v2_protegida.csv")
+    pr = pr[pr.serie == "prot_definitiva_anual_nacional"].assign(anio=lambda d: d.periodo.astype(int)).set_index("anio").valor
+    anual["protegidas"] = pr.reindex(anual.index)
+    anual["terminadas_libres"] = anual.terminadas
+    anual["terminadas"] = anual.terminadas_libres + anual.protegidas
     anual.round(4).to_csv(OUT / "p7_series_anuales.csv")
     w[["p_tasado", "vt_real", "credito_pib", "tipo_hip_nuevas_tae", "euribor_1y", "ipv", "ipc_alquiler"]].round(4).to_csv(OUT / "p7_series_trimestrales.csv")
     hp = hpi()
@@ -86,15 +93,23 @@ def main() -> int:
     U.hecho("P7-VT-REAL-FRENTE-2008", f"Variación del valor tasado real (deflactor del PIB) de {pico} a {ultimo}", 100 * (r / r_p - 1), None, None, "%",
             f"{pico}-{ultimo}", "España", FU_VT, "hecho", "sin rango", "p7", "real con el deflactor del PIB, no con el IPC")
     t = anual.terminadas.dropna()
-    U.hecho("P7-TERMINADAS-MIN", f"Viviendas terminadas en el año mínimo de la serie ({int(t.idxmin())})", t.min(), None, None, "viviendas", str(int(t.idxmin())),
-            "España", ["MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)"], "hecho", "sin rango", "p7")
+    FU_T = ["MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+            "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"]
+    U.hecho("P7-TERMINADAS-MIN", f"Viviendas terminadas, libres y protegidas, en el año mínimo de la serie ({int(t.idxmin())})", t.min(), None, None, "viviendas", str(int(t.idxmin())),
+            "España", FU_T, "hecho", "sin rango", "p7")
+    for a0, a1 in ((2005, 2007), (2024, 2025)):
+        U.hecho(f"P7-TERMINADAS-MEDIA-{a0}-{a1}", f"Viviendas terminadas, libres y protegidas, media anual {a0}-{a1}", anual.loc[a0:a1, "terminadas"].mean(),
+                anual.loc[a0:a1, "terminadas_libres"].mean(), None, "viviendas/año", f"{a0}-{a1}", "España", FU_T, "hecho", "sin rango", "p7",
+                "K34: libres + protegidas; min = solo libres (sensibilidad)")
+    U.hecho("P7-TERMINADAS-LIBRES-MEDIA-2021-2025", "Viviendas libres terminadas, media anual 2021-2025 (sensibilidad)", anual.loc[2021:2025, "terminadas_libres"].mean(),
+            None, None, "viviendas/año", "2021-2025", "España", FU_T[:1], "hecho", "sin rango", "p7")
     ter = anual.loc[2021:2025, "terminadas"].sum()
     hog = 1000 * (w.loc["2026T1", "hogares_ecp"] - w.loc["2021T1", "hogares_ecp"])
     U.hecho("P7-HOGARES-POR-VIVIENDA-2021-2025", "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)", hog / ter, None, None,
-            "hogares por vivienda", "2021-2025", "España", ["INE, Encuesta Continua de Población (hogares, tabla 60131)", "MIVAU, certificados de fin de obra"],
+            "hogares por vivienda", "2021-2025", "España", ["INE, Encuesta Continua de Población (hogares, tabla 60131)", "MIVAU, certificados de fin de obra y calificaciones definitivas de vivienda protegida"],
             "hecho", "sin rango", "p7", f"hogares {hog:,.0f}; terminadas {ter:,.0f}; sin reposición ni vivienda secundaria".replace(",", "."))
-    U.hecho("P7-TERMINADAS-MEDIA-2021-2025", "Viviendas terminadas, media anual 2021-2025 (misma ventana que los hogares nuevos)", ter / 5, None, None, "viviendas/año", "2021-2025",
-            "España", ["MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)"], "hecho", "sin rango", "p7", "K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026")
+    U.hecho("P7-TERMINADAS-MEDIA-2021-2025", "Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos)", ter / 5, None, None, "viviendas/año", "2021-2025",
+            "España", FU_T, "hecho", "sin rango", "p7", "K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026; K34: libres + protegidas")
     cp = w.credito_pib.dropna()
     U.hecho("P7-CREDITO-PIB-PICO", f"Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo ({cp.idxmax()})", cp.max(), None, None,
             "% del PIB", cp.idxmax(), "España", ["BCE, BSI (saldo de crédito a hogares para vivienda)", "INE, CNT (PIB nominal)"], "hecho", "sin rango", "p7",

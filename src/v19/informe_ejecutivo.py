@@ -392,11 +392,11 @@ pagina("1", SEC["1"],
 # ================================================================== I. Qué ha pasado
 x1, y1 = serie(T7, "p_tasado", "1995T1", 0)
 _, y2 = serie(T7, "vt_real", "1995T1", 0)
-g = linea("precio", {"x": x1, "s": [{"k": "Nominal", "v": y1, "c": "var(--cyan)", "at": [2010.5, 24]}, {"k": "Real, en € de 2025", "v": y2, "c": "var(--nv)", "at": [2010.5, -14]}],
+g = linea("precio", {"x": x1, "s": [{"k": "Nominal", "v": y1, "c": "var(--cyan)"}, {"k": "Real, en € de 2025", "v": y2, "c": "var(--nv)"}],
                      "y": {"min": 0, "max": 3000, "step": 500}, "xt": [1995, 2000, 2005, 2008, 2013, 2019, 2026],
                      "marks": [{"x": 2008.0, "t": "Máximo 2008"}, {"x": 2014.5, "t": "Mínimo 2014"}]}, 400, "Valor tasado de la vivienda libre, 1995-2026, nominal y real")
 pagina("1", SEC["1"],
-       f"El precio nominal supera el máximo de 2008; en términos reales sigue por debajo: un {n(-c('V19-P7-VT-REAL-FRENTE-2008'))} % con el valor tasado y un {n(-c('V19-P7-IPV-REAL-FRENTE-PICO'))} % con el índice de transacciones del INE",
+       f"El precio nominal supera el máximo de 2008; en términos reales (euros de 2025) sigue por debajo: un {n(-c('V19-P7-VT-REAL-FRENTE-2008'))} % con el valor tasado y un {n(-c('V19-P7-IPV-REAL-FRENTE-PICO'))} % con el índice de transacciones del INE",
        ancho(g, [f"{n(c('V19-P7-VT-NOMINAL'))} €/m² en 2026, un {n(c('V19-P7-VT-NOMINAL-DESDE-MINIMO'))} % por encima del mínimo de 2014.",
                 f"De 2015 a 2025, en nominal: +{n(c('V19-P7-IPV-2015-2025'), 1)} % el Índice de Precios de Vivienda del INE (nueva y usada); de +{n(c('A23-P2', 'min'), 1)} % (valor tasado) a +{n(c('A23-P2', 'max'), 1)} % en el núcleo Ministerio, Notariado y Registradores; en real, +{n(c('CA-EU-hpi_real-crecimiento'), 1)} % (Eurostat). La magnitud depende de la medida; la dirección, no."],
             "Valor tasado de la vivienda libre, €/m², trimestral. Real: deflactado con el deflactor del PIB, en euros de 2025"),
@@ -1308,7 +1308,7 @@ g+=`<path d="${p}" fill="none" stroke="${z.c}" stroke-width="${z.w||3}" ${z.d===
 if(z.at){const ai=A.indexOf(z.at[0]);if(ai>=0&&z.v[ai]!==null){const tx=X(A[ai]),ty=Y(z.v[ai])+z.at[1];const wr=z.k.length*8.2+12;g+=`<rect x="${tx-wr/2}" y="${ty-14}" width="${wr}" height="19" rx="4" fill="#fff"/><text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="${z.c}">${z.k}</text>`}}
 let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;ys.push([Y(z.v[li]),z,z.v[li],X(A[li])])}
 const lab=D.s.length>1;
-if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);let last=-99;for(const [y,z,v,ex] of ys){const yy=Math.max(y,last+34);last=yy;if(ex>W-m.r-30)g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/><polyline points="${ex+5},${y} ${W-m.r+4},${yy}" fill="none" stroke="${z.c}" stroke-width="1.5"/>`;g+=`<line x1="${W-m.r+4}" x2="${W-m.r+20}" y1="${yy}" y2="${yy}" stroke="${z.c}" stroke-width="4"/><text x="${W-m.r+24}" y="${yy+4}" font-size="13" fill="${z.c==='var(--g2)'?'var(--mut)':z.c}"><tspan font-weight="600">${f(v)}${suf}</tspan><tspan x="${W-m.r+24}" dy="15" font-weight="600">${z.k}</tspan></text>`}}
+if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);let last=-99;for(const [y,z,v,ex] of ys){const yy=Math.max(y,last+34);last=yy;if(ex>W-m.r-30)g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/>`;g+=`<text x="${W-m.r+14}" y="${yy+4}" font-size="13" fill="${z.c==='var(--g2)'?'var(--mut)':z.c}"><tspan font-weight="600">${f(v)}${suf}</tspan><tspan x="${W-m.r+14}" dy="15">${z.k}</tspan></text>`}}
 s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`+(narrow&&lab?`<div style="position:absolute;left:0;right:0;top:100%;margin-top:6px;font-size:13px">${D.s.map(z=>{let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;return `<div><span style="display:inline-block;width:14px;height:3px;background:${z.c};vertical-align:middle;margin-right:6px"></span>${z.k}: ${f(z.v[li])}${suf}</div>`}).join('')}</div>`:'');
 s.style.marginBottom=narrow&&lab?(D.s.length*20+14)+'px':'0'};
 new ResizeObserver(draw).observe(s);draw();}

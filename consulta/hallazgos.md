@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 207; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2425.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 209; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2427.
 
 ## Versión v4
 
@@ -2440,6 +2440,8 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR` | Saldo de la migración entre provincias por 1.000 habitantes, Guadalajara, 2015-2023 | 37,66 por 1.000 habitantes de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-PROV-MADRID-POB` | Crecimiento de la población, provincia de Madrid, 2015-2024 | 9,94 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-PROV-MADRID-SALDO-INTERIOR` | Saldo de la migración entre provincias por 1.000 habitantes, Madrid, 2015-2023 | 3,05 por 1.000 habitantes de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-PARQUE-CREC-MEDIANA` | Crecimiento del parque por viviendas libres terminadas 2015-2023, mediana provincial (parque de 2015 estimado) | 1,84 % del parque de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-PARQUE-CREC-MENOS-4` | Provincias en las que el parque crece menos de un 4 % por viviendas libres terminadas, 2015-2023 | 50 provincias | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-PROV-TOLEDO-POB` | Crecimiento de la población, provincia de Toledo, 2015-2024 | 7,03 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-PROV-TOLEDO-SALDO-INTERIOR` | Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023 | 25,84 por 1.000 habitantes de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-PROV-TOP5-PESO-EMPLEO-2015` | Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025 | 40,88 % del empleo | C4 | 2015 | [hechos.json](../output/v19/hechos.json) |

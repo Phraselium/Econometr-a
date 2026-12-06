@@ -2957,6 +2957,494 @@
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
  },
  {
+  "id": "V19-P7-VT-NOMINAL",
+  "indicador": "Valor tasado medio de la vivienda libre, 2026T2",
+  "valor": 2355.0,
+  "min": 1455.8,
+  "max": 2101.4,
+  "unidad": "€/m²",
+  "periodo": "2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); min: mínimo de 2014T3; max: máximo previo de 2008T1"
+ },
+ {
+  "id": "V19-P7-VT-NOMINAL-FRENTE-2008",
+  "indicador": "Variación del valor tasado nominal de 2008T1 a 2026T2",
+  "valor": 12.0681,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2008T1-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-VT-NOMINAL-DESDE-MINIMO",
+  "indicador": "Variación del valor tasado nominal de 2014T3 a 2026T2",
+  "valor": 61.7667,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2014T3-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-VT-REAL-FRENTE-2008",
+  "indicador": "Variación del valor tasado real (deflactor del PIB) de 2008T1 a 2026T2",
+  "valor": -15.1714,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2008T1-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)",
+   "INE, Contabilidad Nacional Trimestral (deflactor del PIB)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); real con el deflactor del PIB, no con el IPC"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-MIN",
+  "indicador": "Viviendas terminadas, libres y protegidas, en el año mínimo de la serie (2016)",
+  "valor": 44630.0,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas",
+  "periodo": "2016",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-MEDIA-2005-2007",
+  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2005-2007",
+  "valor": 632431.0,
+  "min": 568683.6667,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2005-2007",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K34: libres + protegidas; min = solo libres (sensibilidad)"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-MEDIA-2024-2025",
+  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2024-2025",
+  "valor": 97315.0,
+  "min": 83700.5,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2024-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K34: libres + protegidas; min = solo libres (sensibilidad)"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025",
+  "indicador": "Viviendas libres terminadas, media anual 2021-2025 (sensibilidad)",
+  "valor": 82380.0,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2021-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-HOGARES-POR-VIVIENDA-2021-2025",
+  "indicador": "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)",
+  "valor": 2.6117,
+  "min": null,
+  "max": null,
+  "unidad": "hogares por vivienda",
+  "periodo": "2021-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Encuesta Continua de Población (hogares, tabla 60131)",
+   "MIVAU, certificados de fin de obra y calificaciones definitivas de vivienda protegida"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); hogares 1.222.836; terminadas 468.223; sin reposición ni vivienda secundaria"
+ },
+ {
+  "id": "V19-P7-TERMINADAS-MEDIA-2021-2025",
+  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos)",
+  "valor": 93644.6,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2021-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026; K34: libres + protegidas"
+ },
+ {
+  "id": "V19-P7-DEFICIT-2021-2025",
+  "indicador": "Déficit acumulado 2021-2025 sin bajas (variantes con la oferta libre + protegida o del Catastro)",
+  "valor": 677616.5,
+  "min": 523606.0,
+  "max": 831627.0,
+  "unidad": "viviendas",
+  "periodo": "2021-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, EPA y ECP (hogares)",
+   "MIVAU, terminadas libres y protegidas",
+   "Catastro"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); K35: 16 variantes de L3-DEF-2125 sin «MIVAU sin protegida»; valor = punto medio, como L3-DEF-2125"
+ },
+ {
+  "id": "V19-P7-CREDITO-PIB-PICO",
+  "indicador": "Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo (2010T2)",
+  "valor": 61.8246,
+  "min": null,
+  "max": null,
+  "unidad": "% del PIB",
+  "periodo": "2010T2",
+  "cobertura": "España",
+  "fuentes": [
+   "BCE, BSI (saldo de crédito a hogares para vivienda)",
+   "INE, CNT (PIB nominal)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); último dato (2026T2): 30,3 %; el Banco de España publica su propia serie (V17-B5-CREDITO-PIB)"
+ },
+ {
+  "id": "V19-P7-IPV-2015-2025",
+  "indicador": "Variación nominal del Índice de Precios de Vivienda del INE (general), media anual de 2015 a media anual de 2025",
+  "valor": 79.9047,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2025 (media anual)",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Índice de Precios de Vivienda (IPV)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K35 (2.ª revisión, K): misma ventana que A23-P2; incluye vivienda nueva y usada"
+ },
+ {
+  "id": "V19-P7-IPVA-NUEVOS-2021-2024",
+  "indicador": "Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos nuevos, 2021-2024 (España)",
+  "valor": 19.2999,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2021-2024",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Índice de Precios de Vivienda en Alquiler (tabla 59005)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: misma ventana que A23-A10 (Comunitat Valenciana) y que el IPC de alquiler"
+ },
+ {
+  "id": "V19-P7-IPVA-EXISTENTES-2021-2024",
+  "indicador": "Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos en vigor, 2021-2024 (España)",
+  "valor": 7.4918,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2021-2024",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Índice de Precios de Vivienda en Alquiler (tabla 59005)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: misma ventana que A23-A10 (Comunitat Valenciana) y que el IPC de alquiler"
+ },
+ {
+  "id": "V19-P7-IPV-REAL-FRENTE-PICO",
+  "indicador": "Variación del IPV del INE en términos reales (deflactor del PIB) de su máximo (2007T3) a 2026T2",
+  "valor": -2.5584,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2007T3-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, IPV",
+   "INE, CNT (deflactor del PIB)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: sensibilidad de V19-P7-VT-REAL-FRENTE-2008 con el índice de transacciones"
+ },
+ {
+  "id": "V19-P7-IPV-REAL-2022T3-2026T2",
+  "indicador": "Variación real del IPV del INE (deflactor del PIB), 2022T3-2026T2",
+  "valor": 20.3075,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2022T3-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, IPV",
+   "INE, CNT (deflactor del PIB)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: misma ventana que la contabilidad de la pág. de causas"
+ },
+ {
+  "id": "V19-P7-TIPOS-PARTE-VENTANA-COMPLETA",
+  "indicador": "Parte de la subida real del precio 2022T3-2026T2 asociada a los tipos si se cuenta toda la variación del tipo hipotecario de la ventana",
+  "valor": -17.8941,
+  "min": null,
+  "max": null,
+  "unidad": "% de la subida (log)",
+  "periodo": "2022T3-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "BCE, MIR (tipo de las nuevas hipotecas)",
+   "V18 (magnitud E7 de la literatura)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: Δ tipo +0,76 pp (2022T3 a 2026T2), semielasticidad -3,5; la cifra publicada solo cuenta los ocho últimos trimestres"
+ },
+ {
+  "id": "V19-P7-IPC-ALQ-2021-2024",
+  "indicador": "Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024",
+  "valor": 5.6934,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2021-2024",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, IPC, subclase alquiler de vivienda (serie IPC290887)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); mismo periodo que A23-A9 y A23-A10 (contratos nuevos); nominal"
+ },
+ {
+  "id": "V19-P7-HPI-ES-DESDE-2015",
+  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: España",
+  "valor": 100.605,
+  "min": 21.0,
+  "max": 201.43,
+  "unidad": "% de variación",
+  "periodo": "2015-2026T2",
+  "cobertura": "España y seis referencias (zona del euro, DE, FR, IT, NL, PT)",
+  "fuentes": [
+   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); min-max: el menor y el mayor de las referencias; Alemania 54 %; Zona del euro 59 %; Francia 26 %; Italia 21 %; Países Bajos 123 %; Portugal 201 %"
+ },
+ {
+  "id": "V19-P7-HPI-EA20-DESDE-2015",
+  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: zona del euro (20)",
+  "valor": 58.814,
+  "min": null,
+  "max": null,
+  "unidad": "% de variación",
+  "periodo": "2015-2026T2",
+  "cobertura": "Zona del euro (20)",
+  "fuentes": [
+   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-HPI-ES-FRENTE-2007",
+  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat (España) de su máximo previo (2007T3) a 2026T2",
+  "valor": 32.9357,
+  "min": null,
+  "max": null,
+  "unidad": "% de variación",
+  "periodo": "2007T3-2026T2",
+  "cobertura": "España",
+  "fuentes": [
+   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P7-LICENCIAS-2024",
+  "indicador": "Viviendas en edificación de nueva planta con licencia municipal de obra, 2024",
+  "valor": 179718.0,
+  "min": 81041.5,
+  "max": 737186.0,
+  "unidad": "viviendas",
+  "periodo": "2024",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, licencias municipales de obra: n.º de viviendas según tipo de obra, edificación de nueva planta (Boletín Online, tabla 10010600)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); min: media 2021-2022; max: máximo de la serie (2006)"
+ },
+ {
+  "id": "V19-P7-INICIADAS-LIBRES-MEDIA-2024-2025",
+  "indicador": "Viviendas libres iniciadas, media anual 2024-2025",
+  "valor": 117023.5,
+  "min": null,
+  "max": 664923.0,
+  "unidad": "viviendas/año",
+  "periodo": "2024-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, viviendas libres iniciadas (Boletín Online, tabla 32100500)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); max: máximo de la serie (2006); la base llama «visados» a esta serie"
+ },
+ {
+  "id": "V19-P7-LICENCIAS-POR-INICIADA-2015-2024",
+  "indicador": "Viviendas con licencia de nueva planta por vivienda libre iniciada, 2015-2024 (mínimo y máximo anual)",
+  "valor": 1.024,
+  "min": 0.8072,
+  "max": 1.6015,
+  "unidad": "cociente",
+  "periodo": "2015-2024",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, licencias municipales de obra: n.º de viviendas según tipo de obra, edificación de nueva planta (Boletín Online, tabla 10010600)",
+   "MIVAU, viviendas libres iniciadas (Boletín Online, tabla 32100500)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p7",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); valor: mediana; min 2015, max 2024; las licencias incluyen la vivienda protegida y la cobertura municipal de la estadística varía"
+ },
+ {
   "id": "V19-P9-EU-RANGO-PRECIO",
   "indicador": "Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025",
   "valor": 10.0,
@@ -3470,6 +3958,46 @@
   "nota": "a posteriori (V19)"
  },
  {
+  "id": "V19-P9-PROV-PARQUE-CREC-MEDIANA",
+  "indicador": "Crecimiento del parque por viviendas libres terminadas 2015-2023, mediana provincial (parque de 2015 estimado)",
+  "valor": 1.8378,
+  "min": 0.8444,
+  "max": 7.0341,
+  "unidad": "% del parque de 2015",
+  "periodo": "2015-2023",
+  "cobertura": "52 provincias",
+  "fuentes": [
+   "INE, Censo de Población y Viviendas 2011 (viviendas)",
+   "MIVAU, viviendas libres terminadas por provincia"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "referencias",
+  "nota": "a posteriori (V19); parque de 2015 = Censo 2011 + libres terminadas 2011-2014, sin bajas ni protegidas; min-max: provincias extremas"
+ },
+ {
+  "id": "V19-P9-PROV-PARQUE-CREC-MENOS-4",
+  "indicador": "Provincias en las que el parque crece menos de un 4 % por viviendas libres terminadas, 2015-2023",
+  "valor": 50.0,
+  "min": null,
+  "max": null,
+  "unidad": "provincias",
+  "periodo": "2015-2023",
+  "cobertura": "52 provincias",
+  "fuentes": [
+   "INE, Censo 2011",
+   "MIVAU, viviendas libres terminadas por provincia"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
   "id": "V19-P9-PROV-EMPLEO-FUERA-TOP5",
   "indicador": "Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean",
   "valor": 52.3899,
@@ -3811,493 +4339,5 @@
   "ficha": "output/v19/informe.md#p9",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P7-VT-NOMINAL",
-  "indicador": "Valor tasado medio de la vivienda libre, 2026T2",
-  "valor": 2355.0,
-  "min": 1455.8,
-  "max": 2101.4,
-  "unidad": "€/m²",
-  "periodo": "2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "referencias",
-  "nota": "a posteriori (V19); min: mínimo de 2014T3; max: máximo previo de 2008T1"
- },
- {
-  "id": "V19-P7-VT-NOMINAL-FRENTE-2008",
-  "indicador": "Variación del valor tasado nominal de 2008T1 a 2026T2",
-  "valor": 12.0681,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2008T1-2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P7-VT-NOMINAL-DESDE-MINIMO",
-  "indicador": "Variación del valor tasado nominal de 2014T3 a 2026T2",
-  "valor": 61.7667,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2014T3-2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P7-VT-REAL-FRENTE-2008",
-  "indicador": "Variación del valor tasado real (deflactor del PIB) de 2008T1 a 2026T2",
-  "valor": -15.1714,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2008T1-2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, valor tasado medio de la vivienda libre (Boletín Online, tabla 35101000)",
-   "INE, Contabilidad Nacional Trimestral (deflactor del PIB)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); real con el deflactor del PIB, no con el IPC"
- },
- {
-  "id": "V19-P7-TERMINADAS-MIN",
-  "indicador": "Viviendas terminadas, libres y protegidas, en el año mínimo de la serie (2016)",
-  "valor": 44630.0,
-  "min": null,
-  "max": null,
-  "unidad": "viviendas",
-  "periodo": "2016",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
-   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P7-TERMINADAS-MEDIA-2005-2007",
-  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2005-2007",
-  "valor": 632431.0,
-  "min": 568683.6667,
-  "max": null,
-  "unidad": "viviendas/año",
-  "periodo": "2005-2007",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
-   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K34: libres + protegidas; min = solo libres (sensibilidad)"
- },
- {
-  "id": "V19-P7-TERMINADAS-MEDIA-2024-2025",
-  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2024-2025",
-  "valor": 97315.0,
-  "min": 83700.5,
-  "max": null,
-  "unidad": "viviendas/año",
-  "periodo": "2024-2025",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
-   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K34: libres + protegidas; min = solo libres (sensibilidad)"
- },
- {
-  "id": "V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025",
-  "indicador": "Viviendas libres terminadas, media anual 2021-2025 (sensibilidad)",
-  "valor": 82380.0,
-  "min": null,
-  "max": null,
-  "unidad": "viviendas/año",
-  "periodo": "2021-2025",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P7-HOGARES-POR-VIVIENDA-2021-2025",
-  "indicador": "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)",
-  "valor": 2.6117,
-  "min": null,
-  "max": null,
-  "unidad": "hogares por vivienda",
-  "periodo": "2021-2025",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Encuesta Continua de Población (hogares, tabla 60131)",
-   "MIVAU, certificados de fin de obra y calificaciones definitivas de vivienda protegida"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); hogares 1.222.836; terminadas 468.223; sin reposición ni vivienda secundaria"
- },
- {
-  "id": "V19-P7-TERMINADAS-MEDIA-2021-2025",
-  "indicador": "Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos)",
-  "valor": 93644.6,
-  "min": null,
-  "max": null,
-  "unidad": "viviendas/año",
-  "periodo": "2021-2025",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000)",
-   "MIVAU, vivienda protegida: calificaciones definitivas (Boletín Online, tabla 31306000)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026; K34: libres + protegidas"
- },
- {
-  "id": "V19-P7-DEFICIT-2021-2025",
-  "indicador": "Déficit acumulado 2021-2025 sin bajas (variantes con la oferta libre + protegida o del Catastro)",
-  "valor": 677616.5,
-  "min": 523606.0,
-  "max": 831627.0,
-  "unidad": "viviendas",
-  "periodo": "2021-2025",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, EPA y ECP (hogares)",
-   "MIVAU, terminadas libres y protegidas",
-   "Catastro"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "rango",
-  "nota": "a posteriori (V19); K35: 16 variantes de L3-DEF-2125 sin «MIVAU sin protegida»; valor = punto medio, como L3-DEF-2125"
- },
- {
-  "id": "V19-P7-CREDITO-PIB-PICO",
-  "indicador": "Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo (2010T2)",
-  "valor": 61.8246,
-  "min": null,
-  "max": null,
-  "unidad": "% del PIB",
-  "periodo": "2010T2",
-  "cobertura": "España",
-  "fuentes": [
-   "BCE, BSI (saldo de crédito a hogares para vivienda)",
-   "INE, CNT (PIB nominal)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); último dato (2026T2): 30,3 %; el Banco de España publica su propia serie (V17-B5-CREDITO-PIB)"
- },
- {
-  "id": "V19-P7-IPV-2015-2025",
-  "indicador": "Variación nominal del Índice de Precios de Vivienda del INE (general), media anual de 2015 a media anual de 2025",
-  "valor": 79.9047,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2025 (media anual)",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Índice de Precios de Vivienda (IPV)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K35 (2.ª revisión, K): misma ventana que A23-P2; incluye vivienda nueva y usada"
- },
- {
-  "id": "V19-P7-IPVA-NUEVOS-2021-2024",
-  "indicador": "Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos nuevos, 2021-2024 (España)",
-  "valor": 19.2999,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2021-2024",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Índice de Precios de Vivienda en Alquiler (tabla 59005)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: misma ventana que A23-A10 (Comunitat Valenciana) y que el IPC de alquiler"
- },
- {
-  "id": "V19-P7-IPVA-EXISTENTES-2021-2024",
-  "indicador": "Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos en vigor, 2021-2024 (España)",
-  "valor": 7.4918,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2021-2024",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Índice de Precios de Vivienda en Alquiler (tabla 59005)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: misma ventana que A23-A10 (Comunitat Valenciana) y que el IPC de alquiler"
- },
- {
-  "id": "V19-P7-IPV-REAL-FRENTE-PICO",
-  "indicador": "Variación del IPV del INE en términos reales (deflactor del PIB) de su máximo (2007T3) a 2026T2",
-  "valor": -2.5584,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2007T3-2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, IPV",
-   "INE, CNT (deflactor del PIB)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: sensibilidad de V19-P7-VT-REAL-FRENTE-2008 con el índice de transacciones"
- },
- {
-  "id": "V19-P7-IPV-REAL-2022T3-2026T2",
-  "indicador": "Variación real del IPV del INE (deflactor del PIB), 2022T3-2026T2",
-  "valor": 20.3075,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2022T3-2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, IPV",
-   "INE, CNT (deflactor del PIB)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: misma ventana que la contabilidad de la pág. de causas"
- },
- {
-  "id": "V19-P7-TIPOS-PARTE-VENTANA-COMPLETA",
-  "indicador": "Parte de la subida real del precio 2022T3-2026T2 asociada a los tipos si se cuenta toda la variación del tipo hipotecario de la ventana",
-  "valor": -17.8941,
-  "min": null,
-  "max": null,
-  "unidad": "% de la subida (log)",
-  "periodo": "2022T3-2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "BCE, MIR (tipo de las nuevas hipotecas)",
-   "V18 (magnitud E7 de la literatura)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "juicio experto (calibración)",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: Δ tipo +0,76 pp (2022T3 a 2026T2), semielasticidad -3,5; la cifra publicada solo cuenta los ocho últimos trimestres"
- },
- {
-  "id": "V19-P7-IPC-ALQ-2021-2024",
-  "indicador": "Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024",
-  "valor": 5.6934,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2021-2024",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, IPC, subclase alquiler de vivienda (serie IPC290887)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); mismo periodo que A23-A9 y A23-A10 (contratos nuevos); nominal"
- },
- {
-  "id": "V19-P7-HPI-ES-DESDE-2015",
-  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: España",
-  "valor": 100.605,
-  "min": 21.0,
-  "max": 201.43,
-  "unidad": "% de variación",
-  "periodo": "2015-2026T2",
-  "cobertura": "España y seis referencias (zona del euro, DE, FR, IT, NL, PT)",
-  "fuentes": [
-   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "referencias",
-  "nota": "a posteriori (V19); min-max: el menor y el mayor de las referencias; Alemania 54 %; Zona del euro 59 %; Francia 26 %; Italia 21 %; Países Bajos 123 %; Portugal 201 %"
- },
- {
-  "id": "V19-P7-HPI-EA20-DESDE-2015",
-  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: zona del euro (20)",
-  "valor": 58.814,
-  "min": null,
-  "max": null,
-  "unidad": "% de variación",
-  "periodo": "2015-2026T2",
-  "cobertura": "Zona del euro (20)",
-  "fuentes": [
-   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P7-HPI-ES-FRENTE-2007",
-  "indicador": "Variación nominal del índice de precios de vivienda de Eurostat (España) de su máximo previo (2007T3) a 2026T2",
-  "valor": 32.9357,
-  "min": null,
-  "max": null,
-  "unidad": "% de variación",
-  "periodo": "2007T3-2026T2",
-  "cobertura": "España",
-  "fuentes": [
-   "Eurostat, House Price Index (prc_hpi_q), índice 2015=100"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P7-LICENCIAS-2024",
-  "indicador": "Viviendas en edificación de nueva planta con licencia municipal de obra, 2024",
-  "valor": 179718.0,
-  "min": 81041.5,
-  "max": 737186.0,
-  "unidad": "viviendas",
-  "periodo": "2024",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, licencias municipales de obra: n.º de viviendas según tipo de obra, edificación de nueva planta (Boletín Online, tabla 10010600)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "referencias",
-  "nota": "a posteriori (V19); min: media 2021-2022; max: máximo de la serie (2006)"
- },
- {
-  "id": "V19-P7-INICIADAS-LIBRES-MEDIA-2024-2025",
-  "indicador": "Viviendas libres iniciadas, media anual 2024-2025",
-  "valor": 117023.5,
-  "min": null,
-  "max": 664923.0,
-  "unidad": "viviendas/año",
-  "periodo": "2024-2025",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, viviendas libres iniciadas (Boletín Online, tabla 32100500)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); max: máximo de la serie (2006); la base llama «visados» a esta serie"
- },
- {
-  "id": "V19-P7-LICENCIAS-POR-INICIADA-2015-2024",
-  "indicador": "Viviendas con licencia de nueva planta por vivienda libre iniciada, 2015-2024 (mínimo y máximo anual)",
-  "valor": 1.024,
-  "min": 0.8072,
-  "max": 1.6015,
-  "unidad": "cociente",
-  "periodo": "2015-2024",
-  "cobertura": "España",
-  "fuentes": [
-   "MIVAU, licencias municipales de obra: n.º de viviendas según tipo de obra, edificación de nueva planta (Boletín Online, tabla 10010600)",
-   "MIVAU, viviendas libres iniciadas (Boletín Online, tabla 32100500)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p7",
-  "tipo_rango": "referencias",
-  "nota": "a posteriori (V19); valor: mediana; min 2015, max 2024; las licencias incluyen la vivienda protegida y la cobertura municipal de la estadística varía"
  }
 ]

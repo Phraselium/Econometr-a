@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2458,
+ "n": 2460,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -59324,6 +59324,54 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "3,05 por 1.000 habitantes de 2015",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-PROV-PARQUE-CREC-MEDIANA",
+   "enunciado": "Crecimiento del parque por viviendas libres terminadas 2015-2023, mediana provincial (parque de 2015 estimado)",
+   "cifra": 1.8378,
+   "rango": null,
+   "unidad": "% del parque de 2015",
+   "periodo": "2015-2023",
+   "ambito": "52 provincias",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Censo de Población y Viviendas 2011 (viviendas); MIVAU, viviendas libres terminadas por provincia",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,84 % del parque de 2015",
+   "min_max": [
+    0.8444,
+    7.0341,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-PROV-PARQUE-CREC-MENOS-4",
+   "enunciado": "Provincias en las que el parque crece menos de un 4 % por viviendas libres terminadas, 2015-2023",
+   "cifra": 50.0,
+   "rango": null,
+   "unidad": "provincias",
+   "periodo": "2015-2023",
+   "ambito": "52 provincias",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Censo 2011; MIVAU, viviendas libres terminadas por provincia",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "50 provincias",
    "min_max": [
     null,
     null,

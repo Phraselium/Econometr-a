@@ -173,6 +173,11 @@ def provincias() -> pd.DataFrame:
     anios_t = [str(y) for y in range(2015, int(a1))]
     t["terminadas"] = ter.reindex(columns=anios_t).sum(axis=1, min_count=len(anios_t))
     t["viv_por_100_hab_nuevos"] = np.where(t.d_pob > 0, 100 * t.terminadas / t.d_pob, np.nan)
+    # revisión del autor (pág. 13, opción B): crecimiento del parque a la misma escala que la población; parque de 2015 = Censo 2011 + libres terminadas 2011-2014 (sin bajas)
+    c11 = ancho(base("censo2011_viviendas", "provincia", "A", "tipo=Total viviendas"))
+    p15 = c11[c11.columns[0]] + ter.reindex(columns=["2011", "2012", "2013", "2014"]).sum(axis=1, min_count=4)
+    t["parque_2015_est"] = p15
+    t["parque_crec_pct"] = 100 * t.terminadas / t.parque_2015_est
     ap = str(min(int(pib.columns.max()), int(e1)))
     t["pib_por_ocupado_miles"] = pib[ap] / epa[ap]                          # miles de euros por ocupado (PIB en miles, ocupados en miles)
     s_cols = [c for c in sal.columns if a0 <= str(c) < a1]
@@ -199,12 +204,11 @@ def mapa_provincias(t: pd.DataFrame) -> None:
     m_pob = S.coropletas(g, "cod_prov", s.pob_crec_pct, [4, 8, 12], S.SECUENCIAL[1:], ["0 a +4 %", "+4 a +8 %", "+8 a +12 %", "Más de +12 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la población, {a0}-{a1}",
                          nota_gris="Excluida de este análisis", aparte=DECRECE)
-    m_viv = S.coropletas(g, "cod_prov", s.viv_por_100_hab_nuevos, [20, 35, 50, 100], S.DIVERGENTE,
-                         ["Menos de 20", "20 a 35", "35 a 50 (referencia: unas 40)", "50 a 100", "Más de 100"], nombres,
-                         fmt=lambda v: f"{v:.0f} viviendas".replace(".", ","), ancho=470, alto_max=420, reservadas=reserv,
-                         titulo_leyenda=f"Viviendas libres terminadas por cada 100 habitantes nuevos, {a0}-{int(a1) - 1}",
-                         nota_gris="Excluida de este análisis", nota_nan="Sin dato",
-                         aparte=DECRECE)   # revisión del autor (pág. 10): aparte de «sin dato»
+    # revisión del autor (pág. 13, opción B): el parque con la misma escala y los mismos colores que la población
+    m_viv = S.coropletas(g, "cod_prov", s.parque_crec_pct, [4, 8, 12], S.SECUENCIAL[1:], ["0 a +4 %", "+4 a +8 %", "+8 a +12 %", "Más de +12 %"],
+                         nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv,
+                         titulo_leyenda=f"Crecimiento del parque por viviendas libres terminadas, {a0}-{int(a1) - 1} (misma escala)",
+                         nota_gris="Excluida de este análisis", nota_nan="Sin dato")
     guardar("espana_poblacion_viviendas", t, f'<div class="maps2">{m_pob}{m_viv}</div>')
     m_emp = S.coropletas(g, "cod_prov", s.empleo_crec_pct, [10, 20, 30, 40], S.SECUENCIAL, ["Menos de +10 %", "+10 a +20 %", "+20 a +30 %", "+30 a +40 %", "Más de +40 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la ocupación (EPA), {a0}-{e1}",
@@ -232,6 +236,12 @@ def hechos_provincias(t: pd.DataFrame) -> None:
         U.hecho(f"P9-PROV-{nombre}-SALDO-INTERIOR", f"Saldo de la migración entre provincias por 1.000 habitantes, {nombre.capitalize()}, {a0}-{int(a1) - 1}",
                 fila.saldo_interior_por_mil, None, None, "por 1.000 habitantes de " + a0, f"{a0}-{int(a1) - 1}", nombre.capitalize(),
                 ["INE, Estadística de Variaciones Residenciales y de Migraciones (contabilidad V12-B1)"], "hecho", "sin rango", "p9")
+    pc = t.parque_crec_pct.dropna()
+    U.hecho("P9-PROV-PARQUE-CREC-MEDIANA", f"Crecimiento del parque por viviendas libres terminadas {a0}-{int(a1) - 1}, mediana provincial (parque de {a0} estimado)", pc.median(), pc.min(), pc.max(),
+            "% del parque de " + a0, f"{a0}-{int(a1) - 1}", f"{len(pc)} provincias", ["INE, Censo de Población y Viviendas 2011 (viviendas)", "MIVAU, viviendas libres terminadas por provincia"],
+            "hecho", "referencias", "p9", f"parque de {a0} = Censo 2011 + libres terminadas 2011-2014, sin bajas ni protegidas; min-max: provincias extremas")
+    U.hecho("P9-PROV-PARQUE-CREC-MENOS-4", f"Provincias en las que el parque crece menos de un 4 % por viviendas libres terminadas, {a0}-{int(a1) - 1}", float((pc < 4).sum()), None, None,
+            "provincias", f"{a0}-{int(a1) - 1}", f"{len(pc)} provincias", ["INE, Censo 2011", "MIVAU, viviendas libres terminadas por provincia"], "hecho", "sin rango", "p9")
     nac = t.dropna(subset=["d_empleo_miles"])
     top5 = nac.nlargest(5, "d_empleo_miles")
     U.hecho("P9-PROV-EMPLEO-FUERA-TOP5", f"Parte del empleo creado {a0}-{e1} fuera de las cinco provincias que más crean", 100 * (1 - top5.d_empleo_miles.sum() / nac.d_empleo_miles.sum()),

@@ -340,3 +340,4 @@ Orden del autor: corregir diez incoherencias sin cambiar la tesis ni rehacer el 
 - Coste por vivienda de construir: el mismo coste por contrata de la regla precio-coste (umbral_concentracion.COSTE_EJECUCION) por 90 m² construidos, sin suelo; el plan estatal 2026-2030 se lee como escala (viviendas que pagaría enteras), no como previsión.
 - Plazos de licencia: sin estadística oficial; se cita BBVA Research (2024) como fuente sectorial.
 - GDELT: la API respondió 429 desde el PC del autor; sin datos, la pág. del debate no cambia de orden.
+- 2026-12-06, decisión del autor («Sí, regla general»): «B4 no realizable = prueba débil» se aplica a todos los diseños, no solo a E1 y E6. Hoy no cambia ninguna clase publicada (ningún diseño es IDENTIFICADO y E2-R1, el único SUGESTIVO, no tiene una B4 no realizable que lo rebaje). Se incorporará al código de cada diseño en su próxima reestimación; no se ha reestimado nada ahora.

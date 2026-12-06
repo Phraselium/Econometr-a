@@ -396,7 +396,7 @@ g = linea("precio", {"x": x1, "s": [{"k": "Nominal", "v": y1, "c": "var(--cyan)"
                      "y": {"min": 0, "max": 3000, "step": 500}, "xt": [1995, 2000, 2005, 2008, 2013, 2019, 2026],
                      "marks": [{"x": 2008.0, "t": "Máximo 2008"}, {"x": 2014.5, "t": "Mínimo 2014"}]}, 400, "Valor tasado de la vivienda libre, 1995-2026, nominal y real")
 pagina("1", SEC["1"],
-       f"El precio nominal supera el máximo de 2008; en términos reales sigue por debajo: un {n(-c('V19-P7-VT-REAL-FRENTE-2008'))} % con el valor tasado y un {n(-c('V19-P7-IPV-REAL-FRENTE-PICO'))} % con el índice de transacciones del INE",
+       f"El precio nominal supera el máximo de 2008; en términos reales (euros de 2025) sigue por debajo: un {n(-c('V19-P7-VT-REAL-FRENTE-2008'))} % con el valor tasado y un {n(-c('V19-P7-IPV-REAL-FRENTE-PICO'))} % con el índice de transacciones del INE",
        ancho(g, [f"{n(c('V19-P7-VT-NOMINAL'))} €/m² en 2026, un {n(c('V19-P7-VT-NOMINAL-DESDE-MINIMO'))} % por encima del mínimo de 2014.",
                 f"De 2015 a 2025, en nominal: +{n(c('V19-P7-IPV-2015-2025'), 1)} % el Índice de Precios de Vivienda del INE (nueva y usada); de +{n(c('A23-P2', 'min'), 1)} % (valor tasado) a +{n(c('A23-P2', 'max'), 1)} % en el núcleo Ministerio, Notariado y Registradores; en real, +{n(c('CA-EU-hpi_real-crecimiento'), 1)} % (Eurostat). La magnitud depende de la medida; la dirección, no."],
             "Valor tasado de la vivienda libre, €/m², trimestral. Real: deflactado con el deflactor del PIB, en euros de 2025"),

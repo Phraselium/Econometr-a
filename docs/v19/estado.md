@@ -26,8 +26,11 @@
 - 2026-12-05 · K30: seis publicaciones de 2026 (BdE IEF otoño, Defensor del Pueblo, FMI WP 2026/065, Pérez García, Fedea DT 2026/02, IZA 18666) en bibliografía e informe; tres limitaciones.
 - 2026-12-05 · K31: corte abierto (2026T3, 2025, 2026-09) por orden del autor; 12 pruebas selladas (V18 ×7, V15 ×5) cerradas sin evaluar. Base actualizada (paso A 324 filas, paso B 16) y V18 reestimado: 9 de 108 cifras cambian, ninguna de clase; V19-K31-* en cifras_clave e informe. MIVAU, choques BCE y Eurostat sin edición nueva. Detalle: docs/v19/reestimacion/estado.md.
 
+- 2026-12-06 · K32: informe ejecutivo para lectores no economistas: una idea por página, glosario, épocas comparadas en llano, «de cada 100 hogares nuevos», 7 mapas (Europa, España, Madrid, barrios) y páginas de concentración del empleo, llegada de población y largo plazo. src/v19/mapas.py y svgmapa.py; 36 cifras V19-P9-*; 35 páginas.
+
 ## Siguiente (tareas del autor o de una sesión con acceso)
-- Revisar el informe ejecutivo v2 y comprobar los enlaces del anexo de fuentes desde un navegador (desde la nube no se pueden abrir).
+- Comprobar en Crossref el DOI de De la Roca y Puga (2017) (10.1093/restud/rdw031) desde un equipo con acceso.
+- Revisar el informe ejecutivo (K32) y comprobar los enlaces del anexo de fuentes desde un navegador (desde la nube no se pueden abrir).
 - Lo pendiente del panel (sintesis.md, sección 3): veredictos de las partes II, VII y VIII; medidas fiscales de 2026 y coste público en la parte VII; tabla de efectos distributivos; ECV por quintil; escenarios migratorios de la AIReF.
 - Leer los originales marcados como no leídos (BdE IA 2025 cap. 2 completo, Semestre Europeo 2025-2026, OCDE Brick by Brick, FMI Article IV, Defensor del Pueblo 2026).
 - Coste de construcción por provincia con una fuente oficial o colegial (sustituiría la calibración K3).

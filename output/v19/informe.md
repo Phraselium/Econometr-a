@@ -257,6 +257,47 @@ Descriptivo (C4), sin estimación. El INE revisó la población a 1-1-2026 y los
 - Hogares 1-1-2021 a 1-1-2026: +1.222.460 (antes +1.222.836).
 
 Ninguna lectura ni veredicto cambia; el documento final 2.0 conserva la edición anterior hasta que se regenere.
+<a id="p9"></a>
+## P9. Mapas y cifras del informe ejecutivo para lectores no economistas (K32, 2026-12-06)
+
+Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), de España por provincias, del área de Madrid por municipios y de los barrios de Madrid, Barcelona y València (secciones censales), y la serie de llegadas netas desde el extranjero con la proyección del INE. Provincias y comunidades selladas en v6 en gris rayado (Madrid abierta, K31); municipios y distritos sellados en V15 y V16 también. Topes de V18 abiertos en K31 (año máximo 2025). La proyección del INE es un supuesto, no una previsión. Tablas en output/v19/mapas/.
+
+- V19-P9-EU-RANGO-PRECIO: Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025: 10.0 puesto (1 = mayor subida).
+- V19-P9-EU-RANGO-MIGRACION: Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, 2025: 2.0 puesto (1 = mayor).
+- V19-P9-EU-CAPITALES-MAS-QUE-SU-PESO: Países de la UE (de 16 con dato) en los que la región de la capital se queda más empleo nuevo que su peso, 2015-2025: 14.0 países.
+- V19-P9-EU-MADRID-PESO-EMPLEO: Peso de la Comunidad de Madrid en el empleo de España, 2015: 15.7042 %.
+- V19-P9-EU-MADRID-PARTE-EMPLEO-CREADO: Parte del empleo creado en España 2015-2025 que está en la Comunidad de Madrid: 17.3305 %.
+- V19-P9-EU-MADRID-KIS: Empleo en servicios intensivos en conocimiento, Comunidad de Madrid, 2025: 45.7 % del empleo.
+- V19-P9-EU-ESPANA-KIS: Empleo en servicios intensivos en conocimiento, España, 2025: 38.0 % del empleo.
+- V19-P9-EU-MADRID-PIB-HAB: PIB por habitante en paridad de poder de compra, Comunidad de Madrid, 2024 (UE = 100): 125.0627 índice UE-27 = 100.
+- V19-P9-FLUJO-MEDIA-RECIENTE: Llegadas netas desde el extranjero, media anual 2022-2025: 652084.75 personas al año.
+- V19-P9-FLUJO-MINIMO-CRISIS: Llegadas netas desde el extranjero en el peor año de la crisis de 2008-2014: -251531.0 personas.
+- V19-P9-FLUJO-PROY-2026: Llegadas netas desde el extranjero en la proyección del INE, 2026: 615376.0 personas.
+- V19-P9-FLUJO-PROY-2030: Llegadas netas desde el extranjero en la proyección del INE, 2030: 499649.0 personas.
+- V19-P9-FLUJO-PROY-2035: Llegadas netas desde el extranjero en la proyección del INE, 2035: 337505.0 personas.
+- V19-P9-FLUJO-PROY-2040: Llegadas netas desde el extranjero en la proyección del INE, 2040: 285236.0 personas.
+- V19-P9-FLUJO-PROY-ANIO-MITAD: Primer año en que la proyección del INE deja las llegadas netas en la mitad de las de 2026: 2037.0 año.
+- V19-P9-PROV-MADRID-POB: Crecimiento de la población, provincia de Madrid, 2015-2024: 9.9366 %.
+- V19-P9-PROV-MADRID-SALDO-INTERIOR: Saldo de la migración entre provincias por 1.000 habitantes, Madrid, 2015-2023: 3.0467 por 1.000 habitantes de 2015.
+- V19-P9-PROV-GUADALAJARA-POB: Crecimiento de la población, provincia de Guadalajara, 2015-2024: 10.1262 %.
+- V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR: Saldo de la migración entre provincias por 1.000 habitantes, Guadalajara, 2015-2023: 37.6644 por 1.000 habitantes de 2015.
+- V19-P9-PROV-TOLEDO-POB: Crecimiento de la población, provincia de Toledo, 2015-2024: 7.0336 %.
+- V19-P9-PROV-TOLEDO-SALDO-INTERIOR: Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023: 25.8437 por 1.000 habitantes de 2015.
+- V19-P9-PROV-EMPLEO-FUERA-TOP5: Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean: 42.7896 % del empleo creado.
+- V19-P9-PROV-TOP5-PESO-EMPLEO-2015: Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025: 49.5981 % del empleo.
+- V19-P9-MAD-POB-CAPITAL: Crecimiento de la población 2015-2025: Madrid (municipio): 11.6085 %.
+- V19-P9-MAD-POB-RESTO-PROVINCIA: Crecimiento de la población 2015-2025: resto de la provincia de Madrid: 10.1759 %.
+- V19-P9-MAD-POB-GUADALAJARA-TOLEDO: Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo: 9.7584 %.
+- V19-P9-MAD-PENDIENTES-CAPITAL: Viviendas pendientes en el planeamiento por hogar nuevo previsto 2026-2040, Madrid (municipio): 0.8191 viviendas por hogar nuevo.
+- V19-P9-BARRIOS-MADRID-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024: 1.8002 veces.
+- V19-P9-BARRIOS-MADRID-P10: Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024: 10.1234 €/m² al mes.
+- V19-P9-BARRIOS-MADRID-P90: Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024: 18.2241 €/m² al mes.
+- V19-P9-BARRIOS-BARCELONA-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024: 1.3605 veces.
+- V19-P9-BARRIOS-BARCELONA-P10: Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024: 11.8394 €/m² al mes.
+- V19-P9-BARRIOS-BARCELONA-P90: Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024: 16.1075 €/m² al mes.
+- V19-P9-BARRIOS-VALENCIA-P90-P10: Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024: 1.5602 veces.
+- V19-P9-BARRIOS-VALENCIA-P10: Alquiler mediano por m², percentil 10 de las secciones, València, 2024: 6.4922 €/m² al mes.
+- V19-P9-BARRIOS-VALENCIA-P90: Alquiler mediano por m², percentil 90 de las secciones, València, 2024: 10.1293 €/m² al mes.
 
 ## Límites
 

@@ -1,0 +1,672 @@
+cod_mun,nombre,cod_prov,area,excluido,pob_0,pob_1,pob_crec_pct,viviendas_pendientes,hog_nuevos_2026_2040,pendientes_por_hogar_nuevo
+19001,Abánades,19,Fuera de las grandes áreas urbanas,False,63.0000,64.0000,,,4.9354,
+19002,Ablanque,19,Fuera de las grandes áreas urbanas,False,74.0000,70.0000,,,5.3981,
+19003,Adobes,19,Fuera de las grandes áreas urbanas,False,43.0000,28.0000,,,2.1592,
+19004,Alaminos,19,Fuera de las grandes áreas urbanas,False,73.0000,54.0000,,,4.1642,
+19005,Alarilla,19,Fuera de las grandes áreas urbanas,False,90.0000,144.0000,,0.0000,11.1046,
+19006,Albalate de Zorita,19,Fuera de las grandes áreas urbanas,False,997.0000,1148.0000,,5447.0000,88.5286,61.5281
+19007,Albares,19,Fuera de las grandes áreas urbanas,False,589.0000,610.0000,,0.0000,47.0405,
+19008,Albendiego,19,Fuera de las grandes áreas urbanas,False,43.0000,50.0000,,,3.8558,
+19009,Alcocer,19,Fuera de las grandes áreas urbanas,False,360.0000,319.0000,,9174.0000,24.5999,
+19010,Alcolea de las Peñas,19,Fuera de las grandes áreas urbanas,False,13.0000,7.0000,,,0.5398,
+19011,Alcolea del Pinar,19,Fuera de las grandes áreas urbanas,False,343.0000,357.0000,,,27.5302,
+19013,Alcoroches,19,Fuera de las grandes áreas urbanas,False,141.0000,117.0000,,,9.0225,
+19015,Aldeanueva de Guadalajara,19,Fuera de las grandes áreas urbanas,False,79.0000,107.0000,,,8.2514,
+19016,Algar de Mesa,19,Fuera de las grandes áreas urbanas,False,67.0000,44.0000,,,3.3931,
+19017,Algora,19,Fuera de las grandes áreas urbanas,False,77.0000,89.0000,,0.0000,6.8633,
+19018,Alhóndiga,19,Fuera de las grandes áreas urbanas,False,184.0000,185.0000,,,14.2664,
+19019,Alique,19,Fuera de las grandes áreas urbanas,False,18.0000,15.0000,,,1.1567,
+19020,Almadrones,19,Fuera de las grandes áreas urbanas,False,59.0000,67.0000,,,5.1667,
+19021,Almoguera,19,Fuera de las grandes áreas urbanas,False,1401.0000,1379.0000,-1.5703,895.0000,106.3423,8.4162
+19022,Almonacid de Zorita,19,Fuera de las grandes áreas urbanas,False,760.0000,667.0000,,1503.0000,51.4361,29.2207
+19023,Alocén,19,Fuera de las grandes áreas urbanas,False,168.0000,151.0000,,147.0000,11.6444,
+19024,Alovera,19,Área de Guadalajara,False,12247.0000,14526.0000,18.6086,4886.0000,1120.1801,4.3618
+19027,Alustante,19,Fuera de las grandes áreas urbanas,False,172.0000,152.0000,,289.0000,11.7216,
+19031,Angón,19,Fuera de las grandes áreas urbanas,False,15.0000,8.0000,,,0.6169,
+19032,Anguita,19,Fuera de las grandes áreas urbanas,False,205.0000,150.0000,,,11.5673,
+19033,Anquela del Ducado,19,Fuera de las grandes áreas urbanas,False,69.0000,46.0000,,,3.5473,
+19034,Anquela del Pedregal,19,Fuera de las grandes áreas urbanas,False,19.0000,28.0000,,,2.1592,
+19036,Aranzueque,19,Fuera de las grandes áreas urbanas,False,436.0000,411.0000,,233.0000,31.6945,
+19037,Arbancón,19,Fuera de las grandes áreas urbanas,False,157.0000,157.0000,,,12.1071,
+19038,Arbeteta,19,Fuera de las grandes áreas urbanas,False,29.0000,16.0000,,,1.2338,
+19039,Argecilla,19,Fuera de las grandes áreas urbanas,False,70.0000,74.0000,,,5.7065,
+19040,Armallones,19,Fuera de las grandes áreas urbanas,False,54.0000,52.0000,,,4.0100,
+19041,Armuña de Tajuña,19,Fuera de las grandes áreas urbanas,False,240.0000,280.0000,,538.0000,21.5923,
+19042,Arroyo de las Fraguas,19,Fuera de las grandes áreas urbanas,False,28.0000,32.0000,,,2.4677,
+19043,Atanzón,19,Fuera de las grandes áreas urbanas,False,81.0000,83.0000,,,6.4006,
+19044,Atienza,19,Fuera de las grandes áreas urbanas,False,458.0000,406.0000,,,31.3089,
+19045,Auñón,19,Fuera de las grandes áreas urbanas,False,163.0000,156.0000,,,12.0300,
+19046,Azuqueca de Henares,19,Área de Guadalajara,False,34896.0000,35924.0000,2.9459,7251.0000,2770.2982,2.6174
+19047,Baides,19,Fuera de las grandes áreas urbanas,False,73.0000,46.0000,,,3.5473,
+19048,Baños de Tajo,19,Fuera de las grandes áreas urbanas,False,17.0000,13.0000,,,1.0025,
+19049,Bañuelos,19,Fuera de las grandes áreas urbanas,False,17.0000,10.0000,,,0.7712,
+19050,Barriopedro,19,Fuera de las grandes áreas urbanas,False,19.0000,26.0000,,,2.0050,
+19051,Berninches,19,Fuera de las grandes áreas urbanas,False,65.0000,51.0000,,,3.9329,
+19052,"Bodera, La",19,Fuera de las grandes áreas urbanas,False,31.0000,19.0000,,,1.4652,
+19053,Brihuega,19,Fuera de las grandes áreas urbanas,False,2538.0000,2826.0000,11.3475,1364.0000,217.9285,6.2589
+19054,Budia,19,Fuera de las grandes áreas urbanas,False,231.0000,226.0000,,3.0000,17.4281,
+19055,Bujalaro,19,Fuera de las grandes áreas urbanas,False,67.0000,59.0000,,,4.5498,
+19057,Bustares,19,Fuera de las grandes áreas urbanas,False,80.0000,62.0000,,,4.7812,
+19058,Cabanillas del Campo,19,Área de Guadalajara,False,9707.0000,11572.0000,19.2129,4219.0000,892.3809,4.7278
+19059,Campillo de Dueñas,19,Fuera de las grandes áreas urbanas,False,85.0000,71.0000,,,5.4752,
+19060,Campillo de Ranas,19,Fuera de las grandes áreas urbanas,False,186.0000,150.0000,,73.0000,11.5673,
+19061,Campisábalos,19,Fuera de las grandes áreas urbanas,False,66.0000,72.0000,,,5.5523,
+19064,Canredondo,19,Fuera de las grandes áreas urbanas,False,88.0000,81.0000,,,6.2464,
+19065,Cantalojas,19,Fuera de las grandes áreas urbanas,False,166.0000,121.0000,,0.0000,9.3310,
+19066,Cañizar,19,Fuera de las grandes áreas urbanas,False,71.0000,78.0000,,3182.0000,6.0150,
+19067,"Cardoso de la Sierra, El",19,Fuera de las grandes áreas urbanas,False,66.0000,49.0000,,,3.7787,
+19070,Casa de Uceda,19,Fuera de las grandes áreas urbanas,False,111.0000,128.0000,,150.0000,9.8708,
+19071,"Casar, El",19,Fuera de las grandes áreas urbanas,False,11606.0000,13962.0000,20.2998,6804.0000,1076.6870,6.3194
+19073,Casas de San Galindo,19,Fuera de las grandes áreas urbanas,False,24.0000,24.0000,,,1.8508,
+19074,Caspueñas,19,Fuera de las grandes áreas urbanas,False,97.0000,120.0000,,261.0000,9.2539,
+19075,Castejón de Henares,19,Fuera de las grandes áreas urbanas,False,69.0000,62.0000,,,4.7812,
+19076,Castellar de la Muela,19,Fuera de las grandes áreas urbanas,False,41.0000,22.0000,,,1.6965,
+19078,Castilforte,19,Fuera de las grandes áreas urbanas,False,57.0000,57.0000,,,4.3956,
+19079,Castilnuevo,19,Fuera de las grandes áreas urbanas,False,8.0000,8.0000,,,0.6169,
+19080,Cendejas de Enmedio,19,Fuera de las grandes áreas urbanas,False,86.0000,68.0000,,,5.2439,
+19081,Cendejas de la Torre,19,Fuera de las grandes áreas urbanas,False,30.0000,23.0000,,,1.7737,
+19082,Centenera,19,Fuera de las grandes áreas urbanas,False,106.0000,158.0000,,,12.1843,
+19086,Cifuentes,19,Fuera de las grandes áreas urbanas,False,1920.0000,1731.0000,-9.8437,1880.0000,133.4870,14.0838
+19087,Cincovillas,19,Fuera de las grandes áreas urbanas,False,22.0000,20.0000,,,1.5423,
+19088,Ciruelas,19,Fuera de las grandes áreas urbanas,False,101.0000,136.0000,,364.0000,10.4877,
+19089,Ciruelos del Pinar,19,Fuera de las grandes áreas urbanas,False,28.0000,23.0000,,,1.7737,
+19090,Cobeta,19,Fuera de las grandes áreas urbanas,False,121.0000,100.0000,,,7.7116,
+19091,Cogollor,19,Fuera de las grandes áreas urbanas,False,29.0000,19.0000,,,1.4652,
+19092,Cogolludo,19,Fuera de las grandes áreas urbanas,False,600.0000,574.0000,,685.0000,44.2643,
+19095,Condemios de Abajo,19,Fuera de las grandes áreas urbanas,False,20.0000,14.0000,,,1.0796,
+19096,Condemios de Arriba,19,Fuera de las grandes áreas urbanas,False,128.0000,101.0000,,314.0000,7.7887,
+19097,Congostrina,19,Fuera de las grandes áreas urbanas,False,21.0000,18.0000,,,1.3881,
+19098,Copernal,19,Fuera de las grandes áreas urbanas,False,28.0000,44.0000,,,3.3931,
+19099,Corduente,19,Fuera de las grandes áreas urbanas,False,365.0000,297.0000,,,22.9033,
+19102,"Cubillo de Uceda, El",19,Fuera de las grandes áreas urbanas,False,145.0000,120.0000,,504.0000,9.2539,
+19103,Checa,19,Fuera de las grandes áreas urbanas,False,289.0000,268.0000,,740.0000,20.6670,
+19104,Chequilla,19,Fuera de las grandes áreas urbanas,False,21.0000,13.0000,,,1.0025,
+19105,Chiloeches,19,Área de Guadalajara,False,3291.0000,4117.0000,25.0988,3990.0000,317.4846,12.5675
+19106,Chillarón del Rey,19,Fuera de las grandes áreas urbanas,False,111.0000,76.0000,,4797.0000,5.8608,
+19107,Driebes,19,Fuera de las grandes áreas urbanas,False,375.0000,331.0000,,,25.5252,
+19108,Durón,19,Fuera de las grandes áreas urbanas,False,129.0000,108.0000,,,8.3285,
+19109,Embid,19,Fuera de las grandes áreas urbanas,False,44.0000,37.0000,,,2.8533,
+19110,Escamilla,19,Fuera de las grandes áreas urbanas,False,71.0000,65.0000,,,5.0125,
+19111,Escariche,19,Fuera de las grandes áreas urbanas,False,187.0000,186.0000,,,14.3435,
+19112,Escopete,19,Fuera de las grandes áreas urbanas,False,62.0000,80.0000,,1028.0000,6.1692,
+19113,Espinosa de Henares,19,Fuera de las grandes áreas urbanas,False,696.0000,715.0000,,433.0000,55.1376,7.8531
+19114,Esplegares,19,Fuera de las grandes áreas urbanas,False,40.0000,30.0000,,,2.3135,
+19115,Establés,19,Fuera de las grandes áreas urbanas,False,29.0000,35.0000,,,2.6990,
+19116,Estriégana,19,Fuera de las grandes áreas urbanas,False,21.0000,13.0000,,,1.0025,
+19117,Fontanar,19,Fuera de las grandes áreas urbanas,False,2338.0000,2630.0000,12.4893,340.0000,202.8138,1.6764
+19118,Fuembellida,19,Fuera de las grandes áreas urbanas,False,13.0000,13.0000,,137.0000,1.0025,
+19119,Fuencemillán,19,Fuera de las grandes áreas urbanas,False,99.0000,81.0000,,,6.2464,
+19120,Fuentelahiguera de Albatages,19,Fuera de las grandes áreas urbanas,False,136.0000,121.0000,,285.0000,9.3310,
+19121,Fuentelencina,19,Fuera de las grandes áreas urbanas,False,332.0000,324.0000,,276.0000,24.9854,
+19122,Fuentelsaz,19,Fuera de las grandes áreas urbanas,False,104.0000,82.0000,,,6.3235,
+19123,Fuentelviejo,19,Fuera de las grandes áreas urbanas,False,70.0000,61.0000,,,4.7040,
+19124,Fuentenovilla,19,Fuera de las grandes áreas urbanas,False,543.0000,621.0000,,2361.0000,47.8887,
+19125,Gajanejos,19,Fuera de las grandes áreas urbanas,False,50.0000,51.0000,,0.0000,3.9329,
+19126,Galápagos,19,Fuera de las grandes áreas urbanas,False,2368.0000,2802.0000,18.3277,362.0000,216.0777,1.6753
+19127,Galve de Sorbe,19,Fuera de las grandes áreas urbanas,False,109.0000,97.0000,,,7.4802,
+19129,Gascueña de Bornova,19,Fuera de las grandes áreas urbanas,False,39.0000,22.0000,,,1.6965,
+19130,Guadalajara,19,Área de Guadalajara,False,83391.0000,92834.0000,11.3238,9546.0000,7158.9428,1.3334
+19132,Henche,19,Fuera de las grandes áreas urbanas,False,100.0000,73.0000,,,5.6294,
+19133,Heras de Ayuso,19,Fuera de las grandes áreas urbanas,False,252.0000,248.0000,,0.0000,19.1247,
+19134,Herrería,19,Fuera de las grandes áreas urbanas,False,26.0000,13.0000,,,1.0025,
+19135,Hiendelaencina,19,Fuera de las grandes áreas urbanas,False,133.0000,107.0000,,429.0000,8.2514,
+19136,Hijes,19,Fuera de las grandes áreas urbanas,False,25.0000,24.0000,,,1.8508,
+19138,Hita,19,Fuera de las grandes áreas urbanas,False,358.0000,336.0000,,157.0000,25.9108,
+19139,Hombrados,19,Fuera de las grandes áreas urbanas,False,38.0000,44.0000,,,3.3931,
+19142,Hontoba,19,Fuera de las grandes áreas urbanas,False,314.0000,475.0000,,,36.6299,
+19143,Horche,19,Fuera de las grandes áreas urbanas,False,2544.0000,3119.0000,22.6022,8298.0000,240.5233,34.4998
+19145,Hortezuela de Océn,19,Fuera de las grandes áreas urbanas,False,52.0000,32.0000,,,2.4677,
+19146,"Huerce, La",19,Fuera de las grandes áreas urbanas,False,39.0000,52.0000,,,4.0100,
+19147,Huérmeces del Cerro,19,Fuera de las grandes áreas urbanas,False,43.0000,43.0000,,,3.3160,
+19148,Huertahernando,19,Fuera de las grandes áreas urbanas,False,60.0000,51.0000,,,3.9329,
+19150,Hueva,19,Fuera de las grandes áreas urbanas,False,140.0000,113.0000,,,8.7141,
+19151,Humanes,19,Fuera de las grandes áreas urbanas,False,1485.0000,1841.0000,23.9731,706.0000,141.9697,4.9729
+19152,Illana,19,Fuera de las grandes áreas urbanas,False,775.0000,938.0000,,352.0000,72.3344,4.8663
+19153,Iniéstola,19,Fuera de las grandes áreas urbanas,False,24.0000,19.0000,,,1.4652,
+19154,"Inviernas, Las",19,Fuera de las grandes áreas urbanas,False,66.0000,60.0000,,0.0000,4.6269,
+19155,Irueste,19,Fuera de las grandes áreas urbanas,False,65.0000,93.0000,,,7.1717,
+19156,Jadraque,19,Fuera de las grandes áreas urbanas,False,1504.0000,1522.0000,1.1968,330.0000,117.3698,2.8116
+19157,Jirueque,19,Fuera de las grandes áreas urbanas,False,68.0000,44.0000,,,3.3931,
+19159,Ledanca,19,Fuera de las grandes áreas urbanas,False,102.0000,98.0000,,,7.5573,
+19160,Loranca de Tajuña,19,Fuera de las grandes áreas urbanas,False,1275.0000,1624.0000,27.3725,2316.0000,125.2356,18.4931
+19161,Lupiana,19,Fuera de las grandes áreas urbanas,False,256.0000,344.0000,,687.0000,26.5277,
+19162,Luzaga,19,Fuera de las grandes áreas urbanas,False,65.0000,65.0000,,,5.0125,
+19163,Luzón,19,Fuera de las grandes áreas urbanas,False,72.0000,50.0000,,,3.8558,
+19165,Majaelrayo,19,Fuera de las grandes áreas urbanas,False,52.0000,60.0000,,,4.6269,
+19166,Málaga del Fresno,19,Fuera de las grandes áreas urbanas,False,194.0000,187.0000,,,14.4206,
+19167,Malaguilla,19,Fuera de las grandes áreas urbanas,False,154.0000,218.0000,,,16.8112,
+19168,Mandayona,19,Fuera de las grandes áreas urbanas,False,339.0000,285.0000,,,21.9779,
+19169,Mantiel,19,Fuera de las grandes áreas urbanas,False,49.0000,28.0000,,621.0000,2.1592,
+19170,Maranchón,19,Fuera de las grandes áreas urbanas,False,247.0000,225.0000,,,17.3510,
+19171,Marchamalo,19,Área de Guadalajara,False,6750.0000,8714.0000,29.0963,2338.0000,671.9847,3.4792
+19172,Masegoso de Tajuña,19,Fuera de las grandes áreas urbanas,False,59.0000,84.0000,,35.0000,6.4777,
+19173,Matarrubia,19,Fuera de las grandes áreas urbanas,False,46.0000,99.0000,,,7.6344,
+19174,Matillas,19,Fuera de las grandes áreas urbanas,False,149.0000,111.0000,,,8.5598,
+19175,Mazarete,19,Fuera de las grandes áreas urbanas,False,46.0000,25.0000,,,1.9279,
+19176,Mazuecos,19,Fuera de las grandes áreas urbanas,False,307.0000,267.0000,,547.0000,20.5898,
+19177,Medranda,19,Fuera de las grandes áreas urbanas,False,84.0000,83.0000,,,6.4006,
+19178,Megina,19,Fuera de las grandes áreas urbanas,False,47.0000,25.0000,,,1.9279,
+19179,Membrillera,19,Fuera de las grandes áreas urbanas,False,96.0000,95.0000,,,7.3260,
+19181,Miedes de Atienza,19,Fuera de las grandes áreas urbanas,False,67.0000,60.0000,,,4.6269,
+19182,"Mierla, La",19,Fuera de las grandes áreas urbanas,False,41.0000,44.0000,,,3.3931,
+19183,Milmarcos,19,Fuera de las grandes áreas urbanas,False,98.0000,63.0000,,12.0000,4.8583,
+19184,Millana,19,Fuera de las grandes áreas urbanas,False,126.0000,126.0000,,,9.7166,
+19185,"Miñosa, La",19,Fuera de las grandes áreas urbanas,False,34.0000,31.0000,,,2.3906,
+19186,Mirabueno,19,Fuera de las grandes áreas urbanas,False,93.0000,86.0000,,,6.6319,
+19187,Miralrío,19,Fuera de las grandes áreas urbanas,False,64.0000,56.0000,,258.0000,4.3185,
+19188,Mochales,19,Fuera de las grandes áreas urbanas,False,52.0000,36.0000,,,2.7762,
+19189,Mohernando,19,Fuera de las grandes áreas urbanas,False,180.0000,190.0000,,,14.6519,
+19190,Molina de Aragón,19,Fuera de las grandes áreas urbanas,False,3468.0000,3281.0000,-5.3922,2704.0000,253.0160,10.6871
+19191,Monasterio,19,Fuera de las grandes áreas urbanas,False,13.0000,13.0000,,,1.0025,
+19192,Mondéjar,19,Fuera de las grandes áreas urbanas,False,2579.0000,2918.0000,13.1446,302.0000,225.0231,1.3421
+19193,Montarrón,19,Fuera de las grandes áreas urbanas,False,28.0000,31.0000,,,2.3906,
+19194,Moratilla de los Meleros,19,Fuera de las grandes áreas urbanas,False,111.0000,106.0000,,1588.0000,8.1742,
+19195,Morenilla,19,Fuera de las grandes áreas urbanas,False,45.0000,53.0000,,,4.0871,
+19196,Muduex,19,Fuera de las grandes áreas urbanas,False,116.0000,104.0000,,,8.0200,
+19197,"Navas de Jadraque, Las",19,Fuera de las grandes áreas urbanas,False,27.0000,37.0000,,,2.8533,
+19198,Negredo,19,Fuera de las grandes áreas urbanas,False,21.0000,12.0000,,,0.9254,
+19199,Ocentejo,19,Fuera de las grandes áreas urbanas,False,20.0000,15.0000,,,1.1567,
+19200,"Olivar, El",19,Fuera de las grandes áreas urbanas,False,89.0000,68.0000,,,5.2439,
+19201,Olmeda de Cobeta,19,Fuera de las grandes áreas urbanas,False,73.0000,56.0000,,,4.3185,
+19202,"Olmeda de Jadraque, La",19,Fuera de las grandes áreas urbanas,False,16.0000,18.0000,,,1.3881,
+19203,"Ordial, El",19,Fuera de las grandes áreas urbanas,False,31.0000,45.0000,,,3.4702,
+19204,Orea,19,Fuera de las grandes áreas urbanas,False,203.0000,191.0000,,37.0000,14.7291,
+19208,Pálmaces de Jadraque,19,Fuera de las grandes áreas urbanas,False,47.0000,54.0000,,,4.1642,
+19209,Pardos,19,Fuera de las grandes áreas urbanas,False,43.0000,33.0000,,,2.5448,
+19210,Paredes de Sigüenza,19,Fuera de las grandes áreas urbanas,False,22.0000,21.0000,,,1.6194,
+19211,Pareja,19,Fuera de las grandes áreas urbanas,False,468.0000,493.0000,,10330.0000,38.0180,
+19212,Pastrana,19,Fuera de las grandes áreas urbanas,False,978.0000,971.0000,,417.0000,74.8792,5.5690
+19213,"Pedregal, El",19,Fuera de las grandes áreas urbanas,False,83.0000,60.0000,,,4.6269,
+19214,Peñalén,19,Fuera de las grandes áreas urbanas,False,82.0000,72.0000,,,5.5523,
+19215,Peñalver,19,Fuera de las grandes áreas urbanas,False,187.0000,172.0000,,,13.2639,
+19216,Peralejos de las Truchas,19,Fuera de las grandes áreas urbanas,False,153.0000,148.0000,,,11.4131,
+19217,Peralveche,19,Fuera de las grandes áreas urbanas,False,70.0000,52.0000,,,4.0100,
+19218,Pinilla de Jadraque,19,Fuera de las grandes áreas urbanas,False,55.0000,47.0000,,,3.6244,
+19219,Pinilla de Molina,19,Fuera de las grandes áreas urbanas,False,17.0000,13.0000,,,1.0025,
+19220,Pioz,19,Fuera de las grandes áreas urbanas,False,3544.0000,5261.0000,48.4481,3364.0000,405.7048,8.2917
+19221,Piqueras,19,Fuera de las grandes áreas urbanas,False,56.0000,33.0000,,,2.5448,
+19222,"Pobo de Dueñas, El",19,Fuera de las grandes áreas urbanas,False,134.0000,102.0000,,,7.8658,
+19223,Poveda de la Sierra,19,Fuera de las grandes áreas urbanas,False,131.0000,99.0000,,,7.6344,
+19224,Pozo de Almoguera,19,Fuera de las grandes áreas urbanas,False,109.0000,110.0000,,,8.4827,
+19225,Pozo de Guadalajara,19,Fuera de las grandes áreas urbanas,False,1249.0000,1739.0000,39.2314,1168.0000,134.1039,8.7097
+19226,Prádena de Atienza,19,Fuera de las grandes áreas urbanas,False,51.0000,45.0000,,0.0000,3.4702,
+19227,Prados Redondos,19,Fuera de las grandes áreas urbanas,False,74.0000,45.0000,,,3.4702,
+19228,Puebla de Beleña,19,Fuera de las grandes áreas urbanas,False,46.0000,57.0000,,,4.3956,
+19229,Puebla de Valles,19,Fuera de las grandes áreas urbanas,False,74.0000,59.0000,,,4.5498,
+19230,Quer,19,Fuera de las grandes áreas urbanas,False,747.0000,1080.0000,,4878.0000,83.2848,58.5701
+19231,Rebollosa de Jadraque,19,Fuera de las grandes áreas urbanas,False,14.0000,11.0000,,,0.8483,
+19232,"Recuenco, El",19,Fuera de las grandes áreas urbanas,False,74.0000,80.0000,,,6.1692,
+19233,Renera,19,Fuera de las grandes áreas urbanas,False,111.0000,100.0000,,,7.7116,
+19234,Retiendas,19,Fuera de las grandes áreas urbanas,False,53.0000,52.0000,,,4.0100,
+19235,Riba de Saelices,19,Fuera de las grandes áreas urbanas,False,111.0000,113.0000,,,8.7141,
+19237,Rillo de Gallo,19,Fuera de las grandes áreas urbanas,False,56.0000,37.0000,,,2.8533,
+19238,Riofrío del Llano,19,Fuera de las grandes áreas urbanas,False,46.0000,49.0000,,,3.7787,
+19239,Robledillo de Mohernando,19,Fuera de las grandes áreas urbanas,False,109.0000,200.0000,,,15.4231,
+19240,Robledo de Corpes,19,Fuera de las grandes áreas urbanas,False,55.0000,39.0000,,,3.0075,
+19241,Romanillos de Atienza,19,Fuera de las grandes áreas urbanas,False,54.0000,37.0000,,,2.8533,
+19242,Romanones,19,Fuera de las grandes áreas urbanas,False,117.0000,127.0000,,119.0000,9.7937,
+19243,Rueda de la Sierra,19,Fuera de las grandes áreas urbanas,False,50.0000,38.0000,,,2.9304,
+19244,Sacecorbo,19,Fuera de las grandes áreas urbanas,False,93.0000,90.0000,,,6.9404,
+19245,Sacedón,19,Fuera de las grandes áreas urbanas,False,1605.0000,1623.0000,1.1215,47.0000,125.1585,0.3755
+19246,Saelices de la Sal,19,Fuera de las grandes áreas urbanas,False,54.0000,41.0000,,,3.1617,
+19247,Salmerón,19,Fuera de las grandes áreas urbanas,False,177.0000,147.0000,,,11.3360,
+19248,San Andrés del Congosto,19,Fuera de las grandes áreas urbanas,False,91.0000,63.0000,,,4.8583,
+19249,San Andrés del Rey,19,Fuera de las grandes áreas urbanas,False,34.0000,35.0000,,,2.6990,
+19250,Santiuste,19,Fuera de las grandes áreas urbanas,False,19.0000,15.0000,,,1.1567,
+19251,Saúca,19,Fuera de las grandes áreas urbanas,False,58.0000,47.0000,,,3.6244,
+19252,Sayatón,19,Fuera de las grandes áreas urbanas,False,89.0000,64.0000,,,4.9354,
+19254,Selas,19,Fuera de las grandes áreas urbanas,False,63.0000,33.0000,,,2.5448,
+19255,Setiles,19,Fuera de las grandes áreas urbanas,False,84.0000,78.0000,,,6.0150,
+19256,Sienes,19,Fuera de las grandes áreas urbanas,False,55.0000,38.0000,,239.0000,2.9304,
+19257,Sigüenza,19,Fuera de las grandes áreas urbanas,False,4648.0000,4911.0000,5.6583,2038.0000,378.7143,5.3814
+19258,Solanillos del Extremo,19,Fuera de las grandes áreas urbanas,False,104.0000,72.0000,,,5.5523,
+19259,Somolinos,19,Fuera de las grandes áreas urbanas,False,33.0000,26.0000,,,2.0050,
+19260,"Sotillo, El",19,Fuera de las grandes áreas urbanas,False,48.0000,28.0000,,,2.1592,
+19261,Sotodosos,19,Fuera de las grandes áreas urbanas,False,41.0000,30.0000,,,2.3135,
+19262,Tamajón,19,Fuera de las grandes áreas urbanas,False,148.0000,153.0000,,113.0000,11.7987,
+19263,Taragudo,19,Fuera de las grandes áreas urbanas,False,51.0000,45.0000,,0.0000,3.4702,
+19264,Taravilla,19,Fuera de las grandes áreas urbanas,False,41.0000,38.0000,,,2.9304,
+19265,Tartanedo,19,Fuera de las grandes áreas urbanas,False,150.0000,143.0000,,,11.0275,
+19266,Tendilla,19,Fuera de las grandes áreas urbanas,False,339.0000,353.0000,,66.0000,27.2218,
+19267,Terzaga,19,Fuera de las grandes áreas urbanas,False,20.0000,24.0000,,,1.8508,
+19268,Tierzo,19,Fuera de las grandes áreas urbanas,False,38.0000,32.0000,,,2.4677,
+19269,"Toba, La",19,Fuera de las grandes áreas urbanas,False,105.0000,70.0000,,0.0000,5.3981,
+19270,Tordelrábano,19,Fuera de las grandes áreas urbanas,False,21.0000,8.0000,,,0.6169,
+19271,Tordellego,19,Fuera de las grandes áreas urbanas,False,56.0000,38.0000,,,2.9304,
+19272,Tordesilos,19,Fuera de las grandes áreas urbanas,False,108.0000,78.0000,,,6.0150,
+19274,Torija,19,Fuera de las grandes áreas urbanas,False,1453.0000,1877.0000,29.1810,636.0000,144.7458,4.3939
+19277,Torrecuadrada de Molina,19,Fuera de las grandes áreas urbanas,False,23.0000,20.0000,,,1.5423,
+19278,Torrecuadradilla,19,Fuera de las grandes áreas urbanas,False,31.0000,26.0000,,,2.0050,
+19279,Torre del Burgo,19,Fuera de las grandes áreas urbanas,False,228.0000,494.0000,,,38.0951,
+19280,Torrejón del Rey,19,Fuera de las grandes áreas urbanas,False,5064.0000,6435.0000,27.0735,1073.0000,496.2384,2.1623
+19281,Torremocha de Jadraque,19,Fuera de las grandes áreas urbanas,False,27.0000,23.0000,,,1.7737,
+19282,Torremocha del Campo,19,Fuera de las grandes áreas urbanas,False,200.0000,193.0000,,,14.8833,
+19283,Torremocha del Pinar,19,Fuera de las grandes áreas urbanas,False,40.0000,32.0000,,,2.4677,
+19284,Torremochuela,19,Fuera de las grandes áreas urbanas,False,11.0000,6.0000,,,0.4627,
+19285,Torrubia,19,Fuera de las grandes áreas urbanas,False,25.0000,28.0000,,,2.1592,
+19286,Tórtola de Henares,19,Fuera de las grandes áreas urbanas,False,990.0000,1439.0000,,4011.0000,110.9692,36.1452
+19287,Tortuera,19,Fuera de las grandes áreas urbanas,False,207.0000,157.0000,,,12.1071,
+19288,Tortuero,19,Fuera de las grandes áreas urbanas,False,20.0000,19.0000,,,1.4652,
+19289,Traíd,19,Fuera de las grandes áreas urbanas,False,29.0000,18.0000,,,1.3881,
+19290,Trijueque,19,Fuera de las grandes áreas urbanas,False,1256.0000,1737.0000,38.2962,11439.0000,133.9497,85.3977
+19291,Trillo,19,Fuera de las grandes áreas urbanas,False,1436.0000,1406.0000,-2.0891,520.0000,108.4244,4.7960
+19293,Uceda,19,Fuera de las grandes áreas urbanas,False,2602.0000,3400.0000,30.6687,969.0000,262.1928,3.6958
+19294,Ujados,19,Fuera de las grandes áreas urbanas,False,28.0000,20.0000,,,1.5423,
+19296,Utande,19,Fuera de las grandes áreas urbanas,False,35.0000,31.0000,,,2.3906,
+19297,Valdarachas,19,Fuera de las grandes áreas urbanas,False,36.0000,67.0000,,302.0000,5.1667,
+19298,Valdearenas,19,Fuera de las grandes áreas urbanas,False,94.0000,88.0000,,,6.7862,
+19299,Valdeavellano,19,Fuera de las grandes áreas urbanas,False,102.0000,101.0000,,,7.7887,
+19300,Valdeaveruelo,19,Fuera de las grandes áreas urbanas,False,1048.0000,1317.0000,25.6679,1442.0000,101.5611,14.1983
+19301,Valdeconcha,19,Fuera de las grandes áreas urbanas,False,41.0000,42.0000,,,3.2389,
+19302,Valdegrudas,19,Fuera de las grandes áreas urbanas,False,66.0000,49.0000,,,3.7787,
+19303,Valdelcubo,19,Fuera de las grandes áreas urbanas,False,58.0000,42.0000,,,3.2389,
+19304,Valdenuño Fernández,19,Fuera de las grandes áreas urbanas,False,270.0000,359.0000,,,27.6845,
+19305,Valdepeñas de la Sierra,19,Fuera de las grandes áreas urbanas,False,192.0000,151.0000,,,11.6444,
+19306,Valderrebollo,19,Fuera de las grandes áreas urbanas,False,31.0000,25.0000,,,1.9279,
+19307,Valdesotos,19,Fuera de las grandes áreas urbanas,False,25.0000,35.0000,,,2.6990,
+19308,Valfermoso de Tajuña,19,Fuera de las grandes áreas urbanas,False,65.0000,77.0000,,,5.9379,
+19309,Valhermoso,19,Fuera de las grandes áreas urbanas,False,44.0000,15.0000,,,1.1567,
+19310,Valtablado del Río,19,Fuera de las grandes áreas urbanas,False,12.0000,7.0000,,,0.5398,
+19311,Valverde de los Arroyos,19,Fuera de las grandes áreas urbanas,False,90.0000,85.0000,,,6.5548,
+19314,Viana de Jadraque,19,Fuera de las grandes áreas urbanas,False,54.0000,41.0000,,,3.1617,
+19317,Villanueva de Alcorón,19,Fuera de las grandes áreas urbanas,False,193.0000,140.0000,,,10.7962,
+19318,Villanueva de Argecilla,19,Fuera de las grandes áreas urbanas,False,31.0000,30.0000,,,2.3135,
+19319,Villanueva de la Torre,19,Área de Guadalajara,False,6443.0000,6666.0000,3.4611,3658.0000,514.0521,7.1160
+19321,Villares de Jadraque,19,Fuera de las grandes áreas urbanas,False,54.0000,39.0000,,,3.0075,
+19322,Villaseca de Henares,19,Fuera de las grandes áreas urbanas,False,33.0000,22.0000,,,1.6965,
+19323,Villaseca de Uceda,19,Fuera de las grandes áreas urbanas,False,48.0000,59.0000,,,4.5498,
+19324,Villel de Mesa,19,Fuera de las grandes áreas urbanas,False,207.0000,163.0000,,775.0000,12.5698,
+19325,Viñuelas,19,Fuera de las grandes áreas urbanas,False,151.0000,181.0000,,12.0000,13.9579,
+19326,Yebes,19,Fuera de las grandes áreas urbanas,False,2741.0000,5637.0000,105.6549,7857.0000,434.7002,18.0745
+19327,Yebra,19,Fuera de las grandes áreas urbanas,False,539.0000,489.0000,,,37.7095,
+19329,Yélamos de Abajo,19,Fuera de las grandes áreas urbanas,False,64.0000,57.0000,,,4.3956,
+19330,Yélamos de Arriba,19,Fuera de las grandes áreas urbanas,False,94.0000,97.0000,,,7.4802,
+19331,Yunquera de Henares,19,Fuera de las grandes áreas urbanas,False,3755.0000,4706.0000,25.3262,1357.0000,362.9057,3.7393
+19332,"Yunta, La",19,Fuera de las grandes áreas urbanas,False,100.0000,86.0000,,,6.6319,
+19333,Zaorejas,19,Fuera de las grandes áreas urbanas,False,139.0000,117.0000,,,9.0225,
+19334,Zarzuela de Jadraque,19,Fuera de las grandes áreas urbanas,False,35.0000,49.0000,,,3.7787,
+19335,Zorita de los Canes,19,Fuera de las grandes áreas urbanas,False,72.0000,72.0000,,,5.5523,
+19901,Semillas,19,Fuera de las grandes áreas urbanas,False,41.0000,25.0000,,0.0000,1.9279,
+28001,"Acebeda, La",28,Fuera de las grandes áreas urbanas,False,65.0000,70.0000,,,3.8534,
+28002,Ajalvir,28,Área de Madrid,False,4343.0000,4868.0000,12.0884,213.0000,267.9748,0.7949
+28003,Alameda del Valle,28,Fuera de las grandes áreas urbanas,False,217.0000,267.0000,,0.0000,14.6979,
+28004,"Álamo, El",28,Área de Madrid,False,8965.0000,10594.0000,18.1707,2424.0000,583.1811,4.1565
+28005,Alcalá de Henares,28,Área de Madrid,False,198750.0000,203208.0000,2.2430,5972.0000,11186.2429,0.5339
+28006,Alcobendas,28,Área de Madrid,False,113055.0000,123342.0000,9.0991,8692.0000,6789.7601,1.2802
+28007,Alcorcón,28,Área de Madrid,False,167136.0000,175719.0000,5.1353,15101.0000,9673.0218,1.5611
+28008,Aldea del Fresno,28,Fuera de las grandes áreas urbanas,False,2535.0000,3503.0000,38.1854,575.0000,192.8340,2.9818
+28009,Algete,28,Área de Madrid,False,20148.0000,21144.0000,4.9434,5972.0000,1163.9400,5.1308
+28010,Alpedrete,28,Fuera de las grandes áreas urbanas,False,14248.0000,15686.0000,10.0926,617.0000,863.4867,0.7145
+28011,Ambite,28,Fuera de las grandes áreas urbanas,False,618.0000,732.0000,,3477.0000,40.2953,
+28012,Anchuelo,28,Fuera de las grandes áreas urbanas,False,1200.0000,1414.0000,17.8333,107.0000,77.8382,1.3746
+28013,Aranjuez,28,Área de Aranjuez,False,58168.0000,63040.0000,8.3757,6912.0000,3470.2411,1.9918
+28014,Arganda del Rey,28,Área de Madrid,False,54533.0000,60419.0000,10.7935,1530.0000,3325.9597,0.4600
+28015,Arroyomolinos,28,Área de Madrid,False,26846.0000,38075.0000,41.8275,0.0000,2095.9618,0.0000
+28016,"Atazar, El",28,Fuera de las grandes áreas urbanas,False,96.0000,110.0000,,,6.0553,
+28017,Batres,28,Fuera de las grandes áreas urbanas,False,1568.0000,1976.0000,26.0204,281.0000,108.7753,2.5833
+28018,Becerril de la Sierra,28,Fuera de las grandes áreas urbanas,False,5396.0000,6737.0000,24.8517,387.0000,370.8600,1.0435
+28019,Belmonte de Tajo,28,Fuera de las grandes áreas urbanas,False,1625.0000,1955.0000,20.3077,123.0000,107.6193,1.1429
+28020,Berzosa del Lozoya,28,Fuera de las grandes áreas urbanas,False,202.0000,242.0000,,,13.3217,
+28021,"Berrueco, El",28,Fuera de las grandes áreas urbanas,False,618.0000,795.0000,,0.0000,43.7634,
+28022,Boadilla del Monte,28,Área de Madrid,False,48775.0000,66349.0000,36.0308,519.0000,3652.3957,0.1421
+28023,"Boalo, El",28,Fuera de las grandes áreas urbanas,False,7157.0000,8770.0000,22.5374,1349.0000,482.7731,2.7943
+28024,Braojos,28,Fuera de las grandes áreas urbanas,False,203.0000,233.0000,,,12.8262,
+28025,Brea de Tajo,28,Fuera de las grandes áreas urbanas,False,560.0000,577.0000,,155.0000,31.7628,
+28026,Brunete,28,Área de Madrid,False,10398.0000,11287.0000,8.5497,11545.0000,621.3295,18.5811
+28027,Buitrago del Lozoya,28,Fuera de las grandes áreas urbanas,False,1865.0000,2034.0000,9.0617,169.0000,111.9681,1.5094
+28028,Bustarviejo,28,Fuera de las grandes áreas urbanas,False,2367.0000,2870.0000,21.2505,718.0000,157.9885,4.5446
+28029,Cabanillas de la Sierra,28,Fuera de las grandes áreas urbanas,False,733.0000,961.0000,,789.0000,52.9014,14.9146
+28030,"Cabrera, La",28,Fuera de las grandes áreas urbanas,False,2574.0000,2889.0000,12.2378,436.0000,159.0344,2.7415
+28031,Cadalso de los Vidrios,28,Fuera de las grandes áreas urbanas,False,2767.0000,3372.0000,21.8648,119.0000,185.6227,0.6411
+28032,Camarma de Esteruelas,28,Área de Madrid,False,7134.0000,8331.0000,16.7788,109.0000,458.6069,0.2377
+28033,Campo Real,28,Fuera de las grandes áreas urbanas,False,5854.0000,6974.0000,19.1322,429.0000,383.9064,1.1175
+28034,Canencia,28,Fuera de las grandes áreas urbanas,False,464.0000,475.0000,,41.0000,26.1479,
+28035,Carabaña,28,Fuera de las grandes áreas urbanas,False,2017.0000,2451.0000,21.5171,,134.9232,
+28036,Casarrubuelos,28,Fuera de las grandes áreas urbanas,False,3548.0000,4323.0000,21.8433,638.0000,237.9735,2.6810
+28037,Cenicientos,28,Fuera de las grandes áreas urbanas,False,2035.0000,2152.0000,5.7494,160.0000,118.4638,1.3506
+28038,Cercedilla,28,Fuera de las grandes áreas urbanas,False,6781.0000,7772.0000,14.6144,248.0000,427.8349,0.5797
+28039,Cervera de Buitrago,28,Fuera de las grandes áreas urbanas,False,164.0000,165.0000,,,9.0830,
+28040,Ciempozuelos,28,Área de Madrid,False,23696.0000,26350.0000,11.2002,14095.0000,1450.5211,9.7172
+28041,Cobeña,28,Área de Madrid,False,6983.0000,7670.0000,9.8382,928.0000,422.2200,2.1979
+28042,Colmenar del Arroyo,28,Fuera de las grandes áreas urbanas,False,1611.0000,2044.0000,26.8777,262.0000,112.5186,2.3285
+28043,Colmenar de Oreja,28,Fuera de las grandes áreas urbanas,False,8071.0000,9127.0000,13.0839,1188.0000,502.4253,2.3645
+28044,Colmenarejo,28,Área de Madrid,False,8934.0000,9640.0000,7.9024,1017.0000,530.6650,1.9165
+28045,Colmenar Viejo,28,Área de Madrid,False,47601.0000,58730.0000,23.3798,3807.0000,3232.9832,1.1776
+28046,Collado Mediano,28,Fuera de las grandes áreas urbanas,False,6599.0000,7722.0000,17.0177,873.0000,425.0825,2.0537
+28047,Collado Villalba,28,Área de Madrid,False,62056.0000,67274.0000,8.4085,817.0000,3703.3153,0.2206
+28048,Corpa,28,Fuera de las grandes áreas urbanas,False,669.0000,832.0000,,73.0000,45.8001,
+28049,Coslada,28,Área de Madrid,False,86919.0000,80512.0000,-7.3712,2471.0000,4432.0440,0.5575
+28050,Cubas de la Sagra,28,Fuera de las grandes áreas urbanas,False,5875.0000,7238.0000,23.2000,2104.0000,398.4392,5.2806
+28051,Chapinería,28,Fuera de las grandes áreas urbanas,False,2158.0000,2705.0000,25.3475,583.0000,148.9055,3.9152
+28052,Chinchón,28,Fuera de las grandes áreas urbanas,False,5436.0000,5800.0000,6.6961,124.0000,319.2798,0.3884
+28053,Daganzo de Arriba,28,Área de Madrid,False,9919.0000,10764.0000,8.5190,0.0000,592.5393,0.0000
+28054,"Escorial, El",28,Fuera de las grandes áreas urbanas,False,15342.0000,17171.0000,11.9215,2372.0000,945.2333,2.5094
+28055,Estremera,28,Fuera de las grandes áreas urbanas,False,1350.0000,1473.0000,9.1111,2699.0000,81.0861,33.2856
+28056,Fresnedillas de la Oliva,28,Fuera de las grandes áreas urbanas,False,1554.0000,1883.0000,21.1712,370.0000,103.6558,3.5695
+28057,Fresno de Torote,28,Fuera de las grandes áreas urbanas,False,2041.0000,2561.0000,25.4777,3231.0000,140.9785,22.9184
+28058,Fuenlabrada,28,Área de Madrid,False,195180.0000,190076.0000,-2.6150,3850.0000,10463.3494,0.3680
+28059,Fuente el Saz de Jarama,28,Área de Madrid,False,6440.0000,7413.0000,15.1087,4482.0000,408.0726,10.9833
+28060,Fuentidueña de Tajo,28,Fuera de las grandes áreas urbanas,False,1954.0000,2372.0000,21.3920,583.0000,130.5744,4.4649
+28061,Galapagar,28,Área de Madrid,False,32294.0000,36758.0000,13.8230,348.0000,2023.4632,0.1720
+28062,Garganta de los Montes,28,Fuera de las grandes áreas urbanas,False,367.0000,441.0000,,16.0000,24.2763,
+28063,Gargantilla del Lozoya y Pinilla de Buitrago,28,Fuera de las grandes áreas urbanas,False,351.0000,396.0000,,,21.7991,
+28064,Gascones,28,Fuera de las grandes áreas urbanas,False,176.0000,252.0000,,100.0000,13.8722,
+28065,Getafe,28,Área de Madrid,False,174921.0000,193238.0000,10.4716,1211.0000,10637.4119,0.1138
+28066,Griñón,28,Área de Madrid,False,9918.0000,10799.0000,8.8828,1067.0000,594.4660,1.7949
+28067,Guadalix de la Sierra,28,Fuera de las grandes áreas urbanas,False,6039.0000,6993.0000,15.7973,1503.0000,384.9523,3.9044
+28068,Guadarrama,28,Fuera de las grandes áreas urbanas,False,15538.0000,17547.0000,12.9296,629.0000,965.9315,0.6512
+28069,"Hiruela, La",28,Fuera de las grandes áreas urbanas,False,54.0000,88.0000,,,4.8442,
+28070,Horcajo de la Sierra-Aoslos,28,Fuera de las grandes áreas urbanas,False,159.0000,219.0000,,,12.0556,
+28071,Horcajuelo de la Sierra,28,Fuera de las grandes áreas urbanas,False,88.0000,104.0000,,,5.7250,
+28072,Hoyo de Manzanares,28,Fuera de las grandes áreas urbanas,False,7880.0000,9310.0000,18.1472,619.0000,512.4991,1.2078
+28073,Humanes de Madrid,28,Área de Madrid,False,19413.0000,20500.0000,5.5993,979.0000,1128.4889,0.8675
+28074,Leganés,28,Área de Madrid,False,186907.0000,195734.0000,4.7227,852.0000,10774.8123,0.0791
+28075,Loeches,28,Fuera de las grandes áreas urbanas,False,8212.0000,9261.0000,12.7740,1311.0000,509.8018,2.5716
+28076,Lozoya,28,Fuera de las grandes áreas urbanas,False,594.0000,598.0000,,,32.9188,
+28078,Madarcos,28,Fuera de las grandes áreas urbanas,False,45.0000,69.0000,,,3.7983,
+28079,Madrid,28,Área de Madrid,False,3141991.0000,3506730.0000,11.6085,158113.0000,193039.3169,0.8191
+28080,Majadahonda,28,Área de Madrid,False,70800.0000,73625.0000,3.9901,3137.0000,4052.9267,0.7740
+28082,Manzanares el Real,28,Fuera de las grandes áreas urbanas,False,8309.0000,9648.0000,16.1151,2714.0000,531.1054,5.1101
+28083,Meco,28,Área de Madrid,False,13269.0000,15922.0000,19.9940,12062.0000,876.4781,13.7619
+28084,Mejorada del Campo,28,Área de Madrid,False,22902.0000,25049.0000,9.3747,2193.0000,1378.9034,1.5904
+28085,Miraflores de la Sierra,28,Fuera de las grandes áreas urbanas,False,5807.0000,7350.0000,26.5714,792.0000,404.6046,1.9575
+28086,"Molar, El",28,Fuera de las grandes áreas urbanas,False,8036.0000,9999.0000,24.4276,7761.0000,550.4274,14.1000
+28087,"Molinos, Los",28,Fuera de las grandes áreas urbanas,False,4349.0000,4781.0000,9.9333,101.0000,263.1856,0.3838
+28088,Montejo de la Sierra,28,Fuera de las grandes áreas urbanas,False,374.0000,404.0000,,,22.2395,
+28089,Moraleja de Enmedio,28,Área de Madrid,False,5046.0000,5580.0000,10.5826,102.0000,307.1692,0.3321
+28090,Moralzarzal,28,Fuera de las grandes áreas urbanas,False,12213.0000,14772.0000,20.9531,1001.0000,813.1726,1.2310
+28091,Morata de Tajuña,28,Fuera de las grandes áreas urbanas,False,7453.0000,8397.0000,12.6660,80.0000,462.2401,0.1731
+28092,Móstoles,28,Área de Madrid,False,206263.0000,214817.0000,4.1471,13157.0000,11825.2979,1.1126
+28093,Navacerrada,28,Fuera de las grandes áreas urbanas,False,2855.0000,3311.0000,15.9720,650.0000,182.2647,3.5662
+28094,Navalafuente,28,Fuera de las grandes áreas urbanas,False,1201.0000,1693.0000,40.9659,0.0000,93.1967,0.0000
+28095,Navalagamella,28,Fuera de las grandes áreas urbanas,False,2462.0000,3169.0000,28.7165,692.0000,174.4479,3.9668
+28096,Navalcarnero,28,Área de Madrid,False,26672.0000,33331.0000,24.9663,16729.0000,1834.8129,9.1176
+28097,Navarredonda y San Mamés,28,Fuera de las grandes áreas urbanas,False,136.0000,163.0000,,,8.9729,
+28099,Navas del Rey,28,Fuera de las grandes áreas urbanas,False,2628.0000,3420.0000,30.1370,,188.2650,
+28100,Nuevo Baztán,28,Fuera de las grandes áreas urbanas,False,6098.0000,7429.0000,21.8268,45.0000,408.9534,0.1100
+28101,Olmeda de las Fuentes,28,Fuera de las grandes áreas urbanas,False,338.0000,429.0000,,148.0000,23.6157,
+28102,Orusco de Tajuña,28,Fuera de las grandes áreas urbanas,False,1260.0000,1531.0000,21.5079,200.0000,84.2789,2.3731
+28104,Paracuellos de Jarama,28,Área de Madrid,False,22293.0000,27650.0000,24.0300,0.0000,1522.0839,0.0000
+28106,Parla,28,Área de Madrid,False,125056.0000,137471.0000,9.9276,259.0000,7567.5367,0.0342
+28107,Patones,28,Fuera de las grandes áreas urbanas,False,524.0000,617.0000,,,33.9648,
+28108,Pedrezuela,28,Fuera de las grandes áreas urbanas,False,5271.0000,6606.0000,25.3273,0.0000,363.6487,0.0000
+28109,Pelayos de la Presa,28,Fuera de las grandes áreas urbanas,False,2455.0000,3195.0000,30.1426,481.0000,175.8791,2.7348
+28110,Perales de Tajuña,28,Fuera de las grandes áreas urbanas,False,2871.0000,3260.0000,13.5493,0.0000,179.4573,0.0000
+28111,Pezuela de las Torres,28,Fuera de las grandes áreas urbanas,False,783.0000,1008.0000,,301.0000,55.4886,5.4245
+28112,Pinilla del Valle,28,Fuera de las grandes áreas urbanas,False,200.0000,200.0000,,,11.0096,
+28113,Pinto,28,Área de Madrid,False,48660.0000,56651.0000,16.4221,11017.0000,3118.5379,3.5327
+28114,Piñuécar-Gandullas,28,Fuera de las grandes áreas urbanas,False,175.0000,183.0000,,,10.0738,
+28115,Pozuelo de Alarcón,28,Área de Madrid,False,84558.0000,89770.0000,6.1638,8520.0000,4941.6806,1.7241
+28116,Pozuelo del Rey,28,Fuera de las grandes áreas urbanas,False,1071.0000,1302.0000,21.5686,0.0000,71.6728,0.0000
+28117,Prádena del Rincón,28,Fuera de las grandes áreas urbanas,False,122.0000,146.0000,,34.0000,8.0370,
+28118,Puebla de la Sierra,28,Fuera de las grandes áreas urbanas,False,73.0000,98.0000,,,5.3947,
+28119,Quijorna,28,Fuera de las grandes áreas urbanas,False,3196.0000,4044.0000,26.5332,1474.0000,222.6151,6.6213
+28120,Rascafría,28,Fuera de las grandes áreas urbanas,False,1739.0000,1704.0000,-2.0127,0.0000,93.8022,0.0000
+28121,Redueña,28,Fuera de las grandes áreas urbanas,False,259.0000,288.0000,,299.0000,15.8539,
+28122,Ribatejada,28,Fuera de las grandes áreas urbanas,False,707.0000,905.0000,,,49.8187,
+28123,Rivas-Vaciamadrid,28,Área de Madrid,False,81473.0000,103148.0000,26.6039,10720.0000,5678.1159,1.8880
+28124,Robledillo de la Jara,28,Fuera de las grandes áreas urbanas,False,100.0000,118.0000,,,6.4957,
+28125,Robledo de Chavela,28,Fuera de las grandes áreas urbanas,False,3955.0000,4818.0000,21.8205,650.0000,265.2224,2.4508
+28126,Robregordo,28,Fuera de las grandes áreas urbanas,False,48.0000,79.0000,,,4.3488,
+28127,"Rozas de Madrid, Las",28,Área de Madrid,False,93520.0000,99037.0000,5.8993,521.0000,5451.8126,0.0956
+28128,Rozas de Puerto Real,28,Fuera de las grandes áreas urbanas,False,523.0000,579.0000,,,31.8729,
+28129,San Agustín del Guadalix,28,Área de Madrid,False,12982.0000,13825.0000,6.4936,3.0000,761.0419,0.0039
+28130,San Fernando de Henares,28,Área de Madrid,False,40188.0000,39059.0000,-2.8093,0.0000,2150.1292,0.0000
+28131,San Lorenzo de El Escorial,28,Fuera de las grandes áreas urbanas,False,18191.0000,18872.0000,3.7436,887.0000,1038.8704,0.8538
+28132,San Martín de la Vega,28,Área de Madrid,False,18835.0000,21010.0000,11.5477,117.0000,1156.5635,0.1012
+28133,San Martín de Valdeiglesias,28,Fuera de las grandes áreas urbanas,False,8463.0000,9324.0000,10.1737,1213.0000,513.2698,2.3633
+28134,San Sebastián de los Reyes,28,Área de Madrid,False,84944.0000,96992.0000,14.1835,8749.0000,5339.2390,1.6386
+28135,Santa María de la Alameda,28,Fuera de las grandes áreas urbanas,False,1199.0000,1584.0000,32.1101,0.0000,87.1964,0.0000
+28136,Santorcaz,28,Fuera de las grandes áreas urbanas,False,849.0000,1011.0000,,283.0000,55.6538,5.0850
+28137,"Santos de la Humosa, Los",28,Fuera de las grandes áreas urbanas,False,2389.0000,2867.0000,20.0084,874.0000,157.8233,5.5378
+28138,"Serna del Monte, La",28,Fuera de las grandes áreas urbanas,False,86.0000,110.0000,,,6.0553,
+28140,Serranillos del Valle,28,Fuera de las grandes áreas urbanas,False,3994.0000,4670.0000,16.9254,1298.0000,257.0753,5.0491
+28141,Sevilla la Nueva,28,Área de Madrid,False,8902.0000,9802.0000,10.1101,1644.0000,539.5829,3.0468
+28143,Somosierra,28,Fuera de las grandes áreas urbanas,False,73.0000,93.0000,,,5.1195,
+28144,Soto del Real,28,Fuera de las grandes áreas urbanas,False,8456.0000,9400.0000,11.1637,114.0000,517.4535,0.2203
+28145,Talamanca de Jarama,28,Fuera de las grandes áreas urbanas,False,3371.0000,4607.0000,36.6657,944.0000,253.6072,3.7223
+28146,Tielmes,28,Fuera de las grandes áreas urbanas,False,2585.0000,2964.0000,14.6615,1226.0000,163.1630,7.5140
+28147,Titulcia,28,Fuera de las grandes áreas urbanas,False,1234.0000,1389.0000,12.5608,615.0000,76.4620,8.0432
+28148,Torrejón de Ardoz,28,Área de Madrid,False,126934.0000,143526.0000,13.0714,4414.0000,7900.8538,0.5587
+28149,Torrejón de la Calzada,28,Área de Madrid,False,7901.0000,10653.0000,34.8310,1244.0000,586.4289,2.1213
+28150,Torrejón de Velasco,28,Fuera de las grandes áreas urbanas,False,4224.0000,4900.0000,16.0038,1681.0000,269.7364,6.2320
+28151,Torrelaguna,28,Fuera de las grandes áreas urbanas,False,4788.0000,5081.0000,6.1195,0.0000,279.7001,0.0000
+28152,Torrelodones,28,Área de Madrid,False,23117.0000,25433.0000,10.0186,38.0000,1400.0419,0.0271
+28153,Torremocha de Jarama,28,Fuera de las grandes áreas urbanas,False,948.0000,1157.0000,,0.0000,63.6908,0.0000
+28154,Torres de la Alameda,28,Fuera de las grandes áreas urbanas,False,7877.0000,7824.0000,-0.6728,1064.0000,430.6974,2.4704
+28155,Valdaracete,28,Fuera de las grandes áreas urbanas,False,639.0000,658.0000,,120.0000,36.2217,
+28156,Valdeavero,28,Fuera de las grandes áreas urbanas,False,1451.0000,1896.0000,30.6685,,104.3715,
+28157,Valdelaguna,28,Fuera de las grandes áreas urbanas,False,837.0000,1122.0000,,202.0000,61.7641,3.2705
+28158,Valdemanco,28,Fuera de las grandes áreas urbanas,False,922.0000,1097.0000,,215.0000,60.3879,3.5603
+28159,Valdemaqueda,28,Fuera de las grandes áreas urbanas,False,786.0000,870.0000,,150.0000,47.8920,
+28160,Valdemorillo,28,Fuera de las grandes áreas urbanas,False,12173.0000,14420.0000,18.4589,167.0000,793.7956,0.2104
+28161,Valdemoro,28,Área de Madrid,False,72854.0000,85972.0000,18.0059,12603.0000,4732.6073,2.6630
+28162,Valdeolmos-Alalpardo,28,Fuera de las grandes áreas urbanas,False,3785.0000,4626.0000,22.2193,277.0000,254.6532,1.0878
+28163,Valdepiélagos,28,Fuera de las grandes áreas urbanas,False,566.0000,612.0000,,129.0000,33.6895,
+28164,Valdetorres de Jarama,28,Fuera de las grandes áreas urbanas,False,4234.0000,5175.0000,22.2248,12.0000,284.8746,0.0421
+28165,Valdilecha,28,Fuera de las grandes áreas urbanas,False,2838.0000,3289.0000,15.8915,786.0000,181.0537,4.3413
+28166,Valverde de Alcalá,28,Fuera de las grandes áreas urbanas,False,441.0000,565.0000,,132.0000,31.1023,
+28167,Velilla de San Antonio,28,Área de Madrid,False,12382.0000,14468.0000,16.8470,1793.0000,796.4379,2.2513
+28168,"Vellón, El",28,Fuera de las grandes áreas urbanas,False,1803.0000,2281.0000,26.5114,,125.5650,
+28169,Venturada,28,Fuera de las grandes áreas urbanas,False,1991.0000,2622.0000,31.6926,276.0000,144.3365,1.9122
+28170,Villaconejos,28,Fuera de las grandes áreas urbanas,False,3405.0000,3569.0000,4.8164,,196.4672,
+28171,Villa del Prado,28,Fuera de las grandes áreas urbanas,False,6414.0000,7743.0000,20.7203,617.0000,426.2385,1.4475
+28172,Villalbilla,28,Fuera de las grandes áreas urbanas,False,12351.0000,18687.0000,51.2995,3554.0000,1028.6865,3.4549
+28173,Villamanrique de Tajo,28,Fuera de las grandes áreas urbanas,False,720.0000,859.0000,,332.0000,47.2864,
+28174,Villamanta,28,Fuera de las grandes áreas urbanas,False,2525.0000,2899.0000,14.8119,799.0000,159.5848,5.0067
+28175,Villamantilla,28,Fuera de las grandes áreas urbanas,False,1292.0000,1660.0000,28.4830,809.0000,91.3801,8.8531
+28176,Villanueva de la Cañada,28,Área de Madrid,False,19250.0000,24028.0000,24.8208,3001.0000,1322.6991,2.2688
+28177,Villanueva del Pardillo,28,Área de Madrid,False,16797.0000,18466.0000,9.9363,3046.0000,1016.5208,2.9965
+28178,Villanueva de Perales,28,Fuera de las grandes áreas urbanas,False,1441.0000,1715.0000,19.0146,667.0000,94.4077,7.0651
+28179,Villar del Olmo,28,Fuera de las grandes áreas urbanas,False,2058.0000,2341.0000,13.7512,167.0000,128.8679,1.2959
+28180,Villarejo de Salvanés,28,Fuera de las grandes áreas urbanas,False,7288.0000,8042.0000,10.3458,2348.0000,442.6980,5.3038
+28181,Villaviciosa de Odón,28,Área de Madrid,False,27075.0000,30127.0000,11.2724,1193.0000,1658.4383,0.7194
+28182,Villavieja del Lozoya,28,Fuera de las grandes áreas urbanas,False,280.0000,332.0000,,,18.2760,
+28183,Zarzalejo,28,Fuera de las grandes áreas urbanas,False,1546.0000,1946.0000,25.8732,221.0000,107.1239,2.0630
+28901,Lozoyuela-Navas-Sieteiglesias,28,Fuera de las grandes áreas urbanas,False,1203.0000,1468.0000,22.0283,253.0000,80.8108,3.1308
+28902,Puentes Viejas,28,Fuera de las grandes áreas urbanas,False,644.0000,759.0000,,,41.7816,
+28903,Tres Cantos,28,Área de Madrid,False,43309.0000,54592.0000,26.0523,3117.0000,3005.1936,1.0372
+45001,Ajofrín,45,Fuera de las grandes áreas urbanas,False,2314.0000,2379.0000,2.8090,2399.0000,153.7447,15.6038
+45002,Alameda de la Sagra,45,Fuera de las grandes áreas urbanas,False,3478.0000,4350.0000,25.0719,651.0000,281.1221,2.3157
+45003,Albarreal de Tajo,45,Fuera de las grandes áreas urbanas,False,713.0000,804.0000,,798.0000,51.9591,15.3582
+45004,Alcabón,45,Fuera de las grandes áreas urbanas,False,720.0000,792.0000,,1946.0000,51.1836,38.0200
+45005,Alcañizo,45,Fuera de las grandes áreas urbanas,True,292.0000,259.0000,,,16.7381,
+45006,Alcaudete de la Jara,45,Fuera de las grandes áreas urbanas,False,1897.0000,1720.0000,-9.3305,1722.0000,111.1563,15.4917
+45007,Alcolea de Tajo,45,Fuera de las grandes áreas urbanas,True,830.0000,839.0000,,1266.0000,54.2210,23.3489
+45008,Aldea en Cabo,45,Fuera de las grandes áreas urbanas,True,184.0000,184.0000,,,11.8911,
+45009,Aldeanueva de Barbarroya,45,Fuera de las grandes áreas urbanas,True,612.0000,456.0000,,,29.4694,
+45010,Aldeanueva de San Bartolomé,45,Fuera de las grandes áreas urbanas,True,475.0000,404.0000,,,26.1088,
+45011,Almendral de la Cañada,45,Fuera de las grandes áreas urbanas,False,339.0000,341.0000,,,22.0374,
+45012,Almonacid de Toledo,45,Fuera de las grandes áreas urbanas,False,865.0000,991.0000,,15.0000,64.0441,0.2342
+45013,Almorox,45,Fuera de las grandes áreas urbanas,True,2248.0000,2569.0000,14.2794,1500.0000,166.0236,9.0349
+45014,Añover de Tajo,45,Fuera de las grandes áreas urbanas,False,5191.0000,5454.0000,5.0665,198.0000,352.4690,0.5618
+45015,Arcicóllar,45,Fuera de las grandes áreas urbanas,True,833.0000,1089.0000,,521.0000,70.3775,7.4029
+45016,Argés,45,Área de Toledo,False,6000.0000,7178.0000,19.6333,1992.0000,463.8838,4.2942
+45017,Azután,45,Fuera de las grandes áreas urbanas,True,291.0000,286.0000,,,18.4830,
+45018,Barcience,45,Fuera de las grandes áreas urbanas,False,747.0000,1110.0000,,336.0000,71.7346,4.6839
+45019,Bargas,45,Área de Toledo,False,10008.0000,11274.0000,12.6499,3245.0000,728.5910,4.4538
+45020,Belvís de la Jara,45,Fuera de las grandes áreas urbanas,False,1663.0000,1475.0000,-11.3049,18.0000,95.3230,0.1888
+45021,Borox,45,Fuera de las grandes áreas urbanas,False,3605.0000,4306.0000,19.4452,259.0000,278.2786,0.9307
+45022,Buenaventura,45,Fuera de las grandes áreas urbanas,False,445.0000,386.0000,,1510.0000,24.9455,
+45023,Burguillos de Toledo,45,Área de Toledo,False,3028.0000,3872.0000,27.8732,169.0000,250.2310,0.6754
+45024,Burujón,45,Fuera de las grandes áreas urbanas,False,1399.0000,1344.0000,-3.9314,2814.0000,86.8570,32.3981
+45025,Cabañas de la Sagra,45,Fuera de las grandes áreas urbanas,False,1760.0000,2177.0000,23.6932,2441.0000,140.6903,17.3502
+45026,Cabañas de Yepes,45,Fuera de las grandes áreas urbanas,False,272.0000,316.0000,,1689.0000,20.4217,
+45027,Cabezamesada,45,Fuera de las grandes áreas urbanas,True,433.0000,343.0000,,,22.1666,
+45028,Calera y Chozas,45,Área de Talavera De La Reina,True,4691.0000,4834.0000,3.0484,2485.0000,312.4010,7.9545
+45029,Caleruela,45,Fuera de las grandes áreas urbanas,True,234.0000,203.0000,,,13.1190,
+45030,Calzada de Oropesa,45,Fuera de las grandes áreas urbanas,True,564.0000,514.0000,,,33.2176,
+45031,Camarena,45,Fuera de las grandes áreas urbanas,True,3776.0000,4848.0000,28.3898,590.0000,313.3057,1.8831
+45032,Camarenilla,45,Fuera de las grandes áreas urbanas,True,553.0000,606.0000,,932.0000,39.1632,
+45033,"Campillo de la Jara, El",45,Fuera de las grandes áreas urbanas,True,405.0000,326.0000,,,21.0680,
+45034,Camuñas,45,Fuera de las grandes áreas urbanas,False,1824.0000,1742.0000,-4.4956,449.0000,112.5781,3.9883
+45035,Cardiel de los Montes,45,Fuera de las grandes áreas urbanas,False,372.0000,406.0000,,,26.2381,
+45036,Carmena,45,Fuera de las grandes áreas urbanas,False,785.0000,771.0000,,,49.8265,
+45037,"Carpio de Tajo, El",45,Fuera de las grandes áreas urbanas,False,2038.0000,1948.0000,-4.4161,1218.0000,125.8910,9.6750
+45038,Carranque,45,Fuera de las grandes áreas urbanas,False,4545.0000,5469.0000,20.3300,334.0000,353.4384,0.9450
+45039,Carriches,45,Fuera de las grandes áreas urbanas,False,294.0000,260.0000,,,16.8027,
+45040,"Casar de Escalona, El",45,Fuera de las grandes áreas urbanas,False,1986.0000,2280.0000,14.8036,5256.0000,147.3468,35.6710
+45041,Casarrubios del Monte,45,Fuera de las grandes áreas urbanas,True,5319.0000,7424.0000,39.5751,2317.0000,479.7817,4.8293
+45042,Casasbuenas,45,Fuera de las grandes áreas urbanas,False,208.0000,210.0000,,,13.5714,
+45043,Castillo de Bayuela,45,Fuera de las grandes áreas urbanas,False,978.0000,889.0000,,,57.4523,
+45045,Cazalegas,45,Fuera de las grandes áreas urbanas,False,1730.0000,2195.0000,26.8786,0.0000,141.8536,0.0000
+45046,Cebolla,45,Fuera de las grandes áreas urbanas,False,3527.0000,3270.0000,-7.2866,,211.3263,
+45047,Cedillo del Condado,45,Fuera de las grandes áreas urbanas,False,3604.0000,4525.0000,25.5549,142.0000,292.4316,0.4856
+45048,"Cerralbos, Los",45,Fuera de las grandes áreas urbanas,False,434.0000,452.0000,,,29.2108,
+45049,Cervera de los Montes,45,Fuera de las grandes áreas urbanas,False,521.0000,513.0000,,0.0000,33.1530,
+45050,Ciruelos,45,Fuera de las grandes áreas urbanas,False,564.0000,723.0000,,,46.7244,
+45051,Cobeja,45,Fuera de las grandes áreas urbanas,False,2196.0000,2719.0000,23.8160,1304.0000,175.7175,7.4210
+45052,Cobisa,45,Área de Toledo,False,4154.0000,4550.0000,9.5330,275.0000,294.0473,0.9352
+45053,Consuegra,45,Fuera de las grandes áreas urbanas,False,10437.0000,9767.0000,-6.4195,1333.0000,631.1999,2.1119
+45054,Corral de Almaguer,45,Fuera de las grandes áreas urbanas,True,5677.0000,5280.0000,-6.9931,2777.0000,341.2241,8.1383
+45055,Cuerva,45,Fuera de las grandes áreas urbanas,False,1400.0000,1226.0000,-12.4286,311.0000,79.2312,3.9252
+45056,Chozas de Canales,45,Fuera de las grandes áreas urbanas,True,3763.0000,5044.0000,34.0420,158.0000,325.9724,0.4847
+45057,Chueca,45,Fuera de las grandes áreas urbanas,False,269.0000,252.0000,,,16.2857,
+45058,Domingo Pérez,45,Fuera de las grandes áreas urbanas,False,461.0000,418.0000,,,27.0136,
+45059,Dosbarrios,45,Fuera de las grandes áreas urbanas,False,2255.0000,2228.0000,-1.1973,1107.0000,143.9862,7.6882
+45060,Erustes,45,Fuera de las grandes áreas urbanas,False,225.0000,220.0000,,,14.2177,
+45061,Escalona,45,Fuera de las grandes áreas urbanas,True,3306.0000,3987.0000,20.5989,7928.0000,257.6630,30.7689
+45062,Escalonilla,45,Fuera de las grandes áreas urbanas,False,1470.0000,1545.0000,5.1020,358.0000,99.8468,3.5855
+45063,Espinoso del Rey,45,Fuera de las grandes áreas urbanas,False,507.0000,420.0000,,,27.1428,
+45064,Esquivias,45,Fuera de las grandes áreas urbanas,False,5389.0000,5833.0000,8.2390,1002.0000,376.9621,2.6581
+45065,"Estrella, La",45,Fuera de las grandes áreas urbanas,True,260.0000,251.0000,,,16.2211,
+45066,Fuensalida,45,Fuera de las grandes áreas urbanas,True,11068.0000,12669.0000,14.4651,2775.0000,818.7439,3.3893
+45067,Gálvez,45,Fuera de las grandes áreas urbanas,False,3187.0000,3044.0000,-4.4870,449.0000,196.7209,2.2824
+45068,Garciotum,45,Fuera de las grandes áreas urbanas,False,197.0000,220.0000,,,14.2177,
+45069,Gerindote,45,Fuera de las grandes áreas urbanas,False,2427.0000,2828.0000,16.5225,3461.0000,182.7617,18.9372
+45070,Guadamur,45,Área de Toledo,False,1864.0000,1796.0000,-3.6481,1201.0000,116.0679,10.3474
+45071,"Guardia, La",45,Fuera de las grandes áreas urbanas,False,2329.0000,2200.0000,-5.5389,0.0000,142.1767,0.0000
+45072,"Herencias, Las",45,Fuera de las grandes áreas urbanas,False,823.0000,821.0000,,,53.0578,
+45073,Herreruela de Oropesa,45,Fuera de las grandes áreas urbanas,True,357.0000,323.0000,,,20.8741,
+45074,Hinojosa de San Vicente,45,Fuera de las grandes áreas urbanas,False,413.0000,363.0000,,,23.4592,
+45075,Hontanar,45,Fuera de las grandes áreas urbanas,False,156.0000,139.0000,,,8.9830,
+45076,Hormigos,45,Fuera de las grandes áreas urbanas,True,741.0000,1035.0000,,7618.0000,66.8877,113.8924
+45077,Huecas,45,Fuera de las grandes áreas urbanas,True,661.0000,890.0000,,324.0000,57.5169,5.6331
+45078,Huerta de Valdecarábanos,45,Fuera de las grandes áreas urbanas,False,1798.0000,1836.0000,2.1135,328.0000,118.6529,2.7644
+45079,"Iglesuela del Tiétar, La",45,Fuera de las grandes áreas urbanas,False,430.0000,448.0000,,,28.9523,
+45080,Illán de Vacas,45,Fuera de las grandes áreas urbanas,False,6.0000,8.0000,,,0.5170,
+45081,Illescas,45,Fuera de las grandes áreas urbanas,False,25964.0000,33301.0000,28.2584,16020.0000,2152.1029,7.4439
+45082,Lagartera,45,Fuera de las grandes áreas urbanas,True,1503.0000,1294.0000,-13.9055,114.0000,83.6258,1.3632
+45083,Layos,45,Fuera de las grandes áreas urbanas,False,644.0000,931.0000,,3503.0000,60.1666,58.2217
+45084,Lillo,45,Fuera de las grandes áreas urbanas,True,2813.0000,2519.0000,-10.4515,433.0000,162.7923,2.6598
+45085,Lominchar,45,Fuera de las grandes áreas urbanas,False,2342.0000,2989.0000,27.6260,1081.0000,193.1664,5.5962
+45086,Lucillos,45,Fuera de las grandes áreas urbanas,False,613.0000,666.0000,,,43.0408,
+45087,Madridejos,45,Fuera de las grandes áreas urbanas,False,10876.0000,10088.0000,-7.2453,2568.0000,651.9448,3.9390
+45088,Magán,45,Fuera de las grandes áreas urbanas,False,3202.0000,4384.0000,36.9144,591.0000,283.3194,2.0860
+45089,Malpica de Tajo,45,Fuera de las grandes áreas urbanas,False,1861.0000,1655.0000,-11.0693,1098.0000,106.9557,10.2659
+45090,Manzaneque,45,Fuera de las grandes áreas urbanas,False,391.0000,407.0000,,3012.0000,26.3027,
+45091,Maqueda,45,Fuera de las grandes áreas urbanas,True,476.0000,548.0000,,11950.0000,35.4149,
+45092,Marjaliza,45,Fuera de las grandes áreas urbanas,False,278.0000,258.0000,,,16.6734,
+45093,Marrupe,45,Fuera de las grandes áreas urbanas,False,170.0000,166.0000,,,10.7279,
+45094,Mascaraque,45,Fuera de las grandes áreas urbanas,False,479.0000,441.0000,,739.0000,28.5000,
+45095,"Mata, La",45,Fuera de las grandes áreas urbanas,False,917.0000,910.0000,,,58.8095,
+45096,Mazarambroz,45,Fuera de las grandes áreas urbanas,False,1287.0000,1251.0000,-2.7972,351.0000,80.8468,4.3415
+45097,Mejorada,45,Fuera de las grandes áreas urbanas,False,1294.0000,1387.0000,7.1870,,89.6359,
+45098,Menasalbas,45,Fuera de las grandes áreas urbanas,False,2814.0000,2465.0000,-12.4023,1254.0000,159.3025,7.8718
+45099,Méntrida,45,Fuera de las grandes áreas urbanas,True,4984.0000,6495.0000,30.3170,0.0000,419.7444,0.0000
+45100,Mesegar de Tajo,45,Fuera de las grandes áreas urbanas,False,228.0000,199.0000,,,12.8605,
+45101,Miguel Esteban,45,Fuera de las grandes áreas urbanas,True,5080.0000,4751.0000,-6.4764,770.0000,307.0370,2.5078
+45102,Mocejón,45,Fuera de las grandes áreas urbanas,False,4874.0000,5188.0000,6.4423,1452.0000,335.2785,4.3307
+45103,Mohedas de la Jara,45,Fuera de las grandes áreas urbanas,True,453.0000,384.0000,,,24.8163,
+45104,Montearagón,45,Fuera de las grandes áreas urbanas,False,554.0000,598.0000,,422.0000,38.6462,
+45105,Montesclaros,45,Fuera de las grandes áreas urbanas,False,440.0000,377.0000,,,24.3639,
+45106,Mora,45,Fuera de las grandes áreas urbanas,False,10077.0000,10064.0000,-0.1290,1135.0000,650.3938,1.7451
+45107,Nambroca,45,Área de Toledo,False,4442.0000,5263.0000,18.4827,3025.0000,340.1254,8.8938
+45108,"Nava de Ricomalillo, La",45,Fuera de las grandes áreas urbanas,False,597.0000,514.0000,,0.0000,33.2176,
+45109,Navahermosa,45,Fuera de las grandes áreas urbanas,False,3878.0000,3587.0000,-7.5039,78.0000,231.8126,0.3365
+45110,Navalcán,45,Fuera de las grandes áreas urbanas,False,2166.0000,1859.0000,-14.1736,,120.1393,
+45111,Navalmoralejo,45,Fuera de las grandes áreas urbanas,True,70.0000,56.0000,,,3.6190,
+45112,"Navalmorales, Los",45,Fuera de las grandes áreas urbanas,False,2757.0000,2074.0000,-24.7733,1128.0000,134.0339,8.4158
+45113,"Navalucillos, Los",45,Fuera de las grandes áreas urbanas,False,2357.0000,1889.0000,-19.8557,,122.0781,
+45114,Navamorcuende,45,Fuera de las grandes áreas urbanas,False,668.0000,581.0000,,168.0000,37.5476,
+45115,Noblejas,45,Fuera de las grandes áreas urbanas,True,3534.0000,3998.0000,13.1296,10631.0000,258.3738,41.1458
+45116,Noez,45,Fuera de las grandes áreas urbanas,False,926.0000,1058.0000,,,68.3741,
+45117,Nombela,45,Fuera de las grandes áreas urbanas,False,946.0000,904.0000,,,58.4217,
+45118,Novés,45,Fuera de las grandes áreas urbanas,True,2727.0000,3564.0000,30.6931,1754.0000,230.3263,7.6153
+45119,Numancia de la Sagra,45,Fuera de las grandes áreas urbanas,False,4763.0000,5674.0000,19.1266,664.0000,366.6866,1.8108
+45120,Nuño Gómez,45,Fuera de las grandes áreas urbanas,False,154.0000,178.0000,,,11.5034,
+45121,Ocaña,45,Fuera de las grandes áreas urbanas,False,10795.0000,15560.0000,44.1408,373.0000,1005.5770,0.3709
+45122,Olías del Rey,45,Área de Toledo,False,7229.0000,9174.0000,26.9055,1787.0000,592.8768,3.0141
+45123,Ontígola,45,Fuera de las grandes áreas urbanas,False,4232.0000,5101.0000,20.5340,1451.0000,329.6561,4.4016
+45124,Orgaz,45,Fuera de las grandes áreas urbanas,False,2738.0000,2639.0000,-3.6158,699.0000,170.5474,4.0986
+45125,Oropesa,45,Fuera de las grandes áreas urbanas,True,2771.0000,2587.0000,-6.6402,1020.0000,167.1869,6.1010
+45126,Otero,45,Fuera de las grandes áreas urbanas,False,371.0000,436.0000,,3740.0000,28.1768,
+45127,Palomeque,45,Fuera de las grandes áreas urbanas,False,902.0000,1213.0000,,17.0000,78.3911,0.2169
+45128,Pantoja,45,Fuera de las grandes áreas urbanas,False,3409.0000,3536.0000,3.7254,349.0000,228.5167,1.5272
+45129,Paredes de Escalona,45,Fuera de las grandes áreas urbanas,True,142.0000,133.0000,,,8.5952,
+45130,Parrillas,45,Fuera de las grandes áreas urbanas,False,375.0000,323.0000,,,20.8741,
+45131,Pelahustán,45,Fuera de las grandes áreas urbanas,False,349.0000,335.0000,,,21.6496,
+45132,Pepino,45,Área de Talavera De La Reina,False,2714.0000,3421.0000,26.0501,420.0000,221.0848,1.8997
+45133,Polán,45,Fuera de las grandes áreas urbanas,False,3851.0000,3941.0000,2.3371,889.0000,254.6902,3.4905
+45134,Portillo de Toledo,45,Fuera de las grandes áreas urbanas,True,2187.0000,2384.0000,9.0078,579.0000,154.0678,3.7581
+45135,"Puebla de Almoradiel, La",45,Fuera de las grandes áreas urbanas,True,5546.0000,4950.0000,-10.7465,3835.0000,319.8976,11.9882
+45136,"Puebla de Montalbán, La",45,Fuera de las grandes áreas urbanas,False,8063.0000,8144.0000,1.0046,8409.0000,526.3123,15.9772
+45137,"Pueblanueva, La",45,Fuera de las grandes áreas urbanas,False,2304.0000,2139.0000,-7.1615,0.0000,138.2345,0.0000
+45138,"Puente del Arzobispo, El",45,Fuera de las grandes áreas urbanas,True,1337.0000,1143.0000,-14.5101,,73.8673,
+45139,Puerto de San Vicente,45,Fuera de las grandes áreas urbanas,True,192.0000,141.0000,,,9.1122,
+45140,Pulgar,45,Fuera de las grandes áreas urbanas,False,1603.0000,1608.0000,0.3119,0.0000,103.9182,0.0000
+45141,Quero,45,Fuera de las grandes áreas urbanas,True,1084.0000,1006.0000,-7.1956,,65.0135,
+45142,Quintanar de la Orden,45,Fuera de las grandes áreas urbanas,True,11604.0000,11355.0000,-2.1458,2932.0000,733.8257,3.9955
+45143,Quismondo,45,Fuera de las grandes áreas urbanas,True,1568.0000,1857.0000,18.4311,1036.0000,120.0101,8.6326
+45144,"Real de San Vicente, El",45,Fuera de las grandes áreas urbanas,False,1031.0000,966.0000,-6.3046,,62.4285,
+45145,Recas,45,Fuera de las grandes áreas urbanas,True,4311.0000,5037.0000,16.8406,7665.0000,325.5200,23.5469
+45146,Retamoso de la Jara,45,Fuera de las grandes áreas urbanas,False,106.0000,109.0000,,,7.0442,
+45147,Rielves,45,Fuera de las grandes áreas urbanas,False,760.0000,900.0000,,1304.0000,58.1632,22.4197
+45148,Robledo del Mazo,45,Fuera de las grandes áreas urbanas,False,327.0000,249.0000,,0.0000,16.0918,
+45149,"Romeral, El",45,Fuera de las grandes áreas urbanas,True,706.0000,518.0000,,1948.0000,33.4762,
+45150,San Bartolomé de las Abiertas,45,Fuera de las grandes áreas urbanas,False,524.0000,637.0000,,,41.1666,
+45151,San Martín de Montalbán,45,Fuera de las grandes áreas urbanas,False,800.0000,778.0000,,2180.0000,50.2789,43.3582
+45152,San Martín de Pusa,45,Fuera de las grandes áreas urbanas,False,741.0000,623.0000,,,40.2619,
+45153,San Pablo de los Montes,45,Fuera de las grandes áreas urbanas,False,1910.0000,1627.0000,-14.8168,,105.1461,
+45154,San Román de los Montes,45,Fuera de las grandes áreas urbanas,False,1855.0000,2191.0000,18.1132,5198.0000,141.5951,36.7103
+45155,Santa Ana de Pusa,45,Fuera de las grandes áreas urbanas,False,449.0000,345.0000,,,22.2959,
+45156,Santa Cruz de la Zarza,45,Fuera de las grandes áreas urbanas,True,4426.0000,4180.0000,-5.5581,1579.0000,270.1357,5.8452
+45157,Santa Cruz del Retamar,45,Fuera de las grandes áreas urbanas,True,2901.0000,4194.0000,44.5708,6228.0000,271.0405,22.9781
+45158,Santa Olalla,45,Fuera de las grandes áreas urbanas,True,3277.0000,3571.0000,8.9716,1466.0000,230.7786,6.3524
+45159,Sartajada,45,Fuera de las grandes áreas urbanas,False,102.0000,104.0000,,5664.0000,6.7211,
+45160,Segurilla,45,Fuera de las grandes áreas urbanas,False,1318.0000,1412.0000,7.1320,31.0000,91.2516,0.3397
+45161,Seseña,45,Fuera de las grandes áreas urbanas,False,21558.0000,30907.0000,43.3667,18217.0000,1997.3888,9.1204
+45162,Sevilleja de la Jara,45,Fuera de las grandes áreas urbanas,False,751.0000,635.0000,,,41.0374,
+45163,Sonseca,45,Fuera de las grandes áreas urbanas,False,11289.0000,11452.0000,1.4439,1620.0000,740.0944,2.1889
+45164,Sotillo de las Palomas,45,Fuera de las grandes áreas urbanas,False,213.0000,184.0000,,,11.8911,
+45165,Talavera de la Reina,45,Área de Talavera De La Reina,False,85150.0000,83803.0000,-1.5819,60036.0000,5415.8337,11.0853
+45166,Tembleque,45,Fuera de las grandes áreas urbanas,False,2149.0000,1992.0000,-7.3057,367.0000,128.7345,2.8508
+45167,"Toboso, El",45,Fuera de las grandes áreas urbanas,False,1964.0000,1702.0000,-13.3401,282.0000,109.9931,2.5638
+45168,Toledo,45,Área de Toledo,False,83226.0000,87216.0000,4.7942,88698.0000,5636.4014,15.7366
+45169,Torralba de Oropesa,45,Fuera de las grandes áreas urbanas,True,227.0000,186.0000,,,12.0204,
+45170,Torrecilla de la Jara,45,Fuera de las grandes áreas urbanas,False,262.0000,227.0000,,,14.6701,
+45171,"Torre de Esteban Hambrán, La",45,Fuera de las grandes áreas urbanas,True,1770.0000,1946.0000,9.9435,1945.0000,125.7618,15.4658
+45172,Torrico,45,Fuera de las grandes áreas urbanas,True,827.0000,688.0000,,,44.4625,
+45173,Torrijos,45,Fuera de las grandes áreas urbanas,False,13273.0000,14307.0000,7.7903,1428.0000,924.6009,1.5445
+45174,Totanés,45,Fuera de las grandes áreas urbanas,False,386.0000,361.0000,,216.0000,23.3299,
+45175,Turleque,45,Fuera de las grandes áreas urbanas,False,818.0000,702.0000,,,45.3673,
+45176,Ugena,45,Fuera de las grandes áreas urbanas,False,5282.0000,5988.0000,13.3661,511.0000,386.9791,1.3205
+45177,Urda,45,Fuera de las grandes áreas urbanas,False,2830.0000,2454.0000,-13.2862,1381.0000,158.5916,8.7079
+45179,Valdeverdeja,45,Fuera de las grandes áreas urbanas,True,647.0000,598.0000,,27.0000,38.6462,
+45180,Valmojado,45,Fuera de las grandes áreas urbanas,True,4079.0000,4898.0000,20.0785,2294.0000,316.5370,7.2472
+45181,Velada,45,Área de Talavera De La Reina,False,2893.0000,2899.0000,0.2074,,187.3501,
+45182,"Ventas con Peña Aguilera, Las",45,Fuera de las grandes áreas urbanas,False,1206.0000,1090.0000,-9.6186,815.0000,70.4421,11.5698
+45183,"Ventas de Retamosa, Las",45,Fuera de las grandes áreas urbanas,True,3382.0000,4206.0000,24.3643,1265.0000,271.8160,4.6539
+45184,"Ventas de San Julián, Las",45,Fuera de las grandes áreas urbanas,True,238.0000,239.0000,,,15.4456,
+45185,Villacañas,45,Fuera de las grandes áreas urbanas,True,10070.0000,9411.0000,-6.5442,1666.0000,608.1932,2.7393
+45186,"Villa de Don Fadrique, La",45,Fuera de las grandes áreas urbanas,True,3918.0000,3519.0000,-10.1838,1070.0000,227.4181,4.7050
+45187,Villafranca de los Caballeros,45,Fuera de las grandes áreas urbanas,False,5196.0000,4884.0000,-6.0046,115.0000,315.6323,0.3643
+45188,Villaluenga de la Sagra,45,Fuera de las grandes áreas urbanas,False,3857.0000,4308.0000,11.6930,865.0000,278.4078,3.1070
+45189,Villamiel de Toledo,45,Fuera de las grandes áreas urbanas,False,872.0000,1097.0000,,4153.0000,70.8945,58.5800
+45190,Villaminaya,45,Fuera de las grandes áreas urbanas,False,559.0000,518.0000,,608.0000,33.4762,
+45191,Villamuelas,45,Fuera de las grandes áreas urbanas,False,671.0000,587.0000,,358.0000,37.9353,
+45192,Villanueva de Alcardete,45,Fuera de las grandes áreas urbanas,True,3503.0000,2910.0000,-16.9283,,188.0610,
+45193,Villanueva de Bogas,45,Fuera de las grandes áreas urbanas,False,774.0000,657.0000,,,42.4591,
+45194,Villarejo de Montalbán,45,Fuera de las grandes áreas urbanas,False,81.0000,83.0000,,,5.3639,
+45195,Villarrubia de Santiago,45,Fuera de las grandes áreas urbanas,False,2665.0000,2583.0000,-3.0769,528.0000,166.9284,3.1630
+45196,Villaseca de la Sagra,45,Fuera de las grandes áreas urbanas,False,1808.0000,1910.0000,5.6416,10075.0000,123.4352,81.6218
+45197,Villasequilla,45,Fuera de las grandes áreas urbanas,False,2545.0000,2673.0000,5.0295,1209.0000,172.7447,6.9988
+45198,Villatobas,45,Fuera de las grandes áreas urbanas,True,2515.0000,2964.0000,17.8529,5910.0000,191.5508,30.8534
+45199,"Viso de San Juan, El",45,Fuera de las grandes áreas urbanas,False,4263.0000,6380.0000,49.6599,2824.0000,412.3124,6.8492
+45200,"Yébenes, Los",45,Fuera de las grandes áreas urbanas,False,6132.0000,5787.0000,-5.6262,432.0000,373.9894,1.1551
+45201,Yeles,45,Fuera de las grandes áreas urbanas,False,5038.0000,6514.0000,29.2973,828.0000,420.9723,1.9669
+45202,Yepes,45,Fuera de las grandes áreas urbanas,False,5055.0000,5820.0000,15.1335,2681.0000,376.1220,7.1280
+45203,Yuncler,45,Fuera de las grandes áreas urbanas,False,3594.0000,5275.0000,46.7724,7886.0000,340.9010,23.1328
+45204,Yunclillos,45,Fuera de las grandes áreas urbanas,False,878.0000,819.0000,,2906.0000,52.9285,54.9042
+45205,Yuncos,45,Fuera de las grandes áreas urbanas,False,10607.0000,13189.0000,24.3424,2620.0000,852.3493,3.0739
+45901,Santo Domingo-Caudilla,45,Fuera de las grandes áreas urbanas,True,1021.0000,1299.0000,27.2282,2577.0000,83.9489,30.6973

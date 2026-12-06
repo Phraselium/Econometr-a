@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 79; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2297.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 115; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2333.
 
 ## Versión v4
 
@@ -2318,6 +2318,42 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P8-POB-CRECIMIENTO` | Crecimiento de la población residente (ECP revisada), 1-1-2015 a 1-1-2026 | 3.192.900 personas | C4 | 1-1-2015 a 1-1-2026 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P8-RESIDUO-MIGRACION` | Crecimiento no explicado por el saldo vegetativo (saldo migratorio exterior neto y ajustes estadísticos), ECP revisada | 4.089.678 personas | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P8-RESIDUO-PESO` | Peso del residuo migratorio (más ajustes) en el crecimiento de la población, ECP revisada | 128,1 % del crecimiento | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-BARCELONA-P10` | Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024 | 11,84 €/m² al mes | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-BARCELONA-P90` | Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024 | 16,11 €/m² al mes | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-BARCELONA-P90-P10` | Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024 | 1,36 veces | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-MADRID-P10` | Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024 | 10,12 €/m² al mes | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-MADRID-P90` | Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024 | 18,22 €/m² al mes | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-MADRID-P90-P10` | Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024 | 1,8 veces | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-VALENCIA-P10` | Alquiler mediano por m², percentil 10 de las secciones, València, 2024 | 6,49 €/m² al mes | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-VALENCIA-P90` | Alquiler mediano por m², percentil 90 de las secciones, València, 2024 | 10,13 €/m² al mes | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-BARRIOS-VALENCIA-P90-P10` | Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024 | 1,56 veces | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-CAPITALES-MAS-QUE-SU-PESO` | Países de la UE (de 16 con dato) en los que la región de la capital se queda más empleo nuevo que su peso, 2015-2025 | 14 países | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-ESPANA-KIS` | Empleo en servicios intensivos en conocimiento, España, 2025 | 38 % del empleo | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-MADRID-KIS` | Empleo en servicios intensivos en conocimiento, Comunidad de Madrid, 2025 | 45,7 % del empleo | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-MADRID-PARTE-EMPLEO-CREADO` | Parte del empleo creado en España 2015-2025 que está en la Comunidad de Madrid | 17,33 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-MADRID-PESO-EMPLEO` | Peso de la Comunidad de Madrid en el empleo de España, 2015 | 15,7 % | C4 | 2015 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-MADRID-PIB-HAB` | PIB por habitante en paridad de poder de compra, Comunidad de Madrid, 2024 (UE = 100) | 125,1 índice UE-27 = 100 | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-RANGO-MIGRACION` | Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, 2025 | 2 puesto | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-RANGO-PRECIO` | Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025 | 10 puesto | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-FLUJO-MEDIA-RECIENTE` | Llegadas netas desde el extranjero, media anual 2022-2025 | 652.085 personas al año | C4 | 2022-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-FLUJO-MINIMO-CRISIS` | Llegadas netas desde el extranjero en el peor año de la crisis de 2008-2014 | -251.531 personas | C4 | 2013 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-FLUJO-PROY-2026` | Llegadas netas desde el extranjero en la proyección del INE, 2026 | 615.376 personas | C4 | 2026 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-FLUJO-PROY-2030` | Llegadas netas desde el extranjero en la proyección del INE, 2030 | 499.649 personas | C4 | 2030 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-FLUJO-PROY-2035` | Llegadas netas desde el extranjero en la proyección del INE, 2035 | 337.505 personas | C4 | 2035 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-FLUJO-PROY-2040` | Llegadas netas desde el extranjero en la proyección del INE, 2040 | 285.236 personas | C4 | 2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-FLUJO-PROY-ANIO-MITAD` | Primer año en que la proyección del INE deja las llegadas netas en la mitad de las de 2026 | 2.037 año | C4 | 2037 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-MAD-PENDIENTES-CAPITAL` | Viviendas pendientes en el planeamiento por hogar nuevo previsto 2026-2040, Madrid (municipio) | 0,819 viviendas por hogar nuevo | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-MAD-POB-CAPITAL` | Crecimiento de la población 2015-2025: Madrid (municipio) | 11,61 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-MAD-POB-GUADALAJARA-TOLEDO` | Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo | 9,76 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-MAD-POB-RESTO-PROVINCIA` | Crecimiento de la población 2015-2025: resto de la provincia de Madrid | 10,18 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-EMPLEO-FUERA-TOP5` | Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean | 42,79 % del empleo creado | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-GUADALAJARA-POB` | Crecimiento de la población, provincia de Guadalajara, 2015-2024 | 10,13 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR` | Saldo de la migración entre provincias por 1.000 habitantes, Guadalajara, 2015-2023 | 37,66 por 1.000 habitantes de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-MADRID-POB` | Crecimiento de la población, provincia de Madrid, 2015-2024 | 9,94 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-MADRID-SALDO-INTERIOR` | Saldo de la migración entre provincias por 1.000 habitantes, Madrid, 2015-2023 | 3,05 por 1.000 habitantes de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-TOLEDO-POB` | Crecimiento de la población, provincia de Toledo, 2015-2024 | 7,03 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-TOLEDO-SALDO-INTERIOR` | Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023 | 25,84 por 1.000 habitantes de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-TOP5-PESO-EMPLEO-2015` | Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025 | 49,6 % del empleo | C4 | 2015 | [hechos.json](../output/v19/hechos.json) |
 
 ## Versión v2
 

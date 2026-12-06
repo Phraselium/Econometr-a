@@ -195,7 +195,7 @@ def mapa_provincias(t: pd.DataFrame) -> None:
     reserv = set(holdout.provincias_selladas_v6()) - set(holdout.provincias_abiertas_v6())
     s = t.set_index("cod_prov")
     a0, a1, e1 = t.attrs["a0"], t.attrs["a1"], t.attrs["e1"]
-    DECRECE = (set(s.index[s.d_pob <= 0]), "Población decreciente", "puntos")   # revisión del autor (pág. 10): la misma categoría en los dos mapas
+    DECRECE = (set(s.index[s.d_pob <= 0]), "Población decreciente", S.PUNTOS)   # relleno liso: el punteado se confundía con «excluida» (pág. 13)   # revisión del autor (pág. 10): la misma categoría en los dos mapas
     m_pob = S.coropletas(g, "cod_prov", s.pob_crec_pct, [4, 8, 12], S.SECUENCIAL[1:], ["0 a +4 %", "+4 a +8 %", "+8 a +12 %", "Más de +12 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la población, {a0}-{a1}",
                          nota_gris="Excluida de este análisis", aparte=DECRECE)

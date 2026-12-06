@@ -94,6 +94,7 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
                 partes.append(f'<path d="{d}" fill="#EEF1F4" stroke="#fff" stroke-width=".6"/>')
     cl = clases(valores.reindex(g[id_col]).reset_index(drop=True), cortes)
     reservadas = reservadas or set()
+    usa_gris = False                     # revisión del autor (pág. 13): la leyenda «excluida» solo si alguna unidad lo está
     for i, (idx, fila) in enumerate(g.iterrows()):
         k = fila[id_col]
         d = _path(fila.geometry, f)
@@ -107,6 +108,7 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
             fill, tip = SIN_DATO, f"{nom}: {nota_nan.lower()}"
         elif k in reservadas or pd.isna(cl.iloc[i]):
             fill, tip = f"url(#r{uid})", f"{nom}: {nota_gris.lower()}"
+            usa_gris = True
         else:
             fill, tip = colores[int(cl.iloc[i])], f"{nom}: {fmt(v)}"
         trazo = "#B8C0CA" if fill.startswith("url(#p") else "#D5DAE0" if fill == SIN_DATO else "#fff"
@@ -136,6 +138,7 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
     # muestra rayada como SVG (los degradados CSS se ven mal en algunos visores de PDF)
     rs = (f'<svg class="rs" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect width="14" height="14" fill="{GRIS}"/>'
           + "".join(f'<line x1="{k}" y1="14" x2="{k + 14}" y2="0" stroke="#fff" stroke-width="1.6"/>' for k in range(-14, 14, 4)) + "</svg>")
-    ley += f'<span>{rs}{html.escape(nota_gris)}</span>'
+    if usa_gris:
+        ley += f'<span>{rs}{html.escape(nota_gris)}</span>'
     tl = f"<b>{html.escape(titulo_leyenda)}</b>" if titulo_leyenda else ""
     return f'<figure class="mapa">{"".join(partes)}<figcaption class="mley">{tl}{ley}</figcaption></figure>'

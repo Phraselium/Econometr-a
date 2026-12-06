@@ -116,7 +116,7 @@ REFS = [
     ("E. Literatura revisada por pares (DOI comprobado en Crossref; cuartil SJR)", [
         ("gg2018", "Glaeser, E. y Gyourko, J. (2018). The Economic Implications of Housing Supply. Journal of Economic Perspectives 32(1), 3-30. Q1.", "https://doi.org/10.1257/jep.32.1.3"),
         ("saiz2010", "Saiz, A. (2010). The Geographic Determinants of Housing Supply. Quarterly Journal of Economics 125(3), 1253-1296. Q1.", "https://doi.org/10.1162/qjec.2010.125.3.1253"),
-        ("drp2017", "De la Roca, J. y Puga, D. (2017). Learning by Working in Big Cities. Review of Economic Studies 84(1), 106-142. Q1 (aproximación SJR 2025); DOI pendiente de verificar.",
+        ("drp2017", "De la Roca, J. y Puga, D. (2017). Learning by Working in Big Cities. Review of Economic Studies 84(1), 106-142. Q1 (aproximación SJR 2025); DOI sin comprobar en Crossref (referencia no verificada).",
          "https://doi.org/10.1093/restud/rdw031"),
         ("hm2019", "Hsieh, C.-T. y Moretti, E. (2019). Housing Constraints and Spatial Misallocation. American Economic Journal: Macroeconomics 11(2), 1-39. Q1.", "https://doi.org/10.1257/mac.20170388"),
         ("mense", "Mense, A. (2025). The Impact of New Housing Supply on the Distribution of Rents. Journal of Political Economy Macroeconomics.", "https://doi.org/10.1086/733977"),
@@ -210,12 +210,17 @@ A7 = pd.read_csv(V19 / "p7_series_anuales.csv").set_index("anio")
 T7 = pd.read_csv(V19 / "p7_series_trimestrales.csv").set_index("periodo")
 HP = pd.read_csv(V19 / "p7_hpi_paises.csv").set_index("periodo")
 CONT = pd.read_csv(RAIZ / "output" / "v18" / "f5" / "contabilidad_ilustracion.csv")
-SEIS = ["Área de Madrid", "Área de Barcelona", "Área de Sevilla", "Área de Málaga", "Área de Valencia", "Área de Alicante - Elche"]
-con = PROV[PROV.q_central.notna() & (PROV.atraso_central > 0)]
-banda = pd.cut(con.q_central, [0, 0.75, 1.25, 99], labels=["bajo", "medio", "alto"])
-ATRASO_BANDA = (100 * con.groupby(banda, observed=False).atraso_central.sum() / con.atraso_central.sum()).to_dict()
-N_BANDA = con.groupby(banda, observed=False).size().to_dict()
-N_PROV = int(PROV.q_central.notna().sum())
+# K33 (2026-12-06): las seis grandes áreas son, por la regla fijada, las seis más pobladas del Atlas con todas las provincias abiertas
+SEIS = [a_ for a_ in AREAS.area if a_ != "Fuera de las grandes áreas urbanas"][:6]
+SEIS_TXT = ", ".join(a_.replace("Área de ", "").replace("Central De Asturias", "Asturias central") for a_ in SEIS[:-1]) + " y " + SEIS[-1].replace("Área de ", "").replace("Central De Asturias", "Asturias central")
+# K33: cociente precio/coste con el precio de la vivienda de hasta 5 años (medida principal); el valor tasado medio, como sensibilidad
+ATRASO_BANDA = {k: c(f"V19-P6-ATRASO-CUOTA-Q-{k.upper()}-OBRA-NUEVA") for k in ("alto", "medio", "bajo")}
+N_BANDA = {"alto": c("V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA"), "medio": c("V19-P6-PROV-Q-MEDIO-OBRA-NUEVA"), "bajo": c("V19-P6-PROV-Q-BAJO-075-OBRA-NUEVA")}
+N_PROV = int(c("V19-P6-PROV-Q-N-OBRA-NUEVA"))
+N_SIN = ", ".join(PROV[PROV.q_central_obra_nueva.isna()].provincia)
+ALTAS = PROV[PROV.q_central_obra_nueva > 1.25].sort_values("atraso_central", ascending=False).provincia.str.replace("Balears, Illes", "Illes Balears").tolist()
+TER_2125 = c("V19-P7-TERMINADAS-MEDIA-2021-2025")
+SIU = {k: c(f"V19-P5-SIU-PENDIENTES-{k}") for k in ("MADRID", "BARCELONA", "VALENCIA", "ALICANTEELCHE", "SEVILLA", "MALAGA")}
 
 
 def xq(p: str) -> float:
@@ -230,7 +235,7 @@ def serie(df: pd.DataFrame, col: str, desde: str = "", dec: int = 1):
 
 # ================================================================== piezas de maquetación
 SECCIONES = [("1", "Acceso"), ("2", "Causa"), ("3", "Territorio"), ("4", "Debate"), ("5", "Solución"), ("6", "Horizonte")]
-SEC = {"1": "1 · El problema es el acceso, no una burbuja", "2": "2 · La causa: tres hogares por cada vivienda terminada",
+SEC = {"1": "1 · El problema es el acceso, no una burbuja de crédito", "2": "2 · La causa: tres hogares por cada vivienda terminada",
        "3": "3 · El déficit está donde se crea el empleo", "4": "4 · Las explicaciones únicas no resisten los datos",
        "5": "5 · La solución depende de si el precio cubre el coste", "6": "6 · Sin triplicar la producción, la brecha sigue abierta"}
 
@@ -301,7 +306,7 @@ def rango(filas):
 
 
 def chip(v: str) -> str:
-    cl = {"incorrecta": "inc", "engañosa": "eng", "se sostiene con matices": "mat", "se sostiene": "ok"}[v]
+    cl = {"incorrecta": "inc", "engañosa": "eng", "engañosa a escala nacional": "eng", "se sostiene con matices": "mat", "se sostiene": "ok"}[v]
     return f'<span class="vd {cl}">{e(v[0].upper() + v[1:])}</span>'
 
 
@@ -330,21 +335,21 @@ def signo(v: float, d: int = 0) -> str:
 
 
 # ================================================================== 2. Resumen ejecutivo e índice (estructura piramidal)
-GOV = ("España no vive una burbuja: tiene un déficit de viviendas concentrado donde se crea el empleo. Cerrarlo exige casi triplicar la producción, "
+GOV = ("España no vive una burbuja de crédito como la de 2007: tiene un déficit de viviendas concentrado donde se crea el empleo. Cerrarlo exige casi triplicar la producción, "
        "con instrumentos distintos según el precio cubra o no el coste de reposición")
 IDX = [
-    ("1", "entrar", "El problema es el acceso, no una burbuja", f"{n(c('V10-ATL-A11'), 1)} %", "de los jóvenes de 30 a 34 años vive con sus padres",
-     f"Precio nominal en máximos y real un {n(-c('V19-P7-VT-REAL-FRENTE-2008'))} % por debajo de 2008; crédito para vivienda en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} %)."),
-    ("2", "porque", "La causa: tres hogares por cada vivienda terminada", f"{mil(HOG_ANUAL)}", f"hogares nuevos al año frente a {mil(PROD)} viviendas terminadas",
-     "El saldo migratorio y el envejecimiento impulsan la formación de hogares; la producción es una séptima parte de la de 2006."),
-    ("3", "donde", "El déficit está donde se crea el empleo", f"{n(c('V19-P5-CUOTA-POB-6AREAS'))} %", f"del aumento de población, en seis grandes áreas con el {n(c('V19-P5-CUOTA-VIV-6AREAS'))} % de las viviendas nuevas",
+    ("1", "entrar", "El problema es el acceso, no una burbuja de crédito", f"{n(c('V10-ATL-A11'), 1)} %", "de los jóvenes de 30 a 34 años vive con sus padres",
+     f"Precio nominal en máximos y real un {n(-c('V19-P7-VT-REAL-FRENTE-2008'))} % por debajo de 2008; crédito para vivienda en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010)."),
+    ("2", "porque", "La causa: tres hogares por cada vivienda terminada", f"{mil(HOG_ANUAL)}", f"hogares nuevos al año frente a {mil(TER_2125)} viviendas terminadas (medias 2021-2025)",
+     "El saldo migratorio y el envejecimiento impulsan la formación de hogares; la producción es una séptima parte de la de 2005-2007."),
+    ("3", "donde", "El déficit está donde se crea el empleo", f"{n(c('V19-P5-CUOTA-POB-6AREAS'))} %", f"del aumento de población 2015-2025, en las seis mayores áreas urbanas, que solo suman el {n(c('V19-P5-CUOTA-VIV-6AREAS'))} % de las viviendas nuevas",
      "La aglomeración del empleo es un patrón europeo; la demanda desborda hacia la corona y las provincias limítrofes."),
     ("4", "debate", "Las explicaciones únicas no resisten los datos", "§nok§ de §ndeb§", "afirmaciones del debate público se sostienen sin matices",
      "Ni el crédito, ni las viviendas turísticas, ni los grandes tenedores, ni la inmigración como grupo explican la subida nacional."),
-    ("5", "funciona", "La solución depende de si el precio cubre el coste", f"{int(N_BANDA['alto'])} de {N_PROV}", "provincias analizadas con el precio por encima de 1,25 veces el coste de reposición",
+    ("5", "funciona", "La solución depende de si el precio cubre el coste", f"{int(N_BANDA['alto'])} de {N_PROV}", "provincias con el precio de la vivienda de hasta 5 años por encima de 1,25 veces el coste de reposición",
      f"Allí, producir más y antes; en {int(N_BANDA['bajo'])}, parque existente, rehabilitación y vivienda protegida. Topes y ayudas no amplían la oferta."),
     ("6", "cuando", "Sin triplicar la producción, la brecha sigue abierta", f"{mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} M", "de viviendas de brecha en 2041 al ritmo actual",
-     f"El triple la cierra hacia {int(c('V19-P1-CIERRE-X3'))}. A largo plazo: densificar, ampliar el mercado metropolitano y diversificar los polos de empleo."),
+     f"Triplicarla de forma gradual deja unas {mil(c('V19-P1-BRECHA-2041-X3-RAMPA'))} sin cubrir en 2041; solo el triple inmediato la cierra, hacia {int(c('V19-P1-CIERRE-X3'))}. A largo plazo: densificar, ampliar el mercado metropolitano y diversificar los polos de empleo."),
 ]
 idx = "".join(f'<a class="ix" href="#{a_}"><span class="ixn">{k}</span><div><h3>{e(t)}</h3><p class="big">{e(v)}</p><p class="bl2">{e(lb)}</p><p class="bx">{e(x)}</p></div>'
               f'<span class="ixp">pág. §pg:{a_}§</span></a>' for k, a_, t, v, lb, x in IDX)
@@ -353,24 +358,24 @@ pagina("", "Resumen ejecutivo e índice", GOV,
        F(["mivau_vt", "ine_ecp", "mivau_fo", "bde_si", "mivau_au", "ine_ecv"],
          "V10-ATL-A11, V19-P7-VT-REAL-FRENTE-2008, V17-B5-CREDITO-PIB, V19-P7-CREDITO-PIB-PICO, V17-D3-PROD-ACTUAL, V19-P8-HOGARES-CAMBIO-2021-2026, V19-P5-CUOTA-*, V19-P1-*",
          "Cada bloque es la respuesta de una sección y enlaza con ella. Cifras descriptivas, cotas o calibraciones: asociaciones y cuentas, no efectos causales medidos. "
-         "Diez provincias quedan fuera de las cuentas provinciales porque se reservaron para validar los modelos (rayadas en los mapas)."), "resumen")
+         "Todas las provincias entran en las cifras descriptivas; Ceuta y Melilla, y en el cociente precio/coste las provincias sin precio de la vivienda de hasta 5 años, no tienen dato."), "resumen")
 
 # ================================================================== 1 bis. Lo que cuesta entrar (página humana)
 HUM = [
     (f"{n(c('V10-ATL-A11'), 1)} %", "de las personas de 30 a 34 años vive con al menos uno de sus padres", f"{n(c('V10-ATL-A10'), 1)} % en 2018", "INE, ECV"),
     (f"{n(c('CA-EU-emancipacion-nivel'), 1)} años", "edad media de emancipación", f"mediana de la UE: {n(c('CA-EU-emancipacion-nivel', 'min'), 1)}", "Eurostat"),
-    (f"{n(c('V10-ATL-D1'))} %", "de la renta neta por persona cuesta el alquiler de 80 m² (provincia mediana)", f"de {n(c('V10-ATL-D1', 'min'))} a {n(c('V10-ATL-D1', 'max'))} % según la provincia", "MIVAU, SERPAVI; INE"),
-    (f"{n(c('V10-ATL-A1'), 1)} %", "de los inquilinos a precio de mercado soporta sobrecarga: gasta más del 40 % de su renta en vivienda", "uno de cada cuatro", "INE, ECV"),
+    (f"{n(c('V10-ATL-A1'), 1)} %", "de los inquilinos a precio de mercado soporta sobrecarga: gasta más del 40 % de su renta neta en vivienda (2025)", f"{n(-c('V16-ESF-TEN-alquiler_mercado-S40-2019_2025'), 1)} puntos menos que en 2019", "INE, ECV"),
+    (f"{n(c('V10-ATL-A8'), 1)} %", "de la renta del hogar paga en alquiler el inquilino mediano de 18 a 29 años a precio de mercado (2025)", "esfuerzo mediano, no máximo", "INE, ECV"),
     (f"+{n(c('A23-A10'))} %", "subió la renta de los contratos nuevos de alquiler en la Comunitat Valenciana, 2021-2024", f"IPC de alquiler (todos los contratos): +{n(c('V19-P7-IPC-ALQ-2021-2024'), 1)} %", "INE, IPVA; GVA"),
     (f"{n(c('V17-B5-PRECIO-RENTA'), 1)} años", "de renta bruta de un hogar cuesta una vivienda media (precio sobre renta)", f"media histórica: {n(c('V17-B5-PRECIO-RENTA', 'min'), 1)}", "Banco de España"),
 ]
 hum = "".join(f'<div class="hu"><b>{e(v)}</b><p>{e(t)}</p><small>{e(x)} · {e(f_)}</small></div>' for v, t, x, f_ in HUM)
 pagina("1", SEC["1"],
-       "El problema es de acceso: casi uno de cada tres jóvenes de 30 a 34 años sigue en casa de sus padres y el alquiler absorbe el 42 % de la renta",
+       "El problema es de acceso: casi uno de cada tres jóvenes de 30 a 34 años sigue en casa de sus padres, y los contratos nuevos de alquiler suben mucho más que los vigentes",
        f'<div class="hus">{hum}</div><p class="hux">Para los hogares ya instalados el esfuerzo hipotecario teórico está en su media histórica; lo que se ha encarecido es el <b>acceso</b>, sobre todo en alquiler, donde los contratos nuevos suben de tres a cinco veces más que el conjunto. '
        f'Frente a 2008, entre {mil(c("latente_convivencia", "min"))} y {mil(c("latente_convivencia", "max"))} hogares jóvenes no se han formado (demanda latente).</p>',
-       F(["ine_ecv", "eu_silc", "bde_si", "ine_ipv"], "V10-ATL-A10, V10-ATL-A11, CA-EU-emancipacion-nivel, V10-ATL-D1, V10-ATL-A1, A23-A10, V19-P7-IPC-ALQ-2021-2024, V17-B5-PRECIO-RENTA, latente_convivencia",
-         "Cifras nacionales o provinciales; la de 80 m² compara el alquiler del parque arrendado (SERPAVI) con la renta neta por persona (descriptiva). Contratos nuevos: IPVA del INE y fianzas de la Generalitat Valenciana."), "entrar")
+       F(["ine_ecv", "eu_silc", "bde_si", "ine_ipv"], "V10-ATL-A10, V10-ATL-A11, CA-EU-emancipacion-nivel, V10-ATL-A1, V16-ESF-TEN-alquiler_mercado-S40-2019_2025, V10-ATL-A8, A23-A10, V19-P7-IPC-ALQ-2021-2024, V17-B5-PRECIO-RENTA, latente_convivencia",
+         "Cifras nacionales. La sobrecarga de los inquilinos ya instalados ha bajado desde 2019, en parte por cambios en quién alquila; por eso el informe mide el acceso con la emancipación y los contratos nuevos. Contratos nuevos: IPVA del INE y fianzas de la Generalitat Valenciana."), "entrar")
 
 # ================================================================== I. Qué ha pasado
 x1, y1 = serie(T7, "p_tasado", "1995T1", 0)
@@ -393,12 +398,15 @@ TERM_ = {k: A7.loc[a:b].terminadas.mean() for k, (a, b) in {"P1": (1995, 2007), 
 CRED_ = {"P1": float(T7.credito_pib.dropna().loc["2007T4"]), "P2": float(T7.credito_pib.dropna().loc["2013T4"]), "P3": float(T7.credito_pib.dropna().loc["2019T4"]),
          "P5": c("V17-B5-CREDITO-PIB")}
 MIG_ = {"P1": c("V12-B1-2003-2007-saldo_exterior") / 5, "P2": c("V12-B1-2008-2013-saldo_exterior") / 6, "P3": c("V12-B1-2014-2019-saldo_exterior") / 6,
-        "P5": c("V12-B1-2022-2024-saldo_exterior") / 3}
+        "P5": c("V19-P9-FLUJO-MEDIA-RECIENTE")}   # K33: 2022-2025, la misma media que la pág. de horizonte
+# K33: precio real con el deflactor del PIB y las ventanas de la contabilidad (las mismas de la pág. de la subida y del gráfico de la pág. 4)
+VEN18 = {"P1": "1995T1-2007T4", "P2": "2008T1-2013T4", "P3": "2014T1-2019T4", "P5": "2022T3-2026T2"}
+REAL_ = {k: pct_real(c(f"V18-C5-{v}-00-NOEXPL-P")) for k, v in VEN18.items()}
 FILAS_EP = [
-    ("Precio real de compra", {k: pct_real(c(f"V8-OBS-c-{k}")) for _, _, k, _ in EPOCAS}, lambda v: signo(v) + " %", "variación acumulada en el periodo"),
+    ("Precio real de compra", REAL_, lambda v: signo(v) + " %", "variación acumulada en el periodo"),
     ("Viviendas terminadas", {k: TERM_[k] / 1000 for _, _, k, _ in EPOCAS}, lambda v: n(v) + " mil", "media anual"),
-    ("Saldo migratorio exterior", {k: MIG_[k] / 1000 for _, _, k, _ in EPOCAS}, lambda v: signo(v) + " mil", "media anual (inmigraciones menos emigraciones)"),
-    ("Crédito para vivienda", CRED_, lambda v: n(v) + " %", "% del PIB al final del periodo"),
+    ("Saldo migratorio exterior", {k: MIG_[k] / 1000 for _, _, k, _ in EPOCAS}, lambda v: signo(v) + " mil", "media anual (2022-2025 en el ciclo actual)"),
+    ("Crédito para vivienda", CRED_, lambda v: n(v) + " %", f"% del PIB al final del periodo (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010)"),
 ]
 ep = ['<table class="ep"><thead><tr><th></th>' + "".join(f"<th><span>{e(t)}</span><small>{e(a_)}</small></th>" for a_, t, _, _ in EPOCAS) + "</tr></thead><tbody>"]
 for preg, vals, fmt, uni in FILAS_EP:
@@ -409,12 +417,13 @@ ep.append("</tbody></table>")
 pagina("1", SEC["1"],
        f"No es 2007: frente a la expansión de 1995-2007 se terminan {round(TERM_['P1'] / TERM_['P5'])} veces menos viviendas y el crédito pesa la mitad; lo que se repite es un saldo migratorio alto",
        "".join(ep) + '<ul class="row3">'
-       f'<li><b>1995-2007:</b> subida financiada con crédito (hasta el {n(CRED_["P1"])} % del PIB) y con {n(TERM_["P1"] / 1000)} mil viviendas terminadas al año.</li>'
-       f'<li><b>2022-2026:</b> subida con producción baja ({n(TERM_["P5"] / 1000)} mil al año) y desapalancamiento ({n(CRED_["P5"])} % del PIB); al menos un {n(c("V17-B5-SIN-HIPOTECA-MIN"))} % de las compras, sin hipoteca.</li>'
-       f'<li><b>Común a ambos:</b> saldo migratorio alto, {n(MIG_["P5"] / 1000)} mil personas al año en 2022-2024 frente a {n(MIG_["P1"] / 1000)} mil en 2003-2007. Ninguna serie de precios muestra exuberancia estadística.</li></ul>',
-       F(["mivau_vt", "mivau_fo", "ine_ecp", "ecb_bsi", "bde_si"], "V8-OBS-c-P1, V8-OBS-c-P2, V8-OBS-c-P3, V8-OBS-c-P5, V12-B1-*-saldo_exterior, V17-B5-CREDITO-PIB",
-         "Periodos fijados antes de estimar; se omite 2020-2021 (pandemia). Precio real: valor tasado deflactado; variación porcentual 100 × (e<sup>Δ</sup> − 1) a partir de la variación logarítmica. Saldo migratorio: periodos demográficos 2003-2007 y 2022-2024. "
-         "Terminadas: media anual (2022-2025 en la última época)."), "ciclos")
+       f'<li><b>1995-2007:</b> subida financiada con crédito ({n(CRED_["P1"])} % del PIB al final de 2007, que siguió subiendo hasta el {n(c("V19-P7-CREDITO-PIB-PICO"))} % en 2010) y con {n(TERM_["P1"] / 1000)} mil viviendas terminadas al año.</li>'
+       f'<li><b>2022-2026:</b> subida con producción baja ({n(TERM_["P5"] / 1000)} mil al año de media en 2022-2025) y desapalancamiento ({n(CRED_["P5"])} % del PIB); al menos un {n(c("V17-B5-SIN-HIPOTECA-MIN"))} % de las compras, sin hipoteca.</li>'
+       f'<li><b>Común a ambos:</b> saldo migratorio alto, {n(MIG_["P5"] / 1000)} mil personas al año en 2022-2025 frente a {n(MIG_["P1"] / 1000)} mil en 2003-2007. La prueba de exuberancia GSADF (2007T1-2026T2) no detecta una aceleración explosiva en ninguna de las ocho ratios nacionales una vez corregidas las comparaciones múltiples.</li></ul>',
+       F(["mivau_vt", "mivau_fo", "ine_ecp", "ecb_bsi", "bde_si"], "V18-C5-*-00-NOEXPL-P, V12-B1-*-saldo_exterior, V19-P9-FLUJO-MEDIA-RECIENTE, V19-P7-CREDITO-PIB-PICO, V17-B5-CREDITO-PIB, R1B-G-*",
+         "Periodos fijados antes de estimar (1995T1-2007T4, 2008T1-2013T4, 2014T1-2019T4, 2022T3-2026T2); se omite 2020-2022 (pandemia). Precio real: valor tasado deflactado con el deflactor del PIB, como en la pág. 4 y en la de la subida; "
+         "% = 100 × (e<sup>Δ</sup> − 1) de la variación logarítmica. "
+         "GSADF (Phillips, Shi y Yu, 2015): sin corregir, el cociente IPV/renta daría p = 0,01."), "ciclos")
 
 EUP = pd.read_csv(MAPAS / "europa_paises.csv").set_index("pais")
 pagina("1", SEC["1"],
@@ -437,10 +446,10 @@ ejes = "".join(f'<div class="gl" style="bottom:{100 * v / 620000:.2f}%"><span>{m
 pico_ = an.terminadas.idxmax()
 g = (f'<div class="cols">{ejes}{refs}{cols}'
      f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / 620000:.2f}%">{mil(an.terminadas.max())}</div>'
-     f'<div class="vl end" style="left:{100 * (len(an) - .5) / len(an):.2f}%;bottom:{100 * an.terminadas.iloc[-1] / 620000:.2f}%">{mil(an.terminadas.iloc[-1])}</div></div>')
+     f'<div class="vl end" style="left:{100 * (len(an) - .5) / len(an):.2f}%;bottom:{100 * an.terminadas.iloc[-1] / 620000:.2f}%">{an.index[-1]}: {mil(an.terminadas.iloc[-1])}</div></div>')
 pagina("2", SEC["2"],
-       "Se forman tres hogares por cada vivienda terminada: la producción es una séptima parte de la de 2006",
-       ancho(g, [f"{mil(PROD)} viviendas terminadas al año (media 2024-2025) frente a {mil(HOG_ANUAL)} hogares nuevos al año (media 2021-2025).",
+       "Se forman tres hogares por cada vivienda terminada: la producción es una séptima parte de la de 2005-2007",
+       ancho(g, [f"{mil(TER_2125)} viviendas terminadas al año frente a {mil(HOG_ANUAL)} hogares nuevos al año, medias del mismo periodo (2021-2025). El ritmo de 2024-2025, {mil(PROD)}, es la base de los escenarios.",
                 f"Déficit acumulado hasta 2025: de {mil(c('L3-DEF-2125', 'min'))} a {mil(c('L3-DEF-2125', 'max'))} viviendas; {mill(c('B1-H2'), 1)} millones con la demanda latente de los jóvenes que siguen en el hogar familiar.",
                 "La producción necesaria es menor que la demanda reciente porque el INE proyecta menos hogares nuevos en 2026-2035 que en 2021-2025; aun así, es casi el triple de la actual."],
             "Viviendas terminadas al año (certificados de fin de obra), 1995-2025, en número de viviendas. Línea azul: hogares nuevos al año. Línea gris: producción anual que absorbe los hogares proyectados por el INE, la reposición y el déficit acumulado en 10 años"),
@@ -450,6 +459,9 @@ pagina("2", SEC["2"],
 # ---------------- de cada 100 hogares nuevos (aclaración pedida por el autor)
 H_POB, H_EDAD, H_JEF = c("V17-D3-HOGARES-MOTOR-POBLACION"), c("V17-D3-HOGARES-MOTOR-EDAD"), c("V17-D3-HOGARES-MOTOR-JEFATURA")
 H_EXT = c("V17-D3-HOGARES-ORIGEN-NACIDOS-EXTRANJERO")
+H_TOT = c("V19-P8-HOGARES-CAMBIO-2021-2026")                 # cifra de referencia: ECP revisada (K29)
+H_TOT16 = c("V17-D3-HOGARES-CAMBIO-2021-2026")              # edición de la ECP con la que se hizo la descomposición
+H_COMP = H_TOT16 - H_POB - H_EDAD - H_JEF                     # composición por nacionalidad (resto de la identidad contable de V16)
 base100 = H_POB + H_EDAD                                     # componentes positivos; la jefatura resta poco (se dice en el texto)
 K_EXT = round(100 * H_EXT / base100)
 K_ESP = round(100 * (H_POB - H_EXT) / base100)
@@ -466,14 +478,14 @@ SEG100 = ('<div class="s100">'
               ("w2", K_ESP, "más población nacida en España"),
               ("w3", K_EDAD, "envejecimiento: más personas en edades en que se vive solo o en pareja")]) + "</div>")
 pagina("2", SEC["2"],
-       f"De cada 100 hogares nuevos en 2021-2026, unos {K_EXT} corresponden al aumento de la población nacida en el extranjero y unos {K_EDAD} al envejecimiento",
+       f"Entre el 1-1-2021 y el 1-1-2026 se formaron {mill(H_TOT, 2)} millones de hogares más: de cada 100 que aportan los componentes positivos, unos {K_EXT} corresponden a la población nacida en el extranjero y unos {K_EDAD} al envejecimiento",
        ancho(SEG100,
             [f"El saldo vegetativo es negativo desde 2017: todo el crecimiento de la población procede del saldo migratorio (+{mill(c('V19-P8-RESIDUO-MIGRACION'), 1)} millones desde 2015, con ajustes estadísticos).",
              "Es una descomposición contable, no una atribución causal: cada hogar demanda una vivienda con independencia de su origen, y ningún dato indica que un hogar inmigrante presione más que otro equivalente.",
              f"Difiere la tenencia: vive de alquiler el {n(c('V17-D3-TENENCIA-ALQUILER-EXTR'))} % de los hogares con persona de referencia nacida fuera y el {n(c('V17-D3-TENENCIA-ALQUILER-ESP'))} % del resto, por lo que la presión se concentra en el alquiler."],
-            "Descomposición del aumento de hogares 2021-2026 por componente, sobre 100"),
-       F(["ine_ecp", "ine_censo"], "V17-D3-HOGARES-MOTOR-POBLACION, V17-D3-HOGARES-MOTOR-EDAD, V17-D3-HOGARES-MOTOR-JEFATURA, V17-D3-HOGARES-ORIGEN-NACIDOS-EXTRANJERO, V19-P8-RESIDUO-MIGRACION, V17-D3-TENENCIA-*",
-         f"Descomposición de Shapley anual: {mil(H_POB)} hogares por tamaño de la población, {mil(H_EDAD)} por estructura por edad y {mil(H_JEF)} por tasas de jefatura; base 100 = suma de los dos primeros. "
+            f"Componentes positivos del aumento de hogares del 1-1-2021 al 1-1-2026 ({mill(H_POB + H_EDAD, 2)} millones), sobre 100. Restan la composición por nacionalidad ({mil(H_COMP)}) y la jefatura ({mil(H_JEF)}): aumento neto, {mill(H_TOT, 2)} millones"),
+       F(["ine_ecp", "ine_censo"], "V19-P8-HOGARES-CAMBIO-2021-2026, V17-D3-HOGARES-CAMBIO-2021-2026, V17-D3-HOGARES-MOTOR-POBLACION, V17-D3-HOGARES-MOTOR-EDAD, V17-D3-HOGARES-MOTOR-JEFATURA, V17-D3-HOGARES-ORIGEN-NACIDOS-EXTRANJERO, V19-P8-RESIDUO-MIGRACION, V17-D3-TENENCIA-*",
+         f"Descomposición de Shapley anual: {mil(H_POB)} hogares por tamaño de la población, {mil(H_EDAD)} por estructura por edad, {mil(H_COMP)} por composición por nacionalidad y {mil(H_JEF)} por tasas de jefatura (suma: {mil(H_TOT16)}, con la edición de la ECP de la descomposición; la ECP revisada da {mil(H_TOT)}); base 100 = suma de los dos componentes positivos. "
          f"La parte de la población nacida en el extranjero ({mil(H_EXT)}; de {mil(c('V17-D3-HOGARES-ORIGEN-NACIDOS-EXTRANJERO', 'min'))} a {mil(c('V17-D3-HOGARES-ORIGEN-NACIDOS-EXTRANJERO', 'max'))}) es ilustrativa: aplica las mismas tasas de jefatura por edad a toda la población. "
          f"Hogares con persona de referencia de nacionalidad extranjera en 2021: {n(c('V12-B3-hogares-ext'), 1)} %."), "hogares")
 
@@ -502,39 +514,45 @@ for et, ob, e3, e7, ne in filas_c:
 acc += (f'<div class="aax"><span></span><span class="at" style="--z:{100 * IZQ / (IZQ + DER):.2f}%"><em style="left:0">−{IZQ}</em><em style="left:var(--z)">0</em>'
         f'<em style="left:100%">+{DER} puntos log</em></span></div></div>')
 f22 = filas_c[-1]
-SV = {k: c(f"V8-SVAR-c-P5-{k}-mediana") for k in ("credito_tipos", "oferta", "empleo_renta", "demografia")}
+SUB = pct_real(f22[1])                                # subida real 2022T3-2026T2, en %
+CU = {k: 100 * v / f22[1] for k, v in (("e3", f22[2]), ("e7", f22[3]), ("ne", f22[4]))}   # parte de la subida (log) asociada a cada bloque
+CI = {"e3": [100 * c("V18-C5I-2022T3-2026T2-00-E3-P", m_) / f22[1] for m_ in ("min", "max")],
+      "e7": [100 * c("V18-C5I-2022T3-2026T2-00-E7-P", m_) / f22[1] for m_ in ("min", "max")]}
 BIG = ('<div class="bigb">'
-       + "".join(f'<div class="bgs {k}" style="flex:{v} 1 0"><b>{n(v, 1)}</b><span>{t}</span></div>' for k, v, t in [
-           ("c1", f22[2], "Inmigración"), ("c3", f22[3], "Tipos de interés"), ("c2", f22[4], "No atribuible a estos dos factores: oferta, renta, expectativas")])
+       + "".join(f'<div class="bgs {k}" style="flex:{v} 1 0"><b>{n(v)} %</b><span>{t}</span></div>' for k, v, t in [
+           ("c1", CU["e3"], "Inmigración"),
+           ("c3", CU["e7"], "Tipos de interés"),
+           ("c2", CU["ne"], "Sin reparto fiable: oferta, renta, crédito más allá de los tipos, expectativas")])
        + "</div>"
-       + f'<p class="cmpx">Para comparar, variación real del precio en los ciclos anteriores: {"; ".join(f"{et} {signo(ob, 1)} puntos log" for et, ob, *_ in filas_c[:-1])}.</p>')
-CANDS = [("Oferta escasa", f"Se terminan {mil(PROD)} viviendas al año frente a {mil(HOG_ANUAL)} hogares nuevos; el modelo macroeconómico le asocia {n(SV['oferta'], 1)} puntos", "Hecho (cantidades); asociación (precio)"),
-         ("Crédito y tipos, más allá de la literatura", f"El modelo le asocia {n(SV['credito_tipos'], 1)} puntos, el mayor; con el crédito en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, pesan los tipos, no el apalancamiento", "Asociación"),
-         ("Empleo y renta", f"El modelo le asocia {n(SV['empleo_renta'], 1)} puntos; a corto plazo, un 1 % más de renta va con un {n(c('V18-F1-R1'), 2)} % más de precio", "Asociación débil"),
-         ("Demografía", f"El modelo le asocia {n(SV['demografia'], 1)} puntos, aparte de la inmigración ya contada", "Asociación débil"),
+       + f'<p class="cmpx"><b>Intervalos:</b> inmigración, de {n(CI["e3"][0])} a {n(CI["e3"][1])} % de la subida; tipos de interés, de {n(CI["e7"][0])} a {n(CI["e7"][1])} %. Para comparar, subida real del precio en los ciclos anteriores: {"; ".join(f"{et} {signo(pct_real(ob))} %" for et, ob, *_ in filas_c[:-1])} (mismas ventanas y deflactor que la pág. de los ciclos).</p>')
+CANDS = [("Oferta escasa", f"Se terminan {mil(TER_2125)} viviendas al año frente a {mil(HOG_ANUAL)} hogares nuevos (2021-2025); la literatura asocia la oferta rígida con más subida, pero no hay elasticidad válida para España", "Hecho (cantidades); sin magnitud en el precio"),
+         ("Crédito, más allá de los tipos", f"El crédito para vivienda está en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, lejos del máximo del {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010; no hay auge del crédito", "Hecho; descarta el crédito como motor"),
+         ("Empleo y renta", f"A corto plazo, un 1 % más de renta va con un {n(c('V18-F1-R1'), 2)} % más de precio", "Asociación débil"),
          ("Expectativas", "No hay datos públicos para medirlas; encajan con una subida común a todo el país", "No medido")]
 CAND = ('<table class="cand"><thead><tr><th>Candidatos para el resto</th><th>Qué indican los datos</th><th>Fuerza</th></tr></thead><tbody>'
         + "".join(f"<tr><td><b>{e(a_)}</b></td><td>{e(b_)}</td><td>{e(c_)}</td></tr>" for a_, b_, c_ in CANDS) + "</tbody></table>")
 pagina("2", SEC["2"],
-       f"De la subida real del precio desde 2022 (un {n(100 * (math.exp(f22[1] / 100) - 1), 1)} %), las magnitudes de la literatura asocian cerca de un tercio a la inmigración y a los tipos de interés; el resto no tiene un reparto fiable",
-       ancho(f'<h4>Subida del precio real de la vivienda, 2022-2026: {n(f22[1], 1)} puntos logarítmicos (100 × variación del logaritmo; equivale a un {n(100 * (math.exp(f22[1] / 100) - 1), 1)} %), y parte asociada a cada factor</h4>{BIG}{CAND}',
-             [f"<b>Ningún factor dominante.</b> La probabilidad de que el mayor sea crédito y tipos, el candidato más probable, es solo del {n(c('V8-PFSTAR-c-P5'))} %; la regla fijada de antemano exigía una designación clara y no se cumple.",
-              f"<b>Lo que sí se sabe.</b> Entre el {n(c('V17-D3-VARIANZA-COMUN-VALOR-TASADO'))} % y el {n(c('V17-D3-VARIANZA-COMUN-IPV-CCAA'))} % de la variación anual del precio es común a todo el país: los factores locales (turísticos, grandes tenedores) no pueden explicar la subida nacional. Y coincide con una producción de un tercio de la necesaria."]),
-       F(["go2013", "saiz2007", "mivau_vt", "ine_cnt"], "V18-C5-*-00-NOEXPL-P, V18-C5I-*-00-E3-P, V18-C5I-*-00-E7-P, V18-AUX-JE-NOEXPL-*-P, V8-SVAR-c-P5-*-mediana, V8-PFSTAR-c-P5, V17-D3-VARIANZA-COMUN-*",
-         f"Contabilidad con elasticidades publicadas, no una atribución causal. Inmigración en 2022-2026: de {n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'min'), 1)} a {n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'max'), 1)} puntos. Puntos logarítmicos: 100 × variación del logaritmo. "
-         "El modelo macroeconómico usa su propio periodo (2022T3-2026T2) e intervalos de probabilidad del 68 %. Componente común: bootstrap de provincias, sin las provincias reservadas. Ningún diseño propio para España supera las pruebas (documento técnico, parte V)."))
+       f"De la subida real del precio desde 2022 (+{n(SUB, 1)} %), las magnitudes de la literatura asocian un {n(CU['e3'])} % a la inmigración y un {n(CU['e7'])} % a los tipos de interés; el {n(CU['ne'])} % restante no tiene un reparto fiable",
+       ancho(f'<h4>Parte de la subida real del precio de la vivienda (2022T3-2026T2, +{n(SUB, 1)} %) asociada a cada factor con las magnitudes de la literatura</h4>{BIG}{CAND}',
+             [f"<b>Una sola contabilidad.</b> Las partes se miden sobre la variación logarítmica ({n(f22[1], 1)} puntos log), que es la que se puede sumar; el intervalo de la inmigración va de una parte negativa a casi la mitad de la subida.",
+              f"<b>Lo que sí se sabe.</b> Entre el {n(c('V17-D3-VARIANZA-COMUN-VALOR-TASADO'))} % y el {n(c('V17-D3-VARIANZA-COMUN-IPV-CCAA'))} % de la variación anual del precio es común a todo el país: los factores locales (turísticos, grandes tenedores) no pueden explicar la subida nacional."],
+             ""),
+       F(["go2013", "saiz2007", "mivau_vt", "ine_cnt"], "V18-C5-*-00-NOEXPL-P, V18-C5I-*-00-E3-P, V18-C5I-*-00-E7-P, V18-AUX-JE-NOEXPL-*-P, V17-B5-CREDITO-PIB, V19-P7-CREDITO-PIB-PICO, V18-F1-R1, V17-D3-VARIANZA-COMUN-*",
+         f"Contabilidad con elasticidades publicadas, no una atribución causal. Inmigración: {n(f22[2], 1)} puntos log ({n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'min'), 1)} a {n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'max'), 1)}); "
+         f"tipos: {n(f22[3], 1)} ({n(c('V18-C5I-2022T3-2026T2-00-E7-P', 'min'), 1)} a {n(c('V18-C5I-2022T3-2026T2-00-E7-P', 'max'), 1)}); sin reparto: {n(f22[4], 1)}. Precio: valor tasado deflactado con el deflactor del PIB. "
+         "La ventana empieza en 2022T3, fijada antes de estimar; con inicio en 2021T4 no está calculada (pendiente). El modelo macroeconómico del anexo usa otro método y no se suma a esta contabilidad. Componente común: bootstrap de provincias."))
 
 # ================================================================== III. Dónde
 TP = pd.read_csv(MAPAS / "espana_poblacion_viviendas.csv", dtype={"cod_prov": str}).set_index("cod_prov")
 pagina("3", SEC["3"],
        f"La población crece en Madrid, el arco mediterráneo y Andalucía oriental, justo donde menos viviendas se terminan por habitante nuevo: seis grandes áreas suman el {n(c('V19-P5-CUOTA-POB-6AREAS'))} % del aumento de población y el {n(c('V19-P5-CUOTA-VIV-6AREAS'))} % de las viviendas nuevas",
        abajo(mapa("espana_poblacion_viviendas"),
-             [f"<b>Por qué ahí:</b> la población crece donde crece el empleo. Las seis grandes áreas captaron el {n(c('V19-P5-CUOTA-EMP-6AREAS'))} % de los afiliados nuevos (2015-2024) y la inmigración va a donde hay trabajo (pág. siguiente).",
+             [f"<b>Por qué ahí:</b> la población crece donde crece el empleo. Las seis grandes áreas captaron el {n(c('V19-P5-CUOTA-EMP-6AREAS'))} % de los afiliados nuevos (diciembre de 2015 a diciembre de 2024, último dato por área) y la inmigración va a donde hay trabajo (pág. siguiente).",
               f"Referencia: unas 40 viviendas por cada 100 habitantes nuevos. Barcelona {n(TP.loc['08', 'viv_por_100_hab_nuevos'])}, Valencia {n(TP.loc['46', 'viv_por_100_hab_nuevos'])} y Málaga {n(TP.loc['29', 'viv_por_100_hab_nuevos'])} (Madrid no publica fin de obra provincial). Las seis grandes áreas tienen solo el {n(c('V19-P5-CUOTA-SOLARES-6AREAS'))} % de los solares.",
               "En el interior, muchas provincias pierden población: el problema allí es de demanda, no de oferta."],
              ""),
        F(["ine_ecp", "mivau_fo", "mivau_au", "catastro"], "V19-P5-CUOTA-*, V19-P9-PROV-*",
-         "Población a 1 de enero y certificados de fin de obra por provincia. Rayadas: provincias reservadas para la validar los modelos. Seis grandes áreas: Madrid, Barcelona, Sevilla, Málaga, Valencia y Alicante-Elche (Atlas de las Áreas Urbanas)."), "donde")
+         f"Población a 1 de enero (2015-2025) y certificados de fin de obra por provincia. Seis grandes áreas: las seis más pobladas del Atlas de las Áreas Urbanas ({SEIS_TXT}); con todas las provincias en la cuenta, Asturias central entra en lugar de Alicante-Elche, que sumaría un {n(55.1, 0)} % de la población nueva."), "donde")
 
 CAPS = pd.read_csv(MAPAS / "europa_capitales.csv")
 NOM_P = {"FI": "Finlandia (Helsinki)", "IE": "Irlanda (Dublín)", "DK": "Dinamarca (Copenhague)", "CZ": "Chequia (Praga)", "SK": "Eslovaquia (Bratislava)", "AT": "Austria (Viena)",
@@ -550,7 +568,7 @@ for r in CAPS.itertuples():
     cl = " es" if r.pais == "ES" else (" men" if b_ < a_ else "")
     cb.append(f'<div class="dmr{cl}"><span>{e(NOM_P.get(r.pais, r.nombre))}</span><span class="dmt"><i class="ln" style="left:{100 * lo / ESC:.1f}%;width:{100 * (hi - lo) / ESC:.1f}%"></i>'
               f'<i class="pa" style="left:{100 * a_ / ESC:.1f}%"></i><i class="pb" style="left:{100 * b_ / ESC:.1f}%"></i></span>'
-              f'<b>{n(a_)} → {n(r.parte_empleo_creado_pct)} %</b></div>')
+              f'<b>{n(a_, 1)} → {n(r.parte_empleo_creado_pct, 1)} %</b></div>')
 cb.append('<p class="dmn">Ordenado por lo que la capital capta por encima de su peso. En gris claro, los países donde capta menos que su peso.</p></div>')
 pagina("3", SEC["3"],
        f"La concentración del empleo es un patrón europeo: en {int(c('V19-P9-EU-CAPITALES-MAS-QUE-SU-PESO'))} de {len(CAPS)} países, la región de la capital capta más empleo nuevo que su peso",
@@ -571,7 +589,7 @@ pagina("3", SEC["3"],
               "<b>Qué implica:</b> el problema de Madrid no se resuelve dentro de Madrid. El suelo está en municipios pequeños del sur y el este; coordinar suelo y transporte entre tres provincias y dos comunidades decide si sirve."],
              ""),
        F(["ine_ecp", "mivau_siu", "ine_proh", "mivau_au"], "V19-P9-MAD-*, V19-P9-PROV-GUADALAJARA-*, V19-P9-PROV-TOLEDO-*",
-         "Provincias de Madrid, Guadalajara y Toledo. Rayados: municipios reservados para la validar los modelos. Saldo interior: altas menos bajas por cambio de residencia entre provincias (EVR/EMCR)."), "madrid")
+         "Provincias de Madrid, Guadalajara y Toledo. Saldo interior: altas menos bajas por cambio de residencia entre provincias (EVR/EMCR)."), "madrid")
 
 pagina("3", SEC["3"],
        f"La subida es nacional, pero el alquiler cambia mucho de un barrio a otro: en Madrid, las secciones más caras pagan {n(c('V19-P9-BARRIOS-MADRID-P90-P10'), 1)} veces más por m² que las más baratas. Las medidas locales se juzgan barrio a barrio",
@@ -581,24 +599,24 @@ pagina("3", SEC["3"],
               f"<b>Qué factores locales:</b> turísticos, grandes propietarios, cercanía al empleo. En Barcelona, un punto más de densidad turística se asocia a un alquiler un {n(100 * c('V18-E1-R3'), 1)} % más alto: pesa en el barrio, no explica la subida del país."],
              ""),
        F(["serpavi", "glo2020"], "V19-P9-BARRIOS-*, V18-E1-R3",
-         "Alquiler mediano por m² de los contratos declarados, por sección censal (unas 1.500 personas). Secciones con pocos contratos o reservadas para la validar los modelos, en gris rayado (en Madrid, los distritos reservados en las validaciones anteriores)."), "barrios")
+         "Alquiler mediano por m² de los contratos declarados, por sección censal (unas 1.500 personas). Secciones con pocos contratos, o de distritos excluidos de este análisis, en gris rayado."), "barrios")
 
 # ---------------- el debate público
 DEBATE = [
-    ("«Es una burbuja como la de 2007»", "engañosa", "", f"{n(c('V17-B5-CREDITO-PIB'))} %", f"del PIB en crédito para vivienda (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} %)",
-     f"Precio sobre renta un {n(-c('V17-AUD-DP-BUR-PRECIO-RENTA-FRENTE-2007'), 1)} % por debajo de 2007, morosidad del crédito a vivienda del {n(c('V17-B5-DUDOSIDAD'), 2)} % y ninguna serie de precios con una aceleración explosiva propia de una burbuja. "
+    ("«Es una burbuja como la de 2007»", "engañosa", "", f"{n(c('V17-B5-CREDITO-PIB'))} %", f"del PIB en crédito para vivienda (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010)",
+     f"Precio sobre renta un {n(-c('V17-AUD-DP-BUR-PRECIO-RENTA-FRENTE-2007'), 1)} % por debajo de 2007, morosidad del crédito a vivienda del {n(c('V17-B5-DUDOSIDAD'), 2)} % y la prueba de exuberancia (GSADF, 2007-2026) no detecta aceleración explosiva tras corregir las comparaciones múltiples. "
      "«No hay ningún desequilibrio» también es engañosa: el nivel es alto frente a la renta."),
-    ("«La culpa es de la inmigración»", "engañosa", "", f"{n(c('V18-C5I-2022T3-2026T2-00-E3-P'), 1)} de {n(c('V18-C5-2022T3-2026T2-00-NOEXPL-P'), 1)}", "puntos de la subida desde 2022, con la magnitud de la literatura",
+    ("«La culpa es de la inmigración»", "engañosa", "", f"{n(CU['e3'])} %", f"de la subida real desde 2022 (intervalo: {n(CI['e3'][0])} a {n(CI['e3'][1])} %), con la magnitud de la literatura",
      "La migración sí es el principal motor del aumento de población y de hogares (contabilidad), como lo sería cualquier aumento de población. Lo engañoso es culpar a un grupo: no hay evidencia de que un hogar inmigrante presione más que otro."),
     ("«La culpa es de los pisos turísticos»", "engañosa", "", f"{n(c('V17-AUD-DP-TUR-NAC-AUMENTO-2020-2024'), 1)} %", "del parque de alquiler: su aumento en 2020-2024",
      f"En el 10 % de las secciones más expuestas superan el {n(c('V17-AUD-DP-TUR-SEC-P90'))} % del alquiler; en Barcelona se asocian a un {n(c('V17-AUD-RA-TUR-BCN-TRASLACION'), 1)} % del alquiler medio de la ciudad (efecto agregado; por punto de densidad, un {n(100 * c('V18-E1-R3'), 1)} %). Efecto local, no nacional."),
-    ("«Los fondos controlan el mercado»", "incorrecta", "", f"{n(c('V17-AUD-OT-CAT-GT-PARQUE-2026'), 1)} %", "del parque es de titulares con más de diez viviendas",
+    ("«Los fondos controlan el mercado»", "engañosa a escala nacional", "", f"{n(c('V17-AUD-OT-CAT-GT-PARQUE-2026'), 1)} %", "del parque es de titulares con más de diez viviendas",
      f"El {n(c('V12-B5-pct_PF'), 1)} % es de personas físicas. Del alquiler habitual privado, entre el {n(c('V17-AUD-OT-COTA-GT-ALQUILER-PRIVADOS', 'min'), 1)} y el {n(c('V17-AUD-OT-COTA-GT-ALQUILER-PRIVADOS', 'max'), 1)} %. "
-     f"Concentración local: el {n(c('V17-AUD-OT-OHB-BCN-GT-SIN-ADMINISTRACIONES'), 1)} % en Barcelona ciudad. El Catastro no agrupa titulares vinculados."),
+     f"Concentración local: el {n(c('V17-AUD-OT-OHB-BCN-GT-SIN-ADMINISTRACIONES'), 1)} % en Barcelona ciudad. El Catastro no agrupa titulares vinculados ni cubre el País Vasco y Navarra, así que la cifra nacional es un mínimo."),
     ("«Hay millones de vacías: no falta vivienda»", "engañosa", "", f"{mil(c('B1-H6'))}", "vacías movilizables en zonas con presión en diez años",
-     f"El Censo cuenta hasta {mill(c('V17-AUD-OT-VAC-COBERTURA', 'max'), 1)} millones, el {n(c('V17-AUD-OT-VAC-CUOTA-MUN-PEQUENOS'))} % en municipios pequeños. Sumadas al triple de producción, adelantan el cierre de la brecha a {int(c('V19-P1-CIERRE-X3-VACIAS'))}, frente a {int(c('V19-P1-CIERRE-X3'))} sin ellas: ayudan, no sustituyen."),
+     f"El Censo cuenta hasta {mill(c('V17-AUD-OT-VAC-COBERTURA', 'max'), 1)} millones, el {n(c('V17-AUD-OT-VAC-CUOTA-MUN-PEQUENOS'))} % en municipios pequeños. Sumadas al triple de producción, adelantan el cierre a {int(c('V19-P1-CIERRE-X3-VACIAS'))}, frente a {int(c('V19-P1-CIERRE-X3'))} sin ellas (ambos con el triple desde 2026, la cota optimista): ayudan, no sustituyen."),
     ("«El suelo se ha agotado»", "engañosa", "", f"{mill(c('V19-P5-SIU-PENDIENTES-ESPANA'), 1)} M", "de viviendas pendientes en el planeamiento",
-     f"Más que lo necesario hasta 2041, pero en los polos de empleo da {n(c('V19-P5-SIU-PENDIENTES-6AREAS'), 2)} por hogar nuevo y tarda de 10 a 15 años. El problema es de lugar y de plazo."),
+     f"Más que lo necesario hasta 2041 en el conjunto, pero por hogar nuevo proyectado no llega a 1 en Valencia ({n(SIU['VALENCIA'], 2)}), Alicante-Elche ({n(SIU['ALICANTEELCHE'], 2)}) y Barcelona ({n(SIU['BARCELONA'], 2)}), y apenas en Madrid ({n(SIU['MADRID'], 2)}); en Sevilla ({n(SIU['SEVILLA'], 2)}) y Málaga ({n(SIU['MALAGA'], 2)}) sobra. Tarda de 10 a 15 años."),
     ("«Construir más no baja los precios»", "engañosa", "", f"{n(c('V18-B5-E6'), 2)}", "elasticidad del alquiler a la oferta nueva cercana (literatura)",
      "El Banco de España estima que la oferta responde poco al precio (elasticidad en torno a 0,45). Construir alivia despacio, sobre todo donde el precio supera el coste; en España no se ha medido con un diseño válido."),
     ("«Con tipos altos bajarán los precios»", "se sostiene con matices", "", f"+{n(c('V17-AUD-DP-TIP-IPV-2022-2024'), 1)} %", "el IPV en 2021-2024, con los tipos 4,5 puntos más altos",
@@ -616,17 +634,19 @@ pagina("4", SEC["4"],
 
 # ================================================================== IV. Qué funciona
 PCG = "".join(f'<div class="pcc {k}"><div class="pch"><b>{v}</b><span>{t}</span></div><p>{d}</p></div>' for k, v, t, d in [
-    ("hi", f"{n(ATRASO_BANDA['alto'])} %", f"del déficit · {int(N_BANDA['alto'])} provincias con el precio claramente por encima del coste (Madrid, Barcelona, Gipuzkoa, Bizkaia)",
+    ("hi", f"{n(ATRASO_BANDA['alto'])} %", f"del déficit · {int(N_BANDA['alto'])} provincias con el precio claramente por encima del coste ({', '.join(ALTAS[:-1])} y {ALTAS[-1]})",
      "La restricción es la oferta: suelo ya urbanizado, planeamiento y licencias más ágiles, densidad donde el suelo no llega y transporte hacia la corona."),
-    ("md", f"{n(100 - ATRASO_BANDA['alto'] - ATRASO_BANDA['bajo'])} %", f"del déficit · {int(N_BANDA['medio'])} provincias en torno al coste (0,75 a 1,25)",
+    ("md", f"{n(ATRASO_BANDA['medio'])} %", f"del déficit · {int(N_BANDA['medio'])} provincias en torno al coste (0,75 a 1,25), entre ellas Valencia, Alicante y Sevilla",
      "Deciden el coste de construir, la financiación del promotor y la productividad del sector."),
     ("lo", f"{n(ATRASO_BANDA['bajo'])} %", f"del déficit · {int(N_BANDA['bajo'])} provincias con el precio claramente por debajo del coste",
      "La promoción libre no se financia: parque existente (vacías, rehabilitación), vivienda protegida y ayudas a la renta.")])
 pagina("5", SEC["5"],
-       f"El precio supera con holgura el coste de reposición en {int(N_BANDA['alto'])} de las {N_PROV} provincias analizadas y queda claramente por debajo en {int(N_BANDA['bajo'])}: la solución no es la misma en todo el país",
+       f"La vivienda reciente se vende muy por encima de su coste de reposición en {int(N_BANDA['alto'])} de {N_PROV} provincias, que reúnen el {n(ATRASO_BANDA['alto'])} % del déficit; el {n(ATRASO_BANDA['medio'])} % está donde el precio ronda el coste: la solución no es la misma en todo el país",
        f'<div class="pcm"><div class="pcmap">{mapa("espana_precio_coste")}</div><div class="pcg">{PCG}</div></div>',
-       F(["mivau_vt", "gg2018", "gg2017"], "V19-P1-PROV-Q-*, V19-P1-Q-NACIONAL, V19-P6-PROV-Q-*",
-         f"Cociente entre el valor tasado (2024) y el coste mínimo de producir: construcción (unos 1.375 €/m²), suelo y margen del promotor. Cociente nacional: {n(c('V19-P1-Q-NACIONAL'), 2)}. Con el precio de la vivienda de hasta 5 años, {int(c('V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA'))} provincias superan 1,25. Regla de Glaeser y Gyourko; costes de construcción de UVE, IVE y APCE (juicio experto)."),
+       F(["mivau_vt", "gg2018", "gg2017"], "V19-P6-PROV-Q-*, V19-P6-ATRASO-CUOTA-*, V19-P1-PROV-Q-*, V19-P1-ATRASO-CUOTA-Q-BAJO*, V19-P1-Q-NACIONAL",
+         f"Cociente entre el valor tasado de la vivienda libre de hasta 5 años (2024) y el coste mínimo de producir: construcción (unos 1.375 €/m²), suelo y margen del promotor; regla de Glaeser y Gyourko, costes de UVE, IVE y APCE (juicio experto). "
+         f"Sin ese precio: {N_SIN} ({n(c('V19-P6-ATRASO-CUOTA-SIN-DATO-OBRA-NUEVA'), 1)} % del déficit). Sensibilidad con el valor tasado medio de todas las viviendas: {int(c('V19-P1-PROV-Q-SOBRE-GG'))} de {int(PROV.q_central.notna().sum())} provincias por encima de 1,25 y {int(c('V19-P1-PROV-Q-BAJO-075'))} por debajo de 0,75, con el {n(c('V19-P1-ATRASO-CUOTA-Q-BAJO'))} % del déficit "
+         f"(Valencia, con un cociente de {n(PROV.set_index('cod_prov').loc['46', 'q_central'], 2)}, aporta el {n(c('V19-P1-ATRASO-CUOTA-Q-BAJO-VALENCIA'))} % de ese tramo)."),
        "funciona")
 
 MED = [
@@ -662,12 +682,13 @@ g = linea("lineas", {"x": TRAY.a_1_de_enero.tolist(), "s": [
     {"k": "El triple, gradual", "v": tr["x3_rampa"], "c": "var(--nv)", "d": 1}, {"k": "El triple desde 2026", "v": tr["x3_constante"], "c": "var(--cyan)"}],
     "y": {"step": 500, "auto": 1}, "xt": [2026, 2029, 2032, 2035, 2038, 2041], "zero": 1}, 400, "Brecha de vivienda 2026-2041 según la producción")
 pagina("6", SEC["6"],
-       f"Al ritmo actual, la brecha alcanza {mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} millones de viviendas en 2041; solo triplicar la producción desde 2026 la cierra, a lo largo de {int(c('V19-P1-CIERRE-X3'))}",
-       ancho(g, [f"Con el doble de la producción, la brecha en 2041 sería de unas {mil(c('V19-P1-BRECHA-2041-X2'))} viviendas.",
-                "El triple exige recuperar cerca de un millón de ocupados en construcción o un salto de productividad (industrialización)."],
+       f"Al ritmo actual, la brecha alcanza {mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} millones de viviendas en 2041; en el escenario central, triplicar la producción de forma gradual aún deja unas {mil(c('V19-P1-BRECHA-2041-X3-RAMPA'))} sin cubrir",
+       ancho(g, [f"<b>Escenario central, el triple gradual:</b> la producción actual hasta 2027, porque lo ya visado no se adelanta, y subida lineal hasta el triple en 2031. Quedan unas {mil(c('V19-P1-BRECHA-2041-X3-RAMPA'))} viviendas en 2041 (de {mil(c('V19-P1-BRECHA-2041-X3-RAMPA', 'min'))} a {mil(c('V19-P1-BRECHA-2041-X3-RAMPA', 'max'))}); en el {n(c('V19-P1-CIERRE-X3-RAMPA-NO-CIERRA'))} % de los supuestos no se cierra antes de 2041.",
+                f"<b>Cota optimista, el triple desde 2026:</b> cierra la brecha a lo largo de {int(c('V19-P1-CIERRE-X3'))} ({int(c('V19-P1-CIERRE-X3', 'min'))}-{int(c('V19-P1-CIERRE-X3', 'max'))}). Con el doble, quedan unas {mil(c('V19-P1-BRECHA-2041-X2'))} viviendas en 2041.",
+                "Triplicar exige recuperar cerca de un millón de ocupados en construcción o un salto de productividad (industrialización)."],
             "Brecha de vivienda a 1 de enero, miles (negativa: superávit contable)"),
        F(["ine_proh", "mivau_fo", "ine_epa"], "V19-P1-BRECHA-2041-*, V19-P1-CIERRE-X3*, V17-AUD-OT-OFERTA-EMPLEO-INCREMENTO",
-         f"Calibración con supuestos. En el {n(c('V19-P1-CIERRE-X3-NO-CIERRA'))} % de las combinaciones de supuestos, ni el triple cierra antes de 2041."), "cuando")
+         f"Calibración con supuestos. Con el triple desde 2026, en el {n(c('V19-P1-CIERRE-X3-NO-CIERRA'))} % de las combinaciones de supuestos la brecha no se cierra antes de 2041. El texto redondea a decenas de millar; el gráfico muestra miles sin redondear."), "cuando")
 
 FL = pd.read_csv(MAPAS / "flujos_exterior.csv")
 obs_ = FL[FL.tipo.str.startswith("observado")]
@@ -677,7 +698,7 @@ vo = [round(v / 1e3) if a_ in set(obs_.anio) else None for a_, v in zip(FL.anio,
 vp = [round(v / 1e3) if a_ in set(pro_.anio) else None for a_, v in zip(FL.anio, FL.saldo_exterior)]
 ANIO_FIN = 2045
 corte = [i for i, a_ in enumerate(xs_) if a_ <= ANIO_FIN]
-g = linea("graf_flujo", {"x": [xs_[i] for i in corte], "s": [{"k": f"Observado ({max(obs_.anio)})", "v": [vo[i] for i in corte], "c": "var(--nv)"},
+g = linea("graf_flujo", {"x": [xs_[i] for i in corte], "s": [{"k": f"Observado: {max(obs_.anio)}", "v": [vo[i] for i in corte], "c": "var(--nv)"},
                                                       {"k": "Proyección INE", "v": [vp[i] for i in corte], "c": "var(--cyan)", "d": 1}],
                     "y": {"min": -300, "max": 800, "step": 100}, "xt": [2008, 2013, 2018, 2022, 2026, 2030, 2035, 2040, 2045], "zero": 1,
                     "marks": [{"x": 2013.0, "t": "Saldo negativo en la crisis"}, {"x": 2026.0, "t": "Proyección"}]}, 400,
@@ -686,13 +707,13 @@ pagina("6", SEC["6"],
        f"El INE proyecta que el saldo migratorio exterior se reduzca a la mitad hacia {int(c('V19-P9-FLUJO-PROY-ANIO-MITAD'))}; es un supuesto, y en el pasado el flujo se ha movido con el empleo",
        ancho(g, [f"De {mil(c('V19-P9-FLUJO-MEDIA-RECIENTE'))} personas al año (media 2022-2025) a {mil(c('V19-P9-FLUJO-PROY-2035'))} en 2035 y {mil(c('V19-P9-FLUJO-PROY-2040'))} en 2040. El INE supone una convergencia gradual a su media; no es una previsión condicionada a la economía.",
                 f"El flujo es procíclico: en 2013, con la destrucción de empleo, el saldo fue de {mil(c('V19-P9-FLUJO-MINIMO-CRISIS'))} personas. Si el empleo sigue creciendo, el supuesto del INE puede quedarse corto.",
-                f"La producción que cierra la brecha en 2041 va de {mil(c('V19-P6-PROD-CIERRE-2041-MIGR', 'min'))} a {mil(c('V19-P6-PROD-CIERRE-2041-MIGR', 'max'))} viviendas al año según el escenario migratorio del INE, frente a {mil(PROD)} actuales."],
+                f"Objetivo de cierre en 2041: producir cada año de {mil(c('V19-P6-PROD-CIERRE-2041-MIGR', 'min'))} a {mil(c('V19-P6-PROD-CIERRE-2041-MIGR', 'max'))} viviendas según el escenario migratorio del INE (central: {mil(c('V19-P6-PROD-CIERRE-2041-MIGR'))}), frente a {mil(PROD)} en 2024-2025. Objetivo distinto del de la pág. de la causa ({mil(NEC10)}: cerrar el déficit en 10 años)."],
             "Saldo migratorio exterior (inmigraciones menos emigraciones), miles de personas al año"),
        F(["ine_em", "ine_prop", "ine_proh"], "V19-P9-FLUJO-*, V19-P6-PROD-CIERRE-2041-MIGR",
          "Estadística de Migraciones hasta 2020 y de Migraciones y Cambios de Residencia desde 2021 (dos operaciones distintas). Proyección: inmigraciones menos emigraciones de las Proyecciones de Población 2026-2075, escenario único."), "flujo")
 
 LP = [
-    ("1", "Densificar y regenerar", f"En el municipio de Madrid el planeamiento permite {n(c('V19-P9-MAD-PENDIENTES-CAPITAL'), 2)} viviendas por hogar nuevo. En las seis grandes áreas, con un 50 % más de densidad, el suelo previsto pasa de {n(c('V19-P5-SIU-PENDIENTES-6AREAS'), 2)} a {n(c('V19-P5-SIU-PENDIENTES-6AREAS', 'max'), 2)} viviendas por hogar nuevo.",
+    ("1", "Densificar y regenerar", f"En el municipio de Madrid el planeamiento permite {n(c('V19-P9-MAD-PENDIENTES-CAPITAL'), 2)} viviendas por hogar nuevo. En el conjunto de las seis grandes áreas, con un 50 % más de densidad, el suelo previsto pasa de {n(c('V19-P5-SIU-PENDIENTES-6AREAS'), 2)} a {n(c('V19-P5-SIU-PENDIENTES-6AREAS', 'max'), 2)} viviendas por hogar nuevo.",
      "Decisiones: edificabilidad, regeneración de tejidos obsoletos y cambios de uso de oficinas y suelo terciario."),
     ("2", "Ampliar el mercado metropolitano", f"Ya ocurre sin planificación: saldo migratorio interior de {signo(c('V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR'))} por 1.000 habitantes en Guadalajara y {signo(c('V19-P9-PROV-TOLEDO-SALDO-INTERIOR'))} en Toledo. El suelo disponible está fuera del núcleo.",
      "Condición: transporte público que sitúe ese suelo a menos de una hora del empleo; sin él, el coste se traslada a la movilidad."),
@@ -701,9 +722,9 @@ LP = [
 ]
 lp = "".join(f'<div class="lp"><span class="lpn">{a_}</span><h3>{e(t)}</h3><p>{e(x)}</p><p class="lpx">{e(y)}</p></div>' for a_, t, x, y in LP)
 pagina("6", SEC["6"],
-       "Cuando se agote el suelo en los polos de empleo, las alternativas (densificar, ampliar el mercado metropolitano o repartir el empleo) tardan más de una década en dar viviendas",
+       "El suelo previsto no cubre los hogares nuevos en Madrid, Barcelona, Valencia y Alicante; allí, las alternativas (densificar, ampliar el mercado metropolitano o repartir el empleo) tardan más de una década en dar viviendas",
        '<div class="kfig">'
-       f'<div><b>{n(c("V19-P5-SIU-PENDIENTES-6AREAS"), 2)}</b><span>viviendas previstas en el suelo en desarrollo por hogar nuevo proyectado en las seis grandes áreas, sin contar el déficit acumulado</span></div>'
+       f'<div><b>{n(SIU["VALENCIA"], 2)} a {n(SIU["MADRID"], 2)}</b><span>viviendas previstas en el suelo en desarrollo por hogar nuevo proyectado en Valencia, Alicante-Elche, Barcelona y Madrid; en Sevilla, {n(SIU["SEVILLA"], 2)}, y en Málaga, {n(SIU["MALAGA"], 2)}</span></div>'
        '<div><b>10-15 años</b><span>lo que tarda en transformarse el suelo, según la CNMC</span></div>'
        f'<div><b>{mill(c("V19-P5-SIU-PENDIENTES-ESPANA"), 1)} M</b><span>viviendas previstas en el conjunto de España: el suelo escasea donde hace falta, no en el agregado</span></div>'
        f'<div><b>{mill(c("V19-P1-HOGARES-2026-2030"), 2)} M → {mill(c("V19-P1-HOGARES-2036-2040"), 2)} M</b><span>hogares nuevos proyectados en 2026-2030 y en 2036-2040: la demanda baja, pero sigue</span></div>'
@@ -716,11 +737,11 @@ pagina("6", SEC["6"],
 # ================================================================== Contraste, confianza y fuentes
 inst = [
     ("Déficit acumulado reciente", f"{mil(c('L3-DEF-2125', 'min'))}-{mil(c('L3-DEF-2125', 'max'))} (2021-2025; central {mil(c('L3-DEF-2125'))})", "Banco de España: unas 750.000 (2021-2025); Comisión Europea: unas 600.000", "Coherente", "bde_ia25"),
-    ("Dónde se concentra la escasez", "Seis áreas: 69 % de la población nueva; cinco provincias, la mitad del déficit", "JRC: casi el 70 % en cinco áreas metropolitanas; FMI: grandes áreas y zonas turísticas", "Coherente", "ec_plan"),
-    ("Respuesta de la oferta", "Producción 7 veces menor que en 2006; triplicarla no basta en el 41 % de los casos", "Banco de España: elasticidad a largo plazo en torno a 0,45; oferta «sistemáticamente por debajo de la demanda»", "Coherente", "bde_ia25"),
-    ("Suelo", "4,6 millones de viviendas pendientes en el SIU; 1,04 por hogar nuevo en las seis áreas", "Banco de España: unos 7 millones en el planeamiento y 1,1 en las seis áreas; CNMC: 10-15 años de proceso", "Coherente; aquí se usa solo la parte pendiente", "cnmc"),
+    ("Dónde se concentra la escasez", f"Seis mayores áreas urbanas: {n(c('V19-P5-CUOTA-POB-6AREAS'))} % del aumento de población (2015-2025); las cinco provincias con más déficit, el {n(c('V19-P2-CUOTA-HOGARES-TOP5-DEFICIT'))} % de los hogares nuevos proyectados (2026-2030)", "JRC: casi el 70 % en cinco áreas metropolitanas; FMI: grandes áreas y zonas turísticas", "Mismo patrón; la cuota depende de cómo se delimite cada área", "ec_plan"),
+    ("Respuesta de la oferta", f"Producción (2024-2025) una séptima parte de la de 2005-2007; triplicarla de forma gradual no cierra la brecha antes de 2041 en el {n(c('V19-P1-CIERRE-X3-RAMPA-NO-CIERRA'))} % de los supuestos", "Banco de España: elasticidad a largo plazo en torno a 0,45; oferta «sistemáticamente por debajo de la demanda»", "Coherente", "bde_ia25"),
+    ("Suelo", f"{mill(c('V19-P5-SIU-PENDIENTES-ESPANA'), 1)} millones de viviendas pendientes en el SIU; {n(c('V19-P5-SIU-PENDIENTES-6AREAS'), 2)} por hogar nuevo en las seis mayores áreas", "Banco de España: unos 7 millones en el planeamiento y 1,1 en las seis áreas; CNMC: 10-15 años de proceso", "Coherente; aquí se usa solo la parte pendiente", "cnmc"),
     ("Sobrevaloración", "No se publica medida propia (sin cointegración)", "Banco de España: rango de indicadores con incertidumbre alta", "No se publica cifra propia", "bde_si"),
-    ("Esfuerzo del inquilino", "26,8 % de los inquilinos de mercado en sobrecarga (más del 40 %)", "Banco de España: esfuerzo medio por encima del 25 %; un tercio en sobresfuerzo", "Coherente (umbrales distintos)", "bde_nunez"),
+    ("Esfuerzo del inquilino", f"{n(c('V10-ATL-A1'), 1)} % de los inquilinos de mercado en sobrecarga (más del 40 % de la renta, 2025)", "Banco de España: esfuerzo medio por encima del 25 %; un tercio en sobresfuerzo", "Coherente (umbrales distintos)", "bde_nunez"),
 ]
 tb = "".join(f'<tr><td>{e(a_)}</td><td>{e(b_)}</td><td>{e(c_)} <a href="#r{NUM[k]}">[{NUM[k]}]</a></td><td>{e(d_)}</td></tr>' for a_, b_, c_, d_, k in inst[1:])
 lo_, ce_, hi_ = c("L3-DEF-2125", "min"), c("L3-DEF-2125"), c("L3-DEF-2125", "max")
@@ -836,8 +857,8 @@ pagina("", "Anexo técnico · Lo que mide la econometría",
        f'<div class="ex wide"><h4>Error medio al predecir el precio real fuera de la muestra (puntos porcentuales por trimestre; menor es mejor)</h4>{rm}</div>'
        + ancho("", [f"<b>Sin equilibrio estable.</b> Ninguna de las {len(FJ)} especificaciones encuentra una relación de largo plazo entre precio y fundamentos (la más cercana, p = {n(min(FJ.values()), 3)}). Sin ella, un «% de sobrevaloración» dependería del modelo elegido.",
                     f"<b>El modelo más sencillo predice mejor.</b> El modelo de equilibrio duplica el error de la inercia ({n(c('V8-OOS-c-ecm_v1-rmse'), 2)} frente a {n(c('V8-OOS-c-ar4-rmse'), 2)}); la diferencia es significativa (p = {n(c('V8-OOS-c-ecm_v1-pholm'), 3)}, corregido por comparaciones múltiples).",
-                    f"<b>Sin factor dominante.</b> En ninguna de las cinco etapas desde 1995, ni en compra ni en alquiler, coinciden tres de cuatro métodos en el factor principal (como mucho, {VMAX} de 4). En ese modelo, desde 2022 quedan en media {n(c('V8-QNA-pp-c-P5'), 1)} puntos sin atribuir (otro periodo y método que la contabilidad de la pág. 9)."]).split("</div>", 1)[1],
-       F(["repo", "docfinal", "bde_si"], "V8-OOS-c-*, V8-VOTOS-*, V8-QNA-pp-c-P5, V18-F1-R1, K1-RATIO-PROV_PRECIO_ANUAL",
+                    f"<b>Sin factor dominante.</b> En ninguna de las cinco etapas desde 1995, ni en compra ni en alquiler, coinciden tres de cuatro métodos en el factor principal (como mucho, {VMAX} de 4). En el modelo macroeconómico (SVAR con restricciones de signo), la probabilidad de que crédito y tipos sea el mayor factor desde 2022 es solo del {n(c('V8-PFSTAR-c-P5'))} %, y quedan {n(c('V8-QNA-pp-c-P5'), 1)} puntos log sin atribuir de media (mediana {n(c('V8-QNA-pp-c-P5-med'), 1)}). Es otro método que la contabilidad con la literatura y no se suma a ella."]).split("</div>", 1)[1],
+       F(["repo", "docfinal", "bde_si"], "V8-OOS-c-*, V8-VOTOS-*, V8-QNA-pp-c-P5, V8-QNA-pp-c-P5-med, V8-PFSTAR-c-P5, V18-F1-R1, K1-RATIO-PROV_PRECIO_ANUAL",
          "Validación temporal en bloques con la misma muestra para todos los modelos; contraste de Diebold-Mariano frente a la referencia y corrección de Holm. "
          f"A corto plazo, la elasticidad del precio a la renta es {n(c('V18-F1-R1'), 2)} ({n(c('V18-F1-R1', 'min'), 2)} a {n(c('V18-F1-R1', 'max'), 2)}). "
          f"Los datos llegan al tercer trimestre de 2026; las pruebas reservadas para una evaluación futura quedan cerradas, así que ningún diseño puede ya considerarse causal con estos datos."))
@@ -852,24 +873,24 @@ def embudo(pasos):
 
 fun = embudo(FUN)
 fun2 = embudo([("coeficientes de los modelos de ciclo, 1995-2026", int(c("V8-M0-coef")), ""), ("cumplen signo, significación y estabilidad", int(c("V8-M0-cumplen")), "")])
-reg = [("h", "Se da como hecho", "Lo confirman al menos dos fuentes oficiales, o es una cota con los supuestos a la vista.", f"Ej.: {mil(PROD)} viviendas terminadas al año frente a {mil(HOG_ANUAL)} hogares nuevos."),
-       ("c", "Se da como estimación con supuestos", "Depende de supuestos de la literatura o del sector, que se dicen en el pie de la página.", f"Ej.: el año de cierre de la brecha si se triplica la producción ({int(c('V19-P1-CIERRE-X3'))})."),
+reg = [("h", "Se da como hecho", "Lo confirman al menos dos fuentes oficiales, o es una cota con los supuestos a la vista.", f"Ej.: {mil(TER_2125)} viviendas terminadas al año frente a {mil(HOG_ANUAL)} hogares nuevos (medias 2021-2025)."),
+       ("c", "Se da como estimación con supuestos", "Depende de supuestos de la literatura o del sector, que se dicen en el pie de la página.", f"Ej.: la brecha que queda en 2041 si la producción se triplica de forma gradual (unas {mil(c('V19-P1-BRECHA-2041-X3-RAMPA'))})."),
        ("d", "Se descarta y se dice por qué", "No supera las pruebas o faltan datos; nunca se presenta como causa.", "Ej.: el efecto de la inmigración sobre el precio por provincia: el diseño no tiene potencia.")]
 rg = "".join(f'<div class="rgx {k}"><h3>{e(t)}</h3><p>{e(r)}</p><small>{e(x)}</small></div>' for k, t, r, x in reg)
 pagina("", "Anexo técnico · Lo que mide la econometría",
        "El informe solo da como hecho lo que confirman dos fuentes oficiales; lo demás lleva su etiqueta o se descarta con su motivo",
        f'<h4>Cuántos resultados sobreviven a las pruebas fijadas de antemano</h4>{fun}{fun2}<h4 style="margin-top:18px">Cómo entra cada cifra en el informe</h4><div class="rgs">{rg}</div>',
        F(["repo", "docfinal"], "V8-M0-coef, V8-M0-cumplen, V19-P1-CIERRE-X3",
-         "Reglas, fijadas antes de estimar: diseño y pruebas escritos antes de ver los datos; diez provincias y el último año reservados para una evaluación única; estimadores probados antes por simulación; "
+         "Reglas, fijadas antes de estimar: diseño y pruebas escritos antes de ver los datos; diez provincias y el último año se reservaron para una evaluación única, ya cerrada; estimadores probados antes por simulación; "
          "corrección por comparaciones múltiples (Holm o Benjamini-Yekutieli); réplica independiente de cada resultado; sin lenguaje causal por debajo de un efecto identificado."), "metodo-econ")
 
-conf = [(f"Se terminan {mil(PROD)} viviendas al año (2024-2025) frente a {mil(HOG_ANUAL)} hogares nuevos (2021-2025)", "Alta", "a", "Dos fuentes oficiales coinciden.", "Una revisión de la Estadística Continua de Población o de los certificados de fin de obra"),
-        (f"El crédito para vivienda es el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, frente al {n(c('V19-P7-CREDITO-PIB-PICO'))} % de 2007: no hay un auge del crédito", "Alta", "a", "Banco de España y BCE.", "Un repunte sostenido del crédito y de los préstamos con LTV alto"),
-        (f"Seis grandes áreas reciben el {n(c('V19-P5-CUOTA-POB-6AREAS'))} % del aumento de población y el {n(c('V19-P5-CUOTA-VIV-6AREAS'))} % de las viviendas nuevas", "Alta", "a", "Padrón, afiliación y Catastro.", "Un cambio en el reparto territorial de la migración"),
+conf = [(f"Se terminan {mil(TER_2125)} viviendas al año frente a {mil(HOG_ANUAL)} hogares nuevos (medias 2021-2025)", "Alta", "a", "Dos fuentes oficiales coinciden.", "Una revisión de la Estadística Continua de Población o de los certificados de fin de obra"),
+        (f"El crédito para vivienda es el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, frente al máximo del {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010: no hay un auge del crédito", "Alta", "a", "Banco de España y BCE.", "Un repunte sostenido del crédito y de los préstamos con LTV alto"),
+        (f"Las seis mayores áreas urbanas reciben el {n(c('V19-P5-CUOTA-POB-6AREAS'))} % del aumento de población 2015-2025 y el {n(c('V19-P5-CUOTA-VIV-6AREAS'))} % de las viviendas nuevas", "Alta", "a", "Padrón, afiliación y Catastro.", "Un cambio en el reparto territorial de la migración"),
         (f"Entre el {n(c('V17-D3-VARIANZA-COMUN-VALOR-TASADO'))} % y el {n(c('V17-D3-VARIANZA-COMUN-IPV-CCAA'))} % de la variación del precio es común a todo el país", "Media-alta", "m", "Descomposición con intervalo; el reparto exacto depende del método.", "Series locales más largas o con otro método"),
-        (f"En las seis grandes áreas, el planeamiento prevé {n(c('V19-P5-SIU-PENDIENTES-6AREAS'), 2)} viviendas por hogar nuevo proyectado", "Media", "m", "Planeamiento oficial (SIU), con cobertura parcial.", "Localización de los sectores y su ejecución real"),
-        (f"Solo en {int(N_BANDA['alto'])} de las {N_PROV} provincias analizadas el precio supera 1,25 veces el coste de reposición", "Media", "m", "Coste de construir calibrado, no observado.", "Precios de obra nueva por municipio y costes auditados"),
-        (f"Triplicando la producción, la brecha se cierra hacia {int(c('V19-P1-CIERRE-X3'))}", "Baja-media", "b", f"Calendario contable: en el {n(c('V19-P1-CIERRE-X3-NO-CIERRA'))} % de los supuestos no se cierra antes de 2041.", "Migración, reposición y formación de hogares distintas de las del INE"),
+        (f"El planeamiento prevé menos de una vivienda por hogar nuevo en Valencia, Alicante-Elche y Barcelona, y una en Madrid ({n(SIU['MADRID'], 2)})", "Media", "m", "Planeamiento oficial (SIU), con cobertura parcial.", "Localización de los sectores y su ejecución real"),
+        (f"Solo en {int(N_BANDA['alto'])} de {N_PROV} provincias el precio de la vivienda reciente supera 1,25 veces el coste de reposición", "Media", "m", "Coste de construir calibrado, no observado.", "Precios de obra nueva por municipio y costes auditados"),
+        (f"Ni triplicando la producción de forma gradual se cierra la brecha antes de 2041 (quedan unas {mil(c('V19-P1-BRECHA-2041-X3-RAMPA'))})", "Baja-media", "b", f"Calendario contable: no se cierra en el {n(c('V19-P1-CIERRE-X3-RAMPA-NO-CIERRA'))} % de los supuestos.", "Migración, reposición y formación de hogares distintas de las del INE"),
         (f"Efecto de construir o de cada medida en España: {CUENTA['IDENTIFICADO']} de {len(DIS)} diseños lo identifican", "No medido", "n", "Ningún diseño supera las pruebas.", "Un diseño con variación exógena, planificado antes de ver los datos")]
 BOL = {"a": 4, "m": 3, "b": 1, "n": 0}
 BOLM = {"Media": 2}
@@ -882,14 +903,14 @@ pagina("", "Confianza y límites",
        f'<table class="stack conf"><thead><tr><th>Afirmación</th><th>Confianza</th><th>Base</th><th>Qué la cambiaría</th></tr></thead><tbody>{tb}</tbody></table>',
        F(["repo", "docfinal"], "V17-D3-PROD-ACTUAL, V19-P8-HOGARES-CAMBIO-2021-2026, V17-B5-CREDITO-PIB, V19-P7-CREDITO-PIB-PICO, V19-P5-CUOTA-*, V17-D3-VARIANZA-COMUN-*, V19-P5-SIU-PENDIENTES-6AREAS, V19-P1-Q-*, V19-P1-CIERRE-X3*",
          "Alta: dos fuentes oficiales coinciden. Media: estimación robusta con supuestos explícitos. Baja: calendario contable sensible a los supuestos. No medido: ningún diseño supera las pruebas. "
-         "Diez provincias están reservadas para una validación posterior y no entran en las cuentas provinciales ni de áreas ."),
+         "Todas las provincias entran en las cuentas provinciales y de áreas."),
        "confianza")
 
 SIN = "".join(f'<li><span class="svn">{k}</span><span class="sv">{e(v)}<small>{e(lb)}</small></span><div><a href="#{a_}"><b>{e(t)}.</b></a> {e(x)}</div></li>' for k, a_, t, v, lb, x in IDX)
 pagina("", "Síntesis",
-       "En síntesis: España tiene un problema de cantidades y de lugar, no una burbuja; la respuesta depende del mercado y tardará más de una década",
+       "En síntesis: España tiene un problema de cantidades y de lugar, no una burbuja de crédito; la respuesta depende del mercado y tardará más de una década",
        f'<ol class="sint">{SIN}</ol>'
-       '<div class="rgs" style="margin-top:10px">'
+       '<div class="rgs rgsm" style="margin-top:8px">'
        '<div class="rgx"><h3>Qué se desprende de los datos</h3><p>Donde el precio cubre el coste de reposición, el cuello de botella es producir: suelo urbanizado, licencias y densidad. Donde no lo cubre, la promoción libre no sale, y quedan el parque existente y la vivienda protegida.</p></div>'
        '<div class="rgx c"><h3>Qué decide el plazo</h3><p>El año de cierre depende sobre todo del saldo migratorio, de cuánto pueda construir el sector y del suelo con transporte hacia el empleo; ninguna medida aislada lo mueve tanto.</p></div>'
        '<div class="rgx d"><h3>Qué falta saber</h3><p>No hay datos públicos para medir en España el efecto de topes, ayudas o recargos a las vacías. Publicar quién paga recargos, quién recibe ayudas y quién accede a vivienda protegida permitiría evaluarlos.</p></div></div>',
@@ -902,7 +923,7 @@ for gtit, items in REFS:
 mitad = 3
 pagina("", "Fuentes", "Fuentes numeradas, ordenadas por autoridad",
        f'<div class="refs">{"".join(grupos[:mitad])}</div>',
-       "Cada número entre corchetes de los pies de página enlaza aquí. Las referencias académicas tienen el DOI comprobado en Crossref y el cuartil de Scimago (en su caso, SJR 2025 como aproximación rotulada).", "fuentes")
+       "Cada número entre corchetes enlaza aquí. Referencias académicas: DOI comprobado en Crossref (salvo las marcadas) y cuartil de Scimago (o SJR 2025 rotulado).", "fuentes")
 pagina("", "Fuentes", "Fuentes (continuación)",
        f'<div class="refs">{"".join(grupos[mitad:])}</div>',
        "Autor: Borja Romero, economista (firma individual, independiente). Versión preliminar del 6 de diciembre de 2026.",
@@ -959,7 +980,7 @@ main{padding:28px max(3vw,10px) 64px}
 .fb{display:flex;align-items:center;gap:10px;height:30px}.fb i{display:block;height:100%;flex:none}.fb b{font-size:20px;font-weight:600;color:var(--nv)}
 .fb .f0{background:var(--g2)}.fb .f1{background:#3E6A9E}.fb .f2{background:var(--cyan)}.fb .f3{background:var(--nv)}.fsep{height:10px}
 .rgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}.rgx{border-top:3px solid var(--nv);padding:10px 2px 0}
-.rgx.c{border-color:var(--cyan)}.rgx.d{border-color:#C8553D}.rgx h3{margin:0 0 6px;font-size:16px;color:var(--nv)}.rgx p{margin:0 0 8px;font-size:14px}.rgx small{font-size:13px;color:var(--mut)}
+.rgsm .rgx p{font-size:13px;margin:0}.rgsm .rgx h3{font-size:15px;margin-bottom:4px}.rgx.c{border-color:var(--cyan)}.rgx.d{border-color:#C8553D}.rgx h3{margin:0 0 6px;font-size:16px;color:var(--nv)}.rgx p{margin:0 0 8px;font-size:14px}.rgx small{font-size:13px;color:var(--mut)}
 .sem{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;font-size:12.5px;white-space:nowrap;color:#fff}
 .sem.a{background:#2E7D4F}.sem.m{background:#B7791F}.sem.b{background:#C8553D}.sem.n{background:var(--g1)}
 table.conf td:first-child{font-weight:600;color:var(--nv)}
@@ -995,7 +1016,7 @@ table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:t
 .emb b{display:block;font-size:46px;font-weight:600;line-height:1;color:var(--nv)}.emb>div:last-child b{color:var(--cyan)}.emb span{font-size:14px;line-height:1.3;color:var(--ink)}
 .emb .ar{flex:0 0 28px;width:28px!important;min-width:0!important;max-width:28px!important;text-align:center;font-size:28px;color:var(--g2);align-self:center}
 .hbs{display:block;white-space:nowrap;margin-bottom:3px}.hbs i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:3px;background:var(--g3)}.hbs i.on{background:var(--nv)}table.conf td:nth-child(2){min-width:7.5em;font-size:12.5px}
-.sint{margin:0;padding:0;list-style:none;display:grid;gap:0;font-size:13.5px;line-height:1.35;flex:1 1 auto;align-content:space-between}.sint li{display:grid;grid-template-columns:1.6em 15em minmax(0,1fr);gap:16px;align-items:start;border-bottom:1px solid var(--ln);padding:4px 0}.svn{font-weight:600;color:var(--cyan);font-size:16px}.sint .sv{font-weight:600;color:var(--nv);font-size:22px;line-height:1;white-space:nowrap}.sint a{color:var(--nv);text-decoration:none}.sint .sv small{display:block;font-size:12px;font-weight:400;color:var(--mut);white-space:normal;line-height:1.3;margin-top:4px}.emb .ar{display:none!important}.emb>div{border-left:3px solid var(--ln);padding-left:12px}.emb>div:first-child{border-left-color:var(--nv)}
+.sint{margin:0;padding:0;list-style:none;display:grid;gap:0;font-size:12.5px;line-height:1.25;flex:1 1 auto;align-content:space-between}.sint li{display:grid;grid-template-columns:1.6em 15em minmax(0,1fr);gap:16px;align-items:start;border-bottom:1px solid var(--ln);padding:3px 0}.svn{font-weight:600;color:var(--cyan);font-size:16px}.sint .sv{font-weight:600;color:var(--nv);font-size:19px;line-height:1;white-space:nowrap}.sint a{color:var(--nv);text-decoration:none}.sint .sv small{display:block;font-size:12px;font-weight:400;color:var(--mut);white-space:normal;line-height:1.3;margin-top:4px}.emb .ar{display:none!important}.emb>div{border-left:3px solid var(--ln);padding-left:12px}.emb>div:first-child{border-left-color:var(--nv)}
 .ne{margin-top:14px}.ne h4{margin:0 0 8px}.neg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 22px}.neg div{font-size:13px;line-height:1.35;border-left:3px solid var(--g2);padding-left:8px}
 .neg b{display:block;font-weight:600;color:var(--nv)}.neg span{color:var(--mut)}
 @media(max-width:900px){.kt,.neg{grid-template-columns:minmax(0,1fr)}}
@@ -1211,7 +1232,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 .maps2{grid-template-columns:1fr 1fr!important}.maps3{grid-template-columns:1fr 1fr 1fr!important}.row3{grid-template-columns:repeat(3,minmax(0,1fr))!important}.lps{grid-template-columns:repeat(3,minmax(0,1fr))!important}.glos{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important}.c2r{grid-template-columns:11em minmax(0,1fr) 6.4em!important}.c2r b{white-space:nowrap}.cap2 h4{margin:0 0 4px}.cap2{font-size:11px;gap:1px}.pcm{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important}.pg>.pf{margin-top:auto}.pg>.ex.wide{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
 .ex.wide>.fig{flex:1 1 auto;min-height:220px!important}.ex.wide>.cols{flex:1 1 auto;height:auto!important;min-height:220px}
 .ex.wide>.s100{height:auto;flex:1 1 auto;max-height:290px}.ex.wide>.bigb{height:auto;flex:0 0 120px}.ex.wide .bars{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-around}
-.ep td,.ep th{padding-top:19px!important;padding-bottom:19px!important}.ep{font-size:16px}.kt{margin-bottom:6px}.mapa svg{max-height:90mm!important}.cols{height:290px!important}table.med{font-size:13.5px}table.med td{padding-top:10px!important;padding-bottom:10px!important}.pg .note{font-size:11px;line-height:1.35}.kfig{grid-template-columns:repeat(4,minmax(0,1fr))!important}.dmr{grid-template-columns:13em minmax(0,1fr) 7em!important}.fu{grid-template-columns:minmax(0,22em) minmax(0,1fr)!important}.rgs{grid-template-columns:repeat(3,minmax(0,1fr))!important}.kt{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}.neg{grid-template-columns:repeat(3,minmax(0,1fr))!important}.neg div{font-size:10.5px}.kt p{font-size:13.5px}.c2t i{height:5px}.c2l{font-size:11px}.pcm .pcmap svg{max-height:132mm!important}table.inst{font-size:14px}table.inst td{padding-top:11px!important;padding-bottom:11px!important}table.fr td{padding-top:8px!important;padding-bottom:8px!important}table.conf{font-size:13.5px}table.conf td{padding-top:11px!important;padding-bottom:11px!important}}
+.ep td,.ep th{padding-top:14px!important;padding-bottom:14px!important}.ep{font-size:15.5px}.kt{margin-bottom:6px}.mapa svg{max-height:90mm!important}.cols{height:290px!important}table.med{font-size:13.5px}table.med td{padding-top:10px!important;padding-bottom:10px!important}.pg .note{font-size:11px;line-height:1.35}.kfig{grid-template-columns:repeat(4,minmax(0,1fr))!important}.dmr{grid-template-columns:13em minmax(0,1fr) 7em!important}.fu{grid-template-columns:minmax(0,22em) minmax(0,1fr)!important}.rgs{grid-template-columns:repeat(3,minmax(0,1fr))!important}.kt{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}.neg{grid-template-columns:repeat(3,minmax(0,1fr))!important}.neg div{font-size:10.5px}.kt p{font-size:13.5px}.c2t i{height:5px}.c2l{font-size:11px}.pcm .pcmap svg{max-height:132mm!important}table.inst{font-size:14px}table.inst td{padding-top:8px!important;padding-bottom:8px!important}table.fr td{padding-top:8px!important;padding-bottom:8px!important}table.conf{font-size:13.5px}table.conf td{padding-top:8px!important;padding-bottom:8px!important}}
 """
 
 JS = """<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>"""
@@ -1254,22 +1275,22 @@ def movil() -> str:
          "INE; MIVAU; Atlas de las Áreas Urbanas"),
         ("Lo que cuesta entrar", "Tener 30 años en 2026",
          f'<div class="mk3"><div><b>{n(c("V10-ATL-A11"), 1)} %</b><span>de 30 a 34 años vive con sus padres ({n(c("V10-ATL-A10"), 1)} % en 2018)</span></div>'
-         f'<div><b>{n(c("V10-ATL-D1"))} %</b><span>de la renta de una persona para alquilar 80 m² (provincia mediana)</span></div>'
+         f'<div><b>{n(c("V10-ATL-A1"), 1)} %</b><span>de los inquilinos a precio de mercado gasta más del 40 % de su renta en vivienda (2025)</span></div>'
          f'<div><b>{n(c("V10-ATL-A1"), 1)} %</b><span>de los inquilinos de mercado dedica más del 40 % de su renta</span></div></div>'
          '<p>Para quien ya tiene vivienda el problema apenas se nota. El problema es entrar.</p>', "INE, ECV; MIVAU; Banco de España"),
         ("Por qué", "Se forman tres hogares por cada vivienda que se termina",
-         barra("Hogares nuevos al año", HOG_ANUAL, HOG_ANUAL, "c1", mil(HOG_ANUAL)) + barra("Viviendas terminadas al año", PROD, HOG_ANUAL, "c3", mil(PROD))
+         barra("Hogares nuevos al año", HOG_ANUAL, HOG_ANUAL, "c1", mil(HOG_ANUAL)) + barra("Viviendas terminadas al año", TER_2125, HOG_ANUAL, "c3", mil(TER_2125))
          + barra("Terminadas al año en 2005-2007", BOOM, BOOM, "c2", mil(BOOM))
          + '<p>Toda la población nueva viene de la migración, y el envejecimiento añade hogares más pequeños. Es contabilidad: ningún grupo explica por sí solo la subida.</p>',
          "INE, Estadística Continua de Población; MIVAU, fin de obra"),
-        ("Dónde", "Seis áreas urbanas se llevan la mayor parte de la demanda",
+        ("Dónde", "Las seis mayores áreas urbanas reciben la mitad de la población nueva",
          barra("Población nueva", c("V19-P5-CUOTA-POB-6AREAS"), 100, "c1", f'{n(c("V19-P5-CUOTA-POB-6AREAS"))} %')
          + barra("Viviendas nuevas", c("V19-P5-CUOTA-VIV-6AREAS"), 100, "c3", f'{n(c("V19-P5-CUOTA-VIV-6AREAS"))} %')
          + barra("Solares disponibles", c("V19-P5-CUOTA-SOLARES-6AREAS"), 100, "c3", f'{n(c("V19-P5-CUOTA-SOLARES-6AREAS"))} %')
-         + '<p>Madrid, Barcelona, Sevilla, Málaga, Valencia y Alicante-Elche. El suelo no se ha agotado en España, pero escasea en los polos de empleo y tarda de 10 a 15 años en convertirse en viviendas.</p>',
+         + f'<p>{SEIS_TXT}. El suelo no se ha agotado en España, pero escasea en los polos de empleo y tarda de 10 a 15 años en convertirse en viviendas.</p>',
          "MIVAU, Atlas de las Áreas Urbanas y SIU; INE; Catastro"),
         ("Lo que no es", "Los culpables únicos no resisten los datos",
-         f'<ul class="mm"><li><b>Burbuja como la de 2007:</b> el crédito está en el {n(c("V17-B5-CREDITO-PIB"))} % del PIB (máximo: {n(c("V19-P7-CREDITO-PIB-PICO"))} %).</li>'
+         f'<ul class="mm"><li><b>Burbuja como la de 2007:</b> el crédito está en el {n(c("V17-B5-CREDITO-PIB"))} % del PIB (máximo: {n(c("V19-P7-CREDITO-PIB-PICO"))} % en 2010).</li>'
          f'<li><b>La inmigración:</b> mueve la población y los hogares, pero culpar a un grupo no tiene base.</li>'
          f'<li><b>Los pisos turísticos:</b> su aumento equivale al {n(c("V17-AUD-DP-TUR-NAC-AUMENTO-2020-2024"), 1)} % del alquiler; pesan en barrios, no en el país.</li>'
          f'<li><b>Los fondos:</b> los titulares de más de diez viviendas tienen el {n(c("V17-AUD-OT-CAT-GT-PARQUE-2026"), 1)} % del parque; en Barcelona, mucho más.</li></ul>',
@@ -1281,8 +1302,8 @@ def movil() -> str:
          "MIVAU, valor tasado; Glaeser y Gyourko (2018)"),
         ("Hasta cuándo", "Sin casi triplicar la producción, la brecha sigue abierta en 2041",
          f'<div class="mk3"><div><b>{mill(c("V19-P1-BRECHA-2041-RITMO-ACTUAL"), 1)} M</b><span>viviendas sin cubrir en 2041 al ritmo actual</span></div>'
-         f'<div><b>{int(c("V19-P1-CIERRE-X3"))}</b><span>año de cierre si la producción se triplica desde 2026</span></div>'
-         f'<div><b>{n(c("V19-P1-CIERRE-X3-NO-CIERRA"))} %</b><span>de los escenarios en los que ni el triple cierra antes de 2041</span></div></div>'
+         f'<div><b>{mil(c("V19-P1-BRECHA-2041-X3-RAMPA"))}</b><span>viviendas sin cubrir en 2041 si la producción se triplica de forma gradual (escenario central)</span></div>'
+         f'<div><b>{int(c("V19-P1-CIERRE-X3"))}</b><span>año de cierre solo si la producción se triplica ya desde 2026</span></div></div>'
          '<p><a href="index.html">Leer el informe completo, con cada cifra, su fuente y su enlace</a></p>', "INE, Proyección de Hogares; MIVAU"),
     ]
     sec = "".join(f'<section class="sc"><span class="n">{i + 1}/{len(pant)} · {e(k)}</span><h2>{e(t)}</h2>{b}<footer>Fuentes: {e(f_)}.</footer></section>'
@@ -1306,8 +1327,8 @@ p{margin:18px 0 0}.mm{padding-left:18px;margin:0}.mm li{margin-bottom:12px}a{col
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     kp = [(f"{n(c('V19-P7-HOGARES-POR-VIVIENDA-2021-2025'), 1)}", "hogares nuevos por cada vivienda terminada (2021-2025)"),
-          (f"{n(c('V19-P5-CUOTA-POB-6AREAS'))} %", "de la población nueva, en seis áreas urbanas"),
-          (f"{n(c('V17-B5-CREDITO-PIB'))} %", f"del PIB en crédito para vivienda (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} %)"),
+          (f"{n(c('V19-P5-CUOTA-POB-6AREAS'))} %", "de la población nueva 2015-2025, en las seis mayores áreas urbanas"),
+          (f"{n(c('V17-B5-CREDITO-PIB'))} %", f"del PIB en crédito para vivienda (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010)"),
           (f"×{n(c('V19-P1-PROD-CIERRE-2041') / PROD, 1)}", "la producción actual, para cerrar la brecha en 2041")]
     kpis = "".join(f"<div><b>{e(v)}</b><span>{e(t)}</span></div>" for v, t in kp)
     anclas = {m.group(1): i + 2 for i, pg in enumerate(P) for m in [re.search(r'<section class="pg" id="([^"]+)"', pg)] if m}
@@ -1339,6 +1360,8 @@ def main() -> int:
             traza.append(f'{i + 2},"{html.unescape(re.sub("<[^>]+>", "", t_.group(1))).replace(chr(34), chr(39))}","{html.unescape(m.group(1))}"')
     (OUT / "trazabilidad.csv").write_text("\n".join(traza) + "\n", encoding="utf-8")
     (OUT / "movil.html").write_text(movil(), encoding="utf-8")
+    import conciliacion   # K33: tabla de conciliación de magnitudes (la comprueba make check)
+    conciliacion.escribir()
     print(f"informe ejecutivo: {len(P)} páginas -> {(OUT / 'index.html').relative_to(RAIZ)}")
     return 0
 

@@ -627,6 +627,27 @@ def hechos_p6(r6: dict) -> None:
     hecho("P6-PROV-Q-BAJO-075-OBRA-NUEVA", f"Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años ({ANIO_PRECIO}) por debajo de 0,75 veces el coste mínimo con suelo",
           int((t.q_central_obra_nueva < BANDA_BAJA).sum()), None, None, "provincias", str(ANIO_PRECIO), f"{n} provincias analizadas con dato", fu_q,
           "juicio experto (calibración)", "sin rango", "p6", "robustez de P1-PROV-Q-BAJO-075")
+    # K33 (2026-12-06, orden del autor): el precio de la vivienda de hasta 5 años pasa a ser la medida principal del cociente precio/coste
+    # (compara obra reciente con coste de obra nueva); el valor tasado medio queda como sensibilidad. Reparto del atraso por banda.
+    con = t[t.q_central_obra_nueva.notna() & (t.atraso_central > 0)]
+    tot = t.loc[t.atraso_central > 0, "atraso_central"].sum()
+    bq = pd.cut(con.q_central_obra_nueva, [0, BANDA_BAJA, UMBRAL_GG, 99], labels=["BAJO", "MEDIO", "ALTO"])
+    cuota = 100 * con.groupby(bq, observed=False).atraso_central.sum() / con.atraso_central.sum()
+    for k_, txt in (("ALTO", "por encima de 1,25"), ("MEDIO", "entre 0,75 y 1,25"), ("BAJO", "por debajo de 0,75")):
+        hecho(f"P6-ATRASO-CUOTA-Q-{k_}-OBRA-NUEVA", f"Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años {txt} veces el coste mínimo",
+              cuota[k_], None, None, "%", str(ANIO_PRECIO), f"{n} provincias con dato", fu_q + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "sin rango", "p6",
+              ", ".join(con.loc[bq == k_].sort_values("atraso_central", ascending=False).provincia.head(6)))
+    hecho("P6-PROV-Q-MEDIO-OBRA-NUEVA", f"Provincias con el valor tasado de la vivienda de hasta 5 años ({ANIO_PRECIO}) entre 0,75 y 1,25 veces el coste mínimo con suelo",
+          int(((t.q_central_obra_nueva >= BANDA_BAJA) & (t.q_central_obra_nueva <= UMBRAL_GG)).sum()), None, None, "provincias", str(ANIO_PRECIO), f"{n} provincias con dato", fu_q,
+          "juicio experto (calibración)", "sin rango", "p6", "")
+    hecho("P6-PROV-Q-N-OBRA-NUEVA", f"Provincias con valor tasado de la vivienda de hasta 5 años publicado ({ANIO_PRECIO})", n, None, None, "provincias", str(ANIO_PRECIO), "52 provincias",
+          fu_q[:1], "hecho", "sin rango", "p6", "sin dato: " + ", ".join(t.loc[t.q_central_obra_nueva.isna()].provincia))
+    hecho("P6-ATRASO-CUOTA-SIN-DATO-OBRA-NUEVA", "Parte del atraso total en provincias sin valor tasado de la vivienda de hasta 5 años", 100 * t.loc[t.q_central_obra_nueva.isna(), "atraso_central"].sum() / tot,
+          None, None, "%", str(ANIO_PRECIO), "52 provincias", fu_q[:1] + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "sin rango", "p6", "")
+    bajo_vt = t[(t.q_central < BANDA_BAJA) & (t.atraso_central > 0)]
+    hecho("P1-ATRASO-CUOTA-Q-BAJO-VALENCIA", "Parte del atraso de las provincias con valor tasado medio por debajo de 0,75 veces el coste que corresponde a Valencia (cociente 0,75 o muy cerca)",
+          100 * bajo_vt.loc[bajo_vt.cod_prov == "46", "atraso_central"].sum() / bajo_vt.atraso_central.sum(), None, None, "%", str(ANIO_PRECIO), "provincias con valor tasado por debajo de 0,75",
+          fu_q + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "sin rango", "p1", "")
 
 
 def informe_p6(r6: dict) -> list[str]:

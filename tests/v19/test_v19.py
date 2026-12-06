@@ -77,9 +77,10 @@ def test_en_cifras_clave():
 
 
 def test_apertura_madrid_registrada():
-    """V19.2: la apertura de Madrid consta en docs/v19/aperturas_v6.json y en el registro versionado de accesos."""
-    assert holdout.provincias_abiertas_v6() == ["28"]
-    assert "apertura v6 provincia 28" in (RAIZ / "docs" / "v2" / "holdout_accesos.md").read_text(encoding="utf-8")
+    """V19.2 (Madrid) y K33 (las otras diez, 2026-12-06): cada apertura consta en docs/v19/aperturas_v6.json y en el registro versionado."""
+    assert holdout.provincias_abiertas_v6() == sorted(holdout.provincias_selladas_v6())
+    reg = (RAIZ / "docs" / "v2" / "holdout_accesos.md").read_text(encoding="utf-8")
+    assert all(f"apertura v6 provincia {p}" in reg for p in holdout.provincias_abiertas_v6())
 
 
 def test_areas_sin_municipios_sellados():
@@ -110,4 +111,6 @@ def test_capacidad_siu_rango():
     assert s["min"] < s["valor"] < s["max"]
     b = h["V19-P5-SIU-AREAS-BAJO-1"]
     assert b["min"] <= b["valor"] <= b["max"]
-    assert sum(k.startswith("V19-P5-") for k in h) == 12
+    assert sum(k.startswith("V19-P5-") and not k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 10
+    # K33: una cifra por cada una de las diez mayores áreas, además del total y del agregado de las seis
+    assert sum(k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 12

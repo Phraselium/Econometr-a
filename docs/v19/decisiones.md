@@ -256,3 +256,26 @@ y docs/v2/holdout_accesos.md (src/holdout.py: apertura_corte, registrar_apertura
 - Revisor con el criterio del autor (pirámide, MECE, respuesta primero, una idea por página, sin metadatos internos): 6,5/10. Aplicados sus hallazgos y los comentarios del PDF del autor: eje y valores en la página de producción, barra 100 % de hogares, candidatos para el «resto» de la subida (SVAR, C4, sin lenguaje causal), mapa de tramos con tarjetas, embudo en el anexo econométrico, bolas de confianza, página de síntesis antes de las fuentes, relleno de huecos en impresión.
 - Pendiente: orden del debate por menciones en prensa (GDELT, recuento desde el PC del autor).
 - Ronda 2 (revisor: 7,0/10). Aplicado: periodos explícitos en las cifras de producción (media 2024-2025) y hogares (2021-2025); «puntos logarítmicos» en lugar de «pp» para variaciones de log; sin etiquetas de capa ni «proyecto» en el texto; «excluida de este análisis» en los mapas; lenguaje no causal en medidas y debate; págs. de empleo europeo y precio/coste rehechas; síntesis con cifras; URL completas en fuentes. El recuento de prensa por GDELT falló (límite de la API por IP y ventana de unos 3 meses): pendiente de decisión del autor.
+
+## K33 (2026-12-06) · Revisión de coherencia del informe ejecutivo y conciliación de magnitudes
+Orden del autor: corregir diez incoherencias sin cambiar la tesis ni rehacer el análisis; conciliar cada magnitud en una cifra de referencia (periodo, unidad e identificador) con comprobación automática; ser lo más honesto y científico posible: si una cifra conciliada contradice un mensaje, cambia el mensaje, no la cifra. Sin fe de erratas, porque el informe no se ha compartido todavía.
+- Apertura de las diez provincias v6 restantes (07, 22, 26, 30, 31, 33, 35, 38, 44, 50) para todas las cifras descriptivas (docs/v19/aperturas_v6.json y docs/v2/holdout_accesos.md). La validación sellada v6 queda gastada en todas.
+- Reglas de elección fijadas antes de ver el resultado:
+  - Precio real por ciclos: deflactor del PIB y ventanas de la contabilidad de V18 (1995T1-2007T4, 2008T1-2013T4, 2014T1-2019T4, 2022T3-2026T2), en %, 100×(e^Δ−1). Es la misma serie del gráfico del precio. Con el IPC y las ventanas de V8 (+112 % y −36 %) se declara como sensibilidad.
+  - Precio sobre coste: medida principal el precio de la vivienda de hasta 5 años (compite con la obra nueva); el valor tasado de todo el parque es la sensibilidad.
+  - Seis mayores áreas urbanas: regla previa (las seis con más población) con todas las provincias. Entra Asturias central y sale Alicante-Elche (con Alicante: 55 %).
+  - Escenario central: el triple gradual. El triple desde 2026 es la cota optimista.
+  - Hogares: ECP revisada (K29) como referencia. La descomposición de Shapley usa la edición anterior y lo dice.
+  - Esfuerzo del inquilino: sobrecarga oficial por hogar (26,8 %, ECV 2025), no el alquiler nuevo sobre la renta de una persona.
+- Cambios de mensaje que impone la conciliación:
+  - población nueva en las seis áreas, 69 % → 52 %;
+  - provincias por encima del coste, 4 de 40 → 6 de 45;
+  - reparto del déficit, 35/23/42 → 36/45/19;
+  - el pico del crédito, 62 % en 2010 (no en 2007);
+  - el suelo escasea en Madrid, Barcelona, Valencia y Alicante, no en todas las áreas.
+- src/v19/conciliacion.py: 33 magnitudes. Escribe output/v19/informe_ejecutivo/conciliacion.{csv,md} y falla en `make check` si el informe imprime otra cifra, una variante antigua o si la tabla está caducada.
+- Pendiente, no reproducible desde el repositorio:
+  - tipos con ventana desde 2021T4;
+  - DOI de De la Roca y Puga (Crossref bloqueado desde la nube);
+  - afiliados hasta 2025;
+  - mapas provinciales de población (2015-2024) y de terminadas por habitante (2015-2023), por el último dato de la base.

@@ -66,6 +66,7 @@ check:
 	$(PY) src/v17/check_v17.py
 	$(PY) src/v18/check_v18.py
 	$(PY) src/documento_final/check_final.py
+	$(PY) src/v19/conciliacion.py
 	@$(PY) src/v12/git_limpio.py comparar $${TMPDIR:-/tmp}/econometra_check_git.txt
 	@rm -f /tmp/econometra_make_check.lock
 

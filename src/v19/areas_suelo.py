@@ -22,6 +22,8 @@ V19-P5-* a output/v19/hechos.json y una sección a output/v19/informe.md. Sin re
 from __future__ import annotations
 
 import json
+import re
+import unicodedata
 import sys
 from pathlib import Path
 
@@ -270,6 +272,12 @@ def main() -> int:
                 DENSIDAD["alta"] * g6.viviendas_pendientes.sum() / g6.hog_nuevos_2026_2040.sum(), "cociente", "SIU 2026; 2026-2040",
                 f"{len(g6)} de las seis mayores áreas: {', '.join(g6.index)}", fu_s, "juicio experto (calibración)", "rango", "p5",
                 nota + f"; min: solo se ejecuta el {100 * DENSIDAD['baja']:.0f} % de lo previsto; max: densidad un {100 * (DENSIDAD['alta'] - 1):.0f} % mayor; sin el atraso acumulado")
+        # K33: cociente de cada una de las seis áreas (el agregado esconde que Sevilla y Málaga tienen suelo de sobra y las demás no)
+        for nom_, r_ in g.head(10).iterrows():
+            U.hecho("P5-SIU-PENDIENTES-" + re.sub(r"[^A-Z]", "", unicodedata.normalize("NFKD", nom_.replace("Área de ", "")).encode("ascii", "ignore").decode().upper()),
+                    f"Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, {nom_}",
+                    r_.viviendas_pendientes / r_.hog_nuevos_2026_2040, None, None, "cociente", "SIU 2026; 2026-2040", nom_, fu_s, "juicio experto (calibración)", "sin rango", "p5",
+                    "sin el atraso acumulado")
         U.hecho("P5-SIU-AREAS-BAJO-1", "Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-2040",
                 int((g.siu_pendientes_sobre_hogares < 1).sum()), int((g.siu_pendientes_sobre_hogares * DENSIDAD["alta"] < 1).sum()),
                 int((g.siu_pendientes_sobre_hogares * DENSIDAD["baja"] < 1).sum()), "áreas", "SIU 2026; 2026-2040", f"{len(g)} grandes áreas con cobertura del SIU de al menos el 80 %",

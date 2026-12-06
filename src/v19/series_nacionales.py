@@ -93,6 +93,8 @@ def main() -> int:
     U.hecho("P7-HOGARES-POR-VIVIENDA-2021-2025", "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)", hog / ter, None, None,
             "hogares por vivienda", "2021-2025", "España", ["INE, Encuesta Continua de Población (hogares, tabla 60131)", "MIVAU, certificados de fin de obra"],
             "hecho", "sin rango", "p7", f"hogares {hog:,.0f}; terminadas {ter:,.0f}; sin reposición ni vivienda secundaria".replace(",", "."))
+    U.hecho("P7-TERMINADAS-MEDIA-2021-2025", "Viviendas terminadas, media anual 2021-2025 (misma ventana que los hogares nuevos)", ter / 5, None, None, "viviendas/año", "2021-2025",
+            "España", ["MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)"], "hecho", "sin rango", "p7", "K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026")
     cp = w.credito_pib.dropna()
     U.hecho("P7-CREDITO-PIB-PICO", f"Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo ({cp.idxmax()})", cp.max(), None, None,
             "% del PIB", cp.idxmax(), "España", ["BCE, BSI (saldo de crédito a hogares para vivienda)", "INE, CNT (PIB nominal)"], "hecho", "sin rango", "p7",

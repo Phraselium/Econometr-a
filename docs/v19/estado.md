@@ -41,3 +41,4 @@
 - V19.0: ninguno. V19.1: 14 subagentes críticos (uno por perspectiva, solo escritura en docs/v19/critica/; sin recuento de tokens disponible en la sesión).
 
 - 2026-12-06 · K32 quinquies: ronda 1 del bucle de revisión aplicada (26 págs + portada). Siguiente: ronda 2 y página del debate con el recuento de prensa.
+- 2026-12-06 · K33: revisión de coherencia en diez puntos del autor, apertura de las diez provincias v6 restantes, conciliación de 33 magnitudes con comprobación en `make check` (src/v19/conciliacion.py). Sin ERRATA (nada compartido aún). Siguiente: recuento de prensa (GDELT, 3 meses) y ronda 3 de revisión.

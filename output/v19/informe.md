@@ -41,13 +41,18 @@ Producción anual constante que cierra la brecha central: a 1-1-2031, 427.571; a
 | Barcelona | 132.749 | 9.665 | 113.931 | después de 2041 | después de 2041 | 2.693 | 1,34 | por encima del coste (1,25-2) |
 | Valencia/València | 85.623 | 3.772 | 70.667 | después de 2041 | después de 2041 | 1.504 | 0,75 | claramente por debajo del coste (< 0,75) |
 | Alicante/Alacant | 68.166 | 4.815 | 71.262 | después de 2041 | después de 2041 | 1.596 | 0,79 | en torno al coste (0,75-1,25) |
+| Murcia | 46.842 | 2.412 | 50.373 | después de 2041 | después de 2041 | 1.107 | 0,55 | claramente por debajo del coste (< 0,75) |
 | Málaga | 38.388 | 5.878 | 53.082 | después de 2041 | 2038 | 2.423 | 1,20 | en torno al coste (0,75-1,25) |
 | Tarragona | 33.278 | 1.038 | 31.390 | después de 2041 | después de 2041 | 1.490 | 0,74 | claramente por debajo del coste (< 0,75) |
 | Sevilla | 31.267 | 4.829 | 24.570 | después de 2041 | 2032 | 1.562 | 0,78 | en torno al coste (0,75-1,25) |
+| Palmas, Las | 27.257 | 1.545 | 25.902 | después de 2041 | después de 2041 | 1.858 | 0,92 | en torno al coste (0,75-1,25) |
+| Balears, Illes | 26.460 | 2.923 | 32.325 | después de 2041 | después de 2041 | 3.167 | 1,57 | por encima del coste (1,25-2) |
 | Granada | 25.352 | 1.597 | 21.825 | después de 2041 | después de 2041 | 1.335 | 0,66 | claramente por debajo del coste (< 0,75) |
 | Cádiz | 25.168 | 2.125 | 21.331 | después de 2041 | después de 2041 | 1.639 | 0,82 | en torno al coste (0,75-1,25) |
 | Almería | 24.977 | 1.114 | 25.049 | después de 2041 | después de 2041 | 1.244 | 0,62 | claramente por debajo del coste (< 0,75) |
+| Santa Cruz de Tenerife | 24.017 | 1.243 | 23.390 | después de 2041 | después de 2041 | 1.806 | 0,90 | en torno al coste (0,75-1,25) |
 | Toledo | 23.147 | 1.406 | 19.549 | después de 2041 | después de 2041 | 974 | 0,48 | claramente por debajo del coste (< 0,75) |
+| Zaragoza | 22.908 | 1.828 | 15.946 | después de 2041 | después de 2041 | 1.530 | 0,76 | en torno al coste (0,75-1,25) |
 | Castellón/Castelló | 22.854 | 703 | 19.985 | después de 2041 | después de 2041 | 1.169 | 0,58 | claramente por debajo del coste (< 0,75) |
 | Girona | 22.807 | 1.482 | 24.716 | después de 2041 | después de 2041 | 1.837 | 0,91 | en torno al coste (0,75-1,25) |
 | Coruña, A | 22.140 | 1.233 | 13.624 | después de 2041 | después de 2041 | 1.420 | 0,71 | claramente por debajo del coste (< 0,75) |
@@ -56,7 +61,9 @@ Producción anual constante que cierra la brecha central: a 1-1-2031, 427.571; a
 | Córdoba | 11.348 | 1.140 | 7.059 | después de 2041 | 2036 | 1.135 | 0,56 | claramente por debajo del coste (< 0,75) |
 | Lleida | 11.186 | 557 | 9.359 | después de 2041 | después de 2041 | 1.124 | 0,56 | claramente por debajo del coste (< 0,75) |
 | Badajoz | 11.035 | 651 | 5.778 | después de 2041 | después de 2041 | 925 | 0,46 | claramente por debajo del coste (< 0,75) |
+| Asturias | 11.025 | 1.847 | 8.135 | 2040 | 2031 | 1.418 | 0,71 | claramente por debajo del coste (< 0,75) |
 | Huelva | 10.921 | 779 | 10.816 | después de 2041 | después de 2041 | 1.274 | 0,63 | claramente por debajo del coste (< 0,75) |
+| Navarra | 10.050 | 2.281 | 15.381 | después de 2041 | 2032 | 1.655 | 0,82 | en torno al coste (0,75-1,25) |
 | Cantabria | 9.444 | 980 | 9.275 | después de 2041 | después de 2041 | 1.655 | 0,82 | en torno al coste (0,75-1,25) |
 | Jaén | 9.311 | 599 | 3.319 | después de 2041 | 2039 | 807 | 0,40 | claramente por debajo del coste (< 0,75) |
 | Valladolid | 8.649 | 1.254 | 7.014 | después de 2041 | 2033 | 1.337 | 0,66 | claramente por debajo del coste (< 0,75) |
@@ -68,20 +75,23 @@ Producción anual constante que cierra la brecha central: a 1-1-2031, 427.571; a
 | León | 5.847 | 429 | 2.006 | después de 2041 | 2036 | 902 | 0,45 | claramente por debajo del coste (< 0,75) |
 | Burgos | 5.821 | 849 | 5.478 | después de 2041 | 2034 | 1.198 | 0,60 | claramente por debajo del coste (< 0,75) |
 | Salamanca | 5.815 | 394 | 2.848 | después de 2041 | 2039 | 1.218 | 0,61 | claramente por debajo del coste (< 0,75) |
+| Rioja, La | 5.341 | 816 | 7.189 | después de 2041 | 2039 | 1.232 | 0,61 | claramente por debajo del coste (< 0,75) |
 | Lugo | 5.258 | 218 | 2.216 | después de 2041 | después de 2041 | 978 | 0,49 | claramente por debajo del coste (< 0,75) |
 | Ourense | 4.574 | 212 | 3.340 | después de 2041 | después de 2041 | 955 | 0,47 | claramente por debajo del coste (< 0,75) |
+| Huesca | 4.227 | 471 | 4.132 | después de 2041 | después de 2041 | 1.233 | 0,61 | claramente por debajo del coste (< 0,75) |
 | Cuenca | 3.249 | 323 | 3.006 | después de 2041 | después de 2041 | 789 | 0,39 | claramente por debajo del coste (< 0,75) |
 | Segovia | 3.218 | 327 | 2.768 | después de 2041 | después de 2041 | 1.165 | 0,58 | claramente por debajo del coste (< 0,75) |
 | Cáceres | 2.656 | 945 | 1.905 | 2031 | 2027 | 862 | 0,43 | claramente por debajo del coste (< 0,75) |
 | Ávila | 2.237 | 256 | 1.485 | después de 2041 | 2035 | 939 | 0,47 | claramente por debajo del coste (< 0,75) |
 | Ceuta | 1.676 | 48 | 866 | después de 2041 | después de 2041 | — | — | sin dato |
 | Melilla | 1.670 | 149 | 1.406 | después de 2041 | después de 2041 | — | — | sin dato |
+| Teruel | 1.662 | 296 | 1.685 | después de 2041 | 2032 | 864 | 0,43 | claramente por debajo del coste (< 0,75) |
 | Palencia | 1.428 | 252 | -355 | 2030 | 2028 | 946 | 0,47 | claramente por debajo del coste (< 0,75) |
 | Zamora | 1.395 | 152 | -116 | 2034 | 2030 | 826 | 0,41 | claramente por debajo del coste (< 0,75) |
 | Soria | 517 | 457 | 1.259 | 2028 | 2026 | 962 | 0,48 | claramente por debajo del coste (< 0,75) |
 
-Municipios de más de 25.000 habitantes con dato (provincias analizadas, cruzados por código INE; 43 fuera por estar en bloques sellados de V15 o V16 y 21 sin código): 187. claramente por debajo del coste (< 0,75): 79; en torno al coste (0,75-1,25): 79; por encima del coste (1,25-2): 25; muy por encima del coste (> 2): 4. Detalle en p1_umbral_municipal.csv.
-Parte del atraso provincial en provincias por debajo de 0,75: 42,0 %; en provincias por encima de 1,25: 35,5 %.
+Municipios de más de 25.000 habitantes con dato (provincias analizadas, cruzados por código INE; 43 fuera por estar en bloques sellados de V15 o V16 y 21 sin código): 212. claramente por debajo del coste (< 0,75): 99; en torno al coste (0,75-1,25): 84; por encima del coste (1,25-2): 25; muy por encima del coste (> 2): 4. Detalle en p1_umbral_municipal.csv.
+Parte del atraso provincial en provincias por debajo de 0,75: 41,4 %; en provincias por encima de 1,25: 32,0 %.
 
 <a id="p2"></a>
 ## P2. ¿Hay concentración del empleo y de la demanda?
@@ -90,10 +100,10 @@ Cinco provincias analizadas con más empleo en 2014: Madrid, Barcelona, Valencia
 
 | Periodo | Aumento del empleo nacional (miles) | De ello, en las cinco (miles) | Cuota del aumento, cinco (%) | Tres (%) | Diez (%) | Cuota de las cinco en el empleo al inicio (%) |
 |---|---|---|---|---|---|---|
-| 2002-2007 | 3.789,8 | 1.575,1 | 41,6 | 33,5 | 53,6 | 41,2 |
-| 2014-2019 | 2.435,1 | 1.063,0 | 43,7 | 34,3 | 56,3 | 41,3 |
-| 2019-2024 | 1.874,6 | 955,8 | 51,0 | 43,2 | 63,2 | 41,6 |
-| 2014-2024 | 4.309,7 | 2.018,8 | 46,8 | 38,2 | 59,3 | 41,3 |
+| 2002-2007 | 3.789,8 | 1.575,1 | 41,6 | 33,5 | 55,5 | 41,2 |
+| 2014-2019 | 2.435,1 | 1.063,0 | 43,7 | 34,3 | 58,4 | 41,3 |
+| 2019-2024 | 1.874,6 | 955,8 | 51,0 | 43,2 | 64,8 | 41,6 |
+| 2014-2024 | 4.309,7 | 2.018,8 | 46,8 | 38,2 | 61,2 | 41,3 |
 
 Cuota de esas cinco en el empleo nacional: 41,2 % en 2002, 41,3 % en 2007, 41,3 % en 2014 y 42,4 % en 2024. Sube en las expansiones y baja en las recesiones.
 
@@ -101,18 +111,18 @@ Contraste de Gibrat (crecimiento anual del empleo sobre el log del empleo inicia
 
 | Ventana | Pendiente (MCO) | IC95 | Pendiente ponderada | IC95 |
 |---|---|---|---|---|
-| 2002-2007 | 0,395 | -0,049 a 0,840 | 0,076 | -0,156 a 0,308 |
-| 2007-2019 | -0,097 | -0,384 a 0,190 | 0,121 | -0,014 a 0,256 |
-| 2014-2019 | 0,288 | 0,055 a 0,520 | 0,159 | -0,031 a 0,348 |
-| 2014-2024 | 0,348 | 0,200 a 0,497 | 0,250 | 0,058 a 0,442 |
-| 2002-2024 | 0,119 | -0,032 a 0,271 | 0,163 | 0,065 a 0,261 |
+| 2002-2007 | 0,338 | -0,090 a 0,766 | 0,063 | -0,156 a 0,281 |
+| 2007-2019 | -0,045 | -0,306 a 0,215 | 0,101 | -0,022 a 0,224 |
+| 2014-2019 | 0,307 | 0,082 a 0,533 | 0,152 | -0,060 a 0,363 |
+| 2014-2024 | 0,339 | 0,195 a 0,483 | 0,247 | 0,052 a 0,442 |
+| 2002-2024 | 0,128 | -0,011 a 0,267 | 0,148 | 0,054 a 0,242 |
 
-Índice de disimilitud (parte del total que habría que reubicar para igualar los repartos): empleo nuevo 2021-2024 frente a vivienda nueva 2021-2025, 15,7 %; hogares nuevos frente a vivienda nueva, 14,6 %; empleo nuevo frente a hogares nuevos, 13,2 %. Sin referencia de ruido muestral.
+Índice de disimilitud (parte del total que habría que reubicar para igualar los repartos): empleo nuevo 2021-2024 frente a vivienda nueva 2021-2025, 18,3 %; hogares nuevos frente a vivienda nueva, 15,1 %; empleo nuevo frente a hogares nuevos, 15,6 %. Sin referencia de ruido muestral.
 
 <a id="p3"></a>
 ## P3. ¿Cuándo terminaría el desequilibrio?
 
-Cinco provincias analizadas con más déficit 2021-2025: Madrid, Barcelona, Valencia/València, Alicante/Alacant, Tarragona. Su cuota en los hogares nuevos fue del 53,1 % en 2021-2025; el INE la proyecta en 56,5 % en 2026-2030, 55,3 % en 2031-2035, 54,8 % en 2036-2040. El INE reparte la inmigración futura con las cuotas provinciales de 2021-2024 y las mantiene: la persistencia de la concentración en la proyección es en parte un supuesto del método, no un resultado.
+Cinco provincias analizadas con más déficit 2021-2025: Madrid, Barcelona, Valencia/València, Alicante/Alacant, Murcia. Su cuota en los hogares nuevos fue del 45,6 % en 2021-2025; el INE la proyecta en 48,2 % en 2026-2030, 47,0 % en 2031-2035, 46,9 % en 2036-2040. El INE reparte la inmigración futura con las cuotas provinciales de 2021-2024 y las mantiene: la persistencia de la concentración en la proyección es en parte un supuesto del método, no un resultado.
 
 Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende de dónde se cree el empleo, del transporte y del suelo.
 
@@ -120,8 +130,8 @@ Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende d
 ## P4. ¿Se agota el suelo?
 
 Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: 3.367.153.
-Solares (parcelas urbanas vacantes) en las provincias analizadas de territorio común: 3,5 % entre 2012 y 2026. Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial 1.632 (percentiles 10 y 90: 400 y 21.317). Un solar es una parcela, no un número de viviendas.
-Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo subió más que la vivienda en 22 de 35 provincias analizadas con dato. Es la señal económica de escasez de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.
+Solares (parcelas urbanas vacantes) en las provincias analizadas de territorio común: 2,8 % entre 2012 y 2026. Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial 1.690 (percentiles 10 y 90: 418 y 14.378). Un solar es una parcela, no un número de viviendas.
+Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo subió más que la vivienda en 26 de 40 provincias analizadas con dato. Es la señal económica de escasez de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.
 
 | Provincia | Solares 2012 | Solares 2026 | Variación (%) | Solares por mil hogares nuevos | Suelo, variación (%) | Valor tasado, variación (%) |
 |---|---|---|---|---|---|---|
@@ -134,6 +144,8 @@ Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo
 | Barcelona | 115.154 | 98.875 | -14,1 | 451 | -15,1 | 33,8 |
 | Ceuta | 740 | 818 | 10,5 | 500 | — | — |
 | Castellón/Castelló | 33.197 | 26.877 | -19,0 | 562 | -6,2 | 6,4 |
+| Balears, Illes | 49.778 | 43.531 | -12,5 | 630 | — | 47,8 |
+| Murcia | 102.169 | 86.346 | -15,5 | 706 | — | 7,6 |
 | Almería | 41.447 | 43.125 | 4,0 | 731 | 1,7 | 8,9 |
 | Tarragona | 67.472 | 55.340 | -18,0 | 732 | 2,7 | 15,4 |
 | Huelva | 17.142 | 17.271 | 0,8 | 746 | -4,0 | 12,6 |
@@ -141,17 +153,24 @@ Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo
 | Girona | 63.125 | 53.348 | -15,5 | 941 | 28,4 | 20,7 |
 | Granada | 59.567 | 52.642 | -11,6 | 1.036 | 4,6 | 17,4 |
 | Lleida | 22.955 | 21.914 | -4,5 | 1.055 | 7,1 | 7,9 |
+| Palmas, Las | 59.407 | 58.461 | -1,6 | 1.072 | 38,2 | 29,2 |
+| Zaragoza | 38.936 | 39.057 | 0,3 | 1.100 | -3,7 | 16,2 |
 | Albacete | 17.190 | 17.737 | 3,2 | 1.376 | 12,5 | 2,7 |
 | Toledo | 81.204 | 69.294 | -14,7 | 1.428 | 7,1 | 15,0 |
 | Cantabria | 29.675 | 28.699 | -3,3 | 1.448 | — | 6,1 |
 | Valladolid | 21.947 | 21.992 | 0,2 | 1.632 | 16,7 | 12,3 |
+| Santa Cruz de Tenerife | 81.492 | 79.738 | -2,2 | 1.748 | 33,8 | 32,5 |
+| Rioja, La | 32.060 | 31.756 | -0,9 | 1.867 | — | 8,5 |
 | Córdoba | 27.218 | 24.682 | -9,3 | 1.959 | 3,5 | -2,1 |
 | Ciudad Real | 30.071 | 26.852 | -10,7 | 2.278 | 16,6 | -7,9 |
+| Huesca | 21.265 | 24.169 | 13,7 | 2.482 | 30,8 | 3,7 |
 | Badajoz | 31.754 | 29.537 | -7,0 | 2.672 | 11,5 | 4,0 |
 | Guadalajara | 74.275 | 66.735 | -10,2 | 3.032 | 2,9 | 24,1 |
 | Burgos | 42.415 | 43.438 | 2,4 | 3.731 | 23,9 | 2,8 |
 | Cuenca | 31.521 | 31.399 | -0,4 | 4.922 | 20,8 | -3,2 |
+| Teruel | 23.484 | 22.623 | -3,7 | 6.295 | 9,4 | 1,2 |
 | Segovia | 38.563 | 40.834 | 5,9 | 6.321 | 26,1 | 8,7 |
+| Asturias | 69.670 | 90.087 | 29,3 | 6.721 | — | 5,7 |
 | Salamanca | 33.715 | 34.499 | 2,3 | 7.375 | 38,7 | 0,4 |
 | Cáceres | 27.036 | 25.979 | -3,9 | 7.998 | 34,1 | 1,0 |
 | Coruña, A | 201.074 | 221.289 | 10,1 | 8.198 | 39,6 | 12,9 |
@@ -195,7 +214,7 @@ Hogares de cada escenario: los del escenario central del INE multiplicados por l
 
 Lectura: el año en que construir deja de ser la solución depende sobre todo del saldo migratorio. Con saldo bajo, el triple cierra la brecha antes de 2041; con saldo alto, no.
 
-Precio de la vivienda reciente (libre de hasta 5 años, 2024) sobre el coste mínimo con suelo: 5 provincias por encima de 1,25 y 17 por debajo de 0,75, de 36 con dato. La vivienda reciente se tasa más cara que el conjunto; la clasificación apenas cambia.
+Precio de la vivienda reciente (libre de hasta 5 años, 2024) sobre el coste mínimo con suelo: 6 provincias por encima de 1,25 y 19 por debajo de 0,75, de 45 con dato. La vivienda reciente se tasa más cara que el conjunto; la clasificación apenas cambia.
 
 <a id="p5"></a>
 ## P5. Suelo y demanda por áreas urbanas
@@ -204,37 +223,37 @@ Precio de la vivienda reciente (libre de hasta 5 años, 2024) sobre el coste mí
 
 | Área | Municipios | % población excluida | Población 2025 | Δ población 2015-2025 | Δ afiliados 2015-2024 | Δ viviendas 2015-2025 | Viviendas por 100 hab. nuevos | Solares 2026 | Hogares nuevos 2026-2040 | Precio/coste mínimo | Incompleta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Fuera de las grandes áreas urbanas | 4555 | 42 | 8.677.000 | 174.269 | 322.833 | 206.189 | 118 | 1.486.705 | 363.046 | — | sí |
+| Fuera de las grandes áreas urbanas | 5904 | 23 | 11.519.935 | 343.479 | 475.499 | 254.131 | 74 | 1.784.745 | 505.720 | — | sí |
 | Área de Madrid | 52 | 0 | 6.615.528 | 626.291 | 864.321 | 149.212 | 24 | 58.891 | 364.173 | 1,74 | no |
 | Área de Barcelona | 144 | 8 | 5.016.453 | 387.429 | 465.329 | 76.850 | 20 | 80.141 | 183.617 | 1,52 | sí |
 | Área de Sevilla | 7 | 23 | 1.032.698 | 14.423 | 120.042 | 20.278 | 141 | 12.118 | 27.464 | 0,95 | sí |
 | Área de Málaga | 7 | 5 | 1.003.444 | 80.101 | 128.337 | 20.960 | 26 | 17.002 | 62.286 | 1,31 | sí |
 | Área de Valencia | 2 | 44 | 931.720 | 65.424 | 125.087 | 11.491 | 18 | 7.529 | 51.361 | 1,04 | sí |
+| Área de Central De Asturias | 18 | 0 | 799.515 | -17.987 | 35.933 | 11.240 | — | 34.485 | 10.301 | 0,75 | no |
+| Área de Zaragoza | 15 | 0 | 777.594 | 37.109 | 65.431 | 14.164 | 38 | 11.852 | 27.826 | 0,87 | no |
+| Área de Murcia | 10 | 0 | 704.814 | 59.716 | 88.336 | -5.045 | -8 | 40.100 | 54.245 | 0,61 | no |
 | Área de Alicante - Elche | 2 | 20 | 611.778 | 55.818 | 80.719 | 11.322 | 20 | 8.670 | 46.448 | — | sí |
+| Área de Palma De Mallorca | 8 | 0 | 592.055 | 50.854 | 66.189 | 10.929 | 21 | 11.305 | 33.064 | — | no |
 | Área de Vigo - Pontevedra | 14 | 0 | 589.379 | 3.781 | 39.951 | 10.651 | 282 | 74.255 | 12.264 | 0,86 | no |
 | Área de Bilbao | 5 | 36 | 585.669 | 5.994 | 36.098 | — | — | — | 13.735 | 1,32 | sí |
 | Área de Granada | 31 | 0 | 550.974 | 27.050 | 53.790 | 10.623 | 39 | 22.294 | 29.690 | 0,98 | no |
+| Área de Las Palmas De Gran Canaria | 4 | 0 | 544.034 | 6.554 | 56.173 | 10.441 | 159 | 13.034 | 25.417 | — | no |
 | Área de La Bahía De Cádiz | 4 | 21 | 507.786 | -4.466 | 40.300 | 7.873 | — | 6.989 | 18.637 | 0,86 | sí |
+| Área de Santa Cruz De Tenerife - La Laguna | 6 | 0 | 456.155 | 20.734 | 57.925 | 8.616 | 42 | 19.471 | 19.229 | — | no |
 | Área de A Coruña | 10 | 0 | 431.318 | 21.388 | 38.637 | 6.085 | 28 | 23.040 | 10.252 | 0,99 | no |
 | Área de Tarragona - Reus | 16 | 0 | 417.569 | 39.279 | 32.083 | 5.431 | 14 | 10.830 | 36.073 | 0,79 | no |
 | Área de Valladolid | 17 | 0 | 416.097 | 9.465 | 27.173 | 7.101 | 75 | 13.248 | 10.601 | 0,77 | no |
+| Área de Pamplona | 18 | 0 | 376.994 | 29.781 | 34.337 | — | — | — | 19.667 | 1,18 | no |
 | Área de Córdoba | 1 | 0 | 323.262 | -4.100 | 27.042 | 12.157 | — | 5.153 | 5.276 | 0,72 | no |
 | Área de Santander - Torrelavega | 7 | 2 | 322.316 | 4.205 | 18.494 | 3.669 | 87 | 9.720 | 10.754 | 0,94 | sí |
 | Área de Vitoria/Gasteiz | 1 | 0 | 260.699 | 16.781 | 17.039 | — | — | — | 11.695 | — | no |
 | Área de Castellón De La Plana | 3 | 27 | 242.165 | 17.690 | 22.465 | -69 | -0 | 6.304 | 18.452 | — | sí |
-| Área de Almería | 5 | 0 | 239.920 | 15.153 | 27.873 | 3.891 | 26 | 5.144 | 18.293 | 0,70 | no |
-| Área de La Costa Blanca | 8 | 12 | 222.932 | 23.737 | 16.997 | 6.916 | 29 | 9.238 | 16.926 | — | sí |
-| Área de Donostia/San Sebastián | 1 | 55 | 189.866 | 3.771 | 16.501 | — | — | — | 4.766 | — | sí |
-| Área de León | 7 | 1 | 189.719 | -4.483 | 11.278 | 2.843 | — | 15.373 | 1.164 | 0,63 | sí |
-| Área de Salamanca | 6 | 0 | 187.607 | 2.111 | 12.793 | 1.480 | 70 | 4.986 | 2.669 | 0,83 | no |
-| Área de Burgos | 2 | 0 | 179.560 | 441 | 12.818 | 3.812 | 864 | 3.560 | 5.783 | 0,78 | no |
-| Área de Albacete | 1 | 0 | 175.400 | 3.279 | 17.071 | 3.189 | 97 | 2.458 | 5.793 | 0,71 | no |
 
-Seis mayores áreas: 69,5 % del aumento de la población, 61,8 % del de los afiliados y 44,1 % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: 24 en esas áreas y 71 en el resto.
+Seis mayores áreas: 51,8 % del aumento de la población, 49,0 % del de los afiliados y 37,1 % del de las viviendas. Viviendas nuevas por cada 100 habitantes nuevos: 25 en esas áreas y 48 en el resto.
 Lectura: la demanda se concentra en las grandes áreas en mayor proporción que la vivienda nueva. Es una descripción, no un efecto. Fuera de las grandes áreas pesan las segundas residencias y los municipios que pierden población, que inflan las viviendas por habitante nuevo.
 Respuesta de la oferta (descriptiva): variación del log de las viviendas 2015-2025 sobre la del valor tasado 2015-2024, columna viv_sobre_precio de p5_areas.csv; no es una elasticidad, porque precio y cantidad se mueven a la vez.
-Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis mayores áreas con cobertura: 1,04 (con ejecución del 75 %: 0,78; con densidad un 50 % mayor: 1,57). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.
-Red Natura 2000: 18,1 % de la superficie de las seis mayores áreas (media de áreas). Zona inundable a 100 años (SNCZI): 5,6 % (cota inferior: el SNCZI solo cubre los tramos estudiados). Las dos capas se solapan en parte y no se restan del SIU, que no da la localización de cada sector.
+Capacidad del suelo en desarrollo (SIU, MIVAU): viviendas previstas pendientes de materializar por hogar nuevo proyectado 2026-2040 en las seis mayores áreas con cobertura: 1,16 (con ejecución del 75 %: 0,87; con densidad un 50 % mayor: 1,74). Por debajo de 1, el suelo en desarrollo no basta ni para los hogares nuevos, sin contar el atraso; el suelo urbano consolidado (solares, rehabilitación, cambios de uso) queda fuera del SIU.
+Red Natura 2000: 17,8 % de la superficie de las seis mayores áreas (media de áreas). Zona inundable a 100 años (SNCZI): 5,5 % (cota inferior: el SNCZI solo cubre los tramos estudiados). Las dos capas se solapan en parte y no se restan del SIU, que no da la localización de cada sector.
 Detalle: p5_areas.csv y p5_municipios_area.csv.
 <a id="p7"></a>
 ## P7. Series nacionales del informe ejecutivo
@@ -301,7 +320,7 @@ Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), 
 
 ## Límites
 
-- Diez provincias selladas no se leen; las cifras provinciales cubren 42 provincias (40 con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.
+- Diez provincias selladas no se leen; las cifras provinciales cubren 52 provincias (50 con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.
 - La proyección del INE no reacciona a los precios ni a la vivienda disponible; su caída de hogares nuevos depende sobre todo del supuesto migratorio.
 - El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada (P6 lo repite con la vivienda de hasta 5 años).
 - Nada de este informe es una estimación de un efecto. Capa C4.

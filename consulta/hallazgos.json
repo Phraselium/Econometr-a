@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2366,
+ "n": 2384,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -54581,11 +54581,11 @@
   {
    "id": "V19-P1-ATRASO-CUOTA-Q-BAJO",
    "enunciado": "Parte del atraso de las provincias analizadas que está en provincias con valor tasado por debajo de 0,75 veces el coste mínimo (coste central)",
-   "cifra": 42.0252,
+   "cifra": 41.4246,
    "rango": null,
    "unidad": "%",
    "periodo": "2024",
-   "ambito": "40 provincias analizadas con dato",
+   "ambito": "50 provincias analizadas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -54595,7 +54595,31 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "42,03 %",
+   "cifra_texto": "41,42 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-ATRASO-CUOTA-Q-BAJO-VALENCIA",
+   "enunciado": "Parte del atraso de las provincias con valor tasado medio por debajo de 0,75 veces el coste que corresponde a Valencia (cociente 0,75 o muy cerca)",
+   "cifra": 19.2159,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2024",
+   "ambito": "provincias con valor tasado por debajo de 0,75",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018); v5.1 T3 (atraso)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "19,22 %",
    "min_max": [
     null,
     null,
@@ -54884,14 +54908,14 @@
   {
    "id": "V19-P1-MUN-Q-BAJO-075",
    "enunciado": "Municipios de más de 25.000 habitantes con valor tasado 2024 por debajo de 0,75 veces el coste mínimo (coste central)",
-   "cifra": 79.0,
+   "cifra": 99.0,
    "rango": [
-    50.0,
-    102.0
+    63.0,
+    125.0
    ],
    "unidad": "municipios",
    "periodo": "2024",
-   "ambito": "187 municipios con dato",
+   "ambito": "212 municipios con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -54901,10 +54925,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "79 municipios (50 a 102)",
+   "cifra_texto": "99 municipios (63 a 125)",
    "min_max": [
-    50.0,
-    102.0,
+    63.0,
+    125.0,
     "rango"
    ]
   },
@@ -54914,11 +54938,11 @@
    "cifra": 29.0,
    "rango": [
     14.0,
-    72.0
+    73.0
    ],
    "unidad": "municipios",
    "periodo": "2024",
-   "ambito": "187 municipios con dato",
+   "ambito": "212 municipios con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -54928,10 +54952,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "29 municipios (14 a 72)",
+   "cifra_texto": "29 municipios (14 a 73)",
    "min_max": [
     14.0,
-    72.0,
+    73.0,
     "rango"
    ]
   },
@@ -55034,11 +55058,11 @@
   {
    "id": "V19-P1-PROV-FLUJO-NO-CUBIERTO",
    "enunciado": "Provincias no selladas cuya producción 2021-2025 no cubre ni los hogares nuevos de 2026-2030 más la reposición",
-   "cifra": 38.0,
+   "cifra": 47.0,
    "rango": null,
    "unidad": "provincias",
    "periodo": "2026-2030",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55048,7 +55072,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "38 provincias",
+   "cifra_texto": "47 provincias",
    "min_max": [
     null,
     null,
@@ -55058,14 +55082,14 @@
   {
    "id": "V19-P1-PROV-Q-BAJO-075",
    "enunciado": "Provincias no selladas con valor tasado 2024 por debajo de 0,75 veces el coste mínimo de producción con suelo (coste central)",
-   "cifra": 29.0,
+   "cifra": 34.0,
    "rango": [
-    19.0,
-    33.0
+    21.0,
+    40.0
    ],
    "unidad": "provincias",
    "periodo": "2024",
-   "ambito": "40 provincias analizadas con dato",
+   "ambito": "50 provincias analizadas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55075,24 +55099,24 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "29 provincias (19 a 33)",
+   "cifra_texto": "34 provincias (21 a 40)",
    "min_max": [
-    19.0,
-    33.0,
+    21.0,
+    40.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-PROV-Q-SOBRE-GG",
    "enunciado": "Provincias no selladas con valor tasado 2024 por encima de 1,25 veces el coste mínimo de producción con suelo (coste central)",
-   "cifra": 4.0,
+   "cifra": 5.0,
    "rango": [
-    1.0,
-    6.0
+    2.0,
+    7.0
    ],
    "unidad": "provincias",
    "periodo": "2024",
-   "ambito": "40 provincias analizadas con dato",
+   "ambito": "50 provincias analizadas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55102,21 +55126,21 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "4 provincias (1 a 6)",
+   "cifra_texto": "5 provincias (2 a 7)",
    "min_max": [
-    1.0,
-    6.0,
+    2.0,
+    7.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-PROV-SIN-CIERRE-ACTUAL",
    "enunciado": "Provincias no selladas con atraso que no lo cierran antes de 2041 al ritmo de producción actual",
-   "cifra": 38.0,
+   "cifra": 47.0,
    "rango": null,
    "unidad": "provincias",
    "periodo": "2026-2041",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55126,7 +55150,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "38 provincias",
+   "cifra_texto": "47 provincias",
    "min_max": [
     null,
     null,
@@ -55136,11 +55160,11 @@
   {
    "id": "V19-P1-PROV-SIN-CIERRE-X2",
    "enunciado": "Provincias no selladas que no cierran el atraso antes de 2041 produciendo el doble",
-   "cifra": 22.0,
+   "cifra": 28.0,
    "rango": null,
    "unidad": "provincias",
    "periodo": "2026-2041",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55150,7 +55174,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "22 provincias",
+   "cifra_texto": "28 provincias",
    "min_max": [
     null,
     null,
@@ -55187,11 +55211,11 @@
   {
    "id": "V19-P2-CUOTA-HOGARES-TOP5-DEFICIT",
    "enunciado": "Cuota de los hogares nuevos proyectados en las cinco provincias analizadas con más déficit",
-   "cifra": 56.479,
+   "cifra": 48.1641,
    "rango": null,
    "unidad": "%",
    "periodo": "2026-2030 (min = 2036-2040; max = observado 2021-2025)",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55201,10 +55225,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "56,48 %",
+   "cifra_texto": "48,16 %",
    "min_max": [
-    54.8292,
-    53.0981,
+    46.8878,
+    45.594,
     "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
    ]
   },
@@ -55307,11 +55331,11 @@
   {
    "id": "V19-P2-DISIMILITUD-EMPLEO-VIVIENDA",
    "enunciado": "Índice de disimilitud entre el reparto provincial del empleo nuevo (2021-2024) y el de la vivienda nueva (2021-2025)",
-   "cifra": 15.6637,
+   "cifra": 18.293,
    "rango": null,
    "unidad": "% (parte que habría que reubicar)",
    "periodo": "2021-2024",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55321,7 +55345,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "15,66 %",
+   "cifra_texto": "18,29 %",
    "min_max": [
     null,
     null,
@@ -55331,11 +55355,11 @@
   {
    "id": "V19-P2-DISIMILITUD-HOGARES-VIVIENDA",
    "enunciado": "Índice de disimilitud entre el reparto provincial de los hogares nuevos y el de la vivienda nueva, 2021-2025",
-   "cifra": 14.5951,
+   "cifra": 15.0794,
    "rango": null,
    "unidad": "% (parte que habría que reubicar)",
    "periodo": "2021-2025",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55345,7 +55369,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "14,6 %",
+   "cifra_texto": "15,08 %",
    "min_max": [
     null,
     null,
@@ -55355,14 +55379,14 @@
   {
    "id": "V19-P2-GIBRAT-2002-2024",
    "enunciado": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2002-2024; positiva = las grandes crecen más",
-   "cifra": 0.1193,
+   "cifra": 0.1283,
    "rango": [
-    -0.0322,
-    0.2708
+    -0.0107,
+    0.2673
    ],
    "unidad": "pp de crecimiento anual por log",
    "periodo": "2002-2024",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55372,24 +55396,24 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,119 pp de crecimiento anual por l… (-0,032 a 0,271)",
+   "cifra_texto": "0,128 pp de crecimiento anual por l… (-0,011 a 0,267)",
    "min_max": [
-    -0.0322,
-    0.2708,
+    -0.0107,
+    0.2673,
     "rango"
    ]
   },
   {
    "id": "V19-P2-GIBRAT-2007-2019",
    "enunciado": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2007-2019; positiva = las grandes crecen más",
-   "cifra": -0.0969,
+   "cifra": -0.0451,
    "rango": [
-    -0.3839,
-    0.19
+    -0.3056,
+    0.2154
    ],
    "unidad": "pp de crecimiento anual por log",
    "periodo": "2007-2019",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55399,24 +55423,24 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "-0,097 pp de crecimiento anual por l… (-0,384 a 0,19)",
+   "cifra_texto": "-0,045 pp de crecimiento anual por l… (-0,306 a 0,215)",
    "min_max": [
-    -0.3839,
-    0.19,
+    -0.3056,
+    0.2154,
     "rango"
    ]
   },
   {
    "id": "V19-P2-GIBRAT-2014-2024",
    "enunciado": "Pendiente del crecimiento anual del empleo provincial sobre el log del empleo inicial (contraste de Gibrat), 2014-2024; positiva = las grandes crecen más",
-   "cifra": 0.3484,
+   "cifra": 0.3392,
    "rango": [
-    0.1997,
-    0.4971
+    0.1954,
+    0.483
    ],
    "unidad": "pp de crecimiento anual por log",
    "periodo": "2014-2024",
-   "ambito": "42 provincias analizadas",
+   "ambito": "52 provincias analizadas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55426,21 +55450,21 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "0,348 pp de crecimiento anual por l… (0,2 a 0,497)",
+   "cifra_texto": "0,339 pp de crecimiento anual por l… (0,195 a 0,483)",
    "min_max": [
-    0.1997,
-    0.4971,
+    0.1954,
+    0.483,
     "rango"
    ]
   },
   {
    "id": "V19-P4-PROV-SUELO-SUBE-MAS",
    "enunciado": "Provincias no selladas en las que el precio del suelo urbano subió más que el valor tasado de la vivienda, 2014-2016 a 2022-2024",
-   "cifra": 22.0,
+   "cifra": 26.0,
    "rango": null,
    "unidad": "provincias",
    "periodo": "2014-2016 a 2022-2024",
-   "ambito": "35 provincias analizadas con dato",
+   "ambito": "40 provincias analizadas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55450,7 +55474,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "22 provincias",
+   "cifra_texto": "26 provincias",
    "min_max": [
     null,
     null,
@@ -55460,11 +55484,11 @@
   {
    "id": "V19-P4-SOLARES-TOTAL",
    "enunciado": "Solares (parcelas urbanas vacantes) en 2026 en las provincias analizadas de territorio común",
-   "cifra": 2111815.0,
+   "cifra": 2587583.0,
    "rango": null,
    "unidad": "solares",
    "periodo": "2026",
-   "ambito": "39 provincias analizadas de territorio común",
+   "ambito": "48 provincias analizadas de territorio común",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55474,7 +55498,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.111.815 solares",
+   "cifra_texto": "2.587.583 solares",
    "min_max": [
     null,
     null,
@@ -55484,11 +55508,11 @@
   {
    "id": "V19-P4-SOLARES-VAR",
    "enunciado": "Variación del número de solares (suelo urbano vacante) en las provincias analizadas de territorio común, 2012-2026",
-   "cifra": 3.5293,
+   "cifra": 2.76,
    "rango": null,
    "unidad": "%",
    "periodo": "2012-2026",
-   "ambito": "39 provincias analizadas de territorio común",
+   "ambito": "48 provincias analizadas de territorio común",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55498,7 +55522,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "3,53 %",
+   "cifra_texto": "2,76 %",
    "min_max": [
     null,
     null,
@@ -55508,7 +55532,7 @@
   {
    "id": "V19-P5-CUOTA-EMP-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de los afiliados del territorio analizado, diciembre de 2015 a diciembre de 2024",
-   "cifra": 61.8294,
+   "cifra": 48.9714,
    "rango": null,
    "unidad": "%",
    "periodo": "2015-2024",
@@ -55522,7 +55546,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "61,83 %",
+   "cifra_texto": "48,97 %",
    "min_max": [
     null,
     null,
@@ -55532,7 +55556,7 @@
   {
    "id": "V19-P5-CUOTA-HOGARES-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en los hogares nuevos proyectados 2026-2040 (reparto municipal propio)",
-   "cifra": 48.6793,
+   "cifra": 36.4786,
    "rango": null,
    "unidad": "%",
    "periodo": "2026-2040",
@@ -55546,7 +55570,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "48,68 %",
+   "cifra_texto": "36,48 %",
    "min_max": [
     null,
     null,
@@ -55556,7 +55580,7 @@
   {
    "id": "V19-P5-CUOTA-POB-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, 2015-2025",
-   "cifra": 69.4676,
+   "cifra": 51.8031,
    "rango": null,
    "unidad": "%",
    "periodo": "2015-2025",
@@ -55570,7 +55594,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "69,47 %",
+   "cifra_texto": "51,8 %",
    "min_max": [
     null,
     null,
@@ -55580,7 +55604,7 @@
   {
    "id": "V19-P5-CUOTA-SOLARES-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026)",
-   "cifra": 8.8215,
+   "cifra": 8.1918,
    "rango": null,
    "unidad": "%",
    "periodo": "2026",
@@ -55594,7 +55618,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "8,82 %",
+   "cifra_texto": "8,19 %",
    "min_max": [
     null,
     null,
@@ -55604,7 +55628,7 @@
   {
    "id": "V19-P5-CUOTA-VIV-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en el aumento de las viviendas del Catastro del territorio analizado (territorio común), 2015-2025",
-   "cifra": 44.1493,
+   "cifra": 37.0748,
    "rango": null,
    "unidad": "%",
    "periodo": "2015-2025",
@@ -55618,7 +55642,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "44,15 %",
+   "cifra_texto": "37,07 %",
    "min_max": [
     null,
     null,
@@ -55628,7 +55652,7 @@
   {
    "id": "V19-P5-INUNDABLE-6AREAS",
    "enunciado": "Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI)",
-   "cifra": 5.5741,
+   "cifra": 5.5332,
    "rango": null,
    "unidad": "%",
    "periodo": "SNCZI (capas vigentes en 2026)",
@@ -55642,7 +55666,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "5,57 %",
+   "cifra_texto": "5,53 %",
    "min_max": [
     null,
     null,
@@ -55652,7 +55676,7 @@
   {
    "id": "V19-P5-NATURA-6AREAS",
    "enunciado": "Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000",
-   "cifra": 18.1136,
+   "cifra": 17.78,
    "rango": null,
    "unidad": "%",
    "periodo": "2024",
@@ -55666,7 +55690,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "18,11 %",
+   "cifra_texto": "17,78 %",
    "min_max": [
     null,
     null,
@@ -55676,14 +55700,14 @@
   {
    "id": "V19-P5-SIU-AREAS-BAJO-1",
    "enunciado": "Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-2040",
-   "cifra": 10.0,
+   "cifra": 11.0,
    "rango": [
-    7.0,
-    13.0
+    8.0,
+    15.0
    ],
    "unidad": "áreas",
    "periodo": "SIU 2026; 2026-2040",
-   "ambito": "65 grandes áreas con cobertura del SIU de al menos el 80 %",
+   "ambito": "82 grandes áreas con cobertura del SIU de al menos el 80 %",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55693,24 +55717,24 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "10 áreas (7 a 13)",
+   "cifra_texto": "11 áreas (8 a 15)",
    "min_max": [
-    7.0,
-    13.0,
+    8.0,
+    15.0,
     "rango"
    ]
   },
   {
    "id": "V19-P5-SIU-PENDIENTES-6AREAS",
    "enunciado": "Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, seis mayores áreas urbanas con cobertura del SIU de al menos el 80 % de su población",
-   "cifra": 1.0443,
+   "cifra": 1.1617,
    "rango": [
-    0.7832,
-    1.5665
+    0.8713,
+    1.7425
    ],
    "unidad": "cociente",
    "periodo": "SIU 2026; 2026-2040",
-   "ambito": "6 de las seis mayores áreas: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Alicante - Elche",
+   "ambito": "6 de las seis mayores áreas: Área de Madrid, Área de Barcelona, Área de Sevilla, Área de Málaga, Área de Valencia, Área de Central De Asturias",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55720,21 +55744,93 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1,04 cociente (0,783 a 1,57)",
+   "cifra_texto": "1,16 cociente (0,871 a 1,74)",
    "min_max": [
-    0.7832,
-    1.5665,
+    0.8713,
+    1.7425,
     "rango"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-ALICANTEELCHE",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Alicante - Elche",
+   "cifra": 0.6239,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Alicante - Elche",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "0,624 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-BARCELONA",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Barcelona",
+   "cifra": 0.7086,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Barcelona",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "0,709 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-CENTRALDEASTURIAS",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Central De Asturias",
+   "cifra": 7.1155,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Central De Asturias",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "7,12 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
    ]
   },
   {
    "id": "V19-P5-SIU-PENDIENTES-ESPANA",
    "enunciado": "Viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU, municipios analizados",
-   "cifra": 4643998.0,
+   "cifra": 6151125.0,
    "rango": null,
    "unidad": "viviendas",
    "periodo": "SIU 2026",
-   "ambito": "2804 municipios analizados con dato en el SIU",
+   "ambito": "3346 municipios analizados con dato en el SIU",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55744,7 +55840,175 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "4.643.998 viviendas",
+   "cifra_texto": "6.151.125 viviendas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-MADRID",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Madrid",
+   "cifra": 1.0036,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Madrid",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-MALAGA",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Málaga",
+   "cifra": 1.7983,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Málaga",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,8 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-MURCIA",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Murcia",
+   "cifra": 4.5093,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Murcia",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "4,51 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-PALMADEMALLORCA",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Palma De Mallorca",
+   "cifra": 0.3573,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Palma De Mallorca",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "0,357 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-SEVILLA",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Sevilla",
+   "cifra": 4.1534,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Sevilla",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "4,15 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-VALENCIA",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Valencia",
+   "cifra": 0.3362,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Valencia",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "0,336 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-PENDIENTES-ZARAGOZA",
+   "enunciado": "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Zaragoza",
+   "cifra": 2.6223,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; 2026-2040",
+   "ambito": "Área de Zaragoza",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2,62 cociente",
    "min_max": [
     null,
     null,
@@ -55754,7 +56018,7 @@
   {
    "id": "V19-P5-VIV-POR-100-HAB-6AREAS",
    "enunciado": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2015-2025",
-   "cifra": 23.5963,
+   "cifra": 25.0961,
    "rango": null,
    "unidad": "viviendas por 100 habitantes",
    "periodo": "2015-2025",
@@ -55768,7 +56032,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "23,6 viviendas por 100 habitantes",
+   "cifra_texto": "25,1 viviendas por 100 habitantes",
    "min_max": [
     null,
     null,
@@ -55778,7 +56042,7 @@
   {
    "id": "V19-P5-VIV-POR-100-HAB-RESTO",
    "enunciado": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025",
-   "cifra": 71.4243,
+   "cifra": 48.3123,
    "rango": null,
    "unidad": "viviendas por 100 habitantes",
    "periodo": "2015-2025",
@@ -55792,7 +56056,103 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "71,42 viviendas por 100 habitantes",
+   "cifra_texto": "48,31 viviendas por 100 habitantes",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P6-ATRASO-CUOTA-Q-ALTO-OBRA-NUEVA",
+   "enunciado": "Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por encima de 1,25 veces el coste mínimo",
+   "cifra": 35.8647,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2024",
+   "ambito": "45 provincias con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018); v5.1 T3 (atraso)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "35,86 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P6-ATRASO-CUOTA-Q-BAJO-OBRA-NUEVA",
+   "enunciado": "Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por debajo de 0,75 veces el coste mínimo",
+   "cifra": 19.249,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2024",
+   "ambito": "45 provincias con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018); v5.1 T3 (atraso)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "19,25 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P6-ATRASO-CUOTA-Q-MEDIO-OBRA-NUEVA",
+   "enunciado": "Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años entre 0,75 y 1,25 veces el coste mínimo",
+   "cifra": 44.8863,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2024",
+   "ambito": "45 provincias con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018); v5.1 T3 (atraso)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "44,89 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P6-ATRASO-CUOTA-SIN-DATO-OBRA-NUEVA",
+   "enunciado": "Parte del atraso total en provincias sin valor tasado de la vivienda de hasta 5 años",
+   "cifra": 1.1268,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2024",
+   "ambito": "52 provincias",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; v5.1 T3 (atraso)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,13 %",
    "min_max": [
     null,
     null,
@@ -55904,11 +56264,11 @@
   {
    "id": "V19-P6-PROV-Q-BAJO-075-OBRA-NUEVA",
    "enunciado": "Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años (2024) por debajo de 0,75 veces el coste mínimo con suelo",
-   "cifra": 17.0,
+   "cifra": 19.0,
    "rango": null,
    "unidad": "provincias",
    "periodo": "2024",
-   "ambito": "36 provincias analizadas con dato",
+   "ambito": "45 provincias analizadas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55918,7 +56278,55 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "17 provincias",
+   "cifra_texto": "19 provincias",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P6-PROV-Q-MEDIO-OBRA-NUEVA",
+   "enunciado": "Provincias con el valor tasado de la vivienda de hasta 5 años (2024) entre 0,75 y 1,25 veces el coste mínimo con suelo",
+   "cifra": 20.0,
+   "rango": null,
+   "unidad": "provincias",
+   "periodo": "2024",
+   "ambito": "45 provincias con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; UVE, IVE y APCE (2025-2026), costes de construcción; Glaeser y Gyourko (2018)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "20 provincias",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P6-PROV-Q-N-OBRA-NUEVA",
+   "enunciado": "Provincias con valor tasado de la vivienda de hasta 5 años publicado (2024)",
+   "cifra": 45.0,
+   "rango": null,
+   "unidad": "provincias",
+   "periodo": "2024",
+   "ambito": "52 provincias",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "45 provincias",
    "min_max": [
     null,
     null,
@@ -55928,11 +56336,11 @@
   {
    "id": "V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA",
    "enunciado": "Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años (2024) por encima de 1,25 veces el coste mínimo con suelo",
-   "cifra": 5.0,
+   "cifra": 6.0,
    "rango": null,
    "unidad": "provincias",
    "periodo": "2024",
-   "ambito": "36 provincias analizadas con dato",
+   "ambito": "45 provincias analizadas con dato",
    "mercado": "compra",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -55942,7 +56350,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "5 provincias",
+   "cifra_texto": "6 provincias",
    "min_max": [
     null,
     null,
@@ -56087,6 +56495,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "5,69 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-TERMINADAS-MEDIA-2021-2025",
+   "enunciado": "Viviendas terminadas, media anual 2021-2025 (misma ventana que los hogares nuevos)",
+   "cifra": 82380.0,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2021-2025",
+   "ambito": "España",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, certificados de fin de obra (Boletín Online, tabla 32101000)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "82.380 viviendas/año",
    "min_max": [
     null,
     null,

@@ -141,7 +141,7 @@ def provincias() -> pd.DataFrame:
     t["saldo_interior_por_mil"] = 1000 * sal[s_cols].sum(axis=1) / pob[a0]
     p1 = pd.read_csv(RAIZ / "output" / "v19" / "p1_umbral_provincial.csv", dtype={"cod_prov": str})
     p1["cod_prov"] = p1.cod_prov.str.zfill(2)
-    t["precio_sobre_coste"] = p1.set_index("cod_prov").q_central
+    t["precio_sobre_coste"] = p1.set_index("cod_prov").q_central_obra_nueva   # K33: medida principal, vivienda de hasta 5 años
     t.index.name = "cod_prov"
     t = t.reset_index()
     t.attrs.update(a0=a0, a1=a1, e1=e1, ap=ap)
@@ -178,8 +178,8 @@ def mapa_provincias(t: pd.DataFrame) -> None:
     m_q = S.coropletas(g, "cod_prov", s.precio_sobre_coste, [0.75, 1.0, 1.25], ["#B4462E", "#E3A08A", "#8DB8DF", "#1F5C99"],
                        ["Claramente por debajo del coste (menos de 0,75)", "0,75 a 1", "1 a 1,25", "Claramente por encima (más de 1,25)"],
                        nombres, fmt=lambda v: f"precio = {v:.2f} veces el coste".replace(".", ","), ancho=560, alto_max=470, reservadas=reserv,
-                       titulo_leyenda="Cociente precio / coste de reposición (construcción, suelo y margen), 2024",
-                       nota_gris="Sin dato o excluida de este análisis")
+                       titulo_leyenda="Precio de la vivienda de hasta 5 años sobre su coste de reposición (construcción, suelo y margen), 2024",
+                       nota_gris="Sin precio publicado de la vivienda de hasta 5 años")
     guardar("espana_precio_coste", t, m_q)
 
 

@@ -399,7 +399,7 @@ IDX = [
     ("5", "funciona", "La solución depende de si el precio cubre el coste", f"{int(N_BANDA['alto'])} de {N_PROV}", "provincias con el precio de la vivienda de hasta 5 años por encima de 1,25 veces el coste de reposición",
      f"Allí, producir más y antes; en {int(N_BANDA['bajo'])}, parque existente, rehabilitación y vivienda protegida. Topes y ayudas no añaden viviendas, y los topes pueden reducir la oferta de alquiler (evidencia mixta en Cataluña)."),
     ("6", "cuando", f"Al ritmo actual la brecha crece; cerrarla en 2041 exige llegar a unas {RMP41} viviendas al año desde 2031", f"{mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} M", "de viviendas de brecha en 2041 al ritmo actual",
-     f"Son {XRMP41} veces lo actual ({MED41} veces de media en 2026-2040), porque la producción no puede subir antes de 2028. El triple gradual la cierra a 1 de enero de {int(c('V19-P1-CIERRE-X3-RAMPA'))} con los supuestos centrales, pero no en 2041 en {NOC_TXT}. Es factible como esfuerzo temporal, no como flujo constante (pág. §pg:factible§)."),
+     f"Son {XRMP41} veces lo actual ({MED41} veces de media en 2026-2040), porque lo de 2026-2027 ya está visado o en obra y la subida hasta 2031 es un supuesto; empezando ya bastarían {mil(c('V19-P1-PROD-CIERRE-2041'))}. El triple gradual la cierra en {int(c('V19-P1-CIERRE-X3-RAMPA'))}, pero no en 2041 en el {n(NOC)} % de las combinaciones, sin ponderar ({n(c('V19-P1-CIERRE-X3-RAMPA-NO-CIERRA-RANGO', 'min'))}-{n(c('V19-P1-CIERRE-X3-RAMPA-NO-CIERRA-RANGO', 'max'))} % según la rejilla). Factible como esfuerzo temporal, no como flujo constante (pág. §pg:factible§)."),
 ]
 idx = "".join(f'<a class="ix" href="#{a_}"><span class="ixn">{k}</span><div><h3>{e(t)}</h3><p class="big">{e(v)}</p><p class="bl2">{e(lb)}</p><p class="bx">{e(x)}</p></div>'
               f'<span class="ixp">pág. §pg:{a_}§</span></a>' for k, a_, t, v, lb, x in IDX)
@@ -949,7 +949,7 @@ g = linea("lineas", {"x": TRAY.a_1_de_enero.tolist(), "s": [
     "y": {"step": 500, "auto": 1}, "xt": [2026, 2029, 2032, 2035, 2038, 2041], "zero": 1}, 400, "Brecha de vivienda 2026-2041 según la producción")
 pagina("6", SEC["6"],
        f"Al ritmo actual, la brecha alcanza {mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} millones de viviendas en 2041; triplicar la producción de forma gradual la cierra a 1 de enero de {int(c('V19-P1-CIERRE-X3-RAMPA'))} con los supuestos centrales, pero no en 2041 en el {n(NOC)} % de las combinaciones",
-       ancho(g, [f"<b>Escenario central, el triple gradual:</b> la actual hasta 2027 (lo ya visado no se adelanta) y subida lineal hasta el triple en 2031. Con los supuestos centrales la brecha está cerrada a 1 de enero de {int(c('V19-P1-CIERRE-X3-RAMPA'))} ({int(c('V19-P1-CIERRE-X3-RAMPA', 'min'))}-{int(c('V19-P1-CIERRE-X3-RAMPA', 'max'))} según el atraso inicial); no lo está en 2041 en {NOC_TXT}. Cerrarla en 2041 con esta subida exige llegar a unas {RMP41} al año en 2031.",
+       ancho(g, [f"<b>Escenario central, el triple gradual:</b> la actual hasta 2027, porque lo que se termina en 2026-2027 ya está visado o en obra, y subida lineal hasta el triple en 2031. Que la subida dure cuatro años es un supuesto del informe: faltan mano de obra, crédito al promotor y suelo listo. Con los supuestos centrales la brecha está cerrada a 1 de enero de {int(c('V19-P1-CIERRE-X3-RAMPA'))} ({int(c('V19-P1-CIERRE-X3-RAMPA', 'min'))}-{int(c('V19-P1-CIERRE-X3-RAMPA', 'max'))} según el atraso inicial); no lo está en 2041 en {NOC_TXT}. Cerrarla en 2041 con esta subida exige llegar a unas {RMP41} al año en 2031.",
                 f"<b>Cota optimista, el triple desde 2026:</b> la brecha está cerrada a 1 de enero de {int(c('V19-P1-CIERRE-X3'))} con los supuestos centrales ({int(c('V19-P1-CIERRE-X3', 'min'))}-{int(c('V19-P1-CIERRE-X3', 'max'))} según el atraso inicial; no lo está en 2041 en el {n(c('V19-P1-CIERRE-X3-NO-CIERRA'))} % de las combinaciones). Con el doble, quedan unas {mil(c('V19-P1-BRECHA-2041-X2'))} viviendas en 2041.",
                 f"<b>Fuera de esas combinaciones,</b> el triple gradual tampoco cierra en 2041 si la subida se retrasa dos años (quedan unas {mil(c('V19-P1-X3-RAMPA-FUERA-RAMPA-RETRASADA-2'))}), si un 10 % de lo nuevo no es vivienda principal ({mil(c('V19-P1-X3-RAMPA-FUERA-NO-PRINCIPAL-10'))}) o con una reposición del 0,15 % del parque ({mil(c('V19-P1-X3-RAMPA-FUERA-REPOSICION-015'))}). "
                 f"Producir lo que cierra la brecha en 2041 exige unos {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041'))} ocupados más en construcción ({mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041', 'min'))} a {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041', 'max'))}); cerrarla en 10 años, unos {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-10A'))}, o un salto de productividad."],
@@ -994,10 +994,10 @@ sv.append(f'<line x1="{X0_ + i41 * bw_:.1f}" x2="{W_:.1f}" y1="{yy(POST_HI):.1f}
 i21 = [a_ for a_, _, _ in SER_F].index(2021)
 sv.append(f'<text x="{X0_ + i21 * bw_:.1f}" y="{yy(PROD) - 10:.1f}" font-size="13" fill="#1B2430">Hoy: {mil(PROD)}</text>')
 sv.append("</svg>")
-LEYF = ('<div class="facl"><span><i style="background:#0B2545"></i>Viviendas terminadas (libres y protegidas)</span><span><i style="background:#0096D6"></i>Necesarias para cerrar la brecha en 2041: la actual hasta 2027 y subida gradual hasta 2031</span>'
+LEYF = ('<div class="facl"><span><i style="background:#0B2545"></i>Viviendas terminadas (libres y protegidas)</span><span><i style="background:#0096D6"></i>Necesarias para cerrar la brecha en 2041: la actual hasta 2027 (ya visada o en obra) y subida gradual supuesta hasta 2031</span>'
         f'<span><i style="background:#A9B4C0"></i>Necesarias tras el cierre: hogares nuevos y reposición mínima, {mil(POST)} (ilustrativo)</span>'
         f'<span><i style="background:none;border-top:2px dashed #5B6573;height:0;margin-top:6px"></i>Tras el cierre con más reposición (0,15 % del parque): {mil(POST_HI)}</span></div>')
-FSVG = f'<h4>Viviendas al año: lo que se hizo, lo que hace falta y lo que bastará después</h4>{LEYF}' + "".join(sv)
+FSVG = f'<h4>Viviendas al año: lo que se hizo, lo que hace falta (el máximo, desde 2031: lo de 2026-2027 ya está visado o en obra) y lo que bastará después</h4>{LEYF}' + "".join(sv)
 pagina("6", SEC["6"],
        f"Es factible pero no como flujo constante: {RMP41} viviendas al año son el {n(100 * RMP_V / BOOM)} % de lo que se terminaba en 2005-2007; exige mano de obra y suelo donde hoy no alcanza, y cerrada la brecha basta con unas {mil(POST)} al año",
        ancho(FSVG,
@@ -1007,7 +1007,7 @@ pagina("6", SEC["6"],
              ""),
        F(["mivau_fo", "mivau_prot", "ine_proh", "ine_epa", "bde_cr", "mivau_siu", "cnmc"],
          "V19-P7-TERMINADAS-MEDIA-*, V19-P1-PROD-CIERRE-2041*, V19-P1-HOGARES-*, B1-H3, V19-P1-EMPLEO-INCREMENTO-2041, V17-D3-OCUPADOS-CONSTRUCCION, CA-CR-saldo-caida, V19-P5-SIU-*, L3-DEF-2125, V17-AUD-OT-OFERTA-DEFICIT-SOBRE-PARQUE",
-         f"Necesaria tras el cierre: hogares nuevos proyectados por el INE en 2036-2040 ({mil(c('V19-P1-HOGARES-2036-2040') / 5)} al año) más la reposición del parque ({mil(c('B1-H3') / 10)} al año, cota inferior; línea discontinua: 0,15 % de las {mill(PARQUE_F, 1)} millones de viviendas familiares del Censo 2021); no incluye vivienda secundaria. Suelo necesario: producción media de 2026-2040 por 15 años. Calibraciones con supuestos, no previsiones."), "factible")
+         f"Necesaria tras el cierre: hogares nuevos proyectados por el INE en 2036-2040 ({mil(c('V19-P1-HOGARES-2036-2040') / 5)} al año) más la reposición del parque ({mil(c('B1-H3') / 10)} al año, cota inferior; línea discontinua: 0,15 % de las {mill(PARQUE_F, 1)} millones de viviendas familiares del Censo 2021); no incluye vivienda secundaria. Suelo necesario: producción media de 2026-2040 por 15 años. Subida de 2028 a 2031: supuesto del informe; producida desde 2026, bastaría una media de {mil(MED_V)} al año. Calibraciones con supuestos, no previsiones."), "factible")
 
 
 FL = pd.read_csv(MAPAS / "flujos_exterior.csv")
@@ -1035,7 +1035,7 @@ pagina("6", SEC["6"],
 BJ = [("Que suban los tipos de interés", f"De {n(c('V18-B5-E7', 'min'))} a {n(c('V18-B5-E7', 'max'))} % del precio por cada 100 puntos básicos, a dos años (literatura); en este estudio, {n(c('V18-E7-R3'), 1)} % el precio nominal (2008-2022)",
        "El tipo de las nuevas hipotecas baja desde 2024: empuja al alza, no a la baja"),
       ("Que se construya mucho más", f"Construcción adicional: {_r6('a_construccion', 'compra')} la compra y {_r6('a_construccion', 'alquiler')} el alquiler a diez años, frente a no hacerlo (comunidad mediana)",
-       f"Se terminan {mil(PROD)} viviendas al año y la producción no puede subir antes de 2028; al ritmo actual la brecha crece hasta {mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} millones en 2041"),
+       f"Se terminan {mil(PROD)} viviendas al año y lo que se termina hasta 2027 ya está visado o en obra; al ritmo actual la brecha crece hasta {mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} millones en 2041"),
       ("Que llegue menos población", f"De +{n(E3_POS.min(), 1)} a +{n(E3_POS.max(), 1)} % de precio por cada 1 % más de población donde se suma a la de los residentes (fuera de España)",
        f"El INE supone que el saldo migratorio se reduce a la mitad hacia {int(c('V19-P9-FLUJO-PROY-ANIO-MITAD'))}; los hogares nuevos pasan de {mill(c('V19-P1-HOGARES-2026-2030'), 2)} millones en 2026-2030 a {mill(c('V19-P1-HOGARES-2036-2040'), 2)} en 2036-2040"),
       ("Una recesión con paro y crédito cortado, como en 2008-2013", f"El precio real cayó un {n(-REAL_['P2'])} % entre 2008 y 2013",

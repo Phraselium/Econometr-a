@@ -126,6 +126,32 @@ def main() -> int:
     U.hecho("P7-IPV-2015-2025", "Variación nominal del Índice de Precios de Vivienda del INE (general), media anual de 2015 a media anual de 2025", 100 * (iv.loc["2025"] / iv.loc["2015"] - 1),
             None, None, "%", "2015-2025 (media anual)", "España", ["INE, Índice de Precios de Vivienda (IPV)"], "hecho", "sin rango", "p7",
             "K35 (2.ª revisión, K): misma ventana que A23-P2; incluye vivienda nueva y usada")
+    # K36 (equipo rojo, L): IPVA nacional por tipo de contrato
+    va = pd.read_csv(RAIZ / "data/raw/ine_v2_ipva.csv")
+    va = va[va.nivel == "nacional"]
+    for serie, clave, txt in (("IPVA9788", "NUEVOS", "contratos nuevos"), ("IPVA9787", "EXISTENTES", "contratos en vigor")):
+        x = va[va.serie == serie].set_index("periodo").valor
+        x.index = x.index.astype(str)
+        U.hecho(f"P7-IPVA-{clave}-2021-2024", f"Variación del Índice de Precios de Vivienda en Alquiler del INE, {txt}, 2021-2024 (España)", 100 * (x.loc["2024"] / x.loc["2021"] - 1),
+                None, None, "%", "2021-2024", "España", ["INE, Índice de Precios de Vivienda en Alquiler (tabla 59005)"], "hecho", "sin rango", "p7",
+                "K36: misma ventana que A23-A10 (Comunitat Valenciana) y que el IPC de alquiler")
+    # K36 (equipo rojo, T): precio real con el IPV del INE frente a su máximo previo
+    ivq = (w.ipv / w.deflactor).dropna()
+    pico_i = ivq.loc[:"2012T4"].idxmax()
+    U.hecho("P7-IPV-REAL-FRENTE-PICO", f"Variación del IPV del INE en términos reales (deflactor del PIB) de su máximo ({pico_i}) a {ivq.index[-1]}",
+            100 * (ivq.iloc[-1] / ivq.loc[pico_i] - 1), None, None, "%", f"{pico_i}-{ivq.index[-1]}", "España", ["INE, IPV", "INE, CNT (deflactor del PIB)"], "hecho", "sin rango", "p7",
+            "K36: sensibilidad de V19-P7-VT-REAL-FRENTE-2008 con el índice de transacciones")
+    # K36 (equipo rojo, N): subida real con el IPV en la ventana de la contabilidad y parte de los tipos con toda la ventana
+    if "2022T3" in ivq.index and "2026T2" in ivq.index:
+        U.hecho("P7-IPV-REAL-2022T3-2026T2", "Variación real del IPV del INE (deflactor del PIB), 2022T3-2026T2", 100 * (ivq.loc["2026T2"] / ivq.loc["2022T3"] - 1), None, None, "%",
+                "2022T3-2026T2", "España", ["INE, IPV", "INE, CNT (deflactor del PIB)"], "hecho", "sin rango", "p7", "K36: misma ventana que la contabilidad de la pág. de causas")
+    ci = pd.read_csv(RAIZ / "output/v18/f5/contabilidad_ilustracion.csv")
+    ci = ci[(ci.territorio_tipo == "nacional") & (ci.periodo == "2022T3-2026T2") & (ci.alineacion == "plan") & (ci.factor == "E7")].iloc[0]
+    tt = w.tipo_hip_nuevas_tae
+    dt = float(tt.loc["2026T2"] - tt.loc["2022T3"])
+    U.hecho("P7-TIPOS-PARTE-VENTANA-COMPLETA", "Parte de la subida real del precio 2022T3-2026T2 asociada a los tipos si se cuenta toda la variación del tipo hipotecario de la ventana",
+            100 * ci.magnitud_centro * dt / ci.obs_pp, None, None, "% de la subida (log)", "2022T3-2026T2", "España", ["BCE, MIR (tipo de las nuevas hipotecas)", "V18 (magnitud E7 de la literatura)"],
+            "juicio experto (calibración)", "sin rango", "p7", f"K36: Δ tipo {dt:+.2f} pp (2022T3 a 2026T2), semielasticidad {ci.magnitud_centro:g}; la cifra publicada solo cuenta los ocho últimos trimestres".replace(".", ","))
     ia = a.groupby("anio").ipc_alquiler.mean()
     U.hecho("P7-IPC-ALQ-2021-2024", "Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024",
             100 * (ia.loc[2024] / ia.loc[2021] - 1), None, None, "%", "2021-2024", "España", ["INE, IPC, subclase alquiler de vivienda (serie IPC290887)"],

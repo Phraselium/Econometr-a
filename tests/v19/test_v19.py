@@ -115,6 +115,8 @@ def test_capacidad_siu_rango():
     b = h["V19-P5-SIU-AREAS-BAJO-1"]
     assert b["min"] <= b["valor"] <= b["max"]
     # K35: cuatro cifras más con el subperiodo 2020-2025 (cuotas y viviendas por habitante nuevo)
-    assert sum(k.startswith("V19-P5-") and not k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 14
+    # K36: con los solares del Catastro (áreas bajo 1 y las tres mayores áreas)
+    assert sum(k.startswith("V19-P5-") and not k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 18
+    assert h["V19-P5-SIU-AREAS-BAJO-1-CON-SOLARES"]["valor"] <= b["valor"]
     # K33: una cifra por cada una de las diez mayores áreas, además del total y del agregado de las seis
     assert sum(k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 12

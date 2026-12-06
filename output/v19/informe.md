@@ -283,6 +283,10 @@ Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), 
 
 - V19-P9-EU-RANGO-PRECIO: Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025: 10.0 puesto (1 = mayor subida).
 - V19-P9-EU-RANGO-MIGRACION: Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, 2025: 2.0 puesto (1 = mayor).
+- V19-P9-EU-RANGO-PRECIO-2022: Puesto de España en la UE por subida del precio real de la vivienda, 2022-2025: 5.0 puesto (1 = mayor subida).
+- V19-P9-EU-RANGO-MIGRACION-2022: Puesto de España en la UE por saldo migratorio medio por 1.000 habitantes, 2022-2025: 6.0 puesto (1 = mayor).
+- V19-P9-EU-N-PRECIO-2022: Países de la UE con dato de precio real, 2022-2025: 26.0 países.
+- V19-P9-EU-N-MIGRACION-2022: Países de la UE con dato de saldo migratorio, 2022-2025: 27.0 países.
 - V19-P9-EU-CAPITALES-MAS-QUE-SU-PESO: Países de la UE (de 16 con dato) en los que la región de la capital se queda más empleo nuevo que su peso, 2015-2025: 14.0 países.
 - V19-P9-EU-MADRID-PESO-EMPLEO: Peso de la Comunidad de Madrid en el empleo de España, 2015: 15.7042 %.
 - V19-P9-EU-MADRID-PARTE-EMPLEO-CREADO: Parte del empleo creado en España 2015-2025 que está en la Comunidad de Madrid: 17.3305 %.
@@ -306,6 +310,9 @@ Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), 
 - V19-P9-PROV-TOLEDO-SALDO-INTERIOR: Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023: 25.8437 por 1.000 habitantes de 2015.
 - V19-P9-PROV-EMPLEO-FUERA-TOP5: Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean: 52.3899 % del empleo creado.
 - V19-P9-PROV-TOP5-PESO-EMPLEO-2015: Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025: 40.8819 % del empleo.
+- V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-2015: Peso en el empleo de 2015 de las cinco provincias con más empleo en 2015: 41.3743 % del empleo.
+- V19-P9-PROV-TOP5FIJO-CUOTA-EMPLEO-NUEVO: Parte del empleo creado 2015-2025 en las cinco provincias con más empleo en 2015: 46.4058 % del empleo creado.
+- V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-FINAL: Peso en el empleo de 2025 de las cinco provincias con más empleo en 2015: 42.3605 % del empleo.
 - V19-P9-MAD-POB-CAPITAL: Crecimiento de la población 2015-2025: Madrid (municipio): 11.6085 %.
 - V19-P9-MAD-POB-RESTO-PROVINCIA: Crecimiento de la población 2015-2025: resto de la provincia de Madrid: 10.1759 %.
 - V19-P9-MAD-POB-GUADALAJARA-TOLEDO: Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo: 9.4132 %.

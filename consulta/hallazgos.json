@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2402,
+ "n": 2424,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -54888,6 +54888,30 @@
    ]
   },
   {
+   "id": "V19-P1-CIERRE-X3-RAMPA-VACIAS-10A",
+   "enunciado": "Año a cuyo 1 de enero estaría cerrada la brecha con el triple gradual y las vacías movilizables repartidas en diez años (2026-2035)",
+   "cifra": 2036.0,
+   "rango": null,
+   "unidad": "año (a 1 de enero)",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025); v5.1 T3 (vacías movilizables M)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.036 año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P1-CIERRE-X3-VACIAS",
    "enunciado": "Año de cierre produciendo 3 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
    "cifra": 2031.0,
@@ -54905,6 +54929,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "2.031 año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-CIERRE-X3-VACIAS-10A",
+   "enunciado": "Año a cuyo 1 de enero estaría cerrada la brecha con el triple desde 2026 y las vacías movilizables repartidas en diez años (2026-2035)",
+   "cifra": 2033.0,
+   "rango": null,
+   "unidad": "año (a 1 de enero)",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025); v5.1 T3 (vacías movilizables M)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.033 año",
    "min_max": [
     null,
     null,
@@ -54935,6 +54983,33 @@
    "min_max": [
     216.6937,
     1119.2905,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P1-EMPLEO-INCREMENTO-2041",
+   "enunciado": "Cálculo con supuestos: ocupados adicionales en construcción para producir de media lo que cierra la brecha central en 2041",
+   "cifra": 362.6219,
+   "rango": [
+    145.3376,
+    750.7141
+   ],
+   "unidad": "miles de ocupados",
+   "periodo": "2026-2040",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025); INE, EPA (rama F)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "362,6 miles de ocupados (145,3 a 750,7)",
+   "min_max": [
+    145.3376,
+    750.7141,
     "rango"
    ]
   },
@@ -55383,6 +55458,78 @@
     0.7954,
     1.1895,
     "rango"
+   ]
+  },
+  {
+   "id": "V19-P1-X3-RAMPA-FUERA-NO-PRINCIPAL-10",
+   "enunciado": "Brecha a 1-1-2041 con el triple gradual si un 10 % de lo nuevo va a uso no principal",
+   "cifra": 60000.0,
+   "rango": null,
+   "unidad": "viviendas",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "60.000 viviendas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-X3-RAMPA-FUERA-RAMPA-RETRASADA-2",
+   "enunciado": "Brecha a 1-1-2041 con el triple gradual si la subida empieza y termina dos años más tarde",
+   "cifra": 80000.0,
+   "rango": null,
+   "unidad": "viviendas",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "80.000 viviendas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-X3-RAMPA-FUERA-REPOSICION-015",
+   "enunciado": "Brecha a 1-1-2041 con el triple gradual con una reposición del 0,15 % del parque al año (la central es el 0,026 %)",
+   "cifra": 200000.0,
+   "rango": null,
+   "unidad": "viviendas",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "200.000 viviendas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
    ]
   },
   {
@@ -55950,6 +56097,102 @@
    ]
   },
   {
+   "id": "V19-P5-SIU-AREAS-BAJO-1-CON-SOLARES",
+   "enunciado": "Grandes áreas urbanas cuyas viviendas pendientes en el SIU más un solar = una vivienda no llegan a los hogares nuevos 2026-2040",
+   "cifra": 4.0,
+   "rango": null,
+   "unidad": "áreas",
+   "periodo": "SIU 2026; Catastro; 2026-2040",
+   "ambito": "85 grandes áreas",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "4 áreas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-MAS-SOLARES-BARCELONA",
+   "enunciado": "Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Barcelona",
+   "cifra": 1.1713,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; Catastro; 2026-2040",
+   "ambito": "Área de Barcelona",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,17 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-MAS-SOLARES-MADRID",
+   "enunciado": "Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Madrid",
+   "cifra": 1.1653,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; Catastro; 2026-2040",
+   "ambito": "Área de Madrid",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,17 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-SIU-MAS-SOLARES-VALENCIA",
+   "enunciado": "Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Valencia",
+   "cifra": 1.0951,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "SIU 2026; Catastro; 2026-2040",
+   "ambito": "Área de Valencia",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU); MIVAU, Sistema de Información Urbana (datos de 26-11-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,1 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P5-SIU-PENDIENTES-6AREAS",
    "enunciado": "Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, seis mayores áreas urbanas con cobertura del SIU de al menos el 80 % de su población",
    "cifra": 1.1225,
@@ -56340,7 +56583,10 @@
    "id": "V19-P6-ATRASO-CUOTA-Q-ALTO-OBRA-NUEVA",
    "enunciado": "Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por encima de 1,25 veces el coste mínimo",
    "cifra": 35.8647,
-   "rango": null,
+   "rango": [
+    30.579,
+    47.7006
+   ],
    "unidad": "%",
    "periodo": "2024",
    "ambito": "45 provincias con dato",
@@ -56353,18 +56599,21 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "35,86 %",
+   "cifra_texto": "35,86 % (30,58 a 47,7)",
    "min_max": [
-    null,
-    null,
-    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+    30.579,
+    47.7006,
+    "rango"
    ]
   },
   {
    "id": "V19-P6-ATRASO-CUOTA-Q-BAJO-OBRA-NUEVA",
    "enunciado": "Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por debajo de 0,75 veces el coste mínimo",
    "cifra": 19.249,
-   "rango": null,
+   "rango": [
+    7.116,
+    30.5238
+   ],
    "unidad": "%",
    "periodo": "2024",
    "ambito": "45 provincias con dato",
@@ -56377,18 +56626,21 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "19,25 %",
+   "cifra_texto": "19,25 % (7,12 a 30,52)",
    "min_max": [
-    null,
-    null,
-    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+    7.116,
+    30.5238,
+    "rango"
    ]
   },
   {
    "id": "V19-P6-ATRASO-CUOTA-Q-MEDIO-OBRA-NUEVA",
    "enunciado": "Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años entre 0,75 y 1,25 veces el coste mínimo",
    "cifra": 44.8863,
-   "rango": null,
+   "rango": [
+    38.8972,
+    45.1834
+   ],
    "unidad": "%",
    "periodo": "2024",
    "ambito": "45 provincias con dato",
@@ -56401,11 +56653,11 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "44,89 %",
+   "cifra_texto": "44,89 % (38,9 a 45,18)",
    "min_max": [
-    null,
-    null,
-    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+    38.8972,
+    45.1834,
+    "rango"
    ]
   },
   {
@@ -56826,6 +57078,102 @@
    ]
   },
   {
+   "id": "V19-P7-IPV-REAL-2022T3-2026T2",
+   "enunciado": "Variación real del IPV del INE (deflactor del PIB), 2022T3-2026T2",
+   "cifra": 20.3075,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2022T3-2026T2",
+   "ambito": "España",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, IPV; INE, CNT (deflactor del PIB)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "20,31 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-IPV-REAL-FRENTE-PICO",
+   "enunciado": "Variación del IPV del INE en términos reales (deflactor del PIB) de su máximo (2007T3) a 2026T2",
+   "cifra": -2.5584,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2007T3-2026T2",
+   "ambito": "España",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, IPV; INE, CNT (deflactor del PIB)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "-2,56 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-IPVA-EXISTENTES-2021-2024",
+   "enunciado": "Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos en vigor, 2021-2024 (España)",
+   "cifra": 7.4918,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2021-2024",
+   "ambito": "España",
+   "mercado": "ambos",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Índice de Precios de Vivienda en Alquiler (tabla 59005)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "7,49 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-IPVA-NUEVOS-2021-2024",
+   "enunciado": "Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos nuevos, 2021-2024 (España)",
+   "cifra": 19.2999,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2021-2024",
+   "ambito": "España",
+   "mercado": "ambos",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Índice de Precios de Vivienda en Alquiler (tabla 59005)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "19,3 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025",
    "enunciado": "Viviendas libres terminadas, media anual 2021-2025 (sensibilidad)",
    "cifra": 82380.0,
@@ -56939,6 +57287,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "44.630 viviendas",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-TIPOS-PARTE-VENTANA-COMPLETA",
+   "enunciado": "Parte de la subida real del precio 2022T3-2026T2 asociada a los tipos si se cuenta toda la variación del tipo hipotecario de la ventana",
+   "cifra": -17.8941,
+   "rango": null,
+   "unidad": "% de la subida (log)",
+   "periodo": "2022T3-2026T2",
+   "ambito": "España",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "BCE, MIR (tipo de las nuevas hipotecas); V18 (magnitud E7 de la literatura)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "-17,89 % de la subida",
    "min_max": [
     null,
     null,
@@ -57498,6 +57870,54 @@
    ]
   },
   {
+   "id": "V19-P9-EU-N-MIGRACION-2022",
+   "enunciado": "Países de la UE con dato de saldo migratorio, 2022-2025",
+   "cifra": 27.0,
+   "rango": null,
+   "unidad": "países",
+   "periodo": "2022-2025",
+   "ambito": "UE-27",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Eurostat, demo_gind (CNMIGRATRT)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "27 países",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-EU-N-PRECIO-2022",
+   "enunciado": "Países de la UE con dato de precio real, 2022-2025",
+   "cifra": 26.0,
+   "rango": null,
+   "unidad": "países",
+   "periodo": "2022-2025",
+   "ambito": "UE-27",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "26 países",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P9-EU-RANGO-MIGRACION",
    "enunciado": "Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, 2025",
    "cifra": 2.0,
@@ -57522,6 +57942,30 @@
    ]
   },
   {
+   "id": "V19-P9-EU-RANGO-MIGRACION-2022",
+   "enunciado": "Puesto de España en la UE por saldo migratorio medio por 1.000 habitantes, 2022-2025",
+   "cifra": 6.0,
+   "rango": null,
+   "unidad": "puesto (1 = mayor)",
+   "periodo": "2022-2025",
+   "ambito": "UE-27 (27 países con dato)",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Eurostat, demo_gind (CNMIGRATRT)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "6 puesto",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P9-EU-RANGO-PRECIO",
    "enunciado": "Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025",
    "cifra": 10.0,
@@ -57539,6 +57983,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "10 puesto",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-EU-RANGO-PRECIO-2022",
+   "enunciado": "Puesto de España en la UE por subida del precio real de la vivienda, 2022-2025",
+   "cifra": 5.0,
+   "rango": null,
+   "unidad": "puesto (1 = mayor subida)",
+   "periodo": "2022-2025",
+   "ambito": "UE-27 (26 países con dato)",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "5 puesto",
    "min_max": [
     null,
     null,
@@ -58043,6 +58511,78 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "40,88 % del empleo",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-PROV-TOP5FIJO-CUOTA-EMPLEO-NUEVO",
+   "enunciado": "Parte del empleo creado 2015-2025 en las cinco provincias con más empleo en 2015",
+   "cifra": 46.4058,
+   "rango": null,
+   "unidad": "% del empleo creado",
+   "periodo": "2015-2025",
+   "ambito": "52 provincias",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Encuesta de Población Activa (ocupados por provincia, media anual)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "46,41 % del empleo creado",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-2015",
+   "enunciado": "Peso en el empleo de 2015 de las cinco provincias con más empleo en 2015",
+   "cifra": 41.3743,
+   "rango": null,
+   "unidad": "% del empleo",
+   "periodo": "2015",
+   "ambito": "52 provincias",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Encuesta de Población Activa (ocupados por provincia, media anual)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "41,37 % del empleo",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-FINAL",
+   "enunciado": "Peso en el empleo de 2025 de las cinco provincias con más empleo en 2015",
+   "cifra": 42.3605,
+   "rango": null,
+   "unidad": "% del empleo",
+   "periodo": "2025",
+   "ambito": "52 provincias",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Encuesta de Población Activa (ocupados por provincia, media anual)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "42,36 % del empleo",
    "min_max": [
     null,
     null,

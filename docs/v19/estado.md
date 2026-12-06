@@ -44,3 +44,5 @@
 - 2026-12-06 · K33: revisión de coherencia en diez puntos del autor, apertura de las diez provincias v6 restantes, conciliación de 33 magnitudes con comprobación en `make check` (src/v19/conciliacion.py). Sin ERRATA (nada compartido aún). Siguiente: recuento de prensa (GDELT, 3 meses) y ronda 3 de revisión.
 - 2026-12-06 · K34: 16 correcciones de la revisión independiente aplicadas (producción libres + protegidas, municipios V15/V16 abiertos para lo descriptivo, hueco de hogares 2025T4, fuentes). Conciliación 39/0, checks y pruebas en verde. Siguiente: el autor revisa el antes y después; luego publicar el artifact y el PDF; GDELT desde el PC.
 - 2026-12-06 · K35: segunda revisión independiente (4 revisores) y correcciones A-K aprobadas por el autor. Conciliación 42/0; checks y 48 pruebas en verde. Siguiente: visto bueno del autor al antes y después; publicar artifact y PDF.
+
+- K36 (2026-12-06): correcciones L-W de la tercera revisión (equipo rojo) aplicadas; conciliación 46/0, checks y pruebas en verde; PDF de 27 páginas sin desbordes. Siguiente: visto bueno del autor antes de publicar el artifact y el PDF definitivo.

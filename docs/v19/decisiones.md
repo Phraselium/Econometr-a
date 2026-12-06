@@ -305,3 +305,19 @@ Orden del autor: corregir diez incoherencias sin cambiar la tesis ni rehacer el 
 - G · Empleo provincial con las 52 provincias (mapas lee la EPA del bruto: la capa de la base no tenía 2025 en las diez provincias abiertas en K33). H · Ocupados a 10 años recalculados (V19-P1-EMPLEO-INCREMENTO-10A). I · Déficit 2021-2025 sin la variante «sin protegida» (V19-P7-DEFICIT-2021-2025). J · Cuotas de la pág. de la solución rotuladas «de la necesidad acumulada». K · IPV del INE 2015-2025 (V19-P7-IPV-2015-2025).
 - Errores corregidos: tabla de confianza y documento final con el mensaje antiguo («quedan unas 0»); mapa de viviendas por habitante con las uniprovinciales (serie CCAA del MIVAU) y nota «sin dato»; redondeo +28,5 %.
 - Pendiente (no aprobado en A-K): vacías + triple «en diez años» frente a cálculo de golpe; «una sexta parte» (×6,5) frente a «menos de una sexta parte»; selección por resultado en «las cinco provincias que más empleo crean». Sin ERRATA (nada compartido).
+
+## K36 (2026-12-06) · Tercera revisión (equipo rojo): correcciones L-W aprobadas por el autor
+- Cuatro revisores intentaron desmontar cada cifra (síntesis en la carpeta del proyecto, revision_independiente/ronda3/00_sintesis.md). El núcleo se sostiene; cuatro piezas no: alquiler nuevo «donde hay datos», el título de Europa, «19 % a los tipos» y el cierre con vacías en 2031. El autor aprobó L-W («Aplicar todas»).
+- L · Alquiler: dato nacional del IPVA (+19,3 % contratos nuevos 2021-2024; en vigor +7,5 %; Comunitat Valenciana +28,5 % como la más alta) (V19-P7-IPVA-*).
+- M · Europa: misma ventana 2022-2025 para precio (5.º de 26) y saldo migratorio (6.º de 27) (V19-P9-EU-RANGO-*-2022, V19-P9-EU-N-*).
+- N · Tipos: «de −18 % a +19 % según la ventana» (V19-P7-TIPOS-PARTE-VENTANA-COMPLETA); sensibilidad de inmigración con E9 y subida real con el IPV (+20,3 %, V19-P7-IPV-REAL-2022T3-2026T2).
+- O · «menos de una sexta parte» de 2005-2007; la prueba GSADF se rotula de poca potencia.
+- P · Tesis: primero lo que obliga (unas 265.000 al año desde 2031, ×2,7), después ×2,3 de media. Confianza del calendario «Baja»: tres sensibilidades fuera de la rejilla impiden el cierre en 2041 (rampa con dos años de retraso, 10 % de lo nuevo a vivienda no principal, reposición del 0,15 % del parque; V19-P1-X3-RAMPA-FUERA-*).
+- Q · Vacías movilizadas a lo largo de diez años: cierre en 2033 (triple desde 2026) y 2036 (triple gradual) (V19-P1-CIERRE-X3-VACIAS-10A, -RAMPA-VACIAS-10A).
+- R · Ocupados: 541.000 para cerrar en 10 años y 363.000 para 2041 (V19-P1-EMPLEO-INCREMENTO-2041). La síntesis proponía unos 473.000 para 2041; la cifra reproducible con la misma producción del objetivo de 2041 es 363.000 y es la que se imprime.
+- S · Precio sobre renta un 11 % por debajo de 2007 y al menos el 30 % de compras sin hipoteca (pág. 3); 31,7 % de jóvenes rotulado EPA.
+- T · Precio real frente a 2008: −15 % con el valor tasado y −3 % con el IPV del INE (V19-P7-IPV-REAL-FRENTE-PICO).
+- U · Empleo con conjunto fijado en 2015: 41,4 % del empleo y 46,4 % del nuevo (V19-P9-PROV-TOP5FIJO-*); tramos de precio/coste con su rango por coste (alto 31-48 %, medio 39-45 %, bajo 7-31 %).
+- V · Áreas con poco suelo: 9 (de 4 a 14); 4 con los solares del Catastro; Madrid y Barcelona 1,17 y Valencia 1,10 con solares (V19-P5-SIU-*-SOLARES).
+- W · Debate simétrico: «construir más no baja los precios» = contradicha por la literatura (Mense; Asquith, Mast y Reed 2023, Q1, DOI comprobado en Crossref), sin medir en España; suelo «engañosa a escala nacional»; topes «no añaden viviendas y pueden reducir la oferta de alquiler (evidencia mixta en Cataluña)»; el déficit de oferta tampoco tiene magnitud medida en el precio.
+- conciliacion.py: 46 magnitudes, 0 discrepancias (nuevas: alquiler_nuevo, ue_rango_2022, tipos_rango, empleo_2041, empleo_top5; se retira parte_sin_reparto, que ya no se imprime como %). Fuentes: 63 numeradas, todas citadas. Sin ERRATA (nada compartido).

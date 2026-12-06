@@ -298,9 +298,18 @@ def main() -> int:
                 fu_s, "juicio experto (calibración)", "rango", "p5", nota + "; el SIU no cuenta el suelo urbano consolidado (solares y rehabilitación); "
                 f"min: densidad un {100 * (DENSIDAD['alta'] - 1):.0f} % mayor que la planeada; max: solo se ejecuta el {100 * DENSIDAD['baja']:.0f} % de lo previsto; "
                 "los hogares nuevos no incluyen el atraso acumulado")
+        # K36 (equipo rojo, V): contando además los solares del Catastro a una vivienda por solar (cota baja de su capacidad)
+        gs = (g.viviendas_pendientes + g.solares.fillna(0)) / g.hog_nuevos_2026_2040
+        U.hecho("P5-SIU-AREAS-BAJO-1-CON-SOLARES", "Grandes áreas urbanas cuyas viviendas pendientes en el SIU más un solar = una vivienda no llegan a los hogares nuevos 2026-2040",
+                int((gs < 1).sum()), None, None, "áreas", "SIU 2026; Catastro; 2026-2040", f"{len(g)} grandes áreas", fu_s, "juicio experto (calibración)", "sin rango", "p5",
+                "K36: un solar es una parcela; contarlo como una vivienda es una cota baja; Bilbao y las áreas forales sin solares del Catastro común")
+        for nom_ in g.index[:3]:
+            U.hecho("P5-SIU-MAS-SOLARES-" + re.sub(r"[^A-Z]", "", unicodedata.normalize("NFKD", nom_.replace("Área de ", "")).encode("ascii", "ignore").decode().upper()),
+                    f"Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, {nom_}", float(gs.loc[nom_]), None, None,
+                    "cociente", "SIU 2026; Catastro; 2026-2040", nom_, fu_s, "juicio experto (calibración)", "sin rango", "p5", "K36")
         U.hecho("P5-SIU-PENDIENTES-ESPANA", "Viviendas previstas pendientes de materializar en el suelo en desarrollo del SIU, municipios analizados",
                 usable.viviendas_pendientes.sum(), None, None, "viviendas", "SIU 2026", f"{int(usable.en_siu.sum())} municipios analizados con dato en el SIU",
-                fu_s[-1:], "hecho", "sin rango", "p5", "cobertura parcial del SIU; sin las diez provincias selladas")
+                fu_s[-1:], "hecho", "sin rango", "p5", "cobertura parcial del SIU; todas las provincias")
     if res is not None:
         U.hecho("P5-NATURA-6AREAS", "Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000",
                 np.average(grandes.pct_natura2000.dropna(), weights=None) if grandes.pct_natura2000.notna().any() else None, None, None, "%", "2024",

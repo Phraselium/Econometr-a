@@ -115,6 +115,17 @@ def europa() -> dict:
             f"2015-{ult}", "UE-27", fu[:1], "hecho", "sin rango", "p9", "IPV de Eurostat deflactado por el IPCA de cada país")
     U.hecho("P9-EU-RANGO-MIGRACION", f"Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, {um}", rk_m, None, None, "puesto (1 = mayor)",
             str(um), "UE-27", fu[1:], "hecho", "sin rango", "p9")
+    # K36 (equipo rojo, M): la misma ventana para precio y migración (2022 hasta el último año común)
+    a0e = 2022
+    fin = min(ult, um)
+    rp = ((hpi.loc[fin] / hpi.loc[a0e]) / (hicp.loc[fin] / hicp.loc[a0e]) * 100 - 100).reindex(UE27).dropna()
+    rm = mig.loc[a0e:fin].mean().reindex(UE27).dropna()
+    U.hecho(f"P9-EU-RANGO-PRECIO-{a0e}", f"Puesto de España en la UE por subida del precio real de la vivienda, {a0e}-{fin}", int((rp > rp["ES"]).sum()) + 1, None, None,
+            "puesto (1 = mayor subida)", f"{a0e}-{fin}", f"UE-27 ({len(rp)} países con dato)", fu[:1], "hecho", "sin rango", "p9", f"K36; España {rp['ES']:+.1f} %; países con dato: {len(rp)}".replace(".", ","))
+    U.hecho(f"P9-EU-RANGO-MIGRACION-{a0e}", f"Puesto de España en la UE por saldo migratorio medio por 1.000 habitantes, {a0e}-{fin}", int((rm > rm["ES"]).sum()) + 1, None, None,
+            "puesto (1 = mayor)", f"{a0e}-{fin}", f"UE-27 ({len(rm)} países con dato)", fu[1:], "hecho", "sin rango", "p9", f"K36; España {rm['ES']:.1f} por 1.000; países con dato: {len(rm)}".replace(".", ","))
+    U.hecho(f"P9-EU-N-PRECIO-{a0e}", f"Países de la UE con dato de precio real, {a0e}-{fin}", len(rp), None, None, "países", f"{a0e}-{fin}", "UE-27", fu[:1], "hecho", "sin rango", "p9", "K36")
+    U.hecho(f"P9-EU-N-MIGRACION-{a0e}", f"Países de la UE con dato de saldo migratorio, {a0e}-{fin}", len(rm), None, None, "países", f"{a0e}-{fin}", "UE-27", fu[1:], "hecho", "sin rango", "p9", "K36")
     return {"t": t, "ult": ult, "um": um}
 
 
@@ -228,6 +239,14 @@ def hechos_provincias(t: pd.DataFrame) -> None:
     U.hecho("P9-PROV-TOP5-PESO-EMPLEO-2015", f"Peso en el empleo de {a0} de las cinco provincias que más empleo crean {a0}-{e1}",
             100 * epa0.loc[top5.index, "e0"].sum() / epa0.e0.sum(), None, None, "% del empleo", a0, f"{len(nac)} provincias no selladas", [FU_EPA], "hecho", "sin rango", "p9",
             "mismas cinco provincias que P9-PROV-EMPLEO-FUERA-TOP5")
+    # K36 (equipo rojo, U): conjunto fijo, las cinco provincias con más empleo en 2015 (sin elegir por el resultado)
+    fijo = epa0.nlargest(5, "e0")
+    U.hecho("P9-PROV-TOP5FIJO-PESO-EMPLEO-2015", f"Peso en el empleo de {a0} de las cinco provincias con más empleo en {a0}", 100 * fijo.e0.sum() / epa0.e0.sum(), None, None,
+            "% del empleo", a0, f"{len(nac)} provincias", [FU_EPA], "hecho", "sin rango", "p9", "K36: " + ", ".join(fijo.cod_prov))
+    U.hecho("P9-PROV-TOP5FIJO-CUOTA-EMPLEO-NUEVO", f"Parte del empleo creado {a0}-{e1} en las cinco provincias con más empleo en {a0}", 100 * fijo.d_empleo_miles.sum() / nac.d_empleo_miles.sum(),
+            None, None, "% del empleo creado", f"{a0}-{e1}", f"{len(nac)} provincias", [FU_EPA], "hecho", "sin rango", "p9", "K36: " + ", ".join(fijo.cod_prov))
+    U.hecho("P9-PROV-TOP5FIJO-PESO-EMPLEO-FINAL", f"Peso en el empleo de {e1} de las cinco provincias con más empleo en {a0}", 100 * (fijo.e0 + fijo.d_empleo_miles).sum() / (epa0.e0 + epa0.d_empleo_miles).sum(),
+            None, None, "% del empleo", e1, f"{len(nac)} provincias", [FU_EPA], "hecho", "sin rango", "p9", "K36: " + ", ".join(fijo.cod_prov))
     t.attrs["top5"] = list(top5.cod_prov)
 
 

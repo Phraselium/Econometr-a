@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 151; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2369.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 173; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2391.
 
 ## Versión v4
 
@@ -2260,8 +2260,11 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P1-CIERRE-X3-RAMPA` | Año a cuyo 1 de enero estaría cerrada la brecha de vivienda (España) con el triple gradual (la actual hasta 2027, subida lineal h… | 2.040 año (2.039 a 2.041) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-CIERRE-X3-RAMPA-NO-CIERRA` | Combinaciones de la rejilla de incertidumbre en las que el triple con la rampa no cierra la brecha antes de 2041 | 40,74 % | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-CIERRE-X3-RAMPA-NO-CIERRA-RANGO` | Parte de las combinaciones sin cierre a 1-1-2041 con el triple gradual, según cómo se construye la rejilla | 40,74 % (29,63 a 44,44) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-CIERRE-X3-RAMPA-VACIAS-10A` | Año a cuyo 1 de enero estaría cerrada la brecha con el triple gradual y las vacías movilizables repartidas en diez años (2026-203… | 2.036 año | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-CIERRE-X3-VACIAS` | Año de cierre produciendo 3 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central) | 2.031 año | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-CIERRE-X3-VACIAS-10A` | Año a cuyo 1 de enero estaría cerrada la brecha con el triple desde 2026 y las vacías movilizables repartidas en diez años (2026-… | 2.033 año | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-EMPLEO-INCREMENTO-10A` | Cálculo con supuestos: ocupados adicionales en construcción para producir lo que cierra la brecha central en 10 años (2026-2035) | 540,7 miles de ocupados (216,7 a 1.119) | C4 | 2026-2035 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-EMPLEO-INCREMENTO-2041` | Cálculo con supuestos: ocupados adicionales en construcción para producir de media lo que cierra la brecha central en 2041 | 362,6 miles de ocupados (145,3 a 750,7) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-HOGARES-2026-2030` | Hogares nuevos proyectados por el INE, 2026-2030 | 1.024.156 hogares | C4 | 2026-2030 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-HOGARES-2036-2040` | Hogares nuevos proyectados por el INE, 2036-2040 | 463.511 hogares | C4 | 2036-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-HUECO-HOGARES` | Hogares formados entre el 1-10-2025 (fin del atraso de v5.1) y el 1-1-2026 (inicio de la proyección del INE), sumados al atraso i… | 53.679 hogares | C4 | 2025T4-2026T1 | [hechos.json](../output/v19/hechos.json) |
@@ -2280,6 +2283,9 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P1-PROV-SIN-CIERRE-ACTUAL` | Provincias no selladas con atraso que no lo cierran antes de 2041 al ritmo de producción actual | 47 provincias | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-PROV-SIN-CIERRE-X2` | Provincias no selladas que no cierran el atraso antes de 2041 produciendo el doble | 28 provincias | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P1-Q-NACIONAL` | Valor tasado nacional 2024 sobre el coste mínimo de producción con suelo | 0,952 cociente (0,795 a 1,19) | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-X3-RAMPA-FUERA-NO-PRINCIPAL-10` | Brecha a 1-1-2041 con el triple gradual si un 10 % de lo nuevo va a uso no principal | 60.000 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-X3-RAMPA-FUERA-RAMPA-RETRASADA-2` | Brecha a 1-1-2041 con el triple gradual si la subida empieza y termina dos años más tarde | 80.000 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P1-X3-RAMPA-FUERA-REPOSICION-015` | Brecha a 1-1-2041 con el triple gradual con una reposición del 0,15 % del parque al año (la central es el 0,026 %) | 200.000 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-HOGARES-TOP5-DEFICIT` | Cuota de los hogares nuevos proyectados en las cinco provincias analizadas con más déficit | 48,16 % | C4 | 2026-2030 (min = 2036-2040; max = obser… | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-TOP5-CREC-2002-2007` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2002-2007 | 41,56 % | C4 | 2002-2007 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-TOP5-CREC-2014-2019` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2014-2019 | 43,65 % | C4 | 2014-2019 | [hechos.json](../output/v19/hechos.json) |
@@ -2303,6 +2309,10 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P5-INUNDABLE-6AREAS` | Parte de la superficie de las seis mayores áreas urbanas en zona inundable con periodo de retorno de 100 años (SNCZI) | 6,26 % | C4 | SNCZI (capas vigentes en 2026) | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-NATURA-6AREAS` | Parte de la superficie de las seis mayores áreas urbanas dentro de la Red Natura 2000 | 16,63 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-SIU-AREAS-BAJO-1` | Grandes áreas urbanas cuyas viviendas pendientes en el suelo en desarrollo (SIU) no llegan a los hogares nuevos proyectados 2026-… | 9 áreas (4 a 14) | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-SIU-AREAS-BAJO-1-CON-SOLARES` | Grandes áreas urbanas cuyas viviendas pendientes en el SIU más un solar = una vivienda no llegan a los hogares nuevos 2026-2040 | 4 áreas | C4 | SIU 2026; Catastro; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-SIU-MAS-SOLARES-BARCELONA` | Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Ba… | 1,17 cociente | C4 | SIU 2026; Catastro; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-SIU-MAS-SOLARES-MADRID` | Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Ma… | 1,17 cociente | C4 | SIU 2026; Catastro; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P5-SIU-MAS-SOLARES-VALENCIA` | Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Va… | 1,1 cociente | C4 | SIU 2026; Catastro; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-SIU-PENDIENTES-6AREAS` | Viviendas previstas pendientes de materializar en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, seis mayores… | 1,12 cociente (0,842 a 1,68) | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-SIU-PENDIENTES-ALICANTEELCHE` | Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Alicante - Elche | 1,2 cociente | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-SIU-PENDIENTES-BARCELONA` | Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Barcelona | 0,728 cociente | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
@@ -2319,9 +2329,9 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P5-VIV-POR-100-HAB-6AREAS-2020-2025` | Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2020-2025 | 26,77 viviendas por 100 habitantes | C4 | 2020-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-VIV-POR-100-HAB-RESTO` | Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025 | 52,05 viviendas por 100 habitantes | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P5-VIV-POR-100-HAB-RESTO-2020-2025` | Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2020-2025 | 27,14 viviendas por 100 habitantes | C4 | 2020-2025 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P6-ATRASO-CUOTA-Q-ALTO-OBRA-NUEVA` | Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por encima… | 35,86 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P6-ATRASO-CUOTA-Q-BAJO-OBRA-NUEVA` | Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por debajo… | 19,25 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P6-ATRASO-CUOTA-Q-MEDIO-OBRA-NUEVA` | Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años entre 0,75… | 44,89 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-ATRASO-CUOTA-Q-ALTO-OBRA-NUEVA` | Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por encima… | 35,86 % (30,58 a 47,7) | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-ATRASO-CUOTA-Q-BAJO-OBRA-NUEVA` | Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años por debajo… | 19,25 % (7,12 a 30,52) | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P6-ATRASO-CUOTA-Q-MEDIO-OBRA-NUEVA` | Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años entre 0,75… | 44,89 % (38,9 a 45,18) | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P6-ATRASO-CUOTA-SIN-DATO-OBRA-NUEVA` | Parte del atraso total en provincias sin valor tasado de la vivienda de hasta 5 años | 1,13 % | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P6-BRECHA-2041-X3-SALDO-ALTO` | Brecha que quedaría a 1-1-2041 produciendo tres veces lo actual desde 2026 con el saldo migratorio alto del INE (0 = cerrada ante… | 0 viviendas | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P6-CIERRE-X3-SALDO-BAJO` | Año de cierre de la brecha central produciendo tres veces lo actual desde 2026 con el saldo migratorio bajo del INE | 2.035 año | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
@@ -2339,11 +2349,16 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P7-HPI-ES-FRENTE-2007` | Variación nominal del índice de precios de vivienda de Eurostat (España) de su máximo previo (2007T3) a 2026T2 | 32,94 % de variación | C4 | 2007T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPC-ALQ-2021-2024` | Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024 | 5,69 % | C4 | 2021-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPV-2015-2025` | Variación nominal del Índice de Precios de Vivienda del INE (general), media anual de 2015 a media anual de 2025 | 79,9 % | C4 | 2015-2025 (media anual) | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-IPV-REAL-2022T3-2026T2` | Variación real del IPV del INE (deflactor del PIB), 2022T3-2026T2 | 20,31 % | C4 | 2022T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-IPV-REAL-FRENTE-PICO` | Variación del IPV del INE en términos reales (deflactor del PIB) de su máximo (2007T3) a 2026T2 | -2,56 % | C4 | 2007T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-IPVA-EXISTENTES-2021-2024` | Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos en vigor, 2021-2024 (España) | 7,49 % | C4 | 2021-2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-IPVA-NUEVOS-2021-2024` | Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos nuevos, 2021-2024 (España) | 19,3 % | C4 | 2021-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025` | Viviendas libres terminadas, media anual 2021-2025 (sensibilidad) | 82.380 viviendas/año | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-MEDIA-2005-2007` | Viviendas terminadas, libres y protegidas, media anual 2005-2007 | 632.431 viviendas/año | C4 | 2005-2007 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-MEDIA-2021-2025` | Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos) | 93.645 viviendas/año | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-MEDIA-2024-2025` | Viviendas terminadas, libres y protegidas, media anual 2024-2025 | 97.315 viviendas/año | C4 | 2024-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-MIN` | Viviendas terminadas, libres y protegidas, en el año mínimo de la serie (2016) | 44.630 viviendas | C4 | 2016 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-TIPOS-PARTE-VENTANA-COMPLETA` | Parte de la subida real del precio 2022T3-2026T2 asociada a los tipos si se cuenta toda la variación del tipo hipotecario de la v… | -17,89 % de la subida | C4 | 2022T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-VT-NOMINAL` | Valor tasado medio de la vivienda libre, 2026T2 | 2.355 €/m² | C4 | 2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-VT-NOMINAL-DESDE-MINIMO` | Variación del valor tasado nominal de 2014T3 a 2026T2 | 61,77 % | C4 | 2014T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-VT-NOMINAL-FRENTE-2008` | Variación del valor tasado nominal de 2008T1 a 2026T2 | 12,07 % | C4 | 2008T1-2026T2 | [hechos.json](../output/v19/hechos.json) |
@@ -2367,8 +2382,12 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P9-EU-MADRID-PARTE-EMPLEO-CREADO` | Parte del empleo creado en España 2015-2025 que está en la Comunidad de Madrid | 17,33 % | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-EU-MADRID-PESO-EMPLEO` | Peso de la Comunidad de Madrid en el empleo de España, 2015 | 15,7 % | C4 | 2015 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-EU-MADRID-PIB-HAB` | PIB por habitante en paridad de poder de compra, Comunidad de Madrid, 2024 (UE = 100) | 125,1 índice UE-27 = 100 | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-N-MIGRACION-2022` | Países de la UE con dato de saldo migratorio, 2022-2025 | 27 países | C4 | 2022-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-N-PRECIO-2022` | Países de la UE con dato de precio real, 2022-2025 | 26 países | C4 | 2022-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-EU-RANGO-MIGRACION` | Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, 2025 | 2 puesto | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-RANGO-MIGRACION-2022` | Puesto de España en la UE por saldo migratorio medio por 1.000 habitantes, 2022-2025 | 6 puesto | C4 | 2022-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-EU-RANGO-PRECIO` | Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025 | 10 puesto | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-EU-RANGO-PRECIO-2022` | Puesto de España en la UE por subida del precio real de la vivienda, 2022-2025 | 5 puesto | C4 | 2022-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-FLUJO-MEDIA-2008-2013` | Llegadas netas desde el extranjero, media anual 2008-2013 | -25.162 personas al año | C4 | 2008-2013 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-FLUJO-MEDIA-2014-2019` | Llegadas netas desde el extranjero, media anual 2014-2019 | 157.058 personas al año | C4 | 2014-2019 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-FLUJO-MEDIA-RECIENTE` | Llegadas netas desde el extranjero, media anual 2022-2025 | 652.085 personas al año | C4 | 2022-2025 | [hechos.json](../output/v19/hechos.json) |
@@ -2390,6 +2409,9 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P9-PROV-TOLEDO-POB` | Crecimiento de la población, provincia de Toledo, 2015-2024 | 7,03 % | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-PROV-TOLEDO-SALDO-INTERIOR` | Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023 | 25,84 por 1.000 habitantes de 2015 | C4 | 2015-2023 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P9-PROV-TOP5-PESO-EMPLEO-2015` | Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025 | 40,88 % del empleo | C4 | 2015 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-TOP5FIJO-CUOTA-EMPLEO-NUEVO` | Parte del empleo creado 2015-2025 en las cinco provincias con más empleo en 2015 | 46,41 % del empleo creado | C4 | 2015-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-2015` | Peso en el empleo de 2015 de las cinco provincias con más empleo en 2015 | 41,37 % del empleo | C4 | 2015 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-FINAL` | Peso en el empleo de 2025 de las cinco provincias con más empleo en 2015 | 42,36 % del empleo | C4 | 2025 | [hechos.json](../output/v19/hechos.json) |
 
 ## Versión v2
 

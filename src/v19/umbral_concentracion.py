@@ -306,6 +306,21 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
     for meta in (2030, 2035, 2040):
         anios = [a for a in dHn.index if a <= meta]
         prod_cierre[meta + 1] = (A["central"] + dHn.loc[anios].sum() + R * len(anios)) / len(anios)
+    # K36 (equipo rojo, P y Q): supuestos fuera de la rejilla y vacías movilizadas en diez años, para el triple gradual
+    pq = pd.read_csv(RAIZ / "data/raw/mivau_parque.csv")
+    pq = pq[pq.nivel == "nacional"].sort_values("periodo")
+    parque = float(pq.valor.iloc[-1])
+
+    def rampa_desde(base, objetivo, anios, ini, fin):
+        f = lambda a: 0.0 if a <= ini else min(1.0, (a - ini) / (fin - ini))
+        return pd.Series({a: base + (objetivo - base) * f(a) for a in anios})
+    x3r = rampa(q_actual, q_actual * 3, dHn.index)
+    fuera = {"rampa_retrasada_2": calendario(A["central"], dHn, R, rampa_desde(q_actual, q_actual * 3, dHn.index, RAMPA_INICIO + 2, RAMPA_FIN + 2)),
+             "no_principal_10": calendario(A["central"], dHn, R, x3r * 0.9),
+             "reposicion_015": calendario(A["central"], dHn, 0.0015 * parque, x3r)}
+    fuera = {k: (v[0], 0.0 if v[0] is not None else float(v[1].iloc[-1])) for k, v in fuera.items()}
+    vac10 = pd.Series({a: (M / 10 if a <= 2035 else 0.0) for a in dHn.index})
+    vacias10 = {"constante": calendario(A["central"], dHn, R, q_actual * 3 + vac10)[0], "rampa": calendario(A["central"], dHn, R, x3r + vac10)[0]}
     # K35 (2.ª revisión, A): objetivo de la rampa (nivel desde RAMPA_FIN) que cierra la brecha central a 1 de enero de 2036 y de 2041
     prod_cierre_rampa = {}
     for meta in (2035, 2040):
@@ -343,7 +358,7 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
     con = t[t.q_central.notna() & (t.atraso_central > 0)]
     cuota_atraso_bajo = 100 * con.loc[con.q_central < BANDA_BAJA, "atraso_central"].sum() / con.atraso_central.sum()
     cuota_atraso_sobre = 100 * con.loc[con.q_central > UMBRAL_GG, "atraso_central"].sum() / con.atraso_central.sum()
-    return {"nac": nac, "absol": absol, "rej": rej, "alt": alt, "prod_cierre": prod_cierre, "prod_cierre_rampa": prod_cierre_rampa, "quinq": quinq, "R": R, "q_actual": q_actual, "A": A,
+    return {"nac": nac, "absol": absol, "rej": rej, "alt": alt, "fuera": fuera, "vacias10": vacias10, "parque": parque, "R_central": R, "prod_cierre": prod_cierre, "prod_cierre_rampa": prod_cierre_rampa, "quinq": quinq, "R": R, "q_actual": q_actual, "A": A,
             "dHn": dHn, "margen_flujo": margen_flujo, "prov": t, "vt_nac": vt_nac, "cuota_atraso_bajo": cuota_atraso_bajo,
             "cuota_atraso_sobre": cuota_atraso_sobre}
 
@@ -544,6 +559,15 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
         hecho(f"P1-CIERRE-X3{sufijo}-NO-CIERRA", f"Combinaciones de la rejilla de incertidumbre en las que el triple {texto} no cierra la brecha antes de 2041",
               100 * g.isna().sum() / len(g), None, None, "%", "2026-2041", "España (52 provincias)", fu_p, "juicio experto (calibración)", "sin rango", "p1",
               f"{len(g)} combinaciones: hogares del INE x 0,8-1,2; reposición x 1-5; atraso mínimo, central y máximo")
+    fz = r1["fuera"]
+    for k_, txt in (("rampa_retrasada_2", "si la subida empieza y termina dos años más tarde"), ("no_principal_10", "si un 10 % de lo nuevo va a uso no principal"),
+                    ("reposicion_015", f"con una reposición del 0,15 % del parque al año (la central es el {100 * r1['R_central'] / r1['parque']:.3f} %)".replace(".", ","))):
+        hecho(f"P1-X3-RAMPA-FUERA-{k_.upper().replace('_', '-')}", f"Brecha a 1-1-2041 con el triple gradual {txt}", r4(fz[k_][1]), None, None, "viviendas", "2026-2041", "España", fu_p,
+              "juicio experto (calibración)", "sin rango", "p1", f"K36: supuesto fuera de la rejilla; año de cierre: {fz[k_][0] or 'después de 2041'}")
+    for forma, sufijo in (("constante", ""), ("rampa", "-RAMPA")):
+        y_ = r1["vacias10"][forma]
+        hecho(f"P1-CIERRE-X3{sufijo}-VACIAS-10A", f"Año a cuyo 1 de enero estaría cerrada la brecha con el triple {'desde 2026' if forma == 'constante' else 'gradual'} y las vacías movilizables repartidas en diez años (2026-2035)",
+              y_ if y_ is not None else np.nan, None, None, "año (a 1 de enero)", "2026-2041", "España", fu_p + ["v5.1 T3 (vacías movilizables M)"], "juicio experto (calibración)", "sin rango", "p1", "K36")
     pal = {k: 100 * v[0] / v[1] for k, v in r1["alt"].items()}
     hecho("P1-CIERRE-X3-RAMPA-NO-CIERRA-RANGO", "Parte de las combinaciones sin cierre a 1-1-2041 con el triple gradual, según cómo se construye la rejilla",
           pal["principal"], min(pal.values()), max(pal.values()), "%", "2026-2041", "España", fu_p, "juicio experto (calibración)", "rango", "p1",
@@ -577,6 +601,12 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
     nec10, q0 = r1["prod_cierre"][2036], r1["q_actual"]
     cen = [(nec10 - q0) * L_ / 1000 for L_ in Ls]
     todo = [(nec10 - q0) * L_ * (1 - g_) / 1000 for L_ in Ls for g_ in (0.0, 0.2, 0.4)]
+    nec41 = r1["prod_cierre"][2041]
+    cen41 = [(nec41 - q0) * L_ / 1000 for L_ in Ls]
+    todo41 = [(nec41 - q0) * L_ * (1 - g_) / 1000 for L_ in Ls for g_ in (0.0, 0.2, 0.4)]
+    hecho("P1-EMPLEO-INCREMENTO-2041", "Cálculo con supuestos: ocupados adicionales en construcción para producir de media lo que cierra la brecha central en 2041",
+          float(np.median(cen41)), float(min(todo41)), float(max(todo41)), "miles de ocupados", "2026-2040", "España", fu_p + ["INE, EPA (rama F)"], "juicio experto (calibración)", "rango", "p1",
+          "K36: mismo método que V19-P1-EMPLEO-INCREMENTO-10A con V19-P1-PROD-CIERRE-2041")
     hecho("P1-EMPLEO-INCREMENTO-10A", "Cálculo con supuestos: ocupados adicionales en construcción para producir lo que cierra la brecha central en 10 años (2026-2035)",
           float(np.median(cen)), float(min(todo)), float(max(todo)), "miles de ocupados", "2026-2035", "España", fu_p + ["INE, EPA (rama F)"],
           "juicio experto (calibración)", "rango", "p1",
@@ -701,10 +731,17 @@ def hechos_p6(r6: dict) -> None:
     tot = t.loc[t.atraso_central > 0, "atraso_central"].sum()
     bq = pd.cut(con.q_central_obra_nueva, [0, BANDA_BAJA, UMBRAL_GG, 99], labels=["BAJO", "MEDIO", "ALTO"])
     cuota = 100 * con.groupby(bq, observed=False).atraso_central.sum() / con.atraso_central.sum()
+    # K36 (equipo rojo, U): sensibilidad al coste de construcción (bajo y alto de COSTE_EJECUCION)
+    cq = {}
+    for ce in ("bajo", "alto"):
+        qx = con.q_central_obra_nueva * COSTE_EJECUCION["central"] / COSTE_EJECUCION[ce]
+        bx = pd.cut(qx, [0, BANDA_BAJA, UMBRAL_GG, 99], labels=["BAJO", "MEDIO", "ALTO"])
+        cq[ce] = 100 * con.groupby(bx, observed=False).atraso_central.sum() / con.atraso_central.sum()
     for k_, txt in (("ALTO", "por encima de 1,25"), ("MEDIO", "entre 0,75 y 1,25"), ("BAJO", "por debajo de 0,75")):
+        lo_, hi_ = min(cq["bajo"][k_], cq["alto"][k_], cuota[k_]), max(cq["bajo"][k_], cq["alto"][k_], cuota[k_])
         hecho(f"P6-ATRASO-CUOTA-Q-{k_}-OBRA-NUEVA", f"Parte del atraso de las provincias con dato que está en provincias con el valor tasado de la vivienda de hasta 5 años {txt} veces el coste mínimo",
-              cuota[k_], None, None, "%", str(ANIO_PRECIO), f"{n} provincias con dato", fu_q + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "sin rango", "p6",
-              ", ".join(con.loc[bq == k_].sort_values("atraso_central", ascending=False).provincia.head(6)))
+              cuota[k_], lo_, hi_, "%", str(ANIO_PRECIO), f"{n} provincias con dato", fu_q + ["v5.1 T3 (atraso)"], "juicio experto (calibración)", "rango", "p6",
+              "K36: min-max con el coste de construcción bajo y alto (1.100-1.645 €/m²); " + ", ".join(con.loc[bq == k_].sort_values("atraso_central", ascending=False).provincia.head(6)))
     hecho("P6-PROV-Q-MEDIO-OBRA-NUEVA", f"Provincias con el valor tasado de la vivienda de hasta 5 años ({ANIO_PRECIO}) entre 0,75 y 1,25 veces el coste mínimo con suelo",
           int(((t.q_central_obra_nueva >= BANDA_BAJA) & (t.q_central_obra_nueva <= UMBRAL_GG)).sum()), None, None, "provincias", str(ANIO_PRECIO), f"{n} provincias con dato", fu_q,
           "juicio experto (calibración)", "sin rango", "p6", "")

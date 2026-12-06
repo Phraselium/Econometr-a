@@ -159,27 +159,27 @@ def mapa_provincias(t: pd.DataFrame) -> None:
     a0, a1, e1 = t.attrs["a0"], t.attrs["a1"], t.attrs["e1"]
     m_pob = S.coropletas(g, "cod_prov", s.pob_crec_pct, [0, 4, 8, 12], S.SECUENCIAL, ["Decrece", "0 a +4 %", "+4 a +8 %", "+8 a +12 %", "Más de +12 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la población, {a0}-{a1}",
-                         nota_gris="Reservada para validar los modelos")
+                         nota_gris="Excluida de este análisis")
     m_viv = S.coropletas(g, "cod_prov", s.viv_por_100_hab_nuevos, [20, 35, 50, 100], S.DIVERGENTE,
                          ["Menos de 20", "20 a 35", "35 a 50 (referencia: unas 40)", "50 a 100", "Más de 100"], nombres,
                          fmt=lambda v: f"{v:.0f} viviendas".replace(".", ","), ancho=470, alto_max=420, reservadas=reserv,
                          titulo_leyenda=f"Viviendas terminadas por cada 100 habitantes nuevos, {a0}-{int(a1) - 1}",
-                         nota_gris="Reservada para validar los modelos", nota_nan="Población decreciente (no aplica)")
+                         nota_gris="Excluida de este análisis", nota_nan="Población decreciente (no aplica)")
     guardar("espana_poblacion_viviendas", t, f'<div class="maps2">{m_pob}{m_viv}</div>')
     m_emp = S.coropletas(g, "cod_prov", s.empleo_crec_pct, [10, 20, 30, 40], S.SECUENCIAL, ["Menos de +10 %", "+10 a +20 %", "+20 a +30 %", "+30 a +40 %", "Más de +40 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la ocupación (EPA), {a0}-{e1}",
-                         nota_gris="Reservada para validar los modelos")
+                         nota_gris="Excluida de este análisis")
     m_sal = S.coropletas(g, "cod_prov", s.saldo_interior_por_mil, [-20, -5, 5, 20], S.DIVERGENTE,
                          ["Pierde más de 20 por 1.000", "Pierde 5 a 20", "Equilibrio (±5)", "Gana 5 a 20", "Gana más de 20 por 1.000"], nombres,
                          fmt=lambda v: f"{v:+.0f} por 1.000".replace(".", ","), ancho=470, alto_max=420, reservadas=reserv,
                          titulo_leyenda=f"Saldo migratorio interior por 1.000 habitantes, {a0}-{int(a1) - 1}",
-                         nota_gris="Reservada para validar los modelos")
+                         nota_gris="Excluida de este análisis")
     guardar("espana_empleo_migracion_interior", t, f'<div class="maps2">{m_emp}{m_sal}</div>')
     m_q = S.coropletas(g, "cod_prov", s.precio_sobre_coste, [0.75, 1.0, 1.25], ["#B4462E", "#E3A08A", "#8DB8DF", "#1F5C99"],
                        ["Claramente por debajo del coste (menos de 0,75)", "0,75 a 1", "1 a 1,25", "Claramente por encima (más de 1,25)"],
                        nombres, fmt=lambda v: f"precio = {v:.2f} veces el coste".replace(".", ","), ancho=560, alto_max=470, reservadas=reserv,
                        titulo_leyenda="Cociente precio / coste de reposición (construcción, suelo y margen), 2024",
-                       nota_gris="Sin dato o reservada para validar los modelos")
+                       nota_gris="Sin dato o excluida de este análisis")
     guardar("espana_precio_coste", t, m_q)
 
 
@@ -227,13 +227,13 @@ def madrid() -> None:
     rot = [(c["28"].x - 30_000, c["28"].y + 20_000, "MADRID"), (c["19"].x, c["19"].y, "GUADALAJARA"), (c["45"].x, c["45"].y, "TOLEDO")]
     m1 = S.coropletas(g, "cod_mun", s.pob_crec_pct, [0, 10, 20, 30], S.SECUENCIAL, ["Decrece", "0 a +10 %", "+10 a +20 %", "+20 a +30 %", "Más de +30 %"],
                       nombres, fmt=pct, ancho=470, alto_max=470, reservadas=reserv, marco=marco, rotulos=rot,
-                      titulo_leyenda="Crecimiento de la población por municipio, 2015-2025", nota_gris="Reservado para validar los modelos",
+                      titulo_leyenda="Crecimiento de la población por municipio, 2015-2025", nota_gris="Excluido de este análisis",
                       nota_nan="Menos de 1.000 habitantes")
     m2 = S.coropletas(g, "cod_mun", s.pendientes_por_hogar_nuevo, [0.5, 1, 2, 4], S.SECUENCIAL,
                       ["Menos de 0,5", "0,5 a 1", "1 a 2", "2 a 4", "Más de 4"], nombres,
                       fmt=lambda v: f"{v:.1f} viviendas previstas por hogar nuevo".replace(".", ","), ancho=470, alto_max=470, reservadas=reserv, marco=marco, rotulos=rot,
                       titulo_leyenda="Viviendas pendientes en el planeamiento (SIU) por hogar nuevo proyectado, 2026-2040",
-                      nota_gris="Reservado para validar los modelos", nota_nan="Menos de 50 hogares nuevos proyectados")
+                      nota_gris="Excluido de este análisis", nota_nan="Menos de 50 hogares nuevos proyectados")
     cols = ["cod_mun", "nombre", "cod_prov", "area", "excluido", "pob_0", "pob_1", "pob_crec_pct", "viviendas_pendientes", "hog_nuevos_2026_2040", "pendientes_por_hogar_nuevo"]
     guardar("madrid_municipios", zona[cols], f'<div class="maps2">{m1}{m2}</div>')
     ok = zona[~zona.excluido]
@@ -280,7 +280,7 @@ def barrios() -> None:
         svgs.append(S.coropletas(g, "cod_seccion", t.set_index("cod_seccion")["alquiler_m2_" + ult], [10, 13, 16, 19], S.SECUENCIAL,
                                  ["Menos de 10 €/m²", "10 a 13", "13 a 16", "16 a 19", "Más de 19 €/m²"], None,
                                  fmt=lambda x: f"{x:.1f} €/m² al mes".replace(".", ","), ancho=300, alto_max=330, marco=marco,
-                                 titulo_leyenda=nombre, nota_gris="Pocos contratos o reservada para validar los modelos", clase_css="map sm"))
+                                 titulo_leyenda=nombre, nota_gris="Pocos contratos o excluida de este análisis", clase_css="map sm"))
         q = t["alquiler_m2_" + ult].dropna()
         if len(q) > 20:
             cid = nombre.upper().replace("È", "E")
@@ -351,10 +351,10 @@ def europa_regiones() -> dict:
     rot = [(3_480_000, 2_020_000, "Madrid"), (3_770_000, 2_890_000, "París"), (4_480_000, 2_660_000, "Múnich"), (5_000_000, 3_280_000, "Varsovia")]
     m1 = S.coropletas(g, "id", sp.pib_hab_ue100, [75, 90, 110, 130], S.SECUENCIAL, ["Menos de 75", "75 a 90", "90 a 110 (media)", "110 a 130", "Más de 130"],
                       nombres, fmt=lambda v: f"{v:.0f} (UE = 100)", ancho=470, alto_max=470, fondo=fg, marco=marco, reservadas=reserv, rotulos=rot,
-                      titulo_leyenda=f"PIB por habitante en PPA, {p1} (UE-27 = 100)", nota_gris="Sin dato o reservada para validar los modelos")
+                      titulo_leyenda=f"PIB por habitante en PPA, {p1} (UE-27 = 100)", nota_gris="Sin dato o excluida de este análisis")
     m2 = S.coropletas(g, "id", sp.kis_pct_empleo, [35, 40, 45, 50], S.SECUENCIAL, ["Menos del 35 %", "35 a 40 %", "40 a 45 %", "45 a 50 %", "Más del 50 %"],
                       nombres, fmt=lambda v: f"{v:.0f} % del empleo".replace(".", ","), ancho=470, alto_max=470, fondo=fg, marco=marco, reservadas=reserv, rotulos=rot,
-                      titulo_leyenda=f"Empleo en servicios intensivos en conocimiento, {k1}", nota_gris="Sin dato o reservada para validar los modelos")
+                      titulo_leyenda=f"Empleo en servicios intensivos en conocimiento, {k1}", nota_gris="Sin dato o excluida de este análisis")
     guardar("europa_regiones", t, f'<div class="maps2">{m1}{m2}</div>')
     # Capitales: peso en el empleo de su país en 2015 frente a su parte del empleo creado 2015-a1 (totales nacionales, no sellados)
     filas = []

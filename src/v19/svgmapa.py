@@ -65,7 +65,7 @@ def clases(v: pd.Series, cortes: list[float]) -> pd.Series:
 
 def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: list[float], colores: list[str], etiquetas: list[str],
                nombres: pd.Series | None = None, fmt=lambda v: f"{v:.1f}", ancho: int = 520, alto_max: int = 520, fondo: gpd.GeoDataFrame | None = None,
-               reservadas: set | None = None, rotulos: list[tuple] | None = None, titulo_leyenda: str = "", nota_gris: str = "Sin dato o reservada para la validación",
+               reservadas: set | None = None, rotulos: list[tuple] | None = None, titulo_leyenda: str = "", nota_gris: str = "Sin dato o excluida de este análisis",
                marco: tuple | None = None, clase_css: str = "map", nota_nan: str | None = None) -> str:
     """SVG coroplético. valores indexado por id_col. reservadas: ids que se pintan en gris rayado aunque tengan valor.
     rotulos: (x_proj, y_proj, texto). marco: (xmin, ymin, xmax, ymax) en coordenadas proyectadas para recortar la vista."""

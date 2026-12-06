@@ -253,3 +253,7 @@ y docs/v2/holdout_accesos.md (src/holdout.py: apertura_corte, registrar_apertura
 - Títulos a todo el ancho en todas las páginas. Pág. 7: líneas rotuladas (demanda frente a producción necesaria). Pág. 8: barra de 100 a todo el ancho. Pág. 9: barra única de 2022-2026 y qué se sabe del resto (contribuciones del SVAR con bandas, probabilidad del factor mayor, componente común). Pág. 10: la población sigue al empleo (cuota de afiliados). Pág. 11: gráfico de pesas ordenado por diferencia. Pág. 12: «Madrid no cabe en Madrid». Pág. 13: qué factores locales y por qué importan. Pág. 16: fuentes por fila y «evaluación en España» (pendiente por falta de datos, no ineficacia). Pág. 20: cifras clave arriba. Pág. 27: sin los tres bloques.
 - Pág. 14: el autor eligió ordenar por menciones en prensa (GDELT, recuento desde su PC); pendiente.
 
+
+## K32 quinquies (2026-12-06) · Bucle de revisión, ronda 1
+- Revisor con el criterio del autor (pirámide, MECE, respuesta primero, una idea por página, sin metadatos internos): 6,5/10. Aplicados sus hallazgos y los comentarios del PDF del autor: eje y valores en la página de producción, barra 100 % de hogares, candidatos para el «resto» de la subida (SVAR, C4, sin lenguaje causal), mapa de tramos con tarjetas, embudo en el anexo econométrico, bolas de confianza, página de síntesis antes de las fuentes, relleno de huecos en impresión.
+- Pendiente: orden del debate por menciones en prensa (GDELT, recuento desde el PC del autor).

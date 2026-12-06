@@ -454,19 +454,27 @@ an = A7.loc[1995:2025]
 TOPE_C = 100000 * (int(an.terminadas.max() / 100000) + 1.15)   # escala con holgura sobre el máximo (el rótulo del pico no invade el título)
 cols = "".join(f'<div class="col" title="{a_}: {n(v)}"><i style="height:{100 * v / TOPE_C:.1f}%"></i><span>{a_ if a_ % 5 == 0 else ""}</span></div>'
                for a_, v in an.terminadas.items())
-refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"><span><b>Hogares nuevos al año</b>, media 2021-2025: {mil(HOG_ANUAL)}</span></div>'
-        f'<div class="hl h2" style="bottom:{100 * NEC10 / TOPE_C:.2f}%"><span><b>Producción necesaria al año</b> en 2026-2035: {mil(NEC10)}</span></div>')
+# revisión del autor (pág. 7): cada línea discontinua con su nombre, su cifra y su origen junto a ella, y el hueco de 2021-2025 sombreado y rotulado
+NC_ = len(an)
+I0_ = list(an.index).index(2012) / NC_ * 100                        # rótulos de las líneas sobre la zona baja (2012-2025), sin barras debajo
+I21_ = list(an.index).index(2021) / NC_ * 100
+refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"></div><div class="hl h2" style="bottom:{100 * NEC10 / TOPE_C:.2f}%"></div>'
+        f'<div class="hlab" style="left:{I0_:.2f}%;bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"><b class="cy">Línea azul: hogares nuevos al año, media 2021-2025 (INE): {mil(HOG_ANUAL)}</b></div>'
+        f'<div class="hlab" style="left:{I0_:.2f}%;bottom:{100 * NEC10 / TOPE_C:.2f}%"><b>Línea gris: producción necesaria al año en 2026-2035: {mil(NEC10)}</b><br>'
+        f'cubre los hogares que proyecta el INE, la reposición del parque y el déficit acumulado hasta 2025 (cálculo del estudio)</div>'
+        f'<div class="hueco" style="left:{I21_:.2f}%;bottom:{100 * TER_2125 / TOPE_C:.2f}%;height:{100 * (HOG_ANUAL - TER_2125) / TOPE_C:.2f}%">'
+        f'<span><b>Hueco 2021-2025: {mil(round(HOG_ANUAL, -3) - round(TER_2125, -3))} al año</b> →<br>hogares nuevos sin vivienda terminada</span></div>')
 ejes = "".join(f'<div class="gl" style="bottom:{100 * v / TOPE_C:.2f}%"><span>{mil(v)}</span></div>' for v in (100000, 200000, 300000, 400000, 500000, 600000, 700000))
 pico_ = an.terminadas.idxmax()
 g = (f'<div class="cols">{ejes}{refs}{cols}'
      f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / TOPE_C:.2f}%">{mil(an.terminadas.max())}</div>'
-     f'<div class="vl end" style="left:{100 * (len(an) - .5) / len(an):.2f}%;bottom:{100 * an.terminadas.iloc[-1] / TOPE_C:.2f}%">{an.index[-1]}: {mil(an.terminadas.iloc[-1])}</div></div>')
+     '</div>')                                               # sin rótulo de 2025 sobre la última barra: lo tapaba el hueco (la cifra está en la nota 1)
 pagina("2", SEC["2"],
        "Se forman más de dos hogares y medio por cada vivienda terminada: la producción es menos de una sexta parte de la de 2005-2007",
        ancho(g, [f"{mil(TER_2125)} viviendas terminadas al año frente a {mil(HOG_ANUAL)} hogares nuevos al año, medias del mismo periodo (2021-2025). El ritmo de 2024-2025, {mil(PROD)}, es la base de los escenarios.",
                 f"Déficit acumulado hasta 2025: de {mil(c('V19-P7-DEFICIT-2021-2025', 'min'))} a {mil(c('V19-P7-DEFICIT-2021-2025', 'max'))} viviendas; {mill(c('B1-H2'), 1)} millones con la demanda latente de los jóvenes que siguen en el hogar familiar.",
-                "La producción necesaria es menor que la demanda reciente porque el INE proyecta menos hogares nuevos en 2026-2035 que en 2021-2025; aun así, es casi el triple de la actual."],
-            "Barras: viviendas terminadas cada año, 1995-2025 (libres y protegidas; Ministerio de Vivienda). Línea azul discontinua: hogares nuevos al año, media de 2021-2025 (INE, Estadística Continua de Población). Línea gris discontinua: viviendas que habría que terminar cada año de 2026 a 2035 para alojar los hogares que proyecta el INE, reponer el parque y cerrar en 10 años el déficit acumulado hasta 2025 (cálculo propio con esas fuentes). Ambas líneas son medias anuales, no series"),
+                f"La línea gris ({mil(NEC10)}) queda por encima de la azul ({mil(HOG_ANUAL)}) aunque el INE proyecta menos hogares nuevos en 2026-2035 que en 2021-2025: además de esos hogares, cubre la reposición y el déficit acumulado. Es casi el triple de la producción actual."],
+            "Barras: viviendas terminadas al año (libres con certificado de fin de obra y protegidas con calificación definitiva), 1995-2025. Línea azul discontinua: hogares nuevos al año, media 2021-2025 (INE, Estadística Continua de Población). Línea gris discontinua (cálculo del estudio): producción anual constante que en 2026-2035 absorbería los hogares nuevos proyectados por el INE y la reposición del parque y cerraría el déficit acumulado a 1-1-2036. Zona rayada: hueco de 2021-2025 entre los hogares nuevos y las viviendas terminadas. Ambas líneas son medias anuales, no series"),
        F(["mivau_fo", "mivau_prot", "ine_ecp", "bde_ia25"], "V19-P7-TERMINADAS-MEDIA-*, V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025, V19-P8-HOGARES-CAMBIO-2021-2026, V19-P1-PROD-CIERRE-2036, B1-H2, V19-P7-DEFICIT-2021-2025",
          f"Terminadas: libres (certificados de fin de obra) más protegidas (calificaciones definitivas), la misma oferta que descuenta el déficit; solo libres, {mil(c('V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025'))} al año en 2021-2025. Las terminadas no descuentan la reposición del parque ni la vivienda secundaria; el déficit es una cota con supuestos explícitos."), "porque")
 
@@ -1092,7 +1100,8 @@ table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:t
 .col span{position:absolute;top:100%;left:50%;transform:translateX(-50%);font-size:11.5px;color:var(--mut);padding-top:4px}
 .cols{margin-bottom:22px}
 .hl{position:absolute;left:0;right:0;border-top:2px dashed var(--cyan);z-index:1}.hl span{position:absolute;right:0;bottom:2px;font-size:12.5px;background:var(--pg);padding:0 4px;color:var(--ink)}
-.hl span{bottom:auto;top:3px}.hl.h2{border-color:var(--g1)}.hl.h2 span{top:auto;bottom:3px}.hl span::before{content:"";display:inline-block;width:22px;border-top:2px dashed var(--cyan);vertical-align:middle;margin-right:6px}.hl.h2 span::before{border-color:var(--g1)}
+.hl.h2{border-color:var(--g1)}.hl.h2 span{bottom:auto;top:2px}
+.hlab{position:absolute;right:0;margin-bottom:3px;font-size:12px;line-height:1.3;color:var(--mut);z-index:3}.hlab b{color:var(--ink)}.hlab b.cy{color:var(--cyan)}.hlab.bajo{transform:translateY(100%);margin-bottom:-4px}.hueco{position:absolute;right:0;z-index:2;border:1.5px solid var(--cyan);border-bottom:0;background:repeating-linear-gradient(135deg,rgba(0,150,214,.28) 0 3px,transparent 3px 7px);display:flex;align-items:center;justify-content:center}.hueco span{position:absolute;right:calc(100% + 6px);white-space:nowrap;font-size:12px;line-height:1.3;text-align:right;color:var(--mut)}.hueco span b{color:var(--ink)}
 .cis{display:grid;gap:14px}.ci,.cia{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:14px}
 .ct{position:relative;height:22px;border-left:1px solid var(--g2);border-right:1px solid var(--g2)}.ct::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed var(--g2)}
 .cib{position:absolute;top:8px;height:6px;background:var(--g2)}.cip{position:absolute;top:4px;width:14px;height:14px;border-radius:50%;background:var(--cyan);transform:translateX(-50%)}

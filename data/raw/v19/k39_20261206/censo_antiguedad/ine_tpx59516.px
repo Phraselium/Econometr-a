@@ -1,0 +1,22 @@
+AXIS-VERSION="2006";
+CREATION-DATE="20260303";
+CHARSET="ANSI";
+SUBJECT-AREA="Resultados nacionales";
+SUBJECT-CODE="null";
+MATRIX="010102";
+TITLE="Viviendas familiares convencionales según tipo de vivienda y año de construcción (agregado) del edificio";
+CONTENTS="Viviendas familiares convencionales";
+CODEPAGE="iso-8859-15";
+DESCRIPTION="";
+COPYRIGHT=YES;
+DECIMALS=0;
+SHOWDECIMALS=0;
+STUB="Tipo de vivienda (principal o no)";
+HEADING="Año de construcción del edificio";
+VALUES("Tipo de vivienda (principal o no)")="Total","Vivienda principal","Vivienda no principal";
+VALUES("Año de construcción del edificio")="Total","Antes de 1900","De 1900 a 1920","De 1921 a 1940","De 1941 a 1950",
+"De 1951 a 1960","De 1961 a 1970","De 1971 a 1980","De 1981 a 1990","De 1991 a 2000",
+"De 2001 a 2010","De 2011 a 2020","No consta";
+SOURCE="Instituto Nacional de Estadística";
+UNITS="viviendas";
+DATA=2.6623708E7 508637.0 1393089.0 1055529.0 713643.0 1433735.0 3450525.0 4488319.0 3078407.0 3564948.0 5240772.0 734659.0 961445.0 1.8536616E7 256497.0 706643.0 614624.0 436840.0 1035379.0 2642794.0 3415830.0 2168412.0 2687031.0 3721560.0 468576.0 382430.0 8087092.0 252140.0 686446.0 440905.0 276803.0 398356.0 807731.0 1072489.0 909995.0 877917.0 1519212.0 266083.0 579015.0;

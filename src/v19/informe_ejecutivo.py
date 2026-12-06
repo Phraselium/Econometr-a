@@ -454,8 +454,8 @@ an = A7.loc[1995:2025]
 TOPE_C = 100000 * (int(an.terminadas.max() / 100000) + 1.15)   # escala con holgura sobre el máximo (el rótulo del pico no invade el título)
 cols = "".join(f'<div class="col" title="{a_}: {n(v)}"><i style="height:{100 * v / TOPE_C:.1f}%"></i><span>{a_ if a_ % 5 == 0 else ""}</span></div>'
                for a_, v in an.terminadas.items())
-refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"><span><b>Demanda:</b> hogares nuevos cada año, media 2021-2025: {mil(HOG_ANUAL)}</span></div>'
-        f'<div class="hl h2" style="bottom:{100 * NEC10 / TOPE_C:.2f}%"><span><b>Producción necesaria</b> cada año para cerrar el déficit en 10 años (2026-2035): {mil(NEC10)}</span></div>')
+refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"><span><b>Hogares nuevos al año</b>, media 2021-2025: {mil(HOG_ANUAL)}</span></div>'
+        f'<div class="hl h2" style="bottom:{100 * NEC10 / TOPE_C:.2f}%"><span><b>Producción necesaria al año</b> en 2026-2035: {mil(NEC10)}</span></div>')
 ejes = "".join(f'<div class="gl" style="bottom:{100 * v / TOPE_C:.2f}%"><span>{mil(v)}</span></div>' for v in (100000, 200000, 300000, 400000, 500000, 600000, 700000))
 pico_ = an.terminadas.idxmax()
 g = (f'<div class="cols">{ejes}{refs}{cols}'
@@ -466,7 +466,7 @@ pagina("2", SEC["2"],
        ancho(g, [f"{mil(TER_2125)} viviendas terminadas al año frente a {mil(HOG_ANUAL)} hogares nuevos al año, medias del mismo periodo (2021-2025). El ritmo de 2024-2025, {mil(PROD)}, es la base de los escenarios.",
                 f"Déficit acumulado hasta 2025: de {mil(c('V19-P7-DEFICIT-2021-2025', 'min'))} a {mil(c('V19-P7-DEFICIT-2021-2025', 'max'))} viviendas; {mill(c('B1-H2'), 1)} millones con la demanda latente de los jóvenes que siguen en el hogar familiar.",
                 "La producción necesaria es menor que la demanda reciente porque el INE proyecta menos hogares nuevos en 2026-2035 que en 2021-2025; aun así, es casi el triple de la actual."],
-            "Viviendas terminadas al año (certificados de fin de obra), 1995-2025, en número de viviendas. Línea azul: hogares nuevos al año. Línea gris: producción anual que absorbe los hogares proyectados por el INE, la reposición y el déficit acumulado en 10 años"),
+            "Barras: viviendas terminadas cada año, 1995-2025 (libres y protegidas; Ministerio de Vivienda). Línea azul discontinua: hogares nuevos al año, media de 2021-2025 (INE, Estadística Continua de Población). Línea gris discontinua: viviendas que habría que terminar cada año de 2026 a 2035 para alojar los hogares que proyecta el INE, reponer el parque y cerrar en 10 años el déficit acumulado hasta 2025 (cálculo propio con esas fuentes). Ambas líneas son medias anuales, no series"),
        F(["mivau_fo", "mivau_prot", "ine_ecp", "bde_ia25"], "V19-P7-TERMINADAS-MEDIA-*, V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025, V19-P8-HOGARES-CAMBIO-2021-2026, V19-P1-PROD-CIERRE-2036, B1-H2, V19-P7-DEFICIT-2021-2025",
          f"Terminadas: libres (certificados de fin de obra) más protegidas (calificaciones definitivas), la misma oferta que descuenta el déficit; solo libres, {mil(c('V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025'))} al año en 2021-2025. Las terminadas no descuentan la reposición del parque ni la vivienda secundaria; el déficit es una cota con supuestos explícitos."), "porque")
 
@@ -538,7 +538,7 @@ BIG = ('<div class="bigb">'
            ("c3", CU["e7"], "Tipos de interés (solo la bajada desde 2024)"),
            ("c2", CU["ne"], "Sin reparto fiable: oferta, renta, crédito más allá de los tipos, expectativas")])
        + "</div>"
-       + f'<p class="cmpx"><b>Intervalos:</b> inmigración, de {n(CI["e3"][0])} a {n(CI["e3"][1])} % de la subida ({n(100 * c("V18-C5I-2022T3-2026T2-00-E9-P") / f22[1])} % con otra magnitud publicada); tipos, de {n(CI["e7"][0])} a {n(CI["e7"][1])} % con solo la bajada desde 2024 y {n(c("V19-P7-TIPOS-PARTE-VENTANA-COMPLETA"))} % con la subida de 2022-2023. Con el IPV del INE la subida real es del +{n(c("V19-P7-IPV-REAL-2022T3-2026T2"), 1)} % y las partes son menores.</p>')
+       + f'<p class="cmpx"><b>Por qué los rangos son tan amplios:</b> los efectos publicados de la inmigración van de negativos a positivos: con el más bajo restaría un {n(-CI["e3"][0])} % a la subida y con el más alto explicaría el {n(CI["e3"][1])} %. Es el desacuerdo de la literatura, no un intervalo de confianza; el {n(CU["e3"])} % es la estimación central. Tipos, de {n(CI["e7"][0])} a {n(CI["e7"][1])} % con solo la bajada desde 2024 y {n(c("V19-P7-TIPOS-PARTE-VENTANA-COMPLETA"))} % con la subida de 2022-2023. Con el IPV del INE la subida real es del +{n(c("V19-P7-IPV-REAL-2022T3-2026T2"), 1)} % y las partes son menores.</p>')
 CANDS = [("Oferta escasa", f"Se terminan {mil(TER_2125)} viviendas al año frente a {mil(HOG_ANUAL)} hogares nuevos (2021-2025); sin elasticidad válida para España", "Hecho; sin magnitud en el precio"),
          ("Crédito, más allá de los tipos", f"El crédito para vivienda está en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, lejos del máximo del {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010", "Hecho; sin magnitud en el precio"),
          ("Empleo y renta", f"A corto plazo, un 1 % más de renta va con un {n(c('V18-F1-R1'), 2)} % más de precio", "Asociación débil"),
@@ -575,7 +575,7 @@ NOM_P = {"FI": "Finlandia (Helsinki)", "IE": "Irlanda (Dublín)", "DK": "Dinamar
 CAPS = CAPS.assign(dif=CAPS.parte_empleo_creado_pct - CAPS.peso_empleo_2015_pct).sort_values("dif", ascending=False)
 ESC = 62.0
 cb = ['<div class="dmb"><h4>Región de la capital: peso en el empleo del país en 2015 (○) y parte del empleo creado en 2015-2025 (●)</h4>'
-      '<div class="dmr ax"><span></span><span class="dmt">' + "".join(f'<em style="left:{100 * v / ESC:.1f}%">{v} %</em>' for v in (0, 20, 40, 60)) + '</span><span></span></div>']
+      '<div class="dmr ax"><span></span><span class="dmt">' + "".join(f'<em style="left:{100 * v / ESC:.1f}%">{v} %</em>' for v in (0, 10, 20, 30, 40, 50, 60)) + '</span><span></span></div>']
 for r in CAPS.itertuples():
     a_, b_ = r.peso_empleo_2015_pct, max(r.parte_empleo_creado_pct, 0)
     lo, hi = sorted((a_, b_))
@@ -620,7 +620,7 @@ DEBATE = [
     ("«Es una burbuja como la de 2007»", "engañosa", "", f"{n(c('V17-B5-CREDITO-PIB'))} %", f"del PIB en crédito para vivienda (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010)",
      f"Precio sobre renta un {n(-c('V17-AUD-DP-BUR-PRECIO-RENTA-FRENTE-2007'), 1)} % por debajo de 2007, dudosidad del crédito a vivienda del {n(c('V17-B5-DUDOSIDAD'), 2)} % y la prueba de exuberancia (GSADF, 2007-2026) no detecta aceleración explosiva tras corregir las comparaciones múltiples. "
      "«No hay ningún desequilibrio» también es engañosa: el nivel es alto frente a la renta."),
-    ("«La culpa es de la inmigración»", "engañosa", "", f"{n(CU['e3'])} %", f"de la subida real desde 2022 (intervalo: {n(CI['e3'][0])} a {n(CI['e3'][1])} %), con la magnitud de la literatura",
+    ("«La culpa es de la inmigración»", "engañosa", "", f"{n(CU['e3'])} %", f"de la subida real desde 2022 (según el estudio: {n(CI['e3'][0])} a {n(CI['e3'][1])} %), con la magnitud de la literatura",
      "La migración sí es el principal motor del aumento de población y de hogares (contabilidad), como lo sería cualquier aumento de población. Lo engañoso es culpar a un grupo: no hay evidencia de que un hogar inmigrante presione más que otro."),
     ("«La culpa es de los pisos turísticos»", "engañosa", "", f"{n(c('V17-AUD-DP-TUR-NAC-AUMENTO-2020-2024'), 1)} %", "del parque de alquiler: su aumento en 2020-2024",
      f"En el 10 % de las secciones más expuestas llegan al {n(c('V17-AUD-DP-TUR-SEC-P90'))} % o más del alquiler (2024). En Barcelona, el freno a los anuncios se traduce en un {n(c('V17-AUD-RA-TUR-BCN-TRASLACION'), 1)} % del alquiler medio de la ciudad; por punto de densidad turística, un {n(100 * c('V18-E1-R3'), 1)} % más de alquiler. Efecto local, no nacional."),
@@ -1015,7 +1015,7 @@ table.conf td:first-child{font-weight:600;color:var(--nv)}
 .sgx.w1{background:var(--nv)}.sgx.w1 span{color:#fff}.sgx.w2{background:#6FA8DC}.sgx.w2 span{font-size:24px;color:#0A2240}.sgx.w3{background:var(--g2)}.sgx.w3 span{color:#0A2240}
 .s100l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px;font-size:15px}.s100l i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px}.s100l b{font-weight:600}
 .s100l i.w1{background:var(--nv)}.s100l i.w2{background:#6FA8DC}.s100l i.w3{background:var(--g2)}
-.bigb{display:flex;gap:3px;height:120px;margin:14px 0 10px}.bgs{display:flex;flex-direction:column;justify-content:center;padding:0 10px;min-width:0}
+.bigb{display:flex;gap:3px;height:96px;margin:10px 0 8px}.bgs{display:flex;flex-direction:column;justify-content:center;padding:0 10px;min-width:0}
 .bgs b{font-size:34px;font-weight:600;line-height:1}.bgs span{font-size:13px;line-height:1.25;margin-top:4px}.bgs.c1{background:var(--nv);color:#fff}.bgs.c3{background:var(--cyan);color:#fff}.bgs.c2{background:var(--g2);color:#0A2240}
 .cmpx{font-size:14px;color:var(--mut);margin:6px 0 0}.sg{display:flex;flex-direction:column;min-width:0}.sg b{font-size:44px;font-weight:600;line-height:1;color:var(--nv)}
 .sg i{display:block;height:64px;margin:8px 0}.sg.w1 i{background:var(--nv)}.sg.w2 i{background:#6FA8DC}.sg.w3 i{background:var(--g2)}.sg span{font-size:14px;line-height:1.3;color:var(--ink);padding-right:8px}
@@ -1033,7 +1033,7 @@ table.conf td:first-child{font-weight:600;color:var(--nv)}
 .cols{margin-left:4.8em;width:calc(100% - 4.8em)!important;box-sizing:border-box}.cols .vl.end{transform:translate(-100%,-120%)}.cols .vl{position:absolute;transform:translate(-50%,-120%);font-size:12.5px;font-weight:600;color:var(--nv);white-space:nowrap;z-index:2}
 table.cand{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}table.cand th{text-align:left;font-size:12.5px;color:var(--mut);border-bottom:1px solid var(--ink);padding:4px 8px}
 table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:top}table.cand td:first-child{width:22%;color:var(--nv)}table.cand td:last-child{width:17%;color:var(--mut)}
-.pcm{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:center;flex:1 1 auto}.pcmap svg{max-height:128mm!important;width:100%}.dmw .dmb{display:flex;flex-direction:column;justify-content:space-between;height:100%;font-size:14.5px}.dmw .dmr{grid-template-columns:15em minmax(0,1fr) 8em!important;padding:3px 0}.dmw .dmt i.pa,.dmw .dmt i.pb{transform:scale(1.25)}.pcg{display:grid;gap:12px}
+.pcm{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:center;flex:1 1 auto}.pcmap svg{max-height:128mm!important;width:100%}.dmw .dmb{display:flex;flex-direction:column;justify-content:space-between;height:100%;font-size:14.5px}.dmw .dmr{grid-template-columns:15em minmax(0,1fr) 8em!important;padding:3px 0}.dmw .dmt i.pa,.dmw .dmt i.pb{transform:scale(1.25)}.dmw .dmr:not(.ax) .dmt{align-self:stretch;margin:-3px 0;background:repeating-linear-gradient(to right,#C9D1DB 0 1px,transparent 1px calc(100% * 10 / 62))}.pcg{display:grid;gap:12px}
 .pcc{border-left:8px solid var(--g2);background:var(--g3);padding:12px 14px}.pcc.hi{border-color:#2563A6}.pcc.md{border-color:#E3A189}.pcc.lo{border-color:#B5452F}
 .pch{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center}.pch b{font-size:34px;font-weight:600;color:var(--nv);line-height:1}.pch span{font-size:13.5px;font-weight:600;color:var(--nv);line-height:1.3}
 .pcc p{margin:8px 0 0;font-size:14px;line-height:1.4}
@@ -1092,7 +1092,7 @@ table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:t
 .col span{position:absolute;top:100%;left:50%;transform:translateX(-50%);font-size:11.5px;color:var(--mut);padding-top:4px}
 .cols{margin-bottom:22px}
 .hl{position:absolute;left:0;right:0;border-top:2px dashed var(--cyan);z-index:1}.hl span{position:absolute;right:0;bottom:2px;font-size:12.5px;background:var(--pg);padding:0 4px;color:var(--ink)}
-.hl.h2{border-color:var(--g1)}.hl.h2 span{bottom:auto;top:2px}
+.hl span{bottom:auto;top:3px}.hl.h2{border-color:var(--g1)}.hl.h2 span{top:auto;bottom:3px}.hl span::before{content:"";display:inline-block;width:22px;border-top:2px dashed var(--cyan);vertical-align:middle;margin-right:6px}.hl.h2 span::before{border-color:var(--g1)}
 .cis{display:grid;gap:14px}.ci,.cia{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:14px}
 .ct{position:relative;height:22px;border-left:1px solid var(--g2);border-right:1px solid var(--g2)}.ct::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed var(--g2)}
 .cib{position:absolute;top:8px;height:6px;background:var(--g2)}.cip{position:absolute;top:4px;width:14px;height:14px;border-radius:50%;background:var(--cyan);transform:translateX(-50%)}
@@ -1260,7 +1260,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 .cls{gap:5px}.cl p{font-size:11px;line-height:1.3}
 .maps2{grid-template-columns:1fr 1fr!important}.maps3{grid-template-columns:1fr 1fr 1fr!important}.row3{grid-template-columns:repeat(3,minmax(0,1fr))!important}.lps{grid-template-columns:repeat(3,minmax(0,1fr))!important}.glos{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important}.c2r{grid-template-columns:11em minmax(0,1fr) 6.4em!important}.c2r b{white-space:nowrap}.cap2 h4{margin:0 0 4px}.cap2{font-size:11px;gap:1px}.pcm{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important}.pg>.pf{margin-top:auto}.pg>.ex.wide{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
 .ex.wide>.fig{flex:1 1 auto;min-height:220px!important}.ex.wide>.cols{flex:1 1 auto;height:auto!important;min-height:220px}
-.ex.wide>.s100{height:auto;flex:1 1 auto;max-height:290px}.ex.wide>.bigb{height:auto;flex:0 0 120px}.ex.wide .bars{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-around}
+.ex.wide>.s100{height:auto;flex:1 1 auto;max-height:290px}.ex.wide>.bigb{height:auto;flex:0 0 92px}.ex.wide .bars{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-around}
 .ep td,.ep th{padding-top:14px!important;padding-bottom:14px!important}.ep{font-size:15.5px}.kt{margin-bottom:6px}.mapa svg{max-height:90mm!important}.cols{height:290px!important}table.med{font-size:13.5px}table.med td{padding-top:10px!important;padding-bottom:10px!important}.pg .note{font-size:11px;line-height:1.35}.kfig{grid-template-columns:repeat(4,minmax(0,1fr))!important}.dmr{grid-template-columns:13em minmax(0,1fr) 7em!important}.fu{grid-template-columns:minmax(0,22em) minmax(0,1fr)!important}.rgs{grid-template-columns:repeat(3,minmax(0,1fr))!important}.kt{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}.neg{grid-template-columns:repeat(3,minmax(0,1fr))!important}.neg div{font-size:10.5px}.kt p{font-size:13.5px}.c2t i{height:5px}.c2l{font-size:11px}.pcm .pcmap svg{max-height:132mm!important}table.inst{font-size:14px}table.inst td{padding-top:8px!important;padding-bottom:8px!important}table.fr td{padding-top:8px!important;padding-bottom:8px!important}table.conf{font-size:13.5px}table.conf td{padding-top:8px!important;padding-bottom:8px!important}}
 """
 
@@ -1281,7 +1281,7 @@ for(const a of xt){g+=`<text x="${X(a)}" y="${H-8}" text-anchor="${a===xt[xt.len
 (D.marks||[]).forEach((k,i)=>{g+=`<line x1="${X(k.x)}" x2="${X(k.x)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--g1)" stroke-dasharray="3 4"/><text x="${X(k.x)+5}" y="${m.t+12+i*16}" font-size="12" fill="var(--mut)">${k.t}</text>`});
 let ys=[];for(const z of D.s){let p='',pen=false;z.v.forEach((v,i)=>{if(v===null){pen=false;return}p+=`${pen?'L':'M'}${X(A[i]).toFixed(1)},${Y(v).toFixed(1)}`;pen=true});
 g+=`<path d="${p}" fill="none" stroke="${z.c}" stroke-width="${z.w||3}" ${z.d===1?'stroke-dasharray="7 5"':z.d===2?'stroke-dasharray="2 4"':''} stroke-linejoin="round"/>`;
-if(z.at){const ai=A.indexOf(z.at[0]);if(ai>=0&&z.v[ai]!==null){const tx=X(A[ai]),ty=Y(z.v[ai])+z.at[1];g+=`<text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round">${z.k}</text><text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="${z.c}">${z.k}</text>`}}
+if(z.at){const ai=A.indexOf(z.at[0]);if(ai>=0&&z.v[ai]!==null){const tx=X(A[ai]),ty=Y(z.v[ai])+z.at[1];const wr=z.k.length*8.2+12;g+=`<rect x="${tx-wr/2}" y="${ty-14}" width="${wr}" height="19" rx="4" fill="#fff"/><text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="${z.c}">${z.k}</text>`}}
 let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;ys.push([Y(z.v[li]),z,z.v[li],X(A[li])])}
 const lab=D.s.length>1;
 if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);let last=-99;for(const [y,z,v,ex] of ys){const yy=Math.max(y,last+34);last=yy;if(ex>W-m.r-30)g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/><polyline points="${ex+5},${y} ${W-m.r+4},${yy}" fill="none" stroke="${z.c}" stroke-width="1.5"/>`;g+=`<line x1="${W-m.r+4}" x2="${W-m.r+20}" y1="${yy}" y2="${yy}" stroke="${z.c}" stroke-width="4"/><text x="${W-m.r+24}" y="${yy+4}" font-size="13" fill="${z.c==='var(--g2)'?'var(--mut)':z.c}"><tspan font-weight="600">${f(v)}${suf}</tspan><tspan x="${W-m.r+24}" dy="15" font-weight="600">${z.k}</tspan></text>`}}

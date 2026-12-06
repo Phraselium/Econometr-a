@@ -84,7 +84,7 @@ MAGNITUDES = [
     ("saldo_migratorio_recuperacion", "Saldo migratorio exterior, recuperación", "V19-P9-FLUJO-MEDIA-2014-2019", "2014-2019", "personas/año (media)",
      lambda c: f"{signo(c('V19-P9-FLUJO-MEDIA-2014-2019') / 1000)} mil", "Ídem.", "Crecimiento no vegetativo (V12-B1): +212 mil.", [r"\+212 mil"]),
     ("prod_10a", "Producción constante que cierra la brecha central en 10 años", "V19-P1-PROD-CIERRE-2036", "2026-2035", "viviendas/año",
-     lambda c: f"(2026-2035): {mil(c('V19-P1-PROD-CIERRE-2036'))}",
+     lambda c: f"en 2026-2035: {mil(c('V19-P1-PROD-CIERRE-2036'))}",
      "Mismos supuestos (atraso, hogares del INE, reposición) que el objetivo de 2041 (revisión independiente).", "V17-D3-PROD-NECESARIA-10A usaba otro déficit y otros hogares.", [r"(?<![\d.])223\.000"]),
     ("prod_2041", "Producción constante que cierra la brecha central en 2041", "V19-P1-PROD-CIERRE-2041", "2026-2040", "viviendas/año",
      lambda c: f"(central: {mil(c('V19-P1-PROD-CIERRE-2041'))})",

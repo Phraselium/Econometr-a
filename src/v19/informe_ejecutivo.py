@@ -470,7 +470,8 @@ ejes = "".join(f'<div class="gl" style="bottom:{100 * v / TOPE_C:.2f}%"><span>{m
 pico_ = an.terminadas.idxmax()
 g = (f'<div class="cols">{ejes}{refs}{cols}'
      f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / TOPE_C:.2f}%">'
-     f'Barras: viviendas terminadas cada año · máximo: {mil(an.terminadas.max())} en {pico_}</div>'
+     f'Máximo: {mil(an.terminadas.max())} en {pico_}</div>'
+     '<div class="bleg"><i></i>Barras: viviendas terminadas cada año</div>'   # revisión del autor (pág. 7): leyenda aparte y el máximo pegado a su barra
      # revisión del autor (pág. 7): el déficit acumulado se ve en el gráfico, ligado al hueco rayado
      f'<div class="defc"><b>Déficit acumulado 2021-2025: unas {mil(c("V19-P7-DEFICIT-2021-2025"))} viviendas</b><br>'
      f'Es el hueco rayado sumado en los cinco años: con las cifras del gráfico, unas {mil(5 * (round(HOG_ANUAL, -3) - round(TER_2125, -3)))}; '
@@ -1121,6 +1122,7 @@ table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:t
 .cols{margin-bottom:22px}
 .hl{position:absolute;left:0;right:0;border-top:2px dashed var(--cyan);z-index:1}.hl span{position:absolute;right:0;bottom:2px;font-size:12.5px;background:var(--pg);padding:0 4px;color:var(--ink)}
 .hl.h2{border-color:var(--g1)}.hl.h2 span{bottom:auto;top:2px}
+.bleg{position:absolute;left:1%;top:3%;z-index:3;font-size:12.5px;font-weight:600;color:var(--ink)}.bleg i{display:inline-block;width:12px;height:12px;background:var(--nv);margin-right:6px;vertical-align:-1px}.cols .vl{transform:translate(-50%,-3px);background:var(--pg);padding:0 4px;line-height:1.2}
 .defc{position:absolute;right:0;top:3%;width:41%;z-index:3;background:var(--pg);border-left:4px solid var(--cyan);padding:4px 8px;font-size:12px;line-height:1.35;color:var(--mut)}.defc b{color:var(--ink);font-size:13px}
 .hlab{position:absolute;right:0;margin-bottom:3px;font-size:12px;line-height:1.3;color:var(--mut);z-index:3}.hlab b{color:var(--ink)}.hlab b.cy{color:var(--cyan)}.hlab.bajo{transform:translateY(100%);margin-bottom:-4px}.hueco{position:absolute;right:0;z-index:2;border:1.5px solid var(--cyan);border-bottom:0;display:flex}.hueco>svg{position:absolute;inset:0;width:100%;height:100%}.hueco{display:flex;align-items:center;justify-content:center}.hueco span{position:absolute;right:calc(100% + 6px);white-space:nowrap;font-size:12px;line-height:1.3;text-align:right;color:var(--mut)}.hueco span b{color:var(--ink)}
 .cis{display:grid;gap:14px}.ci,.cia{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:14px}

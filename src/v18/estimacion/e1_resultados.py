@@ -46,19 +46,80 @@ def _fila(id_, rol, estado, resultado="", **kw) -> dict:
     return base
 
 
+# ------------------------------------------------------------------------------------------------ E1-R1 (efectos fijos con tendencias), solo si supera la estimabilidad
+R1_SIN_DATO = {"v4": "NO ESTIMABLE (datos): no hay fianzas de Open Data BCN por barrio en abierto (desviación D6)"}
+TOPE_R1 = "tope de la especificación: SUGESTIVO (efectos fijos con tendencias por barrio, sin instrumento; la exogeneidad estricta no se contrasta; plan 1.1 f)"
+
+
+def estimar_r1(B: pd.DataFrame, e: dict, rng, A: dict) -> dict:
+    """E1-R1 (plan 1.1 b; adenda R-27: sin controles variables en el tiempo): CR1 t(G−1) por barrio (G ≥ 40) con Webb 9.999 al lado y Conley a 1 y 2 km; variantes del anexo A con CR1;
+    pruebas B4 del plan 1.1 (d) con r1_diagnosticos: placebo de adelanto, medida del resultado (€/mes y vivienda unifamiliar), sin atípicos y Moran."""
+    r = E.r1(B, None, webb_B=B_PRINCIPAL, rng=rng, conley=True)
+    var = {}
+    for suf, _, _ in A["E1-R1"]:
+        if suf in R1_SIN_DATO:
+            continue
+        try:
+            var[suf] = E.r1(B, suf)
+        except Exception as ex:  # noqa: BLE001
+            var[suf] = {"error": str(ex)[:80]}
+    diag = E.r1_diagnosticos(B, r, rng)
+    return {"r": r, "var": var, "diag": diag, "tam": float(e.get("tamano_nominal", 0.045))}
+
+
+def clasificar_r1(R1: dict, p_holm: float) -> dict:
+    """I1-I8 revisados para E1-R1. La prueba temporal de R1 es el placebo de adelanto (plan 1.1 d y f: ASOCIACIÓN si p < 0,01; superado si p > 0,10), que hace aquí el papel del contraste de
+    pretendencias; R1 no es un estudio de eventos: sin placebo de fecha ni potencia de Roth. Placebo de resultado sin dato (desviación C5). Tope SUGESTIVO (plan 1.1 f). Sin «SUGESTIVO sin significación» (K7)."""
+    r, g, tam = R1["r"], R1["diag"], R1["tam"]
+    vs = [{"coef": v["coef"], "ic95": v["ic95"], "comparable": True} for v in R1["var"].values() if "coef" in v]
+    rob = robustez(r["coef"], r["ic95"], vs, [g["medida_y_mes"], g["medida_y_vu"], g["sin_atipicos"]])
+    info = {"estimable": True, "coprincipal": False, "p_holm": p_holm, "coef": r["coef"], "tost": K.tost(r["coef"], r["se"], E.DELTA["E1-R1"], r["G"] - 1),
+            "pretend_p": g["placebo_adelanto"]["p"], "roth_ok": None, "placebo_fecha": {"p": np.nan, "coef": np.nan, "mismo_signo": None, "nota": "no aplica: R1 no es un estudio de eventos"},
+            "placebo_resultado": "no disponible", "robustez": rob, "inferencia_banda": K.banda_mc(tam), "topes": [TOPE_R1], "nulo_sin_sugestivo": True,
+            "debiles_extra": [] if 0.04 <= tam <= 0.06 else ["inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: %.3f)" % tam]}
+    cl = clasificar(info)
+    cl["info"] = info
+    return cl
+
+
+def filas_r1(R1: dict, e: dict, p_holm: float, cl: dict, A: dict) -> list[dict]:
+    r, var, g, tam = R1["r"], R1["var"], R1["diag"], R1["tam"]
+    pl = g["placebo_adelanto"]
+    out = [_fila("E1-R1", "principal", "estimada", "ln SERPAVI (VC) por pp de densidad HUT (licencias por 100 viviendas), efectos de sección y de año y tendencias lineales por barrio",
+                 n_obs=r["n"], n_unidades=r["n_unidades"], G=r["G"], ventana=r["ventana"], coef=r["coef"], se=r["se"], ic95_lo=r["ic95"][0], ic95_hi=r["ic95"][1], p_cr1=r["p_principal"],
+                 p_webb=r["_res"]["p_webb"], p_i7=K.p_corr(r["p_principal"], tam), p_holm=p_holm, mde80=e["mde80"], umbral=e["umbral"], inferencia="CR1 t(G−1) por barrio; Webb 9.999 al lado",
+                 banda=K.banda_mc(tam), clase=cl["clase"], razon_ref=r["razon_ref"], coherente_ref="coherente" if r["coherente_ref"] else "no coherente",
+                 nota=f"placebo de adelanto (HUT en t+1, con la de t): {pl['coef']:.5f}, p = {pl['p']:.3f}; {e['minimo_datos']}")]
+    est_suf = [s for s, _, _ in A["E1-R1"] if s in var and "coef" in var[s]]
+    qs = dict(zip(est_suf, N.by([var[s]["p_principal"] for s in est_suf])))
+    for suf, dim, desc in A["E1-R1"]:
+        if suf in R1_SIN_DATO:
+            out.append(_fila(f"E1-R1-{suf}", "variante", R1_SIN_DATO[suf], f"[{dim}] {desc}", clase="NO ESTIMABLE"))
+        elif "coef" not in var[suf]:
+            out.append(_fila(f"E1-R1-{suf}", "variante", f"no estimada (error: {var[suf]['error']})", f"[{dim}] {desc}"))
+        else:
+            v = var[suf]
+            out.append(_fila(f"E1-R1-{suf}", "variante", "estimada", f"[{dim}] {desc}", n_obs=v["n"], n_unidades=v["n_unidades"], G=v["G"], ventana=v["ventana"], coef=v["coef"], se=v["se"],
+                             ic95_lo=v["ic95"][0], ic95_hi=v["ic95"][1], p_cr1=v["p_principal"], p_i7=K.p_corr(v["p_principal"], tam), q_by=qs[suf], inferencia="CR1 t(G−1) por barrio"))
+    return out
+
+
 def estimar_todo(B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est: dict, ok: dict, rng, reg, pe: pd.DataFrame, forzar: bool = False) -> dict:
     """forzar = True solo en el ensayo de código con resultado sintético: ignora la decisión de estimabilidad para recorrer todo el código."""
     A = _anexo()
     if not forzar:
         if not (ok["E1-R3"] and ok["E1-R4"]):
             raise NotImplementedError("E1-R3 o E1-R4 no estimable: el informe de e1_salidas asume ambas estimadas; reescribir las salidas")
-        if ok["E1-R1"] or ok["E1-R2"] or ok["E1-A1"]:
-            raise NotImplementedError("E1-R1, R2 o A1 estimable: su estimación existe en e1_estim (r1, r2, a1) pero e1_resultados no la orquesta todavía")
+        if ok["E1-R2"] or ok["E1-A1"]:
+            raise NotImplementedError("E1-R2 o A1 estimable: su estimación existe en e1_estim (r2, a1) pero e1_resultados no la orquesta todavía (solo E1-R1 está orquestada)")
     filas: list[dict] = []
     out: dict = {"est": est, "ok": ok}
+    r1_ok = bool(ok["E1-R1"]) and not forzar
 
     # ------------------------------------------------------------------ lo que no supera la estimabilidad
     for ident in ("E1-R1", "E1-R2", "E1-A1"):
+        if ident == "E1-R1" and r1_ok:
+            continue
         e = est[ident]
         filas.append(_fila(ident, "principal", e["decision"], "ln SERPAVI (VC)", n_obs=e.get("n_obs", np.nan), n_unidades=e.get("n_unidades", np.nan), G=e.get("G", np.nan),
                            mde80=e.get("mde80", np.nan), umbral=e["umbral"], clase="NO ESTIMABLE", nota=e["decision"]))
@@ -133,6 +194,11 @@ def estimar_todo(B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est: dict,
     ph = E.ph3()
     out["PH3"] = ph
 
+    # ------------------------------------------------------------------ R1 (solo si supera la estimabilidad; plan 1.1 (b)-(f) y anexo A)
+    if r1_ok:
+        out["R1"] = estimar_r1(B, est["E1-R1"], rng, A)
+    R1 = out.get("R1")
+
     # ------------------------------------------------------------------ Holm (familia E1: contrastes estimados tras las comprobaciones previas)
     tam3 = est["E1-R3"]["tamano_nominal"]
     p3 = K.p_corr(r3["p_principal"], tam3)
@@ -141,6 +207,8 @@ def estimar_todo(B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est: dict,
     familia = {"E1-R3": p3, "E1-R4": p4, "E1-P-H3": K.p_corr(ph["p_principal"], None)}
     if v3_copr:
         familia["E1-R3-v3"] = K.p_corr(var3["v3"]["p_principal"], tam3)
+    if R1 is not None:
+        familia["E1-R1"] = K.p_corr(R1["r"]["p_principal"], R1["tam"])
     holm = K.holm_familia(familia)
     out["familia"], out["holm"] = familia, holm
     out["tam"] = {"R3": tam3, "R4": tam4}
@@ -184,8 +252,12 @@ def estimar_todo(B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est: dict,
     cl4v3["info"] = info4v3
     out["R4"]["v3_clase"] = cl4v3
     out["clases"] = {"E1-R3": cl3, "E1-R4": cl4, "E1-R4-v3": cl4v3}
+    if R1 is not None:
+        out["clases"]["E1-R1"] = clasificar_r1(R1, holm["E1-R1"])
 
     # ------------------------------------------------------------------ filas de la tabla
+    if R1 is not None:
+        filas.extend(filas_r1(R1, est["E1-R1"], holm["E1-R1"], out["clases"]["E1-R1"], A))
     r3d = r3
     filas.append(_fila("E1-R3", "principal", "estimada", "ln SERPAVI (VC) por pp de densidad HUT de 2018T2 (media de β_k 2014-2019)", n_obs=r3["n"], n_unidades=r3["n_unidades"], G=r3["G"], ventana=r3["ventana"],
                        coef=r3["coef_por_pp"], se=r3["se"] / sd3, ic95_lo=r3["ic95_por_pp"][0], ic95_hi=r3["ic95_por_pp"][1], p_cr1=r3["p_principal"], p_webb=r3["_res"]["p_webb"], p_i7=p3, p_holm=holm["E1-R3"],
@@ -246,6 +318,14 @@ def estimar_todo(B: pd.DataFrame, C: pd.DataFrame, gsf: pd.DataFrame, est: dict,
         diag("E1-R4", f"honest_Mbar_{h['Mbar']:g}", float(np.mean(h["ic95"])), np.nan, f"IC95 ({h['ic95'][0]:.4f}; {h['ic95'][1]:.4f}); informativo")
     for nombre, v in med4.items():
         diag("E1-R4", f"medida_{nombre}", v["coef"], v["p"], "robustez de la medida")
+    if R1 is not None:
+        g1 = R1["diag"]
+        diag("E1-R1", "placebo_adelanto", g1["placebo_adelanto"]["coef"], g1["placebo_adelanto"]["p"], "HUT en t+1 con la de t como control (plan 1.1 d)")
+        for c_, s_ in R1["r"]["conley"].items():
+            diag("E1-R1", f"conley_{c_:g}km", s_, R1["r"]["conley_p"][c_], "Conley (Bartlett)")
+        diag("E1-R1", "moran_residuos", g1["moran"]["I"], g1["moran"]["p_unilateral"], "I de Moran de los residuos medios por sección")
+        for nombre in ("medida_y_mes", "medida_y_vu", "sin_atipicos"):
+            diag("E1-R1", nombre, g1[nombre]["coef"], g1[nombre]["p"], "robustez de la medida o de la muestra (por pp)")
     for _, row in pe.iterrows():
         reg.log("v18-E1-diagnostico", f"{row['id']}/primera_etapa", "F efectivo de la primera etapa sin el resultado", "", "", int(row["n"]), np.nan, np.nan, np.nan, coef_interes=row["F_efectivo"], p_interes=np.nan,
                 notas="diagnóstico de diseño; no cuenta en el multiverso")

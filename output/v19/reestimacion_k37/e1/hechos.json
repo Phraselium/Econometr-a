@@ -1,0 +1,187 @@
+[
+ {
+  "id": "V18-E1-R3",
+  "indicador": "Coeficiente de la densidad de viviendas turísticas (HUT de 2018T2, por pp) × posterior (2014-2019) sobre el log del alquiler mediano SERPAVI por sección, Barcelona",
+  "valor": 0.006136,
+  "min": 0.004005,
+  "max": 0.008267,
+  "unidad": "log por pp de densidad HUT (por 100 viviendas)",
+  "periodo": "2011-2019",
+  "cobertura": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "Coeficiente de D_s × 1[t ≥ 2014] (dosis = HUT por 100 viviendas de 2018T2) con efectos fijos de sección y de año y los adelantos de 2011 y 2012 como control (base 2013); media de β_k de 2014-2019; CR1 con t(70) por barrio (p 0.0000; Webb 9.999: 0.0001); p corregido por el tamaño del Monte Carlo de este diseño (0.070) y tras Holm: 0.0000. Referencia de Segú (2018), 0,038 por pp (NO VERIFICADA): razón 0.16, etiqueta no coherente (no interviene en la clase). Pretendencias (2011-2012): p = 0.000. Tope SUGESTIVO de la especificación. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. I8: la réplica ciega de E1-R4 se hizo y, con la lectura de la ficha de K8 bis, coincide con la principal (output/v18/replica/e1_r4); E1-R3 no tiene réplica ciega y su clase es provisional hasta I8."
+ },
+ {
+  "id": "V18-E1-R4",
+  "indicador": "Coeficiente de estar a menos de 500 m de la Sagrada Família × posterior (2014-2019) sobre el log del alquiler mediano SERPAVI por sección, frente al anillo de 500-1.000 m",
+  "valor": 0.00152,
+  "min": -0.025079,
+  "max": 0.047013,
+  "unidad": "log (diferencia entre radio y anillo, posterior frente a 2013)",
+  "periodo": "2011-2019",
+  "cobertura": "25 secciones en el radio y 70 en el anillo, no selladas; el anillo conserva 55 de 70 secciones",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "SUGESTIVO",
+  "nota": "Secciones a menos de 500 m de la Sagrada Família (25) frente al anillo de 500-1.000 m (70), tratamiento desde 2014, base 2013, efectos fijos de sección y de año, sin los adelantos de 2011-2012 como regresores (K8 bis: son el diagnóstico de pretendencias); Webb por barrio con 7 clusters (4 con tratadas), p = 0.7134, p tras Holm 1.0000; IC95 por inversión del contraste de Webb. Pretendencias (2011-2012): p = 0.740. Sin referencia en la literatura (δ = 0,05): TOST: el IC90 de Webb (-0.0121; 0.0254) queda dentro de ±0,05 (nulo acotado). Variante con adelantos (E1-R4-v3, estudio de eventos): -0.0001, IC90 de Webb (-0.0194; 0.0349), clase SUGESTIVO (efecto nulo acotado). Tope SUGESTIVO: un solo grupo tratado. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. I8: la réplica ciega de E1-R4 se hizo y, con la lectura de la ficha de K8 bis, coincide con la principal (output/v18/replica/e1_r4); E1-R3 no tiene réplica ciega y su clase es provisional hasta I8."
+ },
+ {
+  "id": "V18-E1-P-H3",
+  "indicador": "Coeficiente del % de viviendas turísticas (INE-VUT, por desviación típica intra-sección) sobre el log del alquiler mediano SERPAVI por sección: especificación de H3 de V15 en la muestra V18",
+  "valor": 5.1e-05,
+  "min": -0.000661,
+  "max": 0.000762,
+  "unidad": "log por DT intra-sección",
+  "periodo": "2021-2024",
+  "cobertura": "14530 secciones de España no selladas, 1595 municipios, 2021-2024",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "SUGESTIVO",
+  "nota": "Coprincipal P (adenda 1.6): repite la especificación de H3 de V15 (efectos de sección y de municipio × año, CR1 por municipio; DT intra-sección 0.597 pp) en la muestra V18; p = 0.8892, p tras Holm 1.0000. Cifra publicada de V15: 0,0030 por DT, p = 0,931. No se clasifica (la clase mostrada es la del diseño de V15: asociación sin identificación; no cambia la de lo publicado)."
+ },
+ {
+  "id": "V18-E1-R1",
+  "indicador": "Coeficiente de la densidad de viviendas turísticas (licencias HUT por 100 viviendas, por pp) sobre el log del alquiler mediano SERPAVI por sección, Barcelona, con tendencias por barrio",
+  "valor": 0.000624,
+  "min": -0.00023,
+  "max": 0.001478,
+  "unidad": "log por pp de densidad HUT (por 100 viviendas)",
+  "periodo": "2018-2024",
+  "cobertura": "1061 secciones no selladas de Barcelona en 72 barrios, 7422 observaciones",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "Coeficiente de la densidad HUT (licencias por 100 viviendas del Censo 2021) con efectos fijos de sección y de año y tendencias lineales por barrio, sin controles variables en el tiempo (adenda R-27); CR1 con t(71) por barrio (p 0.1494; Webb 9.999: 0.1401); p corregido por el tamaño del Monte Carlo de este diseño (0.052) y tras Holm: 0.4719. Estimabilidad: barrios con cambio >= 10 % del stock HUT 2018-2024: 26 (mínimo 20); MDE80 0.0017 frente a 0,038. Placebo de adelanto (HUT en t+1 con la de t): p = 0.668. Referencia de Segú (2018), 0,038 por pp (NO VERIFICADA): razón 0.02, etiqueta no coherente (no interviene en la clase). Tope SUGESTIVO de la especificación. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. E1-R1 no tiene réplica ciega: su clase es provisional hasta I8."
+ },
+ {
+  "id": "V18-E1-R2",
+  "indicador": "F efectivo de la primera etapa de la proximidad a atractivos × Google Trends sobre la densidad de viviendas turísticas (Barcelona, 2018-2024, con distancia al centro × año)",
+  "valor": 0.018484,
+  "min": null,
+  "max": null,
+  "unidad": "F efectivo (MOP)",
+  "periodo": "2018-2024",
+  "cobertura": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "OpenStreetMap (ODbL)",
+   "Google Trends (término «airbnb», ES-CT)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE por variación: el contraste de Anderson-Rubin no alcanza el 80 % de potencia con ningún efecto (potencia máxima 0.047); umbral 0,038. La primera etapa es nula: el stock de licencias apenas varía en el tiempo (moratoria desde 2014 y PEUAT desde 2017) y el «cuándo» mueve los anuncios, no las licencias. La variante E1-R2-v5 (INE-VUT como endógena, 2022-2024) tiene F efectivo 12.47 con primera etapa de signo negativo y MDE80 0.0868 (suplementaria: solo MDE, no se estima). Sin estimación del resultado."
+ },
+ {
+  "id": "V18-E1-A1",
+  "indicador": "MDE al 80 % de potencia (Anderson-Rubin) de la ampliación E1-A1: % de viviendas turísticas (INE-VUT) instrumentado con proximidad a atractivos × noches de la NUTS3, València, Sevilla, Málaga y Alicante",
+  "valor": 0.041343,
+  "min": null,
+  "max": null,
+  "unidad": "log por punto porcentual de viviendas turísticas",
+  "periodo": "2021-2024",
+  "cobertura": "1703 secciones, 49 distritos censales, 2021-2024",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "OpenStreetMap (ODbL)",
+   "Eurostat tour_ce_oan3"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE por variación: MDE80 0.0413 frente al umbral 0,038 (Segú, 2018, NO VERIFICADA); F efectivo de la primera etapa 7.82. No se estima el resultado ni entra en Holm. Lo haría estimable: una exposición con más variación dentro de la ciudad y el año (INE-VUT con más ediciones posteriores a 2024) o un instrumento más fuerte."
+ },
+ {
+  "id": "V18-E1-A2",
+  "indicador": "Registro de Andalucía con fecha de alta (Málaga y Sevilla), de Chaisemartin-D'Haultfœuille con dosis continua",
+  "valor": null,
+  "min": null,
+  "max": null,
+  "unidad": "sin cifra",
+  "periodo": "2015-2024",
+  "cobertura": "no estimada",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMADA en esta pasada: el Monte Carlo de V18 valida dCDH solo con aleatorización del calendario entre 8 CCAA y la adenda deja «solo descriptivo» lo que ese Monte Carlo no valida. Lo haría estimable: un Monte Carlo de dCDH con dosis continua y dos ciudades, o más ciudades con registro con fecha de alta."
+ },
+ {
+  "id": "V18-E1-A4",
+  "indicador": "Regulaciones locales (PEUAT y moratorias) como diferencias en diferencias",
+  "valor": null,
+  "min": null,
+  "max": null,
+  "unidad": "sin cifra",
+  "periodo": "—",
+  "cobertura": "sin datos",
+  "fuentes": [
+   "docs/v18/tareas_autor.md"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE: faltan la geometría del PEUAT y las fechas de las moratorias (docs/v18/tareas_autor.md, punto 13)."
+ },
+ {
+  "id": "V18-E1-A5",
+  "indicador": "InsideAirbnb como exposición",
+  "valor": null,
+  "min": null,
+  "max": null,
+  "unidad": "sin cifra",
+  "periodo": "—",
+  "cobertura": "sin datos",
+  "fuentes": [
+   "docs/v18/tareas_autor.md"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE: solo hay instantáneas desde 2025-12; el histórico requiere la Archived Data Request (tareas_autor, punto 14)."
+ },
+ {
+  "id": "V18-E1-X1",
+  "indicador": "Precio de compra por barrio de Barcelona",
+  "valor": null,
+  "min": null,
+  "max": null,
+  "unidad": "sin cifra",
+  "periodo": "—",
+  "cobertura": "sin datos",
+  "fuentes": [
+   "docs/v18/tareas_autor.md"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE: no hay serie de compraventa por barrio en abierto (Open Data BCN solo publica la oferta de segunda mano de 2007-2015)."
+ }
+]

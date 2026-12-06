@@ -46,18 +46,6 @@
   "ultima_linea": "informe escrito"
  },
  {
-  "script": "e1_turismo.py",
-  "env": {},
-  "exit": 1,
-  "segundos": 136,
-  "ultima_linea": "[  132s] primera etapa sin resultado: F R2 0.02",
-  "error": [
-   "  File \"C:\\Users\\Usuario\\econometr-a\\src\\v18\\estimacion\\e1_resultados.py\", line 56, in estimar_todo",
-   "    raise NotImplementedError(\"E1-R1, R2 o A1 estimable: su estimación existe en e1_estim (r1, r2, a1) pero e1_resultados no la orquesta todavía\")",
-   "NotImplementedError: E1-R1, R2 o A1 estimable: su estimación existe en e1_estim (r1, r2, a1) pero e1_resultados no la orquesta todavía"
-  ]
- },
- {
   "script": "e2_topes.py",
   "env": {},
   "exit": 0,
@@ -65,10 +53,24 @@
   "ultima_linea": "E2 hecho en 72 s"
  },
  {
+  "script": "e2_topes.py+e2_robustez.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 109,
+  "ultima_linea": "E2 robustez B6 hecha en 26 s"
+ },
+ {
+  "script": "e1_turismo.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 172,
+  "ultima_linea": "[  169s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e1"
+ },
+ {
   "script": "e6_obra_nueva.py",
   "env": {},
   "exit": 0,
-  "segundos": 41,
-  "ultima_linea": "[   37s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e6"
+  "segundos": 37,
+  "ultima_linea": "[   34s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e6"
  }
 ]

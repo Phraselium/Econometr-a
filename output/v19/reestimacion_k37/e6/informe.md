@@ -1,15 +1,15 @@
 # V18 · E6 · Obra nueva y alquileres cercanos (piloto de la provincia de València)
 
-**Análisis V18; capa C4; pre-registro interno plan-replicacion-v18.** Nivel de evidencia EXPLORATORIO. La clasificación V18 va en el campo `clasificacion_v18` y no cambia la capa. Sin estimación del resultado: no hay clasificación que contrastar con I8.
-Código: `src/v18/estimacion/e6_obra_nueva.py` (+ `e6_datos.py`, `e6_diseno.py`, `e6_estim.py`, `e6_salidas.py`, `e1_nucleo.py`, `e1_datos.py`, `_e2e8_comun.py`); SEED 20261010; sin red; 37 s.
+**Análisis V18; capa C4; pre-registro interno plan-replicacion-v18.** Nivel de evidencia EXPLORATORIO. La clasificación V18 va en el campo `clasificacion_v18` y no cambia la capa. E6-R1 no tiene réplica ciega: su clase es provisional hasta I8.
+Código: `src/v18/estimacion/e6_obra_nueva.py` (+ `e6_datos.py`, `e6_diseno.py`, `e6_estim.py`, `e6_salidas.py`, `e1_nucleo.py`, `e1_datos.py`, `_e2e8_comun.py`); SEED 20261010; sin red; 34 s.
 
 ## 1. Resumen
-- **Ninguna especificación de E6 supera la estimabilidad previa (adenda 1.3)**; no se estima ningún coeficiente y no hay cifra de efecto que difundir. Se publican los recuentos, el MDE y lo que falta.
-- **E6-R1** (cohortes 2015-2018, secciones contiguas sin la propia, edificios de 20 viviendas o más): 66 secciones tratadas y 144 de control (mínimo 30 y 30: se cumple), pero **MDE80 = 0.0408** frente al umbral 0,062 (|−0,062| de Asquith, Mast y Reed, «cerca frente a cerca», año de la ficha DISCREPANTE). Supera el umbral por -0.0212 (una diferencia de unas dos milésimas del umbral) y se mantiene con R = 10.000 (MDE80 0.0407); con el valor crítico nominal en lugar del corregido por tamaño sería 0.0399. La regla de la adenda es «MDE ≤ referencia» con R = 2.000 y el valor crítico corregido por tamaño cuando el tamaño se aparta del 5 %: aquí el tamaño nominal del CR1 es 0.059. Se aplica la regla, no el matiz: NO ESTIMABLE por variación.
+- **E6-R1 supera la estimabilidad previa (adenda 1.3)** con los bloques de V15 y V16 abiertos para los modelos (V19 K37) y se estima; E6-A1, E6-A2, E6-R2 y E6-A3 siguen NO ESTIMABLES.
+- **E6-R1** (cohortes 2015-2018, secciones contiguas sin la propia, edificios de 20 viviendas o más): 66 secciones tratadas y 144 de control; MDE80 = 0.0408 frente al umbral 0,062 (R = 10.000: 0.0407). Coeficiente medio de k = 0..3: **0.0097** (IC95 -0.0382; 0.0576; CR1 p 0.6868, Webb 0.6786; tras Holm 0.6868). Clase V18: **ASOCIACIÓN**. Razón con −0,062 (Asquith et al.): -0.16, etiqueta no coherente.
 - **E6-A1** (50 viviendas, anillo de 250 m): 6 secciones tratadas (mínimo 30): NO ESTIMABLE por datos.
 - **E6-R2 y E6-A3** (instrumento de lluvia de Mense): NO ESTIMABLES (X1) sin la lluvia de AEMET; E6-A2 sin la descarga masiva del Catastro.
 - Consecuencia para B5: la estimación propia de E6 es E6-R2 (sin respaldo: E6-R1 está en otra unidad y no se combina). **E6 no tiene estimación propia**: la magnitud de E6 sale solo de la literatura en B5.
-- Sin estimación del resultado no hay clase que pueda ser IDENTIFICADO ni contradicción con lo publicado (parada G no activada).
+- E6-R1 está en otra unidad que la estimación propia designada (E6-R2) y no entra en B5 (adenda 1.9). Ninguna estimación IDENTIFICADO contradice lo publicado (parada G no activada).
 
 ## 2. Datos y sellado
 - **Secciones.** 1830 secciones INE de la provincia de València; quedan 1830 tras excluir los bloques sellados de V15 y V16 (166 de las 588 secciones de València ciudad y los 101 municipios sellados de la provincia). La provincia 46 no está sellada en v6.
@@ -47,7 +47,52 @@ Recuentos de las variantes y de E6-A1 (diseño, sin resultado):
 | E6-R1-v6 | 37 | 217 | 2015: 14/100; 2016: 15/68; 2017: 7/37; 2018: 1/12 |
 | E6-A1 | 6 | 76 | 2015: 5/31; 2016: 0/21; 2017: 0/17; 2018: 1/7 |
 
-- Las variantes de E6-R1 no se estiman (principal NO ESTIMABLE). Los recuentos muestran además que la regla de «un solo evento en la ventana» deja pocas tratadas al bajar el umbral a 10 viviendas (más edificios por sección contigua) y que sin València ciudad no quedan controles suficientes.
+- Las variantes de E6-R1 se estiman con CR1 t(G−1) por sección del edificio (tabla de la sección 4 bis).
+
+## 4 bis. Resultado de E6-R1 y pruebas B4
+Coeficiente medio de k = 0..3: 0.0097 (EE 0.0240; IC95 -0.0382; 0.0576); 3420 observaciones, 380 unidades × pila, 73 clusters de edificio (23 con tratadas).
+Inferencia: CR1 con t(G−1) por sección del edificio (tamaño nominal del Monte Carlo 0.059: apta); Webb 9.999 p = 0.6786; EE de Conley a 1 km 0.02258 y a 2 km 0.01866. Holm: familia E6 con un contraste estimado (E6-R2, A1 y A3 NO ESTIMABLES), p = 0.6868.
+
+Estudio de eventos (referencia k = −5):
+
+| k | coef | ee |
+|---|---|---|
+| -4 | -0.0008 | 0.0148 |
+| -3 | 0.0046 | 0.0160 |
+| -2 | 0.0145 | 0.0163 |
+| -1 | -0.0042 | 0.0190 |
+| 0 | 0.0100 | 0.0227 |
+| 1 | 0.0022 | 0.0220 |
+| 2 | 0.0214 | 0.0275 |
+| 3 | 0.0053 | 0.0265 |
+
+- Adelantos k = −4..−1 (contraste conjunto): p = 0.218. Pendiente previa detectable al 80 % (Roth): 0.0146; sesgo implicado en k = 0..3: 0.0951 frente a |referencia|/2 = 0,031: no superado (prueba débil).
+- Placebo de fecha (T falso 3 años antes, solo periodo previo): 0.0054, p = 0.746.
+- Honest DiD (re-referenciado a k = −1; informativo, como en E1):
+
+| M̄ | IC95 | excluye 0 | lectura |
+|---|---|---|---|
+| 0.0 | (-0.0112; 0.0391) | False | apto (M̄ = 0) |
+| 0.5 | (-0.0344; 0.0758) | False | válido pero conservador; informativo |
+| 1.0 | (-0.0708; 0.1215) | False | válido pero conservador; informativo |
+
+- Placebo de resultado (población de 65 años o más por sección): sin dato en el repositorio (desviación C5); cuenta como prueba débil.
+- Sin atípicos (1 % extremo de la variación del resultado por unidad × pila): 0.0149 (IC95 -0.0294; 0.0591).
+- Equivalencia (TOST, δ = 0,031): IC90 (-0.0303; 0.0498), no dentro de ±0,031.
+- Robustez (I5): variantes con el mismo signo 0.80 de 5; IC95 solapados True; cambio de signo en una prueba B4 (sin València ciudad, vivienda unifamiliar, sin atípicos): False.
+
+Variantes enumeradas (anexo A):
+
+| id | resultado | tratadas | controles | coef | IC95 | p CR1 |
+|---|---|---|---|---|---|---|
+| E6-R1-v1 | [M] SERPAVI de vivienda unifamiliar | 4 | 3 | — | (—; —) | — |
+| E6-R1-v2 | [E] fecha de evento = terminación − 2 | 65 | 55 | -0.0944 | (-0.1776; -0.0111) | 0.0273 |
+| E6-R1-v3 | [U] sin València ciudad | 39 | 50 | 0.0086 | (-0.0725; 0.0896) | 0.8310 |
+| E6-R1-v4 | [U] con la sección propia | 74 | 159 | 0.0153 | (-0.0331; 0.0638) | 0.5300 |
+| E6-R1-v5 | [C] cerca frente a lejos (contiguas de segundo orden) | 66 | 143 | 0.0152 | (-0.0147; 0.0451) | 0.3039 |
+| E6-R1-v6 | [U] umbral de 10 viviendas | 37 | 105 | 0.0036 | (-0.0590; 0.0663) | 0.9084 |
+
+**Clasificación E6-R1: ASOCIACIÓN.** Fallos decisivos: —. Pruebas débiles: potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|; placebo de resultado sin dato en el repositorio. Topes: —. E6-R1 no tiene réplica ciega: su clase es provisional hasta I8.
 
 ## 5. E6-R2 (Mense, 2025): NO ESTIMABLE
 - la API de AEMET OpenData exige una clave personal (alta con correo electrónico del autor); la consulta sin clave, hecha el 2026-10-20 desde esta sesión, devuelve una respuesta vacía. Sin la lluvia de AEMET, E6-R2 es NO ESTIMABLE (plan 1.6, X1); no se sustituye por otra fuente (ERA5, Open-Meteo) sin orden expresa del autor.

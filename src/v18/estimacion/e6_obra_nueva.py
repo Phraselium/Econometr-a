@@ -89,6 +89,14 @@ def main() -> int:
     est = None
     if ok:
         est = estimar_r1(d1, secs, rng, B, reg)
+        est["clase"] = clasificar_r1(est, mde["tamano_nominal"])
+        reg.log("v18-E6-estimada", "E6-R1", FORMULAS["E6-R1"], "", "", int(est["r"]["n"]), np.nan, np.nan, np.nan, coef_interes=est["r"]["coef"], p_interes=est["clase"]["p_holm"],
+                notas=f"principal; clase {est['clase']['clase']}")
+        for suf, v in est["variantes"].items():
+            reg.log("v18-E6-estimada", f"E6-R1-{suf}", "variante", "", "", int(v.get("n", 0)), np.nan, np.nan, np.nan, coef_interes=v.get("coef", np.nan), p_interes=v.get("p_t", np.nan), notas="variante enumerada")
+        for k, v in {"E6-A1": "NO ESTIMABLE por datos: menos de 30 secciones tratadas", "E6-A2": "NO ESTIMABLE (datos): descarga masiva del Catastro", "E6-R2": "NO ESTIMABLE (X1): sin lluvia de AEMET",
+                     "E6-A3": "NO ESTIMABLE (X1): sin lluvia de AEMET"}.items():
+            reg.log("v18-E6-no-estimada", k, FORMULAS.get(k, k), "", "", 0, np.nan, np.nan, np.nan, notas=v)
     else:
         no_est = {"E6-R1": dec, "E6-A1": "NO ESTIMABLE por datos: menos de 30 secciones tratadas", "E6-A2": "NO ESTIMABLE (datos): descarga masiva del Catastro", "E6-R2": "NO ESTIMABLE (X1): sin lluvia de AEMET",
                   "E6-A3": "NO ESTIMABLE (X1): sin lluvia de AEMET"}
@@ -119,6 +127,31 @@ def estimar_r1(d1: pd.DataFrame, secs: pd.DataFrame, rng, B: dict, reg) -> dict:
     da = E.sin_atipicos(d1)
     out["sin_atipicos"] = E.estimar(E.preparar(da.drop(columns=[c for c in da.columns if c.startswith("lead") or c in ("u", "t", "cl", "Dpost", "x", "y_c")]), secs))
     return out
+
+
+def clasificar_r1(est: dict, tam: float) -> dict:
+    """I1-I8 revisados para E6-R1 (plan 1.6 d y f; adenda 1.1-1.3): pretendencias (adelantos k = −4..−1) y potencia de Roth (sesgo implicado < |referencia|/2 = 0,031), placebo de fecha (T falso 3 años
+    antes), placebo de resultado sin dato (población de 65 años o más por sección: desviación C5), robustez B4 (sin València ciudad, SERPAVI de vivienda unifamiliar y sin atípicos: mismo signo) y 80 % de
+    las variantes enumeradas; Holm en la familia E6 con los contrastes estimados (solo E6-R1: E6-R2, A1 y A3 NO ESTIMABLES); TOST con δ = 0,031. Inferencia principal: CR1 t(G−1) por sección del edificio
+    (G ≥ 40), con Webb 9.999 al lado. Honest DiD solo informativo (como en E1, desviación D5). Sin tope de la especificación (I6 es etiqueta: adenda 1.2). Sin réplica ciega: clase provisional hasta I8.
+    Sin «SUGESTIVO sin significación» (K7): un no significativo es NO CONCLUYENTE si supera I1-I5 y ASOCIACIÓN si no."""
+    r, ev, pf, var = est["r"], est["ev"], est["placebo_fecha"], est["variantes"]
+    pre = ev["pretend"]
+    p_i7 = K.p_corr(r["p_t"], tam)
+    holm = K.holm_familia({"E6-R1": p_i7})
+    vs = [{"coef": v["coef"], "ic95": v["ic95"], "comparable": True} for v in var.values() if "coef" in v]
+    b4 = [est["sin_atipicos"]] + [var[s] for s in ("v1", "v3") if s in var and "coef" in var[s]]
+    from e1_resultados import robustez
+    rob = robustez(r["coef"], r["ic95"], vs, b4)
+    info = {"estimable": True, "coprincipal": False, "p_holm": holm["E6-R1"], "coef": r["coef"], "tost": K.tost(r["coef"], r["se"], E.DELTA_R1, r["G"] - 1), "pretend_p": pre["p"],
+            "roth_ok": bool(pre["sesgo_post"] < E.DELTA_R1) if np.isfinite(pre["sesgo_post"]) else None,
+            "placebo_fecha": {"p": pf["p"], "coef": pf["coef"], "mismo_signo": bool(pf["coef"] * r["coef"] > 0)}, "placebo_resultado": "no disponible", "robustez": rob,
+            "inferencia_banda": K.banda_mc(tam), "topes": [], "nulo_sin_sugestivo": True,
+            "debiles_extra": [] if 0.04 <= tam <= 0.06 else ["inferencia con valor crítico corregido por tamaño (tamaño del Monte Carlo de este diseño: %.3f)" % tam]}
+    cl = K.clasificar(info)
+    cl["info"] = info
+    cl["p_i7"], cl["p_holm"], cl["tam"] = p_i7, holm["E6-R1"], tam
+    return cl
 
 
 if __name__ == "__main__":

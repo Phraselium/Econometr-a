@@ -7,16 +7,26 @@
   "E6-R1_tratadas": 66,
   "E6-R1_controles": 144,
   "E6-R1_obs": 3420,
-  "secciones_no_selladas": 1830
+  "secciones_no_selladas": 1830,
+  "E6-R1_G": 73
  },
  "metodo": "Diferencias en diferencias apiladas por cohorte (controles aún no expuestos), efectos fijos de unidad, año y municipio × año por pila, CR1 con t(G−1) por sección del edificio, MDE por Monte Carlo; IV con lluvia (AEMET) no disponible",
- "estimacion": {},
- "ic95": {},
- "p_ajustado": {},
+ "estimacion": {
+  "E6-R1": 0.009726950781703539
+ },
+ "ic95": {
+  "E6-R1": [
+   -0.03816501841278538,
+   0.05761891997619246
+  ]
+ },
+ "p_ajustado": {
+  "E6-R1": 0.6867688548728152
+ },
  "nivel_evidencia": "EXPLORATORIO",
  "clasificacion_v18": "NO ESTIMABLE",
  "clasificaciones": {
-  "E6-R1": "NO ESTIMABLE",
+  "E6-R1": "ASOCIACIÓN",
   "E6-A1": "NO ESTIMABLE",
   "E6-A2": "NO ESTIMABLE",
   "E6-R2": "NO ESTIMABLE",
@@ -304,7 +314,136 @@
     "unidades_contaminadas_por_secciones_selladas": 0
    }
   },
-  "nota_clasificacion_global": "clasificacion_v18 es la de la estimación propia designada para B5, E6-R2 (NO ESTIMABLE por falta de la lluvia de AEMET); E6-R1 está en otra unidad y también es NO ESTIMABLE"
+  "nota_clasificacion_global": "clasificacion_v18 es la de la estimación propia designada para B5, E6-R2 (NO ESTIMABLE por falta de la lluvia de AEMET); E6-R1 está en otra unidad y se muestra al lado sin combinarse (adenda 1.9): ASOCIACIÓN",
+  "E6-R1": {
+   "coef": 0.009726950781703539,
+   "se_cr1": 0.024024501874737435,
+   "p_cr1": 0.6867688548728152,
+   "p_webb": 0.6786,
+   "conley_se": {
+    "1.0": 0.022579853757114954,
+    "2.0": 0.01865672087342654
+   },
+   "conley_p": {
+    "1.0": 0.6679151926945028,
+    "2.0": 0.6037129447996016
+   },
+   "pretendencias": {
+    "p": 0.21773844839368311,
+    "wald": 5.913221724037655,
+    "pendiente_detectable": 0.014624328912698705,
+    "sesgo_post": 0.09505813793254159,
+    "n_pre": 4,
+    "n_post": 4
+   },
+   "honest": [
+    {
+     "Mbar": 0.0,
+     "ic95": [
+      -0.011223473939014069,
+      0.03909440745013813
+     ],
+     "excluye_cero": false,
+     "G": 73,
+     "k": 8,
+     "rango_V": 8,
+     "lectura": "apto (M̄ = 0)"
+    },
+    {
+     "Mbar": 0.5,
+     "ic95": [
+      -0.034446700741669584,
+      0.07583559209388871
+     ],
+     "excluye_cero": false,
+     "G": 73,
+     "k": 8,
+     "rango_V": 8,
+     "lectura": "válido pero conservador; informativo"
+    },
+    {
+     "Mbar": 1.0,
+     "ic95": [
+      -0.07081676230821057,
+      0.12149174044125702
+     ],
+     "excluye_cero": false,
+     "G": 73,
+     "k": 8,
+     "rango_V": 8,
+     "lectura": "válido pero conservador; informativo"
+    }
+   ],
+   "estudio_eventos": {
+    "k": [
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2,
+     3
+    ],
+    "b": [
+     -0.0008446676240182697,
+     0.004562382193099564,
+     0.01445426626850069,
+     -0.004208515973858528,
+     0.009962322449769825,
+     0.002192305760972856,
+     0.021422722854681654,
+     0.005330452061389688
+    ],
+    "ee": [
+     0.014833496011184251,
+     0.015974532556222,
+     0.016325317506277554,
+     0.01902110821651964,
+     0.022674513141727404,
+     0.02202251720095965,
+     0.027518862594190154,
+     0.02650315686315174
+    ]
+   },
+   "placebo_fecha": {
+    "coef": 0.005358377974589521,
+    "se": 0.016456201732941794,
+    "p": 0.7456604480423602,
+    "n": 1900,
+    "G": 73
+   },
+   "sin_atipicos": {
+    "coef": 0.014850913038990733,
+    "se": 0.0222110185193056,
+    "ic95": [
+     -0.029425943157697095,
+     0.059127769235678564
+    ],
+    "p_t": 0.5058707752905146,
+    "n": 3384
+   },
+   "tost_delta_0_031": {
+    "ic90": [
+     -0.030304925244871696,
+     0.049758826808278776
+    ],
+    "delta": 0.031,
+    "equivalente": false
+   },
+   "robustez": {
+    "cambio_signo": false,
+    "frac_mismo_signo": 0.8,
+    "solape_ic": true,
+    "n_variantes": 5
+   },
+   "tamano_mc_cr1": 0.0585,
+   "razon_con_referencia": -0.15688630293070224,
+   "clasificacion_razones": [
+    "potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|",
+    "placebo de resultado sin dato en el repositorio"
+   ]
+  }
  },
  "fuera_muestra": {
   "modelo": null,
@@ -312,5 +451,5 @@
   "dm_vs_ar4": null,
   "nota": "no aplica: diseño de evaluación, no predictivo; E6-R2 es hipótesis de la evaluación sellada diferida (adenda 1.11) solo si llegara a IDENTIFICADO"
  },
- "notas": "Análisis V18; capa C4; pre-registro interno plan-replicacion-v18. Sin estimación del resultado: no hay clasificación que contrastar con I8. Sin parada G."
+ "notas": "Análisis V18; capa C4; pre-registro interno plan-replicacion-v18. E6-R1 no tiene réplica ciega: su clase es provisional hasta I8. Sin parada G."
 }

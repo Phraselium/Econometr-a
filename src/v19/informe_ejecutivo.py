@@ -562,9 +562,12 @@ BIG = ('<div class="bigb">'
            ("c3", CU["e7"], "Tipos de interés (solo la bajada desde 2024)"),
            ("c2", CU["ne"], "Sin reparto fiable: oferta, renta, crédito más allá de los tipos, expectativas")])
        + "</div>"
-       + f'<p class="cmpx"><b>Por qué la inmigración va de {n(CI["e3"][0])} a +{n(CI["e3"][1])} %:</b> los {len(E3_)} estudios que miden cuánto cambia el precio cuando llegan inmigrantes no coinciden ni en el signo. '
-         f'En {E3_POS_PAISES} el precio sube (de +{n(E3_POS.min(), 1)} a +{n(E3_POS.max(), 1)} % por cada 1 % más de población); en {E3_NEG_PAISES} baja ({n(E3_NEG.max(), 1)} %), porque parte de los residentes se marcha a otras zonas. '
-         f'Con esa dispersión, el efecto plausible en España va de restar un {n(-CI["e3"][0])} % de la subida a explicar un {n(CI["e3"][1])} % (intervalo de predicción del metaanálisis), con el {n(CU["e3"])} % como estimación central: es desacuerdo entre estudios, no un intervalo de confianza.</p>')
+       + f'<p class="cmpx"><b>Por qué la inmigración va de {n(CI["e3"][0])} a +{n(CI["e3"][1])} %:</b> los {len(E3_)} estudios no coinciden ni en el signo. '
+         f'En {E3_POS_PAISES} el precio sube (+{n(E3_POS.min(), 1)} a +{n(E3_POS.max(), 1)} % por cada 1 % más de población); en {E3_NEG_PAISES} baja ({n(E3_NEG.max(), 1)} %). '
+         # revisión del autor (pág. 9): por qué en unos sitios sube y en otros baja
+         'Depende de quién se va: si la llegada lleva a residentes de más renta a mudarse a zonas vecinas, la demanda local cae y el precio baja (caso inglés, medido en municipios pequeños); '
+         'si se quedan y la oferta no responde, el precio sube (los dos estudios españoles, por provincias, dan efecto al alza). '
+         f'Con esa dispersión, el efecto en España va de restar un {n(-CI["e3"][0])} % a explicar un {n(CI["e3"][1])} % de la subida ({n(CU["e3"])} % en la estimación central): es desacuerdo entre estudios, no un intervalo de confianza.</p>')
 CANDS = [("Oferta escasa", f"Se terminan {mil(TER_2125)} viviendas al año frente a {mil(HOG_ANUAL)} hogares nuevos (2021-2025); sin elasticidad válida para España", "Hecho; sin magnitud en el precio"),
          ("Crédito, más allá de los tipos", f"El crédito para vivienda está en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, lejos del máximo del {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010", "Hecho; sin magnitud en el precio"),
          ("Empleo y renta", f"A corto plazo, un 1 % más de renta va con un {n(c('V18-F1-R1'), 2)} % más de precio", "Asociación débil"),
@@ -1292,7 +1295,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 .cls{gap:5px}.cl p{font-size:11px;line-height:1.3}
 .maps2{grid-template-columns:1fr 1fr!important}.maps3{grid-template-columns:1fr 1fr 1fr!important}.row3{grid-template-columns:repeat(3,minmax(0,1fr))!important}.lps{grid-template-columns:repeat(3,minmax(0,1fr))!important}.glos{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)!important}.c2r{grid-template-columns:11em minmax(0,1fr) 6.4em!important}.c2r b{white-space:nowrap}.cap2 h4{margin:0 0 4px}.cap2{font-size:11px;gap:1px}.pcm{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important}.pg>.pf{margin-top:auto}.pg>.ex.wide{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
 .ex.wide>.fig{flex:1 1 auto;min-height:220px!important}.ex.wide>.cols{flex:1 1 auto;height:auto!important;min-height:220px}
-.ex.wide>.s100{height:auto;flex:1 1 auto;max-height:290px}.ex.wide>.bigb{height:auto;flex:0 0 92px}.ex.wide .bars{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-around}
+.ex.wide>.s100{height:auto;flex:1 1 auto;max-height:290px}.ex.wide>.bigb{height:auto;flex:0 0 74px}.ex.wide .bars{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-around}
 .ep td,.ep th{padding-top:14px!important;padding-bottom:14px!important}.ep{font-size:15.5px}.kt{margin-bottom:6px}.mapa svg{max-height:90mm!important}.cols{height:290px!important}table.med{font-size:13.5px}table.med td{padding-top:10px!important;padding-bottom:10px!important}.pg .note{font-size:11px;line-height:1.35}.kfig{grid-template-columns:repeat(4,minmax(0,1fr))!important}.dmr{grid-template-columns:13em minmax(0,1fr) 7em!important}.fu{grid-template-columns:minmax(0,22em) minmax(0,1fr)!important}.rgs{grid-template-columns:repeat(3,minmax(0,1fr))!important}.kt{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}.neg{grid-template-columns:repeat(3,minmax(0,1fr))!important}.neg div{font-size:10.5px}.kt p{font-size:13.5px}.c2t i{height:5px}.c2l{font-size:11px}.pcm .pcmap svg{max-height:132mm!important}table.inst{font-size:14px}table.inst td{padding-top:8px!important;padding-bottom:8px!important}table.fr td{padding-top:8px!important;padding-bottom:8px!important}table.conf{font-size:13.5px}table.conf td{padding-top:8px!important;padding-bottom:8px!important}}
 """
 

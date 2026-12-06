@@ -1295,7 +1295,7 @@ const G=__DATOS__;
 const f=v=>{const a=Math.abs(v).toFixed(0).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.');return (v<0?'−':'')+a};
 for(const [id,D] of Object.entries(G)){const s=document.getElementById(id);if(!s)continue;
 const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const narrow=W<520;
-const m={l:narrow?44:54,r:narrow?12:(D.s.length>1?150:20),t:14,b:30};
+const m={l:narrow?44:54,r:narrow?12:(D.s.length>1?(D.s.every(z=>z.at)?70:150):20),t:14,b:30};   // con nombres dentro del gráfico, al final solo la cifra
 const A=D.x,x0=A[0],x1=A[A.length-1];const all=D.s.flatMap(z=>z.v).filter(v=>v!==null);const st=D.y.step;
 const lo=D.y.auto?Math.min(0,Math.floor(Math.min(...all)/st)*st):D.y.min,hi=D.y.auto?Math.ceil(Math.max(...all)/st)*st:D.y.max;
 const X=a=>m.l+(a-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);const suf=D.y.suf||'';
@@ -1308,7 +1308,7 @@ g+=`<path d="${p}" fill="none" stroke="${z.c}" stroke-width="${z.w||3}" ${z.d===
 if(z.at){const ai=A.indexOf(z.at[0]);if(ai>=0&&z.v[ai]!==null){const tx=X(A[ai]),ty=Y(z.v[ai])+z.at[1];g+=`<text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="${z.c}">${z.k}</text>`}}
 let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;ys.push([Y(z.v[li]),z,z.v[li],X(A[li])])}
 const lab=D.s.length>1;
-if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);let last=-99;for(const [y,z,v,ex] of ys){const yy=Math.max(y,last+34);last=yy;if(ex>W-m.r-30)g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/><polyline points="${ex+5},${y} ${W-m.r+4},${yy}" fill="none" stroke="${z.c}" stroke-width="1.5"/>`;g+=`<line x1="${W-m.r+4}" x2="${W-m.r+20}" y1="${yy}" y2="${yy}" stroke="${z.c}" stroke-width="4"/><text x="${W-m.r+24}" y="${yy+4}" font-size="13" fill="${z.c==='var(--g2)'?'var(--mut)':z.c}"><tspan font-weight="600">${f(v)}${suf}</tspan><tspan x="${W-m.r+24}" dy="15" font-weight="600">${z.k}</tspan></text>`}}
+if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);const hs=ys.map(r=>r[1].at?18:34),p=ys.map(r=>r[0]);for(let k=0;k<40;k++)for(let i=1;i<p.length;i++){const d=p[i-1]+hs[i-1]-p[i];if(d>0){p[i-1]-=d/2;p[i]+=d/2}}ys.forEach(([y,z,v,ex],i)=>{const yy=p[i],lx=W-m.r+14,col=z.c==='var(--g2)'?'var(--mut)':z.c;g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/>`;if(lx-ex<=40&&(Math.abs(yy-y)>2||lx-ex>18))g+=`<line x1="${ex+6}" y1="${y}" x2="${lx-4}" y2="${yy}" stroke="${col}" stroke-width="1"/>`;g+=`<text x="${lx}" y="${yy+4.5}" font-size="13" font-weight="600" fill="${col}">${f(v)}${suf}${z.at?'':`<tspan x="${lx}" dy="15">${z.k}</tspan>`}</text>`})}
 s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`+(narrow&&lab?`<div style="position:absolute;left:0;right:0;top:100%;margin-top:6px;font-size:13px">${D.s.map(z=>{let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;return `<div><span style="display:inline-block;width:14px;height:3px;background:${z.c};vertical-align:middle;margin-right:6px"></span>${z.k}: ${f(z.v[li])}${suf}</div>`}).join('')}</div>`:'');
 s.style.marginBottom=narrow&&lab?(D.s.length*20+14)+'px':'0'};
 new ResizeObserver(draw).observe(s);draw();}

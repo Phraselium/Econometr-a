@@ -202,7 +202,8 @@ def mapa_provincias(t: pd.DataFrame) -> None:
                          ["Menos de 20", "20 a 35", "35 a 50 (referencia: unas 40)", "50 a 100", "Más de 100"], nombres,
                          fmt=lambda v: f"{v:.0f} viviendas".replace(".", ","), ancho=470, alto_max=420, reservadas=reserv,
                          titulo_leyenda=f"Viviendas libres terminadas por cada 100 habitantes nuevos, {a0}-{int(a1) - 1}",
-                         nota_gris="Excluida de este análisis", nota_nan="Sin dato o población decreciente")
+                         nota_gris="Excluida de este análisis", nota_nan="Sin dato",
+                         aparte=(set(s.index[s.d_pob <= 0]), "Población decreciente (sin habitantes nuevos)", "puntos"))   # revisión del autor (pág. 10): aparte de «sin dato»
     guardar("espana_poblacion_viviendas", t, f'<div class="maps2">{m_pob}{m_viv}</div>')
     m_emp = S.coropletas(g, "cod_prov", s.empleo_crec_pct, [10, 20, 30, 40], S.SECUENCIAL, ["Menos de +10 %", "+10 a +20 %", "+20 a +30 %", "+30 a +40 %", "Más de +40 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la ocupación (EPA), {a0}-{e1}",

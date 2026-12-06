@@ -21,6 +21,7 @@ SECUENCIAL = ["#E3EEF7", "#B5D3EA", "#6FA9D6", "#2A73B3", "#0A2240"]
 DIVERGENTE = ["#B4462E", "#E3A08A", "#E6E8EB", "#8DB8DF", "#1F5C99"]
 GRIS = "#C9CED5"
 SIN_DATO = "#F6F7F9"
+PUNTOS = "#7D8896"                     # punteado para una categoría sin valor propia (p. ej., población decreciente)
 _N = [0]   # contador de mapas (ids de patrón únicos y deterministas)
 
 
@@ -66,9 +67,10 @@ def clases(v: pd.Series, cortes: list[float]) -> pd.Series:
 def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: list[float], colores: list[str], etiquetas: list[str],
                nombres: pd.Series | None = None, fmt=lambda v: f"{v:.1f}", ancho: int = 520, alto_max: int = 520, fondo: gpd.GeoDataFrame | None = None,
                reservadas: set | None = None, rotulos: list[tuple] | None = None, titulo_leyenda: str = "", nota_gris: str = "Sin dato o excluida de este análisis",
-               marco: tuple | None = None, clase_css: str = "map", nota_nan: str | None = None) -> str:
+               marco: tuple | None = None, clase_css: str = "map", nota_nan: str | None = None, aparte: tuple | None = None) -> str:
     """SVG coroplético. valores indexado por id_col. reservadas: ids que se pintan en gris rayado aunque tengan valor.
-    rotulos: (x_proj, y_proj, texto). marco: (xmin, ymin, xmax, ymax) en coordenadas proyectadas para recortar la vista."""
+    rotulos: (x_proj, y_proj, texto). marco: (xmin, ymin, xmax, ymax) en coordenadas proyectadas para recortar la vista.
+    aparte: (ids, etiqueta, color) para una categoría propia sin valor (p. ej., población decreciente), distinta de «sin dato» (nota_nan)."""
     assert len(colores) == len(cortes) + 1 == len(etiquetas)
     b = marco or tuple(g.total_bounds)
     w_, h_ = b[2] - b[0], b[3] - b[1]
@@ -82,7 +84,9 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
     uid = _N[0]
     partes = [f'<svg class="{clase_css}" viewBox="0 0 {ancho_r} {alto}" role="img" xmlns="http://www.w3.org/2000/svg">',
               f'<defs><pattern id="r{uid}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
-              f'<rect width="6" height="6" fill="{GRIS}"/><line x1="0" y1="0" x2="0" y2="6" stroke="#fff" stroke-width="2"/></pattern></defs>']
+              f'<rect width="6" height="6" fill="{GRIS}"/><line x1="0" y1="0" x2="0" y2="6" stroke="#fff" stroke-width="2"/></pattern>'
+              f'<pattern id="p{uid}" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#fff"/>'
+              f'<circle cx="2.5" cy="2.5" r="1.1" fill="{PUNTOS}"/></pattern></defs>']
     if fondo is not None:
         for geom in fondo.geometry:
             d = _path(geom, f)
@@ -97,13 +101,15 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
             continue
         v = valores.get(k, np.nan)
         nom = nombres.get(k, k) if nombres is not None else k
-        if nota_nan is not None and k not in reservadas and pd.isna(cl.iloc[i]):
+        if aparte is not None and k not in reservadas and k in aparte[0]:
+            fill, tip = (f"url(#p{uid})" if aparte[2] == "puntos" else aparte[2]), f"{nom}: {aparte[1].lower()}"
+        elif nota_nan is not None and k not in reservadas and pd.isna(cl.iloc[i]):
             fill, tip = SIN_DATO, f"{nom}: {nota_nan.lower()}"
         elif k in reservadas or pd.isna(cl.iloc[i]):
             fill, tip = f"url(#r{uid})", f"{nom}: {nota_gris.lower()}"
         else:
             fill, tip = colores[int(cl.iloc[i])], f"{nom}: {fmt(v)}"
-        trazo = "#D5DAE0" if fill == SIN_DATO else "#fff"
+        trazo = "#B8C0CA" if fill.startswith("url(#p") else "#D5DAE0" if fill == SIN_DATO else "#fff"
         partes.append(f'<path d="{d}" fill="{fill}" stroke="{trazo}" stroke-width=".5"><title>{html.escape(str(tip))}</title></path>')
     if "recuadro" in g.attrs:
         r = g.attrs["recuadro"]
@@ -119,7 +125,13 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
                       f'<text x="{px:.1f}" y="{py:.1f}" class="mrot" style="font-size:{fs:.1f}px">{html.escape(t)}</text>')
     partes.append("</svg>")
     ley = "".join(f'<span><i style="background:{c}"></i>{html.escape(e)}</span>' for c, e in zip(colores, etiquetas))
-    if nota_nan is not None:
+    if aparte is not None:
+        mp = (f'<svg class="rs" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect width="14" height="14" fill="#fff" stroke="#D5DAE0"/>'
+              + "".join(f'<circle cx="{x + 2.5}" cy="{y + 2.5}" r="1.1" fill="{PUNTOS}"/>' for x in (0, 4.5, 9) for y in (0, 4.5, 9)) + "</svg>"
+              if aparte[2] == "puntos" else f'<i style="background:{aparte[2]};outline:1px solid #D5DAE0"></i>')
+        ley += f'<span>{mp}{html.escape(aparte[1])}</span>'
+    if nota_nan is not None and (aparte is None or any(pd.isna(v) and k not in reservadas and k not in aparte[0]
+                                                       for k, v in zip(g[id_col], cl))):
         ley += f'<span><i style="background:{SIN_DATO};outline:1px solid #D5DAE0"></i>{html.escape(nota_nan)}</span>'
     # muestra rayada como SVG (los degradados CSS se ven mal en algunos visores de PDF)
     rs = (f'<svg class="rs" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect width="14" height="14" fill="{GRIS}"/>'

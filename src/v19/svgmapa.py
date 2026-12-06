@@ -109,11 +109,14 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
         r = g.attrs["recuadro"]
         (x0, y1), (x1, y0) = f(r[0], r[1]), f(r[2], r[3])
         partes.append(f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{x1 - x0:.1f}" height="{y1 - y0:.1f}" fill="none" stroke="#9AA6B4" stroke-width=".8"/>')
+    fs = max(11.0, ancho_r / 36)          # tamaño en unidades del viewBox: legible aunque el mapa se imprima reducido
     for x, y, t in rotulos or []:
         px, py = f(x, y)
-        # halo y texto por separado (sin paint-order, que algunos visores de PDF no respetan)
-        partes.append(f'<text x="{px:.1f}" y="{py:.1f}" class="mrot mh">{html.escape(t)}</text>'
-                      f'<text x="{px:.1f}" y="{py:.1f}" class="mrot">{html.escape(t)}</text>')
+        # etiqueta sobre un fondo blanco opaco (se lee sobre cualquier color y en cualquier visor de PDF; sin paint-order)
+        wr = 0.62 * fs * len(t) + fs * 0.9
+        partes.append(f'<rect x="{px - wr / 2:.1f}" y="{py - fs * 0.95:.1f}" width="{wr:.1f}" height="{fs * 1.35:.1f}" rx="{fs * 0.3:.1f}" '
+                      f'fill="#fff" fill-opacity=".92" stroke="#0A2240" stroke-width=".6"/>'
+                      f'<text x="{px:.1f}" y="{py:.1f}" class="mrot" style="font-size:{fs:.1f}px">{html.escape(t)}</text>')
     partes.append("</svg>")
     ley = "".join(f'<span><i style="background:{c}"></i>{html.escape(e)}</span>' for c, e in zip(colores, etiquetas))
     if nota_nan is not None:

@@ -2487,862 +2487,6 @@
   "nota": "a posteriori (V19); 1-1-2021 = 18.539.223; 1-1-2026 = 19.761.683; sustituye a V17-D3-HOGARES-CAMBIO-2021-2026 (1.222.836)"
  },
  {
-  "id": "V19-P9-EU-RANGO-PRECIO",
-  "indicador": "Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025",
-  "valor": 10.0,
-  "min": null,
-  "max": null,
-  "unidad": "puesto (1 = mayor subida)",
-  "periodo": "2015-2025",
-  "cobertura": "UE-27",
-  "fuentes": [
-   "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); IPV de Eurostat deflactado por el IPCA de cada país"
- },
- {
-  "id": "V19-P9-EU-RANGO-MIGRACION",
-  "indicador": "Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, 2025",
-  "valor": 2.0,
-  "min": null,
-  "max": null,
-  "unidad": "puesto (1 = mayor)",
-  "periodo": "2025",
-  "cobertura": "UE-27",
-  "fuentes": [
-   "Eurostat, demo_gind (CNMIGRATRT)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-EU-RANGO-PRECIO-2022",
-  "indicador": "Puesto de España en la UE por subida del precio real de la vivienda, 2022-2025",
-  "valor": 5.0,
-  "min": null,
-  "max": null,
-  "unidad": "puesto (1 = mayor subida)",
-  "periodo": "2022-2025",
-  "cobertura": "UE-27 (26 países con dato)",
-  "fuentes": [
-   "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36; España +16,5 %; países con dato: 26"
- },
- {
-  "id": "V19-P9-EU-RANGO-MIGRACION-2022",
-  "indicador": "Puesto de España en la UE por saldo migratorio medio por 1.000 habitantes, 2022-2025",
-  "valor": 6.0,
-  "min": null,
-  "max": null,
-  "unidad": "puesto (1 = mayor)",
-  "periodo": "2022-2025",
-  "cobertura": "UE-27 (27 países con dato)",
-  "fuentes": [
-   "Eurostat, demo_gind (CNMIGRATRT)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36; España 13,3 por 1,000; países con dato: 27"
- },
- {
-  "id": "V19-P9-EU-N-PRECIO-2022",
-  "indicador": "Países de la UE con dato de precio real, 2022-2025",
-  "valor": 26.0,
-  "min": null,
-  "max": null,
-  "unidad": "países",
-  "periodo": "2022-2025",
-  "cobertura": "UE-27",
-  "fuentes": [
-   "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36"
- },
- {
-  "id": "V19-P9-EU-N-MIGRACION-2022",
-  "indicador": "Países de la UE con dato de saldo migratorio, 2022-2025",
-  "valor": 27.0,
-  "min": null,
-  "max": null,
-  "unidad": "países",
-  "periodo": "2022-2025",
-  "cobertura": "UE-27",
-  "fuentes": [
-   "Eurostat, demo_gind (CNMIGRATRT)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36"
- },
- {
-  "id": "V19-P9-EU-CAPITALES-MAS-QUE-SU-PESO",
-  "indicador": "Países de la UE (de 16 con dato) en los que la región de la capital se queda más empleo nuevo que su peso, 2015-2025",
-  "valor": 14.0,
-  "min": null,
-  "max": null,
-  "unidad": "países",
-  "periodo": "2015-2025",
-  "cobertura": "16 países de la UE con empleo creciente",
-  "fuentes": [
-   "Eurostat, lfst_r_lfe2emp (empleo por región NUTS 2, EPA europea)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); capital = región NUTS 2 que contiene la capital; empleo 15-64 años"
- },
- {
-  "id": "V19-P9-EU-MADRID-PESO-EMPLEO",
-  "indicador": "Peso de la Comunidad de Madrid en el empleo de España, 2015",
-  "valor": 15.7042,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015",
-  "cobertura": "Comunidad de Madrid",
-  "fuentes": [
-   "Eurostat, lfst_r_lfe2emp (empleo por región NUTS 2, EPA europea)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-EU-MADRID-PARTE-EMPLEO-CREADO",
-  "indicador": "Parte del empleo creado en España 2015-2025 que está en la Comunidad de Madrid",
-  "valor": 17.3305,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2025",
-  "cobertura": "Comunidad de Madrid",
-  "fuentes": [
-   "Eurostat, lfst_r_lfe2emp (empleo por región NUTS 2, EPA europea)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); Eurostat LFS 15-64 años (la EPA del INE da cifras muy parecidas)"
- },
- {
-  "id": "V19-P9-EU-MADRID-KIS",
-  "indicador": "Empleo en servicios intensivos en conocimiento, Comunidad de Madrid, 2025",
-  "valor": 45.7,
-  "min": null,
-  "max": null,
-  "unidad": "% del empleo",
-  "periodo": "2025",
-  "cobertura": "Comunidad de Madrid",
-  "fuentes": [
-   "Eurostat, htec_emp_reg2 (empleo en servicios intensivos en conocimiento)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-EU-ESPANA-KIS",
-  "indicador": "Empleo en servicios intensivos en conocimiento, España, 2025",
-  "valor": 38.0,
-  "min": null,
-  "max": null,
-  "unidad": "% del empleo",
-  "periodo": "2025",
-  "cobertura": "España",
-  "fuentes": [
-   "Eurostat, htec_emp_reg2 (empleo en servicios intensivos en conocimiento)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-EU-MADRID-PIB-HAB",
-  "indicador": "PIB por habitante en paridad de poder de compra, Comunidad de Madrid, 2024 (UE = 100)",
-  "valor": 125.0627,
-  "min": null,
-  "max": null,
-  "unidad": "índice UE-27 = 100",
-  "periodo": "2024",
-  "cobertura": "Comunidad de Madrid",
-  "fuentes": [
-   "Eurostat, nama_10r_2gdp"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-FLUJO-MEDIA-RECIENTE",
-  "indicador": "Llegadas netas desde el extranjero, media anual 2022-2025",
-  "valor": 652084.75,
-  "min": null,
-  "max": null,
-  "unidad": "personas al año",
-  "periodo": "2022-2025",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-FLUJO-MEDIA-2008-2013",
-  "indicador": "Llegadas netas desde el extranjero, media anual 2008-2013",
-  "valor": -25161.6667,
-  "min": null,
-  "max": null,
-  "unidad": "personas al año",
-  "periodo": "2008-2013",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-FLUJO-MEDIA-2014-2019",
-  "indicador": "Llegadas netas desde el extranjero, media anual 2014-2019",
-  "valor": 157057.8333,
-  "min": null,
-  "max": null,
-  "unidad": "personas al año",
-  "periodo": "2014-2019",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-FLUJO-MINIMO-CRISIS",
-  "indicador": "Llegadas netas desde el extranjero en el peor año de la crisis de 2008-2014",
-  "valor": -251531.0,
-  "min": null,
-  "max": null,
-  "unidad": "personas",
-  "periodo": "2013",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); negativo: se fueron más de las que llegaron"
- },
- {
-  "id": "V19-P9-FLUJO-PROY-2026",
-  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2026",
-  "valor": 615376.0,
-  "min": null,
-  "max": null,
-  "unidad": "personas",
-  "periodo": "2026",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "calibración",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); supuesto del INE, no previsión"
- },
- {
-  "id": "V19-P9-FLUJO-PROY-2030",
-  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2030",
-  "valor": 499649.0,
-  "min": null,
-  "max": null,
-  "unidad": "personas",
-  "periodo": "2030",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "calibración",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); supuesto del INE, no previsión"
- },
- {
-  "id": "V19-P9-FLUJO-PROY-2035",
-  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2035",
-  "valor": 337505.0,
-  "min": null,
-  "max": null,
-  "unidad": "personas",
-  "periodo": "2035",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "calibración",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); supuesto del INE, no previsión"
- },
- {
-  "id": "V19-P9-FLUJO-PROY-2040",
-  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2040",
-  "valor": 285236.0,
-  "min": null,
-  "max": null,
-  "unidad": "personas",
-  "periodo": "2040",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "calibración",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); supuesto del INE, no previsión"
- },
- {
-  "id": "V19-P9-FLUJO-PROY-ANIO-MITAD",
-  "indicador": "Primer año en que la proyección del INE deja las llegadas netas en la mitad de las de 2026",
-  "valor": 2037.0,
-  "min": null,
-  "max": null,
-  "unidad": "año",
-  "periodo": "2037",
-  "cobertura": "España",
-  "fuentes": [
-   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "calibración",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); supuesto del INE, no previsión"
- },
- {
-  "id": "V19-P9-PROV-MADRID-POB",
-  "indicador": "Crecimiento de la población, provincia de Madrid, 2015-2024",
-  "valor": 9.9366,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2024",
-  "cobertura": "Madrid",
-  "fuentes": [
-   "INE, Estadística Continua de Población (población por provincia, 1 de enero)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-PROV-MADRID-SALDO-INTERIOR",
-  "indicador": "Saldo de la migración entre provincias por 1.000 habitantes, Madrid, 2015-2023",
-  "valor": 3.0467,
-  "min": null,
-  "max": null,
-  "unidad": "por 1.000 habitantes de 2015",
-  "periodo": "2015-2023",
-  "cobertura": "Madrid",
-  "fuentes": [
-   "INE, Estadística de Variaciones Residenciales y de Migraciones (contabilidad V12-B1)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-PROV-GUADALAJARA-POB",
-  "indicador": "Crecimiento de la población, provincia de Guadalajara, 2015-2024",
-  "valor": 10.1262,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2024",
-  "cobertura": "Guadalajara",
-  "fuentes": [
-   "INE, Estadística Continua de Población (población por provincia, 1 de enero)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR",
-  "indicador": "Saldo de la migración entre provincias por 1.000 habitantes, Guadalajara, 2015-2023",
-  "valor": 37.6644,
-  "min": null,
-  "max": null,
-  "unidad": "por 1.000 habitantes de 2015",
-  "periodo": "2015-2023",
-  "cobertura": "Guadalajara",
-  "fuentes": [
-   "INE, Estadística de Variaciones Residenciales y de Migraciones (contabilidad V12-B1)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-PROV-TOLEDO-POB",
-  "indicador": "Crecimiento de la población, provincia de Toledo, 2015-2024",
-  "valor": 7.0336,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2024",
-  "cobertura": "Toledo",
-  "fuentes": [
-   "INE, Estadística Continua de Población (población por provincia, 1 de enero)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-PROV-TOLEDO-SALDO-INTERIOR",
-  "indicador": "Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023",
-  "valor": 25.8437,
-  "min": null,
-  "max": null,
-  "unidad": "por 1.000 habitantes de 2015",
-  "periodo": "2015-2023",
-  "cobertura": "Toledo",
-  "fuentes": [
-   "INE, Estadística de Variaciones Residenciales y de Migraciones (contabilidad V12-B1)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-PROV-EMPLEO-FUERA-TOP5",
-  "indicador": "Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean",
-  "valor": 52.3899,
-  "min": null,
-  "max": null,
-  "unidad": "% del empleo creado",
-  "periodo": "2015-2025",
-  "cobertura": "52 provincias no selladas",
-  "fuentes": [
-   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); cinco provincias: 28, 08, 46, 29, 03"
- },
- {
-  "id": "V19-P9-PROV-TOP5-PESO-EMPLEO-2015",
-  "indicador": "Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025",
-  "valor": 40.8819,
-  "min": null,
-  "max": null,
-  "unidad": "% del empleo",
-  "periodo": "2015",
-  "cobertura": "52 provincias no selladas",
-  "fuentes": [
-   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); mismas cinco provincias que P9-PROV-EMPLEO-FUERA-TOP5"
- },
- {
-  "id": "V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-2015",
-  "indicador": "Peso en el empleo de 2015 de las cinco provincias con más empleo en 2015",
-  "valor": 41.3743,
-  "min": null,
-  "max": null,
-  "unidad": "% del empleo",
-  "periodo": "2015",
-  "cobertura": "52 provincias",
-  "fuentes": [
-   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: 28, 08, 46, 03, 41"
- },
- {
-  "id": "V19-P9-PROV-TOP5FIJO-CUOTA-EMPLEO-NUEVO",
-  "indicador": "Parte del empleo creado 2015-2025 en las cinco provincias con más empleo en 2015",
-  "valor": 46.4058,
-  "min": null,
-  "max": null,
-  "unidad": "% del empleo creado",
-  "periodo": "2015-2025",
-  "cobertura": "52 provincias",
-  "fuentes": [
-   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: 28, 08, 46, 03, 41"
- },
- {
-  "id": "V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-FINAL",
-  "indicador": "Peso en el empleo de 2025 de las cinco provincias con más empleo en 2015",
-  "valor": 42.3605,
-  "min": null,
-  "max": null,
-  "unidad": "% del empleo",
-  "periodo": "2025",
-  "cobertura": "52 provincias",
-  "fuentes": [
-   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19); K36: 28, 08, 46, 03, 41"
- },
- {
-  "id": "V19-P9-MAD-POB-CAPITAL",
-  "indicador": "Crecimiento de la población 2015-2025: Madrid (municipio)",
-  "valor": 11.6085,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2025",
-  "cobertura": "Madrid (municipio) (municipios no reservados)",
-  "fuentes": [
-   "INE, Padrón continuo (población por municipio)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-MAD-POB-RESTO-PROVINCIA",
-  "indicador": "Crecimiento de la población 2015-2025: resto de la provincia de Madrid",
-  "valor": 10.1759,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2025",
-  "cobertura": "resto de la provincia de Madrid (municipios no reservados)",
-  "fuentes": [
-   "INE, Padrón continuo (población por municipio)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-MAD-POB-GUADALAJARA-TOLEDO",
-  "indicador": "Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo",
-  "valor": 9.4132,
-  "min": null,
-  "max": null,
-  "unidad": "%",
-  "periodo": "2015-2025",
-  "cobertura": "provincias de Guadalajara y Toledo (municipios no reservados)",
-  "fuentes": [
-   "INE, Padrón continuo (población por municipio)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-MAD-PENDIENTES-CAPITAL",
-  "indicador": "Viviendas pendientes en el planeamiento por hogar nuevo previsto 2026-2040, Madrid (municipio)",
-  "valor": 0.8191,
-  "min": null,
-  "max": null,
-  "unidad": "viviendas por hogar nuevo",
-  "periodo": "2026-2040",
-  "cobertura": "Madrid (municipio)",
-  "fuentes": [
-   "MIVAU, Sistema de Información Urbana (viviendas pendientes)",
-   "INE, Proyección de Hogares 2026-2041"
-  ],
-  "capa": "C4",
-  "lectura_v17": "calibración",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-MADRID-P90-P10",
-  "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024",
-  "valor": 1.7733,
-  "min": null,
-  "max": null,
-  "unidad": "veces",
-  "periodo": "2024",
-  "cobertura": "Madrid, 2397 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-MADRID-P10",
-  "indicador": "Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024",
-  "valor": 10.1486,
-  "min": null,
-  "max": null,
-  "unidad": "€/m² al mes",
-  "periodo": "2024",
-  "cobertura": "Madrid, 2397 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-MADRID-P90",
-  "indicador": "Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024",
-  "valor": 17.9961,
-  "min": null,
-  "max": null,
-  "unidad": "€/m² al mes",
-  "periodo": "2024",
-  "cobertura": "Madrid, 2397 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-BARCELONA-P90-P10",
-  "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024",
-  "valor": 1.3982,
-  "min": null,
-  "max": null,
-  "unidad": "veces",
-  "periodo": "2024",
-  "cobertura": "Barcelona, 1065 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-BARCELONA-P10",
-  "indicador": "Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024",
-  "valor": 11.2963,
-  "min": null,
-  "max": null,
-  "unidad": "€/m² al mes",
-  "periodo": "2024",
-  "cobertura": "Barcelona, 1065 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-BARCELONA-P90",
-  "indicador": "Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024",
-  "valor": 15.7948,
-  "min": null,
-  "max": null,
-  "unidad": "€/m² al mes",
-  "periodo": "2024",
-  "cobertura": "Barcelona, 1065 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-VALENCIA-P90-P10",
-  "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024",
-  "valor": 1.609,
-  "min": null,
-  "max": null,
-  "unidad": "veces",
-  "periodo": "2024",
-  "cobertura": "València, 580 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-VALENCIA-P10",
-  "indicador": "Alquiler mediano por m², percentil 10 de las secciones, València, 2024",
-  "valor": 6.2444,
-  "min": null,
-  "max": null,
-  "unidad": "€/m² al mes",
-  "periodo": "2024",
-  "cobertura": "València, 580 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
-  "id": "V19-P9-BARRIOS-VALENCIA-P90",
-  "indicador": "Alquiler mediano por m², percentil 90 de las secciones, València, 2024",
-  "valor": 10.0473,
-  "min": null,
-  "max": null,
-  "unidad": "€/m² al mes",
-  "periodo": "2024",
-  "cobertura": "València, 580 secciones con dato",
-  "fuentes": [
-   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
-  ],
-  "capa": "C4",
-  "lectura_v17": "hecho",
-  "fecha_dato": "2026-07-01",
-  "ficha": "output/v19/informe.md#p9",
-  "tipo_rango": "sin rango",
-  "nota": "a posteriori (V19)"
- },
- {
   "id": "V19-K31-E12-A1",
   "indicador": "Viviendas libres iniciadas: respuesta a la vivienda protegida calificada, IV provincial (E12-A1) · reestimada con datos hasta el corte nuevo (V19 K31)",
   "valor": 6.452,
@@ -4241,5 +3385,861 @@
   "tipo_rango": "sin rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-P9-EU-RANGO-PRECIO",
+  "indicador": "Puesto de España entre los 27 de la UE por subida del precio real de la vivienda, 2015-2025",
+  "valor": 10.0,
+  "min": null,
+  "max": null,
+  "unidad": "puesto (1 = mayor subida)",
+  "periodo": "2015-2025",
+  "cobertura": "UE-27",
+  "fuentes": [
+   "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); IPV de Eurostat deflactado por el IPCA de cada país"
+ },
+ {
+  "id": "V19-P9-EU-RANGO-MIGRACION",
+  "indicador": "Puesto de España entre los 27 de la UE por migración neta por 1.000 habitantes, 2025",
+  "valor": 2.0,
+  "min": null,
+  "max": null,
+  "unidad": "puesto (1 = mayor)",
+  "periodo": "2025",
+  "cobertura": "UE-27",
+  "fuentes": [
+   "Eurostat, demo_gind (CNMIGRATRT)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-EU-RANGO-PRECIO-2022",
+  "indicador": "Puesto de España en la UE por subida del precio real de la vivienda, 2022-2025",
+  "valor": 5.0,
+  "min": null,
+  "max": null,
+  "unidad": "puesto (1 = mayor subida)",
+  "periodo": "2022-2025",
+  "cobertura": "UE-27 (26 países con dato)",
+  "fuentes": [
+   "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36; España +16,5 %; países con dato: 26"
+ },
+ {
+  "id": "V19-P9-EU-RANGO-MIGRACION-2022",
+  "indicador": "Puesto de España en la UE por saldo migratorio medio por 1.000 habitantes, 2022-2025",
+  "valor": 6.0,
+  "min": null,
+  "max": null,
+  "unidad": "puesto (1 = mayor)",
+  "periodo": "2022-2025",
+  "cobertura": "UE-27 (27 países con dato)",
+  "fuentes": [
+   "Eurostat, demo_gind (CNMIGRATRT)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36; España 13,3 por 1,000; países con dato: 27"
+ },
+ {
+  "id": "V19-P9-EU-N-PRECIO-2022",
+  "indicador": "Países de la UE con dato de precio real, 2022-2025",
+  "valor": 26.0,
+  "min": null,
+  "max": null,
+  "unidad": "países",
+  "periodo": "2022-2025",
+  "cobertura": "UE-27",
+  "fuentes": [
+   "Eurostat, prc_hpi_a e IPCA (prc_hicp_aind)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36"
+ },
+ {
+  "id": "V19-P9-EU-N-MIGRACION-2022",
+  "indicador": "Países de la UE con dato de saldo migratorio, 2022-2025",
+  "valor": 27.0,
+  "min": null,
+  "max": null,
+  "unidad": "países",
+  "periodo": "2022-2025",
+  "cobertura": "UE-27",
+  "fuentes": [
+   "Eurostat, demo_gind (CNMIGRATRT)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36"
+ },
+ {
+  "id": "V19-P9-EU-CAPITALES-MAS-QUE-SU-PESO",
+  "indicador": "Países de la UE (de 16 con dato) en los que la región de la capital se queda más empleo nuevo que su peso, 2015-2025",
+  "valor": 14.0,
+  "min": null,
+  "max": null,
+  "unidad": "países",
+  "periodo": "2015-2025",
+  "cobertura": "16 países de la UE con empleo creciente",
+  "fuentes": [
+   "Eurostat, lfst_r_lfe2emp (empleo por región NUTS 2, EPA europea)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); capital = región NUTS 2 que contiene la capital; empleo 15-64 años"
+ },
+ {
+  "id": "V19-P9-EU-MADRID-PESO-EMPLEO",
+  "indicador": "Peso de la Comunidad de Madrid en el empleo de España, 2015",
+  "valor": 15.7042,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015",
+  "cobertura": "Comunidad de Madrid",
+  "fuentes": [
+   "Eurostat, lfst_r_lfe2emp (empleo por región NUTS 2, EPA europea)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-EU-MADRID-PARTE-EMPLEO-CREADO",
+  "indicador": "Parte del empleo creado en España 2015-2025 que está en la Comunidad de Madrid",
+  "valor": 17.3305,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2025",
+  "cobertura": "Comunidad de Madrid",
+  "fuentes": [
+   "Eurostat, lfst_r_lfe2emp (empleo por región NUTS 2, EPA europea)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); Eurostat LFS 15-64 años (la EPA del INE da cifras muy parecidas)"
+ },
+ {
+  "id": "V19-P9-EU-MADRID-KIS",
+  "indicador": "Empleo en servicios intensivos en conocimiento, Comunidad de Madrid, 2025",
+  "valor": 45.7,
+  "min": null,
+  "max": null,
+  "unidad": "% del empleo",
+  "periodo": "2025",
+  "cobertura": "Comunidad de Madrid",
+  "fuentes": [
+   "Eurostat, htec_emp_reg2 (empleo en servicios intensivos en conocimiento)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-EU-ESPANA-KIS",
+  "indicador": "Empleo en servicios intensivos en conocimiento, España, 2025",
+  "valor": 38.0,
+  "min": null,
+  "max": null,
+  "unidad": "% del empleo",
+  "periodo": "2025",
+  "cobertura": "España",
+  "fuentes": [
+   "Eurostat, htec_emp_reg2 (empleo en servicios intensivos en conocimiento)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-EU-MADRID-PIB-HAB",
+  "indicador": "PIB por habitante en paridad de poder de compra, Comunidad de Madrid, 2024 (UE = 100)",
+  "valor": 125.0627,
+  "min": null,
+  "max": null,
+  "unidad": "índice UE-27 = 100",
+  "periodo": "2024",
+  "cobertura": "Comunidad de Madrid",
+  "fuentes": [
+   "Eurostat, nama_10r_2gdp"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-FLUJO-MEDIA-RECIENTE",
+  "indicador": "Llegadas netas desde el extranjero, media anual 2022-2025",
+  "valor": 652084.75,
+  "min": null,
+  "max": null,
+  "unidad": "personas al año",
+  "periodo": "2022-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-FLUJO-MEDIA-2008-2013",
+  "indicador": "Llegadas netas desde el extranjero, media anual 2008-2013",
+  "valor": -25161.6667,
+  "min": null,
+  "max": null,
+  "unidad": "personas al año",
+  "periodo": "2008-2013",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-FLUJO-MEDIA-2014-2019",
+  "indicador": "Llegadas netas desde el extranjero, media anual 2014-2019",
+  "valor": 157057.8333,
+  "min": null,
+  "max": null,
+  "unidad": "personas al año",
+  "periodo": "2014-2019",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-FLUJO-MINIMO-CRISIS",
+  "indicador": "Llegadas netas desde el extranjero en el peor año de la crisis de 2008-2014",
+  "valor": -251531.0,
+  "min": null,
+  "max": null,
+  "unidad": "personas",
+  "periodo": "2013",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Estadística de Migraciones (2008-2020) y Estadística de Migraciones y Cambios de Residencia (2021-)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); negativo: se fueron más de las que llegaron"
+ },
+ {
+  "id": "V19-P9-FLUJO-PROY-2026",
+  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2026",
+  "valor": 615376.0,
+  "min": null,
+  "max": null,
+  "unidad": "personas",
+  "periodo": "2026",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibración",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); supuesto del INE, no previsión"
+ },
+ {
+  "id": "V19-P9-FLUJO-PROY-2030",
+  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2030",
+  "valor": 499649.0,
+  "min": null,
+  "max": null,
+  "unidad": "personas",
+  "periodo": "2030",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibración",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); supuesto del INE, no previsión"
+ },
+ {
+  "id": "V19-P9-FLUJO-PROY-2035",
+  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2035",
+  "valor": 337505.0,
+  "min": null,
+  "max": null,
+  "unidad": "personas",
+  "periodo": "2035",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibración",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); supuesto del INE, no previsión"
+ },
+ {
+  "id": "V19-P9-FLUJO-PROY-2040",
+  "indicador": "Llegadas netas desde el extranjero en la proyección del INE, 2040",
+  "valor": 285236.0,
+  "min": null,
+  "max": null,
+  "unidad": "personas",
+  "periodo": "2040",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibración",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); supuesto del INE, no previsión"
+ },
+ {
+  "id": "V19-P9-FLUJO-PROY-ANIO-MITAD",
+  "indicador": "Primer año en que la proyección del INE deja las llegadas netas en la mitad de las de 2026",
+  "valor": 2037.0,
+  "min": null,
+  "max": null,
+  "unidad": "año",
+  "periodo": "2037",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, Proyecciones de Población 2026-2075 (tablas 36776 y 36777)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibración",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); supuesto del INE, no previsión"
+ },
+ {
+  "id": "V19-P9-PROV-MADRID-POB",
+  "indicador": "Crecimiento de la población, provincia de Madrid, 2015-2024",
+  "valor": 9.9366,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2024",
+  "cobertura": "Madrid",
+  "fuentes": [
+   "INE, Estadística Continua de Población (población por provincia, 1 de enero)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-PROV-MADRID-SALDO-INTERIOR",
+  "indicador": "Saldo de la migración entre provincias por 1.000 habitantes, Madrid, 2015-2023",
+  "valor": 3.0467,
+  "min": null,
+  "max": null,
+  "unidad": "por 1.000 habitantes de 2015",
+  "periodo": "2015-2023",
+  "cobertura": "Madrid",
+  "fuentes": [
+   "INE, Estadística de Variaciones Residenciales y de Migraciones (contabilidad V12-B1)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-PROV-GUADALAJARA-POB",
+  "indicador": "Crecimiento de la población, provincia de Guadalajara, 2015-2024",
+  "valor": 10.1262,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2024",
+  "cobertura": "Guadalajara",
+  "fuentes": [
+   "INE, Estadística Continua de Población (población por provincia, 1 de enero)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR",
+  "indicador": "Saldo de la migración entre provincias por 1.000 habitantes, Guadalajara, 2015-2023",
+  "valor": 37.6644,
+  "min": null,
+  "max": null,
+  "unidad": "por 1.000 habitantes de 2015",
+  "periodo": "2015-2023",
+  "cobertura": "Guadalajara",
+  "fuentes": [
+   "INE, Estadística de Variaciones Residenciales y de Migraciones (contabilidad V12-B1)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-PROV-TOLEDO-POB",
+  "indicador": "Crecimiento de la población, provincia de Toledo, 2015-2024",
+  "valor": 7.0336,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2024",
+  "cobertura": "Toledo",
+  "fuentes": [
+   "INE, Estadística Continua de Población (población por provincia, 1 de enero)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-PROV-TOLEDO-SALDO-INTERIOR",
+  "indicador": "Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023",
+  "valor": 25.8437,
+  "min": null,
+  "max": null,
+  "unidad": "por 1.000 habitantes de 2015",
+  "periodo": "2015-2023",
+  "cobertura": "Toledo",
+  "fuentes": [
+   "INE, Estadística de Variaciones Residenciales y de Migraciones (contabilidad V12-B1)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-PROV-EMPLEO-FUERA-TOP5",
+  "indicador": "Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean",
+  "valor": 52.3899,
+  "min": null,
+  "max": null,
+  "unidad": "% del empleo creado",
+  "periodo": "2015-2025",
+  "cobertura": "52 provincias no selladas",
+  "fuentes": [
+   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); cinco provincias: 28, 08, 46, 29, 03"
+ },
+ {
+  "id": "V19-P9-PROV-TOP5-PESO-EMPLEO-2015",
+  "indicador": "Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025",
+  "valor": 40.8819,
+  "min": null,
+  "max": null,
+  "unidad": "% del empleo",
+  "periodo": "2015",
+  "cobertura": "52 provincias no selladas",
+  "fuentes": [
+   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); mismas cinco provincias que P9-PROV-EMPLEO-FUERA-TOP5"
+ },
+ {
+  "id": "V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-2015",
+  "indicador": "Peso en el empleo de 2015 de las cinco provincias con más empleo en 2015",
+  "valor": 41.3743,
+  "min": null,
+  "max": null,
+  "unidad": "% del empleo",
+  "periodo": "2015",
+  "cobertura": "52 provincias",
+  "fuentes": [
+   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: 28, 08, 46, 03, 41"
+ },
+ {
+  "id": "V19-P9-PROV-TOP5FIJO-CUOTA-EMPLEO-NUEVO",
+  "indicador": "Parte del empleo creado 2015-2025 en las cinco provincias con más empleo en 2015",
+  "valor": 46.4058,
+  "min": null,
+  "max": null,
+  "unidad": "% del empleo creado",
+  "periodo": "2015-2025",
+  "cobertura": "52 provincias",
+  "fuentes": [
+   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: 28, 08, 46, 03, 41"
+ },
+ {
+  "id": "V19-P9-PROV-TOP5FIJO-PESO-EMPLEO-FINAL",
+  "indicador": "Peso en el empleo de 2025 de las cinco provincias con más empleo en 2015",
+  "valor": 42.3605,
+  "min": null,
+  "max": null,
+  "unidad": "% del empleo",
+  "periodo": "2025",
+  "cobertura": "52 provincias",
+  "fuentes": [
+   "INE, Encuesta de Población Activa (ocupados por provincia, media anual)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); K36: 28, 08, 46, 03, 41"
+ },
+ {
+  "id": "V19-P9-MAD-POB-CAPITAL",
+  "indicador": "Crecimiento de la población 2015-2025: Madrid (municipio)",
+  "valor": 11.6085,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2025",
+  "cobertura": "Madrid (municipio) (municipios no reservados)",
+  "fuentes": [
+   "INE, Padrón continuo (población por municipio)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-MAD-POB-RESTO-PROVINCIA",
+  "indicador": "Crecimiento de la población 2015-2025: resto de la provincia de Madrid",
+  "valor": 10.1759,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2025",
+  "cobertura": "resto de la provincia de Madrid (municipios no reservados)",
+  "fuentes": [
+   "INE, Padrón continuo (población por municipio)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-MAD-POB-GUADALAJARA-TOLEDO",
+  "indicador": "Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo",
+  "valor": 9.4132,
+  "min": null,
+  "max": null,
+  "unidad": "%",
+  "periodo": "2015-2025",
+  "cobertura": "provincias de Guadalajara y Toledo (municipios no reservados)",
+  "fuentes": [
+   "INE, Padrón continuo (población por municipio)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-MAD-PENDIENTES-CAPITAL",
+  "indicador": "Viviendas pendientes en el planeamiento por hogar nuevo previsto 2026-2040, Madrid (municipio)",
+  "valor": 0.8191,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas por hogar nuevo",
+  "periodo": "2026-2040",
+  "cobertura": "Madrid (municipio)",
+  "fuentes": [
+   "MIVAU, Sistema de Información Urbana (viviendas pendientes)",
+   "INE, Proyección de Hogares 2026-2041"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibración",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-MADRID-P90-P10",
+  "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Madrid, 2024",
+  "valor": 1.7733,
+  "min": null,
+  "max": null,
+  "unidad": "veces",
+  "periodo": "2024",
+  "cobertura": "Madrid, 2397 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-MADRID-P10",
+  "indicador": "Alquiler mediano por m², percentil 10 de las secciones, Madrid, 2024",
+  "valor": 10.1486,
+  "min": null,
+  "max": null,
+  "unidad": "€/m² al mes",
+  "periodo": "2024",
+  "cobertura": "Madrid, 2397 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-MADRID-P90",
+  "indicador": "Alquiler mediano por m², percentil 90 de las secciones, Madrid, 2024",
+  "valor": 17.9961,
+  "min": null,
+  "max": null,
+  "unidad": "€/m² al mes",
+  "periodo": "2024",
+  "cobertura": "Madrid, 2397 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-BARCELONA-P90-P10",
+  "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), Barcelona, 2024",
+  "valor": 1.3982,
+  "min": null,
+  "max": null,
+  "unidad": "veces",
+  "periodo": "2024",
+  "cobertura": "Barcelona, 1065 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-BARCELONA-P10",
+  "indicador": "Alquiler mediano por m², percentil 10 de las secciones, Barcelona, 2024",
+  "valor": 11.2963,
+  "min": null,
+  "max": null,
+  "unidad": "€/m² al mes",
+  "periodo": "2024",
+  "cobertura": "Barcelona, 1065 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-BARCELONA-P90",
+  "indicador": "Alquiler mediano por m², percentil 90 de las secciones, Barcelona, 2024",
+  "valor": 15.7948,
+  "min": null,
+  "max": null,
+  "unidad": "€/m² al mes",
+  "periodo": "2024",
+  "cobertura": "Barcelona, 1065 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-VALENCIA-P90-P10",
+  "indicador": "Alquiler mediano por m²: secciones caras (percentil 90) frente a baratas (percentil 10), València, 2024",
+  "valor": 1.609,
+  "min": null,
+  "max": null,
+  "unidad": "veces",
+  "periodo": "2024",
+  "cobertura": "València, 580 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-VALENCIA-P10",
+  "indicador": "Alquiler mediano por m², percentil 10 de las secciones, València, 2024",
+  "valor": 6.2444,
+  "min": null,
+  "max": null,
+  "unidad": "€/m² al mes",
+  "periodo": "2024",
+  "cobertura": "València, 580 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
+ },
+ {
+  "id": "V19-P9-BARRIOS-VALENCIA-P90",
+  "indicador": "Alquiler mediano por m², percentil 90 de las secciones, València, 2024",
+  "valor": 10.0473,
+  "min": null,
+  "max": null,
+  "unidad": "€/m² al mes",
+  "periodo": "2024",
+  "cobertura": "València, 580 secciones con dato",
+  "fuentes": [
+   "MIVAU, Sistema Estatal de Referencia del Precio del Alquiler (SERPAVI)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p9",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19)"
  }
 ]

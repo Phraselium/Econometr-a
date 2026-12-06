@@ -117,7 +117,7 @@ MAGNITUDES = [
      "Dato nacional del IPVA del INE; la comunidad con la subida más alta, como contexto (3.ª revisión).", "Contratos en vigor: V19-P7-IPVA-EXISTENTES-2021-2024.",
      [r"donde hay datos"]),
     ("ue_rango_2022", "Puesto de España en la UE: subida del precio real y saldo migratorio, 2022-2025", "V19-P9-EU-RANGO-PRECIO-2022", "2022-2025", "puesto",
-     lambda c: f"puesto {int(c('V19-P9-EU-RANGO-PRECIO-2022'))} de {int(c('V19-P9-EU-N-PRECIO-2022'))}",
+     lambda c: f"({int(c('V19-P9-EU-RANGO-PRECIO-2022'))}.º de {int(c('V19-P9-EU-N-PRECIO-2022'))})",
      "Misma ventana para precio y migración en el título (3.ª revisión).", "Saldo migratorio 2022-2025: V19-P9-EU-RANGO-MIGRACION-2022; desde 2015: V19-P9-EU-RANGO-*.",
      [r"destaca más por su saldo migratorio que por la subida"]),
     ("tipos_rango", "Parte de la subida real desde 2022 asociada a los tipos de interés", "V19-P7-TIPOS-PARTE-VENTANA-COMPLETA", "2022T3-2026T2", "%",

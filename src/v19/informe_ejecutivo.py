@@ -278,7 +278,7 @@ def pagina(seccion_rom, seccion, titulo, cuerpo, pie, ancla=""):
     num = len(P) + 2
     a = f' id="{ancla}"' if ancla else ""
     trk = tracker(seccion_rom) if seccion_rom else ""
-    P.append(f'<section class="pg"{a}><header class="ph"><span class="sec">{e(seccion)}</span>{trk}<span class="num">{num}</span></header>'
+    P.append(f'<section class="pg"{a}><header class="ph"><span class="sec">{e(seccion.split("; ")[0])}</span>{trk}<span class="num">{num}</span></header>'
              f'<h2>{titulo}</h2>{cuerpo}<footer class="pf">{pie}</footer></section>')
     return num
 
@@ -440,10 +440,10 @@ pagina("1", SEC["1"],
 
 EUP = pd.read_csv(MAPAS / "europa_paises.csv").set_index("pais")
 pagina("1", SEC["1"],
-       f"En 2022-2025, España está entre los primeros de la UE en subida del precio real (puesto {int(c('V19-P9-EU-RANGO-PRECIO-2022'))} de {int(c('V19-P9-EU-N-PRECIO-2022'))}) y en saldo migratorio (puesto {int(c('V19-P9-EU-RANGO-MIGRACION-2022'))} de {int(c('V19-P9-EU-N-MIGRACION-2022'))}); desde 2015, destaca sobre todo por la migración",
+       f"En 2022-2025, España está entre los primeros de la UE en subida del precio real ({int(c('V19-P9-EU-RANGO-PRECIO-2022'))}.º de {int(c('V19-P9-EU-N-PRECIO-2022'))}) y en saldo migratorio ({int(c('V19-P9-EU-RANGO-MIGRACION-2022'))}.º de {int(c('V19-P9-EU-N-MIGRACION-2022'))}); desde 2015 destaca sobre todo por la migración",
        abajo(mapa("europa_paises"),
              [f"Precio real 2015-2025: España ocupa el puesto {int(c('V19-P9-EU-RANGO-PRECIO'))} de 26 países con dato (+{n(EUP.loc['ES', 'precio_real_desde_2015_pct'])} %), por detrás de Portugal, Países Bajos, Hungría o Chequia.",
-              f"Saldo migratorio por habitante: puesto {int(c('V19-P9-EU-RANGO-MIGRACION'))} de 27 ({n(EUP.loc['ES', 'migracion_neta_por_mil'], 1)} por 1.000 habitantes, último año). La conclusión depende de la ventana: en 2022-2025, España es la {int(c('V19-P9-EU-RANGO-PRECIO-2022'))}.ª en subida del precio real y la {int(c('V19-P9-EU-RANGO-MIGRACION-2022'))}.ª en saldo migratorio medio.",
+              f"Saldo migratorio por habitante: puesto {int(c('V19-P9-EU-RANGO-MIGRACION'))} de 27 ({n(EUP.loc['ES', 'migracion_neta_por_mil'], 1)} por 1.000 habitantes, último año). El orden depende de la ventana elegida: por eso el título usa la misma (2022-2025) para las dos medidas.",
               f"Licencias algo por encima de la mediana de la UE ({n(c('CA-EU-permisos_1000-nivel'), 1)} frente a {n(mediana_ue('CA-EU-permisos_1000-nivel'), 1)} por 1.000 habitantes): licencias en la media con una población que crece como pocas."],
              ""),
        F(["eu_hpi", "eu_silc", "eu_k32"], "V19-P9-EU-RANGO-*, V19-P9-EU-N-*, CA-EU-permisos_1000-nivel",
@@ -451,15 +451,16 @@ pagina("1", SEC["1"],
 
 # ================================================================== II. Por qué
 an = A7.loc[1995:2025]
-cols = "".join(f'<div class="col" title="{a_}: {n(v)}"><i style="height:{100 * v / 620000:.1f}%"></i><span>{a_ if a_ % 5 == 0 else ""}</span></div>'
+TOPE_C = 100000 * (int(an.terminadas.max() / 100000) + 1.15)   # escala con holgura sobre el máximo (el rótulo del pico no invade el título)
+cols = "".join(f'<div class="col" title="{a_}: {n(v)}"><i style="height:{100 * v / TOPE_C:.1f}%"></i><span>{a_ if a_ % 5 == 0 else ""}</span></div>'
                for a_, v in an.terminadas.items())
-refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / 620000:.2f}%"><span><b>Demanda:</b> hogares nuevos cada año, media 2021-2025: {mil(HOG_ANUAL)}</span></div>'
-        f'<div class="hl h2" style="bottom:{100 * NEC10 / 620000:.2f}%"><span><b>Producción necesaria</b> cada año para cerrar el déficit en 10 años (2026-2035): {mil(NEC10)}</span></div>')
-ejes = "".join(f'<div class="gl" style="bottom:{100 * v / 620000:.2f}%"><span>{mil(v)}</span></div>' for v in (100000, 200000, 300000, 400000, 500000, 600000))
+refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"><span><b>Demanda:</b> hogares nuevos cada año, media 2021-2025: {mil(HOG_ANUAL)}</span></div>'
+        f'<div class="hl h2" style="bottom:{100 * NEC10 / TOPE_C:.2f}%"><span><b>Producción necesaria</b> cada año para cerrar el déficit en 10 años (2026-2035): {mil(NEC10)}</span></div>')
+ejes = "".join(f'<div class="gl" style="bottom:{100 * v / TOPE_C:.2f}%"><span>{mil(v)}</span></div>' for v in (100000, 200000, 300000, 400000, 500000, 600000, 700000))
 pico_ = an.terminadas.idxmax()
 g = (f'<div class="cols">{ejes}{refs}{cols}'
-     f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / 620000:.2f}%">{mil(an.terminadas.max())}</div>'
-     f'<div class="vl end" style="left:{100 * (len(an) - .5) / len(an):.2f}%;bottom:{100 * an.terminadas.iloc[-1] / 620000:.2f}%">{an.index[-1]}: {mil(an.terminadas.iloc[-1])}</div></div>')
+     f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / TOPE_C:.2f}%">{mil(an.terminadas.max())}</div>'
+     f'<div class="vl end" style="left:{100 * (len(an) - .5) / len(an):.2f}%;bottom:{100 * an.terminadas.iloc[-1] / TOPE_C:.2f}%">{an.index[-1]}: {mil(an.terminadas.iloc[-1])}</div></div>')
 pagina("2", SEC["2"],
        "Se forman más de dos hogares y medio por cada vivienda terminada: la producción es menos de una sexta parte de la de 2005-2007",
        ancho(g, [f"{mil(TER_2125)} viviendas terminadas al año frente a {mil(HOG_ANUAL)} hogares nuevos al año, medias del mismo periodo (2021-2025). El ritmo de 2024-2025, {mil(PROD)}, es la base de los escenarios.",
@@ -558,7 +559,7 @@ pagina("2", SEC["2"],
 # ================================================================== III. Dónde
 TP = pd.read_csv(MAPAS / "espana_poblacion_viviendas.csv", dtype={"cod_prov": str}).set_index("cod_prov")
 pagina("3", SEC["3"],
-       f"La población crece en Madrid, el arco mediterráneo y Andalucía oriental: las seis mayores áreas urbanas suman el {n(c('V19-P5-CUOTA-POB-6AREAS'))} % del aumento de población de 2015-2025 y el {n(c('V19-P5-CUOTA-POB-6AREAS-2020-2025'))} % del de 2020-2025",
+       f"La población crece en Madrid, el arco mediterráneo y Andalucía oriental: las seis mayores áreas urbanas suman el {n(c('V19-P5-CUOTA-POB-6AREAS'))} % del aumento de 2015-2025 ({n(c('V19-P5-CUOTA-POB-6AREAS-2020-2025'))} % en 2020-2025)",
        abajo(mapa("espana_poblacion_viviendas"),
              [f"<b>Por qué ahí:</b> la población crece donde crece el empleo. Las seis grandes áreas captaron el {n(c('V19-P5-CUOTA-EMP-6AREAS'))} % de los afiliados nuevos (diciembre de 2015 a diciembre de 2024, último dato por área) y la inmigración va a donde hay trabajo (pág. siguiente).",
               f"Viviendas libres terminadas por cada 100 habitantes nuevos (provincia): Madrid {n(TP.loc['28', 'viv_por_100_hab_nuevos'])}, Barcelona {n(TP.loc['08', 'viv_por_100_hab_nuevos'])}, Valencia {n(TP.loc['46', 'viv_por_100_hab_nuevos'])} y Málaga {n(TP.loc['29', 'viv_por_100_hab_nuevos'])}. Viviendas nuevas del Catastro por cada 100 habitantes nuevos: {n(c('V19-P5-VIV-POR-100-HAB-6AREAS'))} en las seis áreas y {n(c('V19-P5-VIV-POR-100-HAB-RESTO'))} en el resto en 2015-2025, pero {n(c('V19-P5-VIV-POR-100-HAB-6AREAS-2020-2025'))} y {n(c('V19-P5-VIV-POR-100-HAB-RESTO-2020-2025'))} en 2020-2025: la diferencia viene de los primeros años.",
@@ -595,7 +596,7 @@ pagina("3", SEC["3"],
          "Capital: región NUTS 2 que la contiene; empleo de 15 a 64 años (encuesta europea de población activa). Países con empleo creciente y dato completo."), "concentra")
 
 pagina("3", SEC["3"],
-       f"Madrid no cabe en Madrid: el municipio prevé {n(c('V19-P9-MAD-PENDIENTES-CAPITAL'), 2)} viviendas por hogar nuevo y quienes se mudan dentro de España van a Guadalajara y Toledo, donde hay suelo pero lejos del empleo",
+       f"Madrid no cabe en Madrid: el municipio prevé {n(c('V19-P9-MAD-PENDIENTES-CAPITAL'), 2)} viviendas por hogar nuevo, y quien se muda dentro de España va a Guadalajara y Toledo, con suelo pero lejos del empleo",
        abajo(mapa("madrid_municipios"),
              [f"Población 2015-2025: municipio de Madrid +{n(c('V19-P9-MAD-POB-CAPITAL'))} %, resto de la provincia +{n(c('V19-P9-MAD-POB-RESTO-PROVINCIA'))} %, Guadalajara y Toledo +{n(c('V19-P9-MAD-POB-GUADALAJARA-TOLEDO'))} %. Saldo interior 2015-2023: Guadalajara {signo(c('V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR'))} y Toledo {signo(c('V19-P9-PROV-TOLEDO-SALDO-INTERIOR'))} por 1.000 habitantes.",
               f"Municipio de Madrid: {n(c('V19-P9-MAD-PENDIENTES-CAPITAL'), 2)} viviendas pendientes en el planeamiento (SIU) por hogar nuevo proyectado 2026-2040, sin contar el déficit acumulado.",
@@ -605,7 +606,7 @@ pagina("3", SEC["3"],
          "Provincias de Madrid, Guadalajara y Toledo. Saldo interior: altas menos bajas por cambio de residencia entre provincias (EVR/EMCR)."), "madrid")
 
 pagina("3", SEC["3"],
-       f"La subida es nacional, pero el alquiler cambia mucho de un barrio a otro: en Madrid, las secciones más caras pagan {n(c('V19-P9-BARRIOS-MADRID-P90-P10'), 1)} veces más por m² que las más baratas. Las medidas locales se juzgan barrio a barrio",
+       f"La subida es nacional, pero el alquiler varía mucho entre barrios: en Madrid, las secciones más caras pagan {n(c('V19-P9-BARRIOS-MADRID-P90-P10'), 1)} veces más por m² que las más baratas",
        abajo(mapa("barrios_alquiler"),
              [f"Madrid: el percentil 90 de las secciones paga {n(c('V19-P9-BARRIOS-MADRID-P90-P10'), 1)} veces el alquiler por m² del percentil 10 ({n(c('V19-P9-BARRIOS-MADRID-P90'), 1)} frente a {n(c('V19-P9-BARRIOS-MADRID-P10'), 1)} €/m² al mes).",
               f"Barcelona: {n(c('V19-P9-BARRIOS-BARCELONA-P90-P10'), 1)} veces; València: {n(c('V19-P9-BARRIOS-VALENCIA-P90-P10'), 1)} veces.",
@@ -1176,7 +1177,7 @@ html{scroll-padding-top:64px}
 .full{flex:1;display:flex;flex-direction:column;justify-content:center}
 .row3{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .row3 li{border-top:3px solid var(--cyan);padding-top:8px;font-size:14.5px;line-height:1.4}
-.maps2{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.maps3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:start}
+.maps2{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.maps3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:start}.maps3 .mapa{display:flex;flex-direction:column-reverse}.maps3 .mapa .mley{margin:0 0 4px}
 .mapa{margin:0}.mapa svg{width:100%;height:auto;display:block;max-height:118mm}.mapa svg path:hover{stroke:var(--navy);stroke-width:1.2}
 .mley{font-size:11px;color:var(--mut);line-height:1.35;margin-top:4px;display:flex;flex-wrap:wrap;gap:2px 12px}
 .mley b{display:block;width:100%;color:var(--nv);font-size:12px;margin-bottom:2px;font-weight:600}

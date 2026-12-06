@@ -392,7 +392,7 @@ pagina("1", SEC["1"],
 # ================================================================== I. Qué ha pasado
 x1, y1 = serie(T7, "p_tasado", "1995T1", 0)
 _, y2 = serie(T7, "vt_real", "1995T1", 0)
-g = linea("precio", {"x": x1, "s": [{"k": "Nominal", "v": y1, "c": "var(--cyan)", "at": [2010.5, 24]}, {"k": "Real, en € de 2025", "v": y2, "c": "var(--nv)", "at": [2010.5, -14]}],
+g = linea("precio", {"x": x1, "s": [{"k": "Nominal", "v": y1, "c": "var(--cyan)", "at": [2018.0, 34]}, {"k": "Real, en € de 2025", "v": y2, "c": "var(--nv)", "at": [2018.0, -30]}],
                      "y": {"min": 0, "max": 3000, "step": 500}, "xt": [1995, 2000, 2005, 2008, 2013, 2019, 2026],
                      "marks": [{"x": 2008.0, "t": "Máximo 2008"}, {"x": 2014.5, "t": "Mínimo 2014"}]}, 400, "Valor tasado de la vivienda libre, 1995-2026, nominal y real")
 pagina("1", SEC["1"],
@@ -1305,7 +1305,7 @@ for(const a of xt){g+=`<text x="${X(a)}" y="${H-8}" text-anchor="${a===xt[xt.len
 (D.marks||[]).forEach((k,i)=>{g+=`<line x1="${X(k.x)}" x2="${X(k.x)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--g1)" stroke-dasharray="3 4"/><text x="${X(k.x)+5}" y="${m.t+12+i*16}" font-size="12" fill="var(--mut)">${k.t}</text>`});
 let ys=[];for(const z of D.s){let p='',pen=false;z.v.forEach((v,i)=>{if(v===null){pen=false;return}p+=`${pen?'L':'M'}${X(A[i]).toFixed(1)},${Y(v).toFixed(1)}`;pen=true});
 g+=`<path d="${p}" fill="none" stroke="${z.c}" stroke-width="${z.w||3}" ${z.d===1?'stroke-dasharray="7 5"':z.d===2?'stroke-dasharray="2 4"':''} stroke-linejoin="round"/>`;
-if(z.at){const ai=A.indexOf(z.at[0]);if(ai>=0&&z.v[ai]!==null){const tx=X(A[ai]),ty=Y(z.v[ai])+z.at[1];const wr=z.k.length*8.2+12;g+=`<rect x="${tx-wr/2}" y="${ty-14}" width="${wr}" height="19" rx="4" fill="#fff"/><text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="${z.c}">${z.k}</text>`}}
+if(z.at){const ai=A.indexOf(z.at[0]);if(ai>=0&&z.v[ai]!==null){const tx=X(A[ai]),ty=Y(z.v[ai])+z.at[1];g+=`<text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="${z.c}">${z.k}</text>`}}
 let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;ys.push([Y(z.v[li]),z,z.v[li],X(A[li])])}
 const lab=D.s.length>1;
 if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);let last=-99;for(const [y,z,v,ex] of ys){const yy=Math.max(y,last+34);last=yy;if(ex>W-m.r-30)g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/><polyline points="${ex+5},${y} ${W-m.r+4},${yy}" fill="none" stroke="${z.c}" stroke-width="1.5"/>`;g+=`<line x1="${W-m.r+4}" x2="${W-m.r+20}" y1="${yy}" y2="${yy}" stroke="${z.c}" stroke-width="4"/><text x="${W-m.r+24}" y="${yy+4}" font-size="13" fill="${z.c==='var(--g2)'?'var(--mut)':z.c}"><tspan font-weight="600">${f(v)}${suf}</tspan><tspan x="${W-m.r+24}" dy="15" font-weight="600">${z.k}</tspan></text>`}}

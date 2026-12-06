@@ -531,7 +531,7 @@ NOM_P = {"FI": "Finlandia (Helsinki)", "IE": "Irlanda (Dublín)", "DK": "Dinamar
 CAPS = CAPS.assign(dif=CAPS.parte_empleo_creado_pct - CAPS.peso_empleo_2015_pct).sort_values("dif", ascending=False)
 ESC = 62.0
 cb = ['<div class="dmb"><h4>Región de la capital: peso en el empleo del país en 2015 (○) y parte del empleo creado en 2015-2025 (●)</h4>'
-      f'<div class="dmr ax"><span></span><span class="dmt">{"".join(f"<em style=\'left:{100 * v / ESC:.1f}%\'>{v} %</em>" for v in (0, 20, 40, 60))}</span><span></span></div>']
+      '<div class="dmr ax"><span></span><span class="dmt">' + "".join(f'<em style="left:{100 * v / ESC:.1f}%">{v} %</em>' for v in (0, 20, 40, 60)) + '</span><span></span></div>']
 for r in CAPS.itertuples():
     a_, b_ = r.peso_empleo_2015_pct, max(r.parte_empleo_creado_pct, 0)
     lo, hi = sorted((a_, b_))

@@ -1,106 +1,109 @@
-pasada,modulo,referencia,id,valor_ref,valor_k37,min_ref,max_ref,min_k37,max_k37,clase_ref,clase_k37,cambia,cambia_clase
-municipios V15/V16 abiertos,e1,V18,V18-E1-A1,0.165617,0.041343,,,,,NO ESTIMABLE,NO ESTIMABLE,True,False
-municipios V15/V16 abiertos,e1,V18,V18-E1-A2,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e1,V18,V18-E1-A4,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e1,V18,V18-E1-A5,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e1,V18,V18-E1-P-H3,-6.5e-05,5.1e-05,-0.000886,0.000756,-0.000661,0.000762,SUGESTIVO,SUGESTIVO,True,False
-municipios V15/V16 abiertos,e1,V18,V18-E1-R1,18.0,0.000624,,,-0.00023,0.001478,NO ESTIMABLE,ASOCIACIÓN,True,True
-municipios V15/V16 abiertos,e1,V18,V18-E1-R2,0.023264,0.018484,,,,,NO ESTIMABLE,NO ESTIMABLE,True,False
-municipios V15/V16 abiertos,e1,V18,V18-E1-R3,0.004428,0.006136,0.001989,0.006867,0.004005,0.008267,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e1,V18,V18-E1-R4,0.001659,0.00152,-0.034597,0.067167,-0.025079,0.047013,NO CONCLUYENTE,SUGESTIVO,True,True
-municipios V15/V16 abiertos,e1,V18,V18-E1-X1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1,1.0683,1.1664,-0.0682,2.2047,0.225,2.1077,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d,0.1048,0.1715,-0.4369,0.6465,-0.261,0.6041,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v1,0.4304,0.4753,0.0961,0.7647,0.1847,0.7659,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v2,0.1069,0.173,-0.4355,0.6494,-0.2601,0.6061,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v3,-0.0031,0.0733,-0.4711,0.4649,-0.3074,0.4541,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v4,-0.0196,0.0871,-0.4127,0.3734,-0.2341,0.4083,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-vF,0.1041,0.1784,-0.477,0.6851,-0.2729,0.6298,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v1,2.7075,2.7192,1.5415,3.8735,1.7258,3.7126,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v2,1.0716,1.1679,-0.0647,2.208,0.2278,2.1081,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v3,2.3926,2.1174,1.2219,3.5634,1.2626,2.9722,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v4,-0.1351,-0.1353,-1.802,1.5317,-1.5739,1.3034,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-A1-vF,1.246,1.2783,0.0583,2.4336,0.3402,2.2165,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e10,V18,V18-E10-X1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e11,V18,V18-E11-X1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e11,V18,V18-E11-X2,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A1,6.452,6.452,-1.1654,169.6476,-1.1654,169.6476,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A1-sin-atipicos,12.2551,12.2551,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A1-v1,4.4394,4.4394,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A1-v2,6.7404,6.7404,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A1-v4,94.0749,94.0749,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A2,22.789,22.789,,,,,ASOCIACIÓN,ASOCIACIÓN,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A2-v1,22.9342,22.9342,,,,,ASOCIACIÓN,ASOCIACIÓN,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-A2-v2,147.2348,147.2348,,,,,ASOCIACIÓN,ASOCIACIÓN,False,False
-municipios V15/V16 abiertos,e12,K31,V18-E12-X1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-A1,0.040822,,,,,,NO ESTIMABLE,NO ESTIMABLE,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-A2,6.0,11.0,,,,,NO ESTIMABLE,NO ESTIMABLE,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-A3,2.0,2.0,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-A4,0.044404,0.032542,,,,,NO ESTIMABLE,NO ESTIMABLE,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-A5,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-B6-A,-0.021664,-0.010378,-0.046751,0.003423,-0.033841,0.013085,SUGESTIVO,SUGESTIVO,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-B6-B,-0.024163,-0.031088,-0.046151,-0.002176,-0.050099,-0.012076,SUGESTIVO,SUGESTIVO,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-B6-C,-0.054625,-0.050653,-0.080597,-0.028653,-0.074532,-0.026774,SUGESTIVO,SUGESTIVO,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-B6-D,-0.044,-0.050189,-0.062427,-0.025572,-0.066581,-0.033796,SUGESTIVO,SUGESTIVO,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-B6-R1CV1,-0.031396,-0.018044,-0.084619,0.021828,-0.070852,0.034764,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-R1,-0.038434,-0.041194,-0.050944,-0.02618,-0.052577,-0.02981,SUGESTIVO,SUGESTIVO,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-R1-REV,-0.001566,-0.006335,-0.016786,0.013653,-0.019888,0.007217,SUGESTIVO,SUGESTIVO,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-R1c,0.017322,0.017308,-0.024899,0.059521,-0.021738,0.054524,ASOCIACIÓN,ASOCIACIÓN,True,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-R2,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-R2-X1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e2,V18,V18-E2-R2s,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-1HHI,7.858302,7.858302,,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-A1-MDE80,10.382636,10.382636,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-A2-MDE80,13.40649,13.40649,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-A3-MDE80,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-A5-MDE80,3.789276,3.789276,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-R1-F,81.073734,81.073734,,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-R1-MDE80,36.736125,36.736125,,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-R1-beta,3.554945,3.554945,-53.487752,63.871527,-53.487752,63.871527,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-R1q-MDE80,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-R2-MDE80,2.331099,2.331099,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-R2b-MDE80,2.138081,2.138081,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e3,V18,V18-E3-R2q-MDE80,15.888794,15.888794,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e4,V18,V18-E4-L1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e4,V18,V18-E4-X1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-1HHI,3.326436,3.326436,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-A1-MDE80,0.013387,0.013387,,,,,ASOCIACIÓN,ASOCIACIÓN,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-A1-psi,0.002439,0.002439,-0.007625,0.010496,-0.007625,0.010496,ASOCIACIÓN,ASOCIACIÓN,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F,0.031952,0.031952,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2002-2007,6.580349,6.580349,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2002-2023,0.031952,0.031952,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2008-2013,0.001793,0.001793,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2014-2023,0.181668,0.181668,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e5,K31,V18-E5-R1-MDE80,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e6,V18,V18-E6-A1,0.0,6.0,,,,,NO ESTIMABLE,NO ESTIMABLE,True,False
-municipios V15/V16 abiertos,e6,V18,V18-E6-A2,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e6,V18,V18-E6-A3,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e6,V18,V18-E6-R1,0.062295,0.009727,,,-0.038165,0.057619,NO ESTIMABLE,ASOCIACIÓN,True,True
-municipios V15/V16 abiertos,e6,V18,V18-E6-R2,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e8,K31,V18-E8-A1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e8,K31,V18-E8-A2,0.19453,0.152471,,,,,NO ESTIMABLE,NO ESTIMABLE,True,False
-municipios V15/V16 abiertos,e8,K31,V18-E8-R1,0.014609,0.014609,0.000925,0.030856,0.000925,0.030856,ASOCIACIÓN,ASOCIACIÓN,False,False
-municipios V15/V16 abiertos,e8,K31,V18-E8-R2,0.07868,0.07868,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e8,K31,V18-E8-X1,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-municipios V15/V16 abiertos,e8,K31,V18-E8-X2,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-1HHI,7.858302,7.858302,,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-A1-MDE80,10.382636,10.382636,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-A2-MDE80,13.40649,13.40649,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-A3-MDE80,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-A5-MDE80,3.789276,3.789276,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-R1-F,81.073734,81.073734,,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-R1-MDE80,36.736125,36.736125,,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-R1-beta,3.554945,3.554945,-53.487752,63.871527,-53.487752,63.871527,NO CONCLUYENTE,NO CONCLUYENTE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-R1q-MDE80,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-R2-MDE80,2.331099,2.331099,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-R2b-MDE80,2.138081,2.138081,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e3,V18,V18-E3-R2q-MDE80,15.888794,15.888794,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-1HHI,3.326436,3.326436,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-A1-MDE80,0.013387,0.013387,,,,,ASOCIACIÓN,ASOCIACIÓN,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-A1-psi,0.002439,0.002439,-0.007625,0.010496,-0.007625,0.010496,ASOCIACIÓN,ASOCIACIÓN,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-R1-F,0.031952,0.031952,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2002-2007,6.580349,6.580349,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2002-2023,0.031952,0.031952,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2008-2013,0.001793,0.001793,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2014-2023,0.181668,0.181668,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
-terminadas libres + protegidas,e5,K31,V18-E5-R1-MDE80,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False
+pasada,modulo,referencia,id,valor_ref,valor_k37,min_ref,max_ref,min_k37,max_k37,unidad_ref,unidad_k37,indicador_distinto,valor_repro,efecto_edicion,efecto_municipios,clase_ref,clase_k37,cambia,cambia_clase,nota
+municipios V15/V16 abiertos,e1,V18,V18-E1-A1,0.165617,0.041343,,,,,log por punto porcentual de viviendas turísticas,log por punto porcentual de viviendas turísticas,False,,,,NO ESTIMABLE,NO ESTIMABLE,True,False,
+municipios V15/V16 abiertos,e1,V18,V18-E1-A2,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e1,V18,V18-E1-A4,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e1,V18,V18-E1-A5,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e1,V18,V18-E1-P-H3,-6.5e-05,5.1e-05,-0.000886,0.000756,-0.000661,0.000762,log por DT intra-sección,log por DT intra-sección,False,,,,sin clasificar (coprincipal informativa),sin clasificar (coprincipal informativa),True,False,
+municipios V15/V16 abiertos,e1,V18,V18-E1-R1,18.0,0.000624,,,-0.00023,0.001478,barrios (mínimo 20),log por pp de densidad HUT (por 100 viviendas),True,,,,NO ESTIMABLE,ASOCIACIÓN,True,True,
+municipios V15/V16 abiertos,e1,V18,V18-E1-R2,0.023264,0.018484,,,,,F efectivo (MOP),F efectivo (MOP),False,,,,NO ESTIMABLE,NO ESTIMABLE,True,False,
+municipios V15/V16 abiertos,e1,V18,V18-E1-R3,0.004428,0.006136,0.001989,0.006867,0.004005,0.008267,log por pp de densidad HUT (por 100 viviendas),log por pp de densidad HUT (por 100 viviendas),False,,,,ASOCIACIÓN,ASOCIACIÓN,True,False,
+municipios V15/V16 abiertos,e1,V18,V18-E1-R4,0.001659,0.00152,-0.034597,0.067167,-0.025079,0.047013,"log (diferencia entre radio y anillo, posterior frente a 2013)","log (diferencia entre radio y anillo, posterior frente a 2013)",False,,,,NO CONCLUYENTE,SUGESTIVO,True,True,
+municipios V15/V16 abiertos,e1,V18,V18-E1-X1,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1,1.0683,1.1664,-0.0682,2.2047,0.225,2.1077,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,ASOCIACIÓN,ASOCIACIÓN,True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d,0.1048,0.1715,-0.4369,0.6465,-0.261,0.6041,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,ASOCIACIÓN,ASOCIACIÓN,True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v1,0.4304,0.4753,0.0961,0.7647,0.1847,0.7659,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v2,0.1069,0.173,-0.4355,0.6494,-0.2601,0.6061,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v3,-0.0031,0.0733,-0.4711,0.4649,-0.3074,0.4541,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-v4,-0.0196,0.0871,-0.4127,0.3734,-0.2341,0.4083,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-d-vF,0.1041,0.1784,-0.477,0.6851,-0.2729,0.6298,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v1,2.7075,2.7192,1.5415,3.8735,1.7258,3.7126,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v2,1.0716,1.1679,-0.0647,2.208,0.2278,2.1081,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v3,2.3926,2.1174,1.2219,3.5634,1.2626,2.9722,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-v4,-0.1351,-0.1353,-1.802,1.5317,-1.5739,1.3034,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-A1-vF,1.246,1.2783,0.0583,2.4336,0.3402,2.2165,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio,False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e10,V18,V18-E10-X1,,,,,,,—,—,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e11,V18,V18-E11-X1,,,,,,,—,—,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e11,V18,V18-E11-X2,,,,,,,—,—,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A1,6.452,6.452,-1.1654,169.6476,-1.1654,169.6476,"viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida","viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A1-sin-atipicos,12.2551,12.2551,,,,,"viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida","viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A1-v1,4.4394,4.4394,,,,,"viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida","viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A1-v2,6.7404,6.7404,,,,,"viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida","viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A1-v4,94.0749,94.0749,,,,,"viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida","viviendas libres iniciadas por 100 viviendas del parque, por vivienda protegida calificada (por 100 del parque): viviendas privadas por vivienda protegida",False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A2,22.789,22.789,,,,,% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque,% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A2-v1,22.9342,22.9342,,,,,% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque,% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-A2-v2,147.2348,147.2348,,,,,% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque,% del valor tasado real (variación anual) por cada 100 viviendas protegidas calificadas por 100 del parque,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+municipios V15/V16 abiertos,e12,K31,V18-E12-X1,,,,,,,—,—,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-A1,0.040822,,,,,,log (MDE80),log (MDE80),False,,,,NO ESTIMABLE,NO ESTIMABLE,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-A2,6.0,11.0,,,,,municipios,municipios,False,,,,NO ESTIMABLE,NO ESTIMABLE,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-A3,2.0,2.0,,,,,municipios de control,municipios de control,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-A4,0.044404,0.032542,,,,,log (MDE80),log (MDE80),False,,,,NO ESTIMABLE,NO ESTIMABLE,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-A5,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-B6-A,-0.021664,-0.010378,-0.046751,0.003423,-0.033841,0.013085,log,log,False,,,,robustez a posteriori,robustez a posteriori,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-B6-B,-0.024163,-0.031088,-0.046151,-0.002176,-0.050099,-0.012076,log,log,False,,,,robustez a posteriori,robustez a posteriori,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-B6-C,-0.054625,-0.050653,-0.080597,-0.028653,-0.074532,-0.026774,log,log,False,,,,robustez a posteriori,robustez a posteriori,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-B6-D,-0.044,-0.050189,-0.062427,-0.025572,-0.066581,-0.033796,log,log,False,,,,robustez a posteriori,robustez a posteriori,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-B6-R1CV1,-0.031396,-0.018044,-0.084619,0.021828,-0.070852,0.034764,log,log,False,,,,robustez a posteriori,robustez a posteriori,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-R1,-0.038434,-0.041194,-0.050944,-0.02618,-0.052577,-0.02981,"log (diferencia entre regulados y controles, posterior frente a previo)","log (diferencia entre regulados y controles, posterior frente a previo)",False,,,,SUGESTIVO,SUGESTIVO,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-R1-REV,-0.001566,-0.006335,-0.016786,0.013653,-0.019888,0.007217,log (nivel posterior a la norma frente a previo),log (nivel posterior a la norma frente a previo),False,,,,diagnóstico o variante (sin clase propia),diagnóstico o variante (sin clase propia),True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-R1c,0.017322,0.017308,-0.024899,0.059521,-0.021738,0.054524,"log (diferencia entre regulados y controles, posterior frente a previo)","log (diferencia entre regulados y controles, posterior frente a previo)",False,,,,ASOCIACIÓN,ASOCIACIÓN,True,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-R2,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-R2-X1,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e2,V18,V18-E2-R2s,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-1HHI,7.858302,7.858302,,,,,choques efectivos,choques efectivos,False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-A1-MDE80,10.382636,10.382636,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-A2-MDE80,13.40649,13.40649,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-A3-MDE80,,,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-A5-MDE80,3.789276,3.789276,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-R1-F,81.073734,81.073734,,,,,estadístico F,estadístico F,False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-R1-MDE80,36.736125,36.736125,,,,,€/m² por punto,€/m² por punto,False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-R1-beta,3.554945,3.554945,-53.487752,63.871527,-53.487752,63.871527,€/m² por punto de población (IC95 Webb-AR),€/m² por punto de población (IC95 Webb-AR),False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-R1q-MDE80,,,,,,,viviendas por inmigrante,viviendas por inmigrante,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-R2-MDE80,2.331099,2.331099,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-R2b-MDE80,2.138081,2.138081,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e3,V18,V18-E3-R2q-MDE80,15.888794,15.888794,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e4,V18,V18-E4-L1,,,,,,,—,—,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e4,V18,V18-E4-X1,,,,,,,—,—,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-1HHI,3.326436,3.326436,,,,,choques efectivos,choques efectivos,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-A1-MDE80,0.013387,0.013387,,,,,Δ ln P por punto de Z y por desviación típica de S,Δ ln P por punto de Z y por desviación típica de S,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-A1-psi,0.002439,0.002439,-0.007625,0.010496,-0.007625,0.010496,Δ ln P por punto de Z y por desviación típica de S,Δ ln P por punto de Z y por desviación típica de S,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F,0.031952,0.031952,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2002-2007,6.580349,6.580349,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2002-2023,0.031952,0.031952,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2008-2013,0.001793,0.001793,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-R1-F-2014-2023,0.181668,0.181668,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e5,K31,V18-E5-R1-MDE80,,,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e6,V18,V18-E6-A1,0.0,6.0,,,,,secciones (mínimo 30),secciones (mínimo 30),False,,,,NO ESTIMABLE,NO ESTIMABLE,True,False,
+municipios V15/V16 abiertos,e6,V18,V18-E6-A2,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e6,V18,V18-E6-A3,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e6,V18,V18-E6-R1,0.062295,0.009727,,,-0.038165,0.057619,log,log,False,,,,NO ESTIMABLE,ASOCIACIÓN,True,True,
+municipios V15/V16 abiertos,e6,V18,V18-E6-R2,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e8,K31,V18-E8-A1,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e8,K31,V18-E8-A2,0.19453,0.152471,,,,,log por punto (MDE80),log por punto (MDE80),False,,,,NO ESTIMABLE,NO ESTIMABLE,True,False,
+municipios V15/V16 abiertos,e8,K31,V18-E8-R1,0.014609,0.014609,0.000925,0.030856,0.000925,0.030856,log por punto del tipo general,log por punto del tipo general,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+municipios V15/V16 abiertos,e8,K31,V18-E8-R2,0.07868,0.07868,,,,,log por punto (MDE80),log por punto (MDE80),False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e8,K31,V18-E8-X1,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+municipios V15/V16 abiertos,e8,K31,V18-E8-X2,,,,,,,sin cifra,sin cifra,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-1HHI,7.858302,7.858302,,,,,choques efectivos,choques efectivos,False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-A1-MDE80,10.382636,10.382636,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-A2-MDE80,13.40649,13.40649,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-A3-MDE80,,,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-A5-MDE80,3.789276,3.789276,,,,,% por punto,% por punto,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-R1-F,81.073734,81.073734,,,,,estadístico F,estadístico F,False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-R1-MDE80,36.736125,36.736125,,,,,€/m² por punto,€/m² por punto,False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-R1-beta,3.554945,3.554945,-53.487752,63.871527,-53.487752,63.871527,€/m² por punto de población (IC95 Webb-AR),€/m² por punto de población (IC95 Webb-AR),False,,,,NO CONCLUYENTE,NO CONCLUYENTE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-R1q-MDE80,,,,,,,viviendas por inmigrante,viviendas por inmigrante,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-R2-MDE80,2.331099,2.331099,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-R2b-MDE80,2.138081,2.138081,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e3,V18,V18-E3-R2q-MDE80,15.888794,15.888794,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-1HHI,3.326436,3.326436,,,,,choques efectivos,choques efectivos,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-A1-MDE80,0.013387,0.013387,,,,,Δ ln P por punto de Z y por desviación típica de S,Δ ln P por punto de Z y por desviación típica de S,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-A1-psi,0.002439,0.002439,-0.007625,0.010496,-0.007625,0.010496,Δ ln P por punto de Z y por desviación típica de S,Δ ln P por punto de Z y por desviación típica de S,False,,,,ASOCIACIÓN,ASOCIACIÓN,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-R1-F,0.031952,0.031952,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2002-2007,6.580349,6.580349,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2002-2023,0.031952,0.031952,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2008-2013,0.001793,0.001793,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-R1-F-2014-2023,0.181668,0.181668,,,,,estadístico F,estadístico F,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas,e5,K31,V18-E5-R1-MDE80,,,,,,,elasticidad,elasticidad,False,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,
+terminadas libres + protegidas (tabla),e3,K37 solo libres,E3-R1q-v1,,,,,,,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,sensibilidad no calculable: la variante hereda NO ESTIMABLE de su principal
+terminadas libres + protegidas (tabla),e3,K37 solo libres,E3-R2q-v1,,,,,,,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,sensibilidad no calculable: la variante hereda NO ESTIMABLE de su principal
+terminadas libres + protegidas (tabla),e5,K37 solo libres,E5-R1-v6,,,,,,,,,,,,,NO ESTIMABLE,NO ESTIMABLE,False,False,sensibilidad no calculable: la variante hereda NO ESTIMABLE de su principal

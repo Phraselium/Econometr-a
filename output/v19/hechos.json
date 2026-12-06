@@ -3539,6 +3539,143 @@
   "ficha": "output/v19/reestimacion/comparacion.csv"
  },
  {
+  "id": "V19-K37-E1-A1",
+  "indicador": "MDE al 80 % de potencia (Anderson-Rubin) de la ampliación E1-A1: % de viviendas turísticas (INE-VUT) instrumentado con proximidad a atractivos × noches de la NUTS3, València, Sevilla, Málaga y Alicante · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.041343,
+  "min": null,
+  "max": null,
+  "unidad": "log por punto porcentual de viviendas turísticas",
+  "periodo": "2021-2024",
+  "cobertura": "1703 secciones, 49 distritos censales, 2021-2024",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "OpenStreetMap (ODbL)",
+   "Eurostat tour_ce_oan3"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E1-A1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,1656; clase NO ESTIMABLE → NO ESTIMABLE. Provisional hasta repetir la réplica independiente (I8) con esta muestra. NO ESTIMABLE por variación: MDE80 0.0413 frente al umbral 0,038 (Segú, 2018, NO VERIFICADA); F efectivo de la primera etapa 7.82. No se estima el resultado ni entra en Holm. Lo haría estimable: una exposición con más variación dentro de la ciudad y el año (INE-VUT con más ediciones posteriores a 2024) o un instrumento más fuerte.",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E1-P-H3",
+  "indicador": "Coeficiente del % de viviendas turísticas (INE-VUT, por desviación típica intra-sección) sobre el log del alquiler mediano SERPAVI por sección: especificación de H3 de V15 en la muestra V18 · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 5.1e-05,
+  "min": -0.000661,
+  "max": 0.000762,
+  "unidad": "log por DT intra-sección",
+  "periodo": "2021-2024",
+  "cobertura": "14530 secciones de España no selladas, 1595 municipios, 2021-2024",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "sin clasificar (coprincipal informativa)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E1-P-H3 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -6,5e-05; clase sin clasificar (coprincipal informativa) → sin clasificar (coprincipal informativa). Provisional hasta repetir la réplica independiente (I8) con esta muestra. Coprincipal P (adenda 1.6): repite la especificación de H3 de V15 (efectos de sección y de municipio × año, CR1 por municipio; DT intra-sección 0.597 pp) en la muestra V18; p = 0.8892, p tras Holm 1.0000. Cifra publicada de V15: 0,0030 por DT, p = 0,931. No se clasifica (la clase mostrada es la del diseño de V15: asociación sin identificación; no cambia la de lo publicado).",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E1-R1",
+  "indicador": "Coeficiente de la densidad de viviendas turísticas (licencias HUT por 100 viviendas, por pp) sobre el log del alquiler mediano SERPAVI por sección, Barcelona, con tendencias por barrio · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.000624,
+  "min": -0.00023,
+  "max": 0.001478,
+  "unidad": "log por pp de densidad HUT (por 100 viviendas)",
+  "periodo": "2018-2024",
+  "cobertura": "1061 secciones no selladas de Barcelona en 72 barrios, 7422 observaciones",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E1-R1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 18 (otro indicador: estimabilidad, no coeficiente); clase NO ESTIMABLE → ASOCIACIÓN. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Coeficiente de la densidad HUT (licencias por 100 viviendas del Censo 2021) con efectos fijos de sección y de año y tendencias lineales por barrio, sin controles variables en el tiempo (adenda R-27); CR1 con t(71) por barrio (p 0.1494; Webb 9.999: 0.1401); p corregido por el tamaño del Monte Carlo de este diseño (0.052) y tras Holm: 0.4719. Estimabilidad: barrios con cambio >= 10 % del stock HUT 2018-2024: 26 (mínimo 20); MDE80 0.0017 frente a 0,038. Placebo de adelanto (HUT en t+1 con la de t): p = 0.668. Referencia de Segú (2018), 0,038 por pp (NO VERIFICADA): razón 0.02, etiqueta no coherente (no interviene en la clase). Tope SUGESTIVO de la especificación. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. E1-R1 no tiene réplica ciega: su clase es provisional hasta I8.",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E1-R2",
+  "indicador": "F efectivo de la primera etapa de la proximidad a atractivos × Google Trends sobre la densidad de viviendas turísticas (Barcelona, 2018-2024, con distancia al centro × año) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.018484,
+  "min": null,
+  "max": null,
+  "unidad": "F efectivo (MOP)",
+  "periodo": "2018-2024",
+  "cobertura": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "OpenStreetMap (ODbL)",
+   "Google Trends (término «airbnb», ES-CT)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E1-R2 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,02326; clase NO ESTIMABLE → NO ESTIMABLE. Provisional hasta repetir la réplica independiente (I8) con esta muestra. NO ESTIMABLE por variación: el contraste de Anderson-Rubin no alcanza el 80 % de potencia con ningún efecto (potencia máxima 0.047); umbral 0,038. La primera etapa es nula: el stock de licencias apenas varía en el tiempo (moratoria desde 2014 y PEUAT desde 2017) y el «cuándo» mueve los anuncios, no las licencias. La variante E1-R2-v5 (INE-VUT como endógena, 2022-2024) tiene F efectivo 12.47 con primera etapa de signo negativo y MDE80 0.0868 (suplementaria: solo MDE, no se estima). Sin estimación del resultado.",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E1-R3",
+  "indicador": "Coeficiente de la densidad de viviendas turísticas (HUT de 2018T2, por pp) × posterior (2014-2019) sobre el log del alquiler mediano SERPAVI por sección, Barcelona · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.006136,
+  "min": 0.004005,
+  "max": 0.008267,
+  "unidad": "log por pp de densidad HUT (por 100 viviendas)",
+  "periodo": "2011-2019",
+  "cobertura": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E1-R3 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,004428; clase ASOCIACIÓN → ASOCIACIÓN. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Coeficiente de D_s × 1[t ≥ 2014] (dosis = HUT por 100 viviendas de 2018T2) con efectos fijos de sección y de año y los adelantos de 2011 y 2012 como control (base 2013); media de β_k de 2014-2019; CR1 con t(70) por barrio (p 0.0000; Webb 9.999: 0.0001); p corregido por el tamaño del Monte Carlo de este diseño (0.070) y tras Holm: 0.0000. Referencia de Segú (2018), 0,038 por pp (NO VERIFICADA): razón 0.16, etiqueta no coherente (no interviene en la clase). Pretendencias (2011-2012): p = 0.000. Tope SUGESTIVO de la especificación. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. I8: la réplica ciega de E1-R4 se hizo y, con la lectura de la ficha de K8 bis, coincide con la principal (output/v18/replica/e1_r4); E1-R3 no tiene réplica ciega y su clase es provisional hasta I8.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E1-R4",
+  "indicador": "Coeficiente de estar a menos de 500 m de la Sagrada Família × posterior (2014-2019) sobre el log del alquiler mediano SERPAVI por sección, frente al anillo de 500-1.000 m · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.00152,
+  "min": -0.025079,
+  "max": 0.047013,
+  "unidad": "log (diferencia entre radio y anillo, posterior frente a 2013)",
+  "periodo": "2011-2019",
+  "cobertura": "25 secciones en el radio y 70 en el anillo, no selladas; el anillo conserva 55 de 70 secciones",
+  "fuentes": [
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11)",
+   "INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "Clase por K8 bis (la lectura más prudente): el IC90 cabe en ±0,05 (efecto nulo acotado), pero aparecen dos pruebas débiles nuevas (Roth y signo de las variantes). a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E1-R4 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,001659; clase NO CONCLUYENTE → ASOCIACIÓN. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Secciones a menos de 500 m de la Sagrada Família (25) frente al anillo de 500-1.000 m (70), tratamiento desde 2014, base 2013, efectos fijos de sección y de año, sin los adelantos de 2011-2012 como regresores (K8 bis: son el diagnóstico de pretendencias); Webb por barrio con 7 clusters (4 con tratadas), p = 0.7134, p tras Holm 1.0000; IC95 por inversión del contraste de Webb. Pretendencias (2011-2012): p = 0.740. Sin referencia en la literatura (δ = 0,05): TOST: el IC90 de Webb (-0.0121; 0.0254) queda dentro de ±0,05 (nulo acotado). Variante con adelantos (E1-R4-v3, estudio de eventos): -0.0001, IC90 de Webb (-0.0194; 0.0349), clase SUGESTIVO (efecto nulo acotado). Tope SUGESTIVO: un solo grupo tratado. Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. I8: la réplica ciega de E1-R4 se hizo y, con la lectura de la ficha de K8 bis, coincide con la principal (output/v18/replica/e1_r4); E1-R3 no tiene réplica ciega y su clase es provisional hasta I8.",
+  "clase_detalle": "Clase por K8 bis (la lectura más prudente): el IC90 cabe en ±0,05 (efecto nulo acotado), pero aparecen dos pruebas débiles nuevas (Roth y signo de las variantes)",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
   "id": "V19-K37-E10-A1",
   "indicador": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1) · reestimada con los municipios de V15/V16 (V19 K37)",
   "valor": 1.1664,
@@ -3557,7 +3694,7 @@
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 1,068; clase ASOCIACIÓN → ASOCIACIÓN. ln SERPAVI 2024 frente al % de viviendas de titulares con más de 10 inmuebles (2024), efectos de provincia, renta ADRH 2023 y población 2024. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1817 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0117 (error típico agrupado por provincia 0.0046; IC95 t[37] [0.0023; 0.0211]); p del WCR de Webb (B = 9999) = 0.014; error típico de Conley a 10 km 0.0027 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.3201 (p = 0.001). MDE 0.0157 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0408. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 1,068; clase ASOCIACIÓN → ASOCIACIÓN. Provisional hasta repetir la réplica independiente (I8) con esta muestra. ln SERPAVI 2024 frente al % de viviendas de titulares con más de 10 inmuebles (2024), efectos de provincia, renta ADRH 2023 y población 2024. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1817 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0117 (error típico agrupado por provincia 0.0046; IC95 t[37] [0.0023; 0.0211]); p del WCR de Webb (B = 9999) = 0.014; error típico de Conley a 10 km 0.0027 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.3201 (p = 0.001). MDE 0.0157 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0408. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3581,7 +3718,7 @@
   ],
   "capa": "C4",
   "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,1048; clase ASOCIACIÓN → ASOCIACIÓN. Δ ln SERPAVI 2019-2024 frente al % de titulares con más de 10 inmuebles (2024), mismos controles. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1607 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0017 (error típico agrupado por provincia 0.0021; IC95 t[37] [-0.0026; 0.0060]); p del WCR de Webb (B = 9999) = 0.470; error típico de Conley a 10 km 0.0014 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0167 (p = 0.147). MDE 0.0063 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,1048; clase ASOCIACIÓN → ASOCIACIÓN. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Δ ln SERPAVI 2019-2024 frente al % de titulares con más de 10 inmuebles (2024), mismos controles. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1607 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0017 (error típico agrupado por provincia 0.0021; IC95 t[37] [-0.0026; 0.0060]); p del WCR de Webb (B = 9999) = 0.470; error típico de Conley a 10 km 0.0014 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0167 (p = 0.147). MDE 0.0063 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3604,8 +3741,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,4304; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1-d con el % de personas jurídicas. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1607 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0048 (error típico agrupado por provincia 0.0014; IC95 t[37] [0.0018; 0.0077]); p del WCR de Webb (B = 9999) = 0.007; error típico de Conley a 10 km 0.0011 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0129 (p = 0.27). MDE 0.0056 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0765. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,4304; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1-d con el % de personas jurídicas. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1607 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0048 (error típico agrupado por provincia 0.0014; IC95 t[37] [0.0018; 0.0077]); p del WCR de Webb (B = 9999) = 0.007; error típico de Conley a 10 km 0.0011 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0129 (p = 0.27). MDE 0.0056 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0765. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3628,8 +3765,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v2 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,1069; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1-d sin Barcelona (municipio 08019). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1606 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0017 (error típico agrupado por provincia 0.0021; IC95 t[37] [-0.0026; 0.0061]); p del WCR de Webb (B = 9999) = 0.472; error típico de Conley a 10 km 0.0014 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0165 (p = 0.164). MDE 0.0064 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v2 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,1069; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1-d sin Barcelona (municipio 08019). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1606 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0017 (error típico agrupado por provincia 0.0021; IC95 t[37] [-0.0026; 0.0061]); p del WCR de Webb (B = 9999) = 0.472; error típico de Conley a 10 km 0.0014 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0165 (p = 0.164). MDE 0.0064 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3652,8 +3789,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v3 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,0031; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1-d sin controles. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1607 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0007 (error típico agrupado por provincia 0.0019; IC95 t[37] [-0.0031; 0.0045]); p del WCR de Webb (B = 9999) = 0.723; error típico de Conley a 10 km 0.0013 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0194 (p = 0.1). MDE 0.0053 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v3 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,0031; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1-d sin controles. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1607 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0007 (error típico agrupado por provincia 0.0019; IC95 t[37] [-0.0031; 0.0045]); p del WCR de Webb (B = 9999) = 0.723; error típico de Conley a 10 km 0.0013 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0194 (p = 0.1). MDE 0.0053 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3676,8 +3813,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v4 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,0196; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1-d con municipios de más de 10.000 habitantes. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 533 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0009 (error típico agrupado por provincia 0.0016; IC95 t[37] [-0.0023; 0.0041]); p del WCR de Webb (B = 9999) = 0.599; error típico de Conley a 10 km 0.0013 (3.1 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0397 (p = 0.058). MDE 0.0046 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-v4 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,0196; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1-d con municipios de más de 10.000 habitantes. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 533 municipios no sellados en 38 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0009 (error típico agrupado por provincia 0.0016; IC95 t[37] [-0.0023; 0.0041]); p del WCR de Webb (B = 9999) = 0.599; error típico de Conley a 10 km 0.0013 (3.1 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0397 (p = 0.058). MDE 0.0046 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3700,8 +3837,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-vF con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,1041; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1-d sin los municipios con distritos sellados (fuga declarada, adenda 1.5; holgura nº 1). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1488 municipios no sellados en 36 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0018 (error típico agrupado por provincia 0.0022; IC95 t[35] [-0.0027; 0.0063]); p del WCR de Webb (B = 9999) = 0.472; error típico de Conley a 10 km 0.0015 (4.5 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0137 (p = 0.244). MDE 0.0067 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: None. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-d-vF con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,1041; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1-d sin los municipios con distritos sellados (fuga declarada, adenda 1.5; holgura nº 1). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1488 municipios no sellados en 36 provincias, resultado Δ ln del alquiler por m² 2019-2024. MCO con efectos de provincia: coeficiente 0.0018 (error típico agrupado por provincia 0.0022; IC95 t[35] [-0.0027; 0.0063]); p del WCR de Webb (B = 9999) = 0.472; error típico de Conley a 10 km 0.0015 (4.5 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.0137 (p = 0.244). MDE 0.0067 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: None. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3724,8 +3861,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 2,708; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1 con el % de personas jurídicas. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1817 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0272 (error típico agrupado por provincia 0.0049; IC95 t[37] [0.0173; 0.0371]); p del WCR de Webb (B = 9999) = 0.000; error típico de Conley a 10 km 0.0024 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.3004 (p = 0.001). MDE 0.0204 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 2,708; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1 con el % de personas jurídicas. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1817 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0272 (error típico agrupado por provincia 0.0049; IC95 t[37] [0.0173; 0.0371]); p del WCR de Webb (B = 9999) = 0.000; error típico de Conley a 10 km 0.0024 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.3004 (p = 0.001). MDE 0.0204 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3748,8 +3885,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v2 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 1,072; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1 sin Barcelona (municipio 08019). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1816 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0117 (error típico agrupado por provincia 0.0046; IC95 t[37] [0.0023; 0.0211]); p del WCR de Webb (B = 9999) = 0.014; error típico de Conley a 10 km 0.0027 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.3207 (p = 0.001). MDE 0.0157 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0408. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v2 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 1,072; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1 sin Barcelona (municipio 08019). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1816 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0117 (error típico agrupado por provincia 0.0046; IC95 t[37] [0.0023; 0.0211]); p del WCR de Webb (B = 9999) = 0.014; error típico de Conley a 10 km 0.0027 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.3207 (p = 0.001). MDE 0.0157 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0408. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3772,8 +3909,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v3 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 2,393; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1 sin controles. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1817 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0212 (error típico agrupado por provincia 0.0042; IC95 t[37] [0.0126; 0.0297]); p del WCR de Webb (B = 9999) = 0.000; error típico de Conley a 10 km 0.0032 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.4296 (p = 0.001). MDE 0.0186 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v3 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 2,393; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1 sin controles. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1817 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0212 (error típico agrupado por provincia 0.0042; IC95 t[37] [0.0126; 0.0297]); p del WCR de Webb (B = 9999) = 0.000; error típico de Conley a 10 km 0.0032 (4.7 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.4296 (p = 0.001). MDE 0.0186 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 0.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3796,8 +3933,8 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v4 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,1351; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1 con municipios de más de 10.000 habitantes. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 534 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente -0.0014 (error típico agrupado por provincia 0.0071; IC95 t[37] [-0.0157; 0.0130]); p del WCR de Webb (B = 9999) = 0.858; error típico de Conley a 10 km 0.0047 (3.1 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.285 (p = 0.001). MDE 0.0205 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-v4 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,1351; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1 con municipios de más de 10.000 habitantes. Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 534 municipios no sellados en 38 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente -0.0014 (error típico agrupado por provincia 0.0071; IC95 t[37] [-0.0157; 0.0130]); p del WCR de Webb (B = 9999) = 0.858; error típico de Conley a 10 km 0.0047 (3.1 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.285 (p = 0.001). MDE 0.0205 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: 1.0. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
@@ -3820,9 +3957,267 @@
    "output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)"
   ],
   "capa": "C4",
-  "clasificacion_v18": "ASOCIACIÓN",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-vF con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 1,246; clase ASOCIACIÓN → ASOCIACIÓN. E10-A1 sin los municipios con distritos sellados (fuga declarada, adenda 1.5; holgura nº 1). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1698 municipios no sellados en 36 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0128 (error típico agrupado por provincia 0.0046; IC95 t[35] [0.0034; 0.0222]); p del WCR de Webb (B = 9999) = 0.006; error típico de Conley a 10 km 0.0027 (4.5 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.2997 (p = 0.001). MDE 0.0167 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: None. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E10-A1-vF con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 1,246; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. E10-A1 sin los municipios con distritos sellados (fuga declarada, adenda 1.5; holgura nº 1). Asociación transversal (el orden temporal está invertido y no hay variación exógena): no se interpreta como efecto. 1698 municipios no sellados en 36 provincias, resultado ln del alquiler por m² (SERPAVI vivienda colectiva) 2024. MCO con efectos de provincia: coeficiente 0.0128 (error típico agrupado por provincia 0.0046; IC95 t[35] [0.0034; 0.0222]); p del WCR de Webb (B = 9999) = 0.006; error típico de Conley a 10 km 0.0027 (4.5 vecinos medios; APTO si el alcance de la dependencia no supera el corte, V18 montecarlo/conley); Moran de los residuos (8 vecinos) I = 0.2997 (p = 0.001). MDE 0.0167 (sin referencia: diagnóstico, sin umbral). El % de grandes tenedores es una cota inferior (tramo contado dentro del municipio); fuga declarada: los totales municipales de las ciudades con distritos sellados están en entrenamiento. Webb en sección cruzada con efectos de provincia sin validar por Monte Carlo (etiqueta). Q BY de las variantes: None. V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica. [análisis V18; capa C4; pre-registro interno plan-replicacion-v18]",
   "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-A2",
+  "indicador": "Zonas tensionadas fuera de Cataluña (País Vasco, EMAL): recuento de municipios tratados con datos · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 11.0,
+  "min": null,
+  "max": null,
+  "unidad": "municipios",
+  "periodo": "2016T1-2025T4",
+  "cobertura": "11 municipios tratados con EMAL no sellados (mínimo 10) y trimestres posteriores por cohorte {'2025T1': np.int64(4), '2025T2': np.int64(3), '2025T3': np.int64(2), '2025T4': np.int64(1), '2026T1': np.int64(0), '2026T2': np.int64(0), '2026T3': np.int64(0)} (mínimo 3)",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "EMAL (Gobierno Vasco)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-A2 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 6; clase NO ESTIMABLE → NO ESTIMABLE. Provisional hasta repetir la réplica independiente (I8) con esta muestra. NO ESTIMABLE: no alcanza el mínimo de 10 municipios tratados no sellados con 3 trimestres posteriores por cohorte; Bizkaia y Gipuzkoa están sellados en su mayoría. Lo haría estimable: más trimestres de EMAL tras 2025 y los municipios sellados en la evaluación diferida.",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-A4",
+  "indicador": "MDE al 80 % de potencia del desbordamiento a municipios vecinos (log de la renta media) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.032542,
+  "min": null,
+  "max": null,
+  "unidad": "log (MDE80)",
+  "periodo": "2019T1-2022T1",
+  "cobertura": "102 tratados y 21 controles",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-A4 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,0444; clase NO ESTIMABLE → NO ESTIMABLE. Provisional hasta repetir la réplica independiente (I8) con esta muestra. NO ESTIMABLE por variación: MDE80 0.0325 mayor que el umbral 0.0270 (Jofre-Monseny et al. (2023), vecinos directos, p. 18: −0,027); no se estima y sale de la familia de Holm. Sin resultado que difundir (la ampliación A1 estaba marcada provisional). Lo haría estimable: más trimestres posteriores a 2024 o más municipios nunca tratados.",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-B6-A",
+  "indicador": "Salto en 2022T2 del coeficiente de Reg por trimestre sobre la extrapolación de la recta de 2021T1-2022T1 (log de la renta media; E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": -0.010378,
+  "min": -0.033841,
+  "max": 0.013085,
+  "unidad": "log",
+  "periodo": "2019T1-2022T2",
+  "cobertura": "59 regulados y 112 controles, panel equilibrado 2019T1-2022T2",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %)",
+   "docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "robustez a posteriori",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-B6-A con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,02166; clase robustez a posteriori → robustez a posteriori. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Pendiente del coeficiente en 2021T1-2022T1 +0.0095 por trimestre (p = 0.001); p del salto 0.384. Prueba declarada a posteriori (ronda 1, B6); no cambia la especificación principal. Lectura: asociación estimada.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-B6-B",
+  "indicador": "Coeficiente Reg × Post con densidad HUT 2019 y ln(población 2019) por efectos de trimestre (E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": -0.031088,
+  "min": -0.050099,
+  "max": -0.012076,
+  "unidad": "log",
+  "periodo": "2019T1-2022T1",
+  "cobertura": "59 regulados y 112 controles",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %)",
+   "docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "robustez a posteriori",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-B6-B con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,02416; clase robustez a posteriori → robustez a posteriori. Provisional hasta repetir la réplica independiente (I8) con esta muestra. IC95 CR1 por municipio; p de Webb 0.0026; con el paro registrado de 2019 por trimestre -0.0309. Principal -0.0412. Prueba declarada a posteriori (ronda 1, B6). Lectura: asociación estimada.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-B6-C",
+  "indicador": "Coeficiente Reg × Post con controles emparejados por el crecimiento de la renta 2017-2019 (E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": -0.050653,
+  "min": -0.074532,
+  "max": -0.026774,
+  "unidad": "log",
+  "periodo": "2019T1-2022T1",
+  "cobertura": "59 regulados y 43 controles emparejados con reposición",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %)",
+   "docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "robustez a posteriori",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-B6-C con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,05462; clase robustez a posteriori → robustez a posteriori. Provisional hasta repetir la réplica independiente (I8) con esta muestra. IC95 CR1 por municipio; p de Webb 0.0002. Placebo de 2017 con tendencia propia de los regulados 2014-2019: +0.0270 (p = 0.017). Prueba declarada a posteriori (ronda 1, B6). Lectura: asociación estimada.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-B6-D",
+  "indicador": "Estimación SDID de Reg × Post con controles ponderados, todos los no regulados con serie completa (E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": -0.050189,
+  "min": -0.066581,
+  "max": -0.033796,
+  "unidad": "log",
+  "periodo": "2019T1-2022T1",
+  "cobertura": "59 regulados y 181 controles",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %)",
+   "docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "robustez a posteriori",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-B6-D con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,044; clase robustez a posteriori → robustez a posteriori. Provisional hasta repetir la réplica independiente (I8) con esta muestra. IC95 por inversión del contraste de placebos de Conley-Taber (p = 0.001); razón de variabilidad previa tratados/controles 0.47 (conservadora (tratados menos variables que los controles)). Con los controles de JMS τ = -0.0438 (p = 0.001). Prueba declarada a posteriori (ronda 1, B6). Lectura: asociación estimada.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-B6-R1CV1",
+  "indicador": "Coeficiente Reg × Post sobre el log de contratos nuevos por 1.000 hogares inquilinos del Censo 2021 (E2-R1c-v1) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": -0.018044,
+  "min": -0.070852,
+  "max": 0.034764,
+  "unidad": "log",
+  "periodo": "2019T1-2022T1",
+  "cobertura": "59 regulados y 44 controles de 10.000 habitantes o más (Censo 2021, muestra del 10 %)",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %)",
+   "docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "robustez a posteriori",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-B6-R1CV1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,0314; clase robustez a posteriori → robustez a posteriori. Provisional hasta repetir la réplica independiente (I8) con esta muestra. IC95 CR1 por municipio; p de Webb 0.4807; MDE80 0.0630. Criterio de AD-E2 (caída de al menos un 5 % con p < 0,05): no se cumple. Prueba declarada a posteriori (ronda 1, B6); el denominador es fijo y lo absorbe el efecto fijo de municipio. Lectura: asociación estimada.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-R1",
+  "indicador": "Coeficiente Reg × Post sobre el log de la renta media de contratos nuevos de alquiler (Ley 11/2020, Cataluña, Incasòl) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": -0.041194,
+  "min": -0.052577,
+  "max": -0.02981,
+  "unidad": "log (diferencia entre regulados y controles, posterior frente a previo)",
+  "periodo": "2019T1-2022T1",
+  "cobertura": "59 municipios regulados por la Ley 11/2020 y 112 controles de Cataluña, panel trimestral equilibrado 2019T1-2022T1 sin Barcelona ciudad; sin los municipios sellados en v6, V15 y V16",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "SUGESTIVO",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-R1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,03843; clase SUGESTIVO → SUGESTIVO. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Coeficiente de Reg × Post con efectos fijos de municipio y de trimestre; inferencia de Webb por municipio (9.999 réplicas, p con valor crítico corregido por el tamaño de Monte Carlo 0,071), p tras Holm 0.00057. Razón con la referencia de Jofre-Monseny et al. (2023, −0,045): 0.92 (etiqueta coherente, razón en [1/3; 3]). Pretendencias p = 0.237; reversión en 2022T2-2023T4: -0.0063. Tope SUGESTIVO por corrección de un fallo conocido de V9-D1b. Lectura: asociación estimada. I8: la réplica ciega de E2-R1 coincide (output/v18/replica/e2_r1); E2-R1c no tiene réplica ciega y su clase es provisional hasta I8. Frase de limitación (K9, obligatoria al difundir la cifra): «Entre 2020T4 y 2022T1, la renta media de los contratos nuevos registrados en el Incasòl en los 49 municipios sujetos a la Ley 11/2020 (sin Barcelona ciudad) se situó, respecto a 2019, un 3,8 % por debajo (log −0,038; IC95 −0,051 a −0,026) de la de municipios catalanes no regulados con mercado tensionado. La diferencia no es estable: es máxima en 2021T1 (−0,058), se reduce de forma gradual hasta no distinguirse de cero en 2022T1, antes de la STC 37/2022, sin cambio posterior, y baja a −0,023 (IC95 −0,045 a −0,001) cuando se permiten trayectorias trimestrales distintas según el tamaño del municipio. Con estos datos no se separa la parte asociada a la norma de un choque transitorio de la COVID-19 en los municipios grandes ni de un cambio en la composición de los contratos registrados, y la sensibilidad a tendencias diferenciales (Honest DiD con M̄ ≥ 0,5) no es evaluable con la potencia disponible. La magnitud coincide con la de Jofre-Monseny et al. (2023), que usan el mismo registro y el mismo episodio. Clase V18: SUGESTIVO; capa del proyecto C4.»",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-R1-REV",
+  "indicador": "Coeficiente de la reversión en 2022T2-2023T4 (tras la STC 37/2022) sobre el log de la renta media, municipios regulados frente a controles · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": -0.006335,
+  "min": -0.019888,
+  "max": 0.007217,
+  "unidad": "log (nivel posterior a la norma frente a previo)",
+  "periodo": "2019T1-2023T4",
+  "cobertura": "59 regulados y 108 controles, panel 2019T1-2023T4",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "diagnóstico o variante (sin clase propia)",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-R1-REV con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = -0,001566; clase diagnóstico o variante (sin clase propia) → diagnóstico o variante (sin clase propia). Provisional hasta repetir la réplica independiente (I8) con esta muestra. Prueba de reversión de la adenda (AD-E2-R1); p = 0.361; no persiste una diferencia de la mitad del coeficiente de la vigencia, por lo que no se aplica el tope. IC95 con EE agrupado por municipio. I8: la réplica ciega de E2-R1 coincide (output/v18/replica/e2_r1); E2-R1c no tiene réplica ciega y su clase es provisional hasta I8.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E2-R1c",
+  "indicador": "Coeficiente Reg × Post sobre el log de contratos nuevos por 1.000 habitantes (Ley 11/2020, Cataluña, Incasòl) · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.017308,
+  "min": -0.021738,
+  "max": 0.054524,
+  "unidad": "log (diferencia entre regulados y controles, posterior frente a previo)",
+  "periodo": "2019T1-2022T1",
+  "cobertura": "59 regulados y 182 controles, panel trimestral equilibrado",
+  "fuentes": [
+   "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14)",
+   "BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3)",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E2-R1c con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,01732; clase ASOCIACIÓN → ASOCIACIÓN. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Coeficiente de Reg × Post sobre log(contratos/población × 1.000); p con Webb 0.366; p tras Holm 1.000; TOST con δ = 0,05: intervalo al 90 % (-0.0161; 0.0507) no dentro de ±0,05. Sin significación y con el placebo de fecha significativo (p = 0.0008) y una diferencia que persiste tras la STC: no supera I1-I5 y no existe la clase SUGESTIVO sin significación (K7): ASOCIACIÓN. No se descarta el desvío a la temporada o a no depositar la fianza (variante con hogares inquilinos del Censo 2021 en la sección de robustez B6, a posteriori). I8: la réplica ciega de E2-R1 coincide (output/v18/replica/e2_r1); E2-R1c no tiene réplica ciega y su clase es provisional hasta I8.",
+  "tipo_rango": "rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E6-A1",
+  "indicador": "Secciones tratadas de E6-A1 (edificios de 50 viviendas o más terminados en 2015-2018; anillo de 250 m), provincia de València · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 6.0,
+  "min": null,
+  "max": null,
+  "unidad": "secciones (mínimo 30)",
+  "periodo": "2015-2018",
+  "cobertura": "6 secciones tratadas y 76 de control en las pilas de E6-A1 (50 viviendas, anillo de 250 m), provincia de València no sellada",
+  "fuentes": [
+   "Catastro (DGC), INSPIRE Buildings de la provincia de València (descarga de 2026-08-21, reutilización con reconocimiento)",
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E6-A1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0; clase NO ESTIMABLE → NO ESTIMABLE. Provisional hasta repetir la réplica independiente (I8) con esta muestra. NO ESTIMABLE por datos: 6 secciones tratadas (mínimo 30). Lo haría estimable: la descarga masiva del Catastro (tareas_autor, punto 1).",
+  "tipo_rango": "sin rango",
+  "fecha_dato": "2026-12-06",
+  "ficha": "output/v19/reestimacion_k37/comparacion.csv"
+ },
+ {
+  "id": "V19-K37-E6-R1",
+  "indicador": "Coeficiente medio (k = 0..3) de un edificio de 20 viviendas o más terminado en 2015-2018 sobre el log del alquiler mediano SERPAVI de las secciones contiguas, provincia de València · reestimada con los municipios de V15/V16 (V19 K37)",
+  "valor": 0.009727,
+  "min": -0.038165,
+  "max": 0.057619,
+  "unidad": "log",
+  "periodo": "2011-2024",
+  "cobertura": "66 secciones tratadas y 144 de control de la provincia de València no selladas (de 1830 de 1830 tras el sellado), 73 clusters (secciones de edificio), 2011-2024",
+  "fuentes": [
+   "Catastro (DGC), INSPIRE Buildings de la provincia de València (descarga de 2026-08-21, reutilización con reconocimiento)",
+   "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E6-R1 con los bloques sellados de V15 y V16 abiertos. Referencia (V18) = 0,0623 (otro indicador: estimabilidad, no coeficiente); clase NO ESTIMABLE → ASOCIACIÓN. Provisional hasta repetir la réplica independiente (I8) con esta muestra. Diferencias en diferencias apiladas por cohorte (2015-2018), secciones contiguas sin la propia, controles con edificio terminado en T+6 o después; efectos de unidad, año y municipio × año por pila y adelantos k = −4..−1; media de k = 0..3 (k = 0 es T+1). CR1 con t(72) por sección del edificio: p 0.6868 (Webb 9.999: 0.6786); p corregido por el tamaño del Monte Carlo (0.059) y tras Holm (familia E6 con un contraste estimado): 0.6868. Estimabilidad: 66 tratadas y 144 de control, MDE80 0.0408 frente a 0,062. Pretendencias (k = −4..−1): p = 0.218; placebo de fecha (T falso 3 años antes): p = 0.746. Referencia de Asquith et al. («cerca frente a cerca», −0,062, año DISCREPANTE): razón -0.16, etiqueta no coherente (no interviene en la clase). Lectura: asociación estimada; la clase describe el diseño, no el coeficiente. E6-R1 no tiene réplica ciega: su clase es provisional hasta I8.",
+  "tipo_rango": "sin rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"
  },
@@ -3842,7 +4237,7 @@
   ],
   "capa": "C4",
   "clasificacion_v18": "NO ESTIMABLE",
-  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E8-A2 con los bloques sellados de V15 y V16 abiertos. Referencia (K31) = 0,1945; clase NO ESTIMABLE → NO ESTIMABLE. NO ESTIMABLE por variación: MDE80 0.1525 por punto mayor que el umbral 0.0600 (Fritzsche y Vandrei: −6 % por pp en el volumen); no se estima. Lo haría estimable: más comunidades con cambios de tipo, más años de calendario o compraventas con menor ruido (Notariado o AEAT por tramo, tareas_autor punto 7).",
+  "nota": "a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que V18-E8-A2 con los bloques sellados de V15 y V16 abiertos. Referencia (K31) = 0,1945; clase NO ESTIMABLE → NO ESTIMABLE. Provisional hasta repetir la réplica independiente (I8) con esta muestra. NO ESTIMABLE por variación: MDE80 0.1525 por punto mayor que el umbral 0.0600 (Fritzsche y Vandrei: −6 % por pp en el volumen); no se estima. Lo haría estimable: más comunidades con cambios de tipo, más años de calendario o compraventas con menor ruido (Notariado o AEAT por tramo, tareas_autor punto 7).",
   "tipo_rango": "sin rango",
   "fecha_dato": "2026-12-06",
   "ficha": "output/v19/reestimacion_k37/comparacion.csv"

@@ -841,11 +841,21 @@ for fac, dis, k, pv, cl, nota, li in DIS:
     pt = "—" if pv is None else ("&lt; 0,001" if pv < 0.001 else n(pv, 3))
     filas_e.append(f'<tr><td><b>{e(fac)}</b></td><td class="fc">{g_}</td><td>{e(LEE[fac])}</td><td>{pt}</td>'
                    f'<td><span class="cs {CLASE[cl]}">{e(cl.capitalize())}</span></td><td>{e(li)}</td></tr>')
+# Reestimación con todos los municipios (revisión de diciembre de 2026, exploratoria): la tabla sigue con las estimaciones pre-registradas.
+_K37 = pd.read_csv(RAIZ / "output" / "v19" / "reestimacion_k37" / "comparacion.csv")
+_K37C = _K37[(_K37.pasada == "municipios V15/V16 abiertos") & _K37.cambia_clase.astype(bool)]
+assert set(_K37C.id) <= {"V18-E1-R1", "V18-E1-R4", "V18-E6-R1"}, f"K37: cambia de clase algo no previsto en el texto: {sorted(set(_K37C.id))}"
+assert CK.loc["V19-K37-E2-R1", "clasificacion_v18"] == "SUGESTIVO" and CK.loc["V19-K37-E10-A1", "clasificacion_v18"] == "ASOCIACIÓN"
+assert {CK.loc[k, "clasificacion_v18"] for k in ("V19-K37-E6-R1", "V19-K37-E1-R1")} == {"ASOCIACIÓN"}, "K37: revisar la nota (clase de E1-R1 o E6-R1)"
+K37_NOTA = (f'<p class="note"><b>Con todos los municipios</b> (reestimación exploratoria de diciembre de 2026, con los bloques reservados para validación abiertos): '
+            f'topes, {n(c("V19-K37-E2-R1"), 3)} ({n(c("V19-K37-E2-R1", "min"), 3)} a {n(c("V19-K37-E2-R1", "max"), 3)}), sigue sugestivo; '
+            f'grandes tenedores, {n(c("V19-K37-E10-A1"), 2)} ({n(c("V19-K37-E10-A1", "min"), 2)} a {n(c("V19-K37-E10-A1", "max"), 2)}), el intervalo ya no cruza el cero, pero sigue siendo una asociación transversal y en la variación 2019-2024 no hay relación; '
+            "la obra nueva en València y las viviendas turísticas con tendencias por barrio pasan a poder estimarse y no muestran relación detectable (asociación). Ninguna pasa a identificar un efecto.</p>")
 CUENTA = {k: sum(1 for x in DIS if x[4] == k) for k in CLASE}
 NOEST = [x for x in DIS if not x[2]]
 LLANO = {"Ayudas a la demanda": "No hay datos públicos de quién recibe las ayudas.",
          "Oferta (elasticidad)": "El instrumento apenas se mueve con la oferta: cualquier cifra sería ruido.",
-         "Oferta nueva cercana": "Muy pocas zonas con obra nueva: solo se detectaría un efecto enorme.",
+         "Oferta nueva cercana": "Con la muestra pre-registrada, muy pocas zonas con obra nueva; con todos los municipios ya se puede estimar (ver nota).",
          "Compradores no residentes": "Muy pocos orígenes distintos para separar su efecto.",
          "Recargo a las vacías": "No hay registro público de dónde se aplica el recargo.",
          "Vivienda protegida": f"Instrumento sin fuerza; solo una asociación de +{n(c('V19-K31-E12-A2'))} % en el valor tasado."}
@@ -856,9 +866,9 @@ noest = (f'<div class="ne"><h4>Lo que no se puede medir con datos públicos ({le
 pagina("", "Anexo técnico · Lo que mide la econometría",
        f"De {len(DIS)} diseños planificados, {len(DIS) - len(NOEST)} se pudieron estimar; solo los topes al alquiler de Cataluña dan una señal, sugestiva, y en {len(NOEST)} faltan datos públicos",
        '<table class="fr"><thead><tr><th>Factor</th><th>Estimación e intervalo (cero en el centro)</th><th>Qué dice</th><th>p ajustado</th><th>Clase</th><th>Literatura</th></tr></thead><tbody>'
-       + "".join(filas_e) + "</tbody></table>" + noest,
-       F(["repo", "docfinal", "glo2020", "mgm2023", "go2013", "mense"], "V18-E*, V18-F1-R1, V18-B5-E*, V19-K31-E12-A2",
-         "Clases fijadas antes de estimar: IDENTIFICADO (diseño creíble que supera todas las pruebas), SUGESTIVO (alguna prueba débil no decisiva), ASOCIACIÓN (sin identificación), NO CONCLUYENTE (nulo que supera las pruebas), "
+       + "".join(filas_e) + "</tbody></table>" + K37_NOTA + noest,
+       F(["repo", "docfinal", "glo2020", "mgm2023", "go2013", "mense"], "V18-E*, V18-F1-R1, V18-B5-E*, V19-K31-E12-A2, V19-K37-E2-R1, V19-K37-E10-A1, V19-K37-E10-A1-d, V19-K37-E6-R1, V19-K37-E1-R1",
+         "Clases fijadas antes de estimar: IDENTIFICADO (diseño creíble que supera todas las pruebas), SUGESTIVO (alguna prueba débil no decisiva o un tope del diseño), ASOCIACIÓN (sin identificación o con un fallo decisivo), NO CONCLUYENTE (el diseño supera las pruebas, pero no permite descartar un efecto del tamaño de referencia), "
          "NO ESTIMABLE (faltan datos, fuerza o potencia, decidido antes de ver el resultado). p ajustado por Holm dentro de cada familia (BY en grandes tenedores); el BVAR y la renta se informan con bandas. "
          "Cada fila usa su propia escala: el gráfico solo enseña si el intervalo cruza el cero."), "econometria")
 

@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2424,
+ "n": 2455,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -54572,6 +54572,819 @@
    "tipo": "cifra",
    "fecha_dato": "2026-12-05",
    "cifra_texto": "0,079 log por punto",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E1-A1",
+   "enunciado": "MDE al 80 % de potencia (Anderson-Rubin) de la ampliación E1-A1: % de viviendas turísticas (INE-VUT) instrumentado con proximidad a atractivos × noches de la NUTS3, València, Sevilla, Málaga y Alicante · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.041343,
+   "rango": null,
+   "unidad": "log por punto porcentual de viviendas turísticas",
+   "periodo": "2021-2024",
+   "ambito": "1703 secciones, 49 distritos censales, 2021-2024",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11); INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18); OpenStreetMap (ODbL); Eurostat tour_ce_oan3",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,041 log por punto porcentual de v…",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E1-P-H3",
+   "enunciado": "Coeficiente del % de viviendas turísticas (INE-VUT, por desviación típica intra-sección) sobre el log del alquiler mediano SERPAVI por sección: especificación de H3 de V15 en la muestra V18 · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 5.1e-05,
+   "rango": [
+    -0.000661,
+    0.000762
+   ],
+   "unidad": "log por DT intra-sección",
+   "periodo": "2021-2024",
+   "ambito": "14530 secciones de España no selladas, 1595 municipios, 2021-2024",
+   "mercado": "alquiler (parque)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11); INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "5,1e-05 log por DT intra-sección (-0,000661 a 0,000762)",
+   "min_max": [
+    -0.000661,
+    0.000762,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E1-R1",
+   "enunciado": "Coeficiente de la densidad de viviendas turísticas (licencias HUT por 100 viviendas, por pp) sobre el log del alquiler mediano SERPAVI por sección, Barcelona, con tendencias por barrio · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.000624,
+   "rango": null,
+   "unidad": "log por pp de densidad HUT (por 100 viviendas)",
+   "periodo": "2018-2024",
+   "ambito": "1061 secciones no selladas de Barcelona en 72 barrios, 7422 observaciones",
+   "mercado": "alquiler (parque)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11); INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,000624 log por pp de densidad HUT",
+   "min_max": [
+    -0.00023,
+    0.001478,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E1-R2",
+   "enunciado": "F efectivo de la primera etapa de la proximidad a atractivos × Google Trends sobre la densidad de viviendas turísticas (Barcelona, 2018-2024, con distancia al centro × año) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.018484,
+   "rango": null,
+   "unidad": "F efectivo (MOP)",
+   "periodo": "2018-2024",
+   "ambito": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11); INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18); OpenStreetMap (ODbL); Google Trends (término «airbnb», ES-CT)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,018 F efectivo",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E1-R3",
+   "enunciado": "Coeficiente de la densidad de viviendas turísticas (HUT de 2018T2, por pp) × posterior (2014-2019) sobre el log del alquiler mediano SERPAVI por sección, Barcelona · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.006136,
+   "rango": [
+    0.004005,
+    0.008267
+   ],
+   "unidad": "log por pp de densidad HUT (por 100 viviendas)",
+   "periodo": "2011-2019",
+   "ambito": "769 de las 1.068 secciones de Barcelona (sin Gràcia, Sant Andreu y Nou Barris, sellados en V15 y V16), en 48 barrios; 1068 con SERPAVI; viviendas del Censo 2021 como denominador",
+   "mercado": "alquiler (parque)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11); INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,00614 log por pp de densidad HUT (0,004 a 0,00827)",
+   "min_max": [
+    0.004005,
+    0.008267,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E1-R4",
+   "enunciado": "Coeficiente de estar a menos de 500 m de la Sagrada Família × posterior (2014-2019) sobre el log del alquiler mediano SERPAVI por sección, frente al anillo de 500-1.000 m · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.00152,
+   "rango": [
+    -0.025079,
+    0.047013
+   ],
+   "unidad": "log (diferencia entre radio y anillo, posterior frente a 2013)",
+   "periodo": "2011-2019",
+   "ambito": "25 secciones en el radio y 70 en el anillo, no selladas; el anillo conserva 55 de 70 secciones",
+   "mercado": "alquiler (parque)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; Ajuntament de Barcelona, registro de viviendas de uso turístico (cortes trimestrales con coordenadas, data/manual/v11); INE, viviendas turísticas (INE-VUT) por sección; Censo 2021 (viviendas por sección); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,00152 log (-0,025 a 0,047)",
+   "min_max": [
+    -0.025079,
+    0.047013,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 1.1664,
+   "rango": [
+    0.225,
+    2.1077
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1817 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "1,17 % de variación del alquiler p… (0,225 a 2,11)",
+   "min_max": [
+    0.225,
+    2.1077,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-d",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-d) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.1715,
+   "rango": [
+    -0.261,
+    0.6041
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1607 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,172 % de variación del alquiler p… (-0,261 a 0,604)",
+   "min_max": [
+    -0.261,
+    0.6041,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-d-v1",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-d-v1) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.4753,
+   "rango": [
+    0.1847,
+    0.7659
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1607 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,475 % de variación del alquiler p… (0,185 a 0,766)",
+   "min_max": [
+    0.1847,
+    0.7659,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-d-v2",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-d-v2) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.173,
+   "rango": [
+    -0.2601,
+    0.6061
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1606 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,173 % de variación del alquiler p… (-0,26 a 0,606)",
+   "min_max": [
+    -0.2601,
+    0.6061,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-d-v3",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-d-v3) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.0733,
+   "rango": [
+    -0.3074,
+    0.4541
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1607 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,073 % de variación del alquiler p… (-0,307 a 0,454)",
+   "min_max": [
+    -0.3074,
+    0.4541,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-d-v4",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-d-v4) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.0871,
+   "rango": [
+    -0.2341,
+    0.4083
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "533 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,087 % de variación del alquiler p… (-0,234 a 0,408)",
+   "min_max": [
+    -0.2341,
+    0.4083,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-d-vF",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-d-vF) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.1784,
+   "rango": [
+    -0.2729,
+    0.6298
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1488 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,178 % de variación del alquiler p… (-0,273 a 0,63)",
+   "min_max": [
+    -0.2729,
+    0.6298,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-v1",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-v1) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 2.7192,
+   "rango": [
+    1.7258,
+    3.7126
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1817 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "2,72 % de variación del alquiler p… (1,73 a 3,71)",
+   "min_max": [
+    1.7258,
+    3.7126,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-v2",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-v2) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 1.1679,
+   "rango": [
+    0.2278,
+    2.1081
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1816 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "1,17 % de variación del alquiler p… (0,228 a 2,11)",
+   "min_max": [
+    0.2278,
+    2.1081,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-v3",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-v3) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 2.1174,
+   "rango": [
+    1.2626,
+    2.9722
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1817 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "2,12 % de variación del alquiler p… (1,26 a 2,97)",
+   "min_max": [
+    1.2626,
+    2.9722,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-v4",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-v4) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.1353,
+   "rango": [
+    -1.5739,
+    1.3034
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "534 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,135 % de variación del alquiler p… (-1,57 a 1,3)",
+   "min_max": [
+    -1.5739,
+    1.3034,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E10-A1-vF",
+   "enunciado": "Alquiler municipal por m² y % de viviendas de grandes tenedores: asociación transversal (E10-A1-vF) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 1.2783,
+   "rango": [
+    0.3402,
+    2.2165
+   ],
+   "unidad": "% de variación del alquiler por m² (log × 100) por punto porcentual de viviendas de grandes tenedores en el municipio",
+   "periodo": "2019-2024",
+   "ambito": "1698 municipios",
+   "mercado": "alquiler",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "base:serpavi_alquiler_m2_mediana municipal, vivienda colectiva (MIVAU/SERPAVI) 2019 y 2024; base:v12_titularidad_pct_mas10 y base:v12_titularidad_pct_pj municipales 2024 (Catastro; tramo contado dentro del municipio: cota inferior); base:adrh_renta_neta_persona por sección 2023 (promedio municipal); base:pob_censo_anual municipal 2024 (total); data/base/geo/municipios.parquet (centroides); output/v17/auditoria/oferta_titularidad_hechos.json (V17-AUD-OT-CAT-GT-PARQUE-2026)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "1,28 % de variación del alquiler p… (0,34 a 2,22)",
+   "min_max": [
+    0.3402,
+    2.2165,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-A2",
+   "enunciado": "Zonas tensionadas fuera de Cataluña (País Vasco, EMAL): recuento de municipios tratados con datos · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 11.0,
+   "rango": null,
+   "unidad": "municipios",
+   "periodo": "2016T1-2025T4",
+   "ambito": "11 municipios tratados con EMAL no sellados (mínimo 10) y trimestres posteriores por cohorte {'2025T1': np.int64(4), '2025T2': np.int64(3), '2025T3': np.int64(2), '2025T4': np.int64(1), '2026T1': np.int64(0), '2026T2': np.int64(0), '2026T3': np.int64(0)} (mínimo 3)",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18); EMAL (Gobierno Vasco)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "11 municipios",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-A4",
+   "enunciado": "MDE al 80 % de potencia del desbordamiento a municipios vecinos (log de la renta media) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.032542,
+   "rango": null,
+   "unidad": "log (MDE80)",
+   "periodo": "2019T1-2022T1",
+   "ambito": "102 tratados y 21 controles",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,033 log",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-B6-A",
+   "enunciado": "Salto en 2022T2 del coeficiente de Reg por trimestre sobre la extrapolación de la recta de 2021T1-2022T1 (log de la renta media; E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.010378,
+   "rango": [
+    -0.033841,
+    0.013085
+   ],
+   "unidad": "log",
+   "periodo": "2019T1-2022T2",
+   "ambito": "59 regulados y 112 controles, panel equilibrado 2019T1-2022T2",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %); docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,01 log (-0,034 a 0,013)",
+   "min_max": [
+    -0.033841,
+    0.013085,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-B6-B",
+   "enunciado": "Coeficiente Reg × Post con densidad HUT 2019 y ln(población 2019) por efectos de trimestre (E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.031088,
+   "rango": [
+    -0.050099,
+    -0.012076
+   ],
+   "unidad": "log",
+   "periodo": "2019T1-2022T1",
+   "ambito": "59 regulados y 112 controles",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %); docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,031 log (-0,05 a -0,012)",
+   "min_max": [
+    -0.050099,
+    -0.012076,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-B6-C",
+   "enunciado": "Coeficiente Reg × Post con controles emparejados por el crecimiento de la renta 2017-2019 (E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.050653,
+   "rango": [
+    -0.074532,
+    -0.026774
+   ],
+   "unidad": "log",
+   "periodo": "2019T1-2022T1",
+   "ambito": "59 regulados y 43 controles emparejados con reposición",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %); docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,051 log (-0,075 a -0,027)",
+   "min_max": [
+    -0.074532,
+    -0.026774,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-B6-D",
+   "enunciado": "Estimación SDID de Reg × Post con controles ponderados, todos los no regulados con serie completa (E2-R1, robustez a posteriori) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.050189,
+   "rango": [
+    -0.066581,
+    -0.033796
+   ],
+   "unidad": "log",
+   "periodo": "2019T1-2022T1",
+   "ambito": "59 regulados y 181 controles",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %); docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,05 log (-0,067 a -0,034)",
+   "min_max": [
+    -0.066581,
+    -0.033796,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-B6-R1CV1",
+   "enunciado": "Coeficiente Reg × Post sobre el log de contratos nuevos por 1.000 hogares inquilinos del Censo 2021 (E2-R1c-v1) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.018044,
+   "rango": [
+    -0.070852,
+    0.034764
+   ],
+   "unidad": "log",
+   "periodo": "2019T1-2022T1",
+   "ambito": "59 regulados y 44 controles de 10.000 habitantes o más (Censo 2021, muestra del 10 %)",
+   "mercado": "alquiler (contratos nuevos)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); INE, Padrón municipal; IDESCAT (viviendas de uso turístico); INE, Censo 2021 (muestra del 10 %); docs/v18/revision_estimaciones/ronda1_e2_e8.md (ronda 1 del abogado del diablo)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,018 log (-0,071 a 0,035)",
+   "min_max": [
+    -0.070852,
+    0.034764,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-R1",
+   "enunciado": "Coeficiente Reg × Post sobre el log de la renta media de contratos nuevos de alquiler (Ley 11/2020, Cataluña, Incasòl) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.041194,
+   "rango": [
+    -0.052577,
+    -0.02981
+   ],
+   "unidad": "log (diferencia entre regulados y controles, posterior frente a previo)",
+   "periodo": "2019T1-2022T1",
+   "ambito": "59 municipios regulados por la Ley 11/2020 y 112 controles de Cataluña, panel trimestral equilibrado 2019T1-2022T1 sin Barcelona ciudad; sin los municipios sellados en v6, V15 y V16",
+   "mercado": "alquiler (contratos nuevos)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,041 log (-0,053 a -0,03)",
+   "min_max": [
+    -0.052577,
+    -0.02981,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-R1-REV",
+   "enunciado": "Coeficiente de la reversión en 2022T2-2023T4 (tras la STC 37/2022) sobre el log de la renta media, municipios regulados frente a controles · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": -0.006335,
+   "rango": [
+    -0.019888,
+    0.007217
+   ],
+   "unidad": "log (nivel posterior a la norma frente a previo)",
+   "periodo": "2019T1-2023T4",
+   "ambito": "59 regulados y 108 controles, panel 2019T1-2023T4",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "-0,00634 log (-0,02 a 0,00722)",
+   "min_max": [
+    -0.019888,
+    0.007217,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E2-R1c",
+   "enunciado": "Coeficiente Reg × Post sobre el log de contratos nuevos por 1.000 habitantes (Ley 11/2020, Cataluña, Incasòl) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.017308,
+   "rango": [
+    -0.021738,
+    0.054524
+   ],
+   "unidad": "log (diferencia entre regulados y controles, posterior frente a previo)",
+   "periodo": "2019T1-2022T1",
+   "ambito": "59 regulados y 182 controles, panel trimestral equilibrado",
+   "mercado": "alquiler (contratos nuevos)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Incasòl, fianzas (Socrata qww9-bvhh, descarga 2026-10-14); BOE-A-2020-11363 (Ley 11/2020 de Cataluña) y cataluna_contencion_rentas_v3.csv (v3); docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,017 log (-0,022 a 0,055)",
+   "min_max": [
+    -0.021738,
+    0.054524,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-K37-E6-A1",
+   "enunciado": "Secciones tratadas de E6-A1 (edificios de 50 viviendas o más terminados en 2015-2018; anillo de 250 m), provincia de València · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 6.0,
+   "rango": null,
+   "unidad": "secciones (mínimo 30)",
+   "periodo": "2015-2018",
+   "ambito": "6 secciones tratadas y 76 de control en las pilas de E6-A1 (50 viviendas, anillo de 250 m), provincia de València no sellada",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Catastro (DGC), INSPIRE Buildings de la provincia de València (descarga de 2026-08-21, reutilización con reconocimiento); SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "6 secciones",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E6-R1",
+   "enunciado": "Coeficiente medio (k = 0..3) de un edificio de 20 viviendas o más terminado en 2015-2018 sobre el log del alquiler mediano SERPAVI de las secciones contiguas, provincia de València · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.009727,
+   "rango": null,
+   "unidad": "log",
+   "periodo": "2011-2024",
+   "ambito": "66 secciones tratadas y 144 de control de la provincia de València no selladas (de 1830 de 1830 tras el sellado), 73 clusters (secciones de edificio), 2011-2024",
+   "mercado": "alquiler (parque)",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "Catastro (DGC), INSPIRE Buildings de la provincia de València (descarga de 2026-08-21, reutilización con reconocimiento); SERPAVI (MIVAU), alquiler mediano por sección, 2011-2024; docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,00973 log",
+   "min_max": [
+    -0.038165,
+    0.057619,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-K37-E8-A2",
+   "enunciado": "MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas municipales (por punto) · reestimada con los municipios de V15/V16 (V19 K37)",
+   "cifra": 0.152471,
+   "rango": null,
+   "unidad": "log por punto (MDE80)",
+   "periodo": "2007-2026",
+   "ambito": "202 municipios grandes, 77 trimestres, 8 comunidades",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "intervenciones.csv de V16 (tipos generales del ITP, memorias del Ministerio de Hacienda: fuente secundaria, fechas sin contraste con el BOE); MIVAU, valor tasado de vivienda libre por provincia; docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-12-06",
+   "cifra_texto": "0,152 log por punto",
    "min_max": [
     null,
     null,

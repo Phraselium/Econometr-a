@@ -74,16 +74,38 @@ def k37_hechos(v18: dict) -> list[dict]:
     for r in cmp_.itertuples():
         h = dict(next(x for x in lista(SAL37 / r.modulo / "hechos.json") if x["id"] == r.id))
         base = v18.get(r.id, {})
+        clase = r.clase_k37                                # clase propia (K12), ya consolidada en comparacion.csv
+        detalle = ""
+        if r.id in CLASE_DECIDIDA_K37:
+            clase, detalle = CLASE_DECIDIDA_K37[r.id]
         h["id"] = PREF37 + r.id.removeprefix("V18-")
         h["indicador"] = h["indicador"] + " · reestimada con los municipios de V15/V16 (V19 K37)"
         h["capa"] = "C4"
+        h["clasificacion_v18"] = clase
+        if detalle:
+            h["clase_detalle"] = detalle
         h["tipo_rango"] = base.get("tipo_rango", h.get("tipo_rango", "sin rango"))
         h["fecha_dato"] = "2026-12-06"
         h["ficha"] = "output/v19/reestimacion_k37/comparacion.csv"
-        h["nota"] = (f"a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que {r.id} con los bloques sellados de V15 y V16 "
-                     f"abiertos. Referencia ({r.referencia}) = {fmt(r.valor_ref)}; clase {r.clase_ref} → {r.clase_k37}. " + str(h.get("nota", "")))
+        ref = f"Referencia ({r.referencia}) = {fmt(r.valor_ref)}" + (" (otro indicador: estimabilidad, no coeficiente)" if r.clase_ref == "NO ESTIMABLE" and r.clase_k37 != "NO ESTIMABLE" else "")
+        edic = (f" Con la regla anterior y la edición nueva de Incasòl (reproducción) = {fmt(r.valor_repro)}: efecto de la edición {fmt(r.efecto_edicion)}, de los municipios {fmt(r.efecto_municipios)}."
+                if pd.notna(getattr(r, "valor_repro", float("nan"))) and r.modulo == "e2" and pd.notna(r.efecto_edicion) and abs(r.efecto_edicion) > 1e-9 else "")
+        h["nota"] = ((detalle + ". ") if detalle else "") + (
+            f"a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que {r.id} con los bloques sellados de V15 y V16 "
+            f"abiertos. {ref}; clase {r.clase_ref} → {clase}. Provisional hasta repetir la réplica independiente (I8) con esta muestra.{edic} " + str(h.get("nota", "")))
         out.append(h)
+    sobran = sorted(x["id"] for x in out if x["clasificacion_v18"] == "SUGESTIVO" and x["id"] not in SUGESTIVO_PERMITIDO_K37)
+    if sobran:
+        raise SystemExit(f"K12 (V19 K37): cifras SUGESTIVO fuera de la lista permitida: {sobran}")
     return out
+
+
+# Revisión independiente K37 (ronda 4): solo E2-R1 (y E1-R4 si el autor elige esa lectura) pueden llevar SUGESTIVO.
+SUGESTIVO_PERMITIDO_K37 = {"V19-K37-E2-R1"}
+# Decisiones del autor sobre clases con dos lecturas (K8 bis: la más prudente salvo orden distinta).
+CLASE_DECIDIDA_K37 = {
+    "V18-E1-R4": ("ASOCIACIÓN", "Clase por K8 bis (la lectura más prudente): el IC90 cabe en ±0,05 (efecto nulo acotado), pero aparecen dos pruebas débiles nuevas (Roth y signo de las variantes)"),
+}
 
 
 if __name__ == "__main__":

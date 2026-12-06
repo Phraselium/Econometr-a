@@ -39,3 +39,5 @@
 
 ## Subagentes y tokens
 - V19.0: ninguno. V19.1: 14 subagentes críticos (uno por perspectiva, solo escritura en docs/v19/critica/; sin recuento de tokens disponible en la sesión).
+
+- 2026-12-06 · K32 quinquies: ronda 1 del bucle de revisión aplicada (26 págs + portada). Siguiente: ronda 2 y página del debate con el recuento de prensa.

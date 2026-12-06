@@ -317,7 +317,7 @@ def rango(filas):
 
 
 def chip(v: str) -> str:
-    cl = {"incorrecta": "inc", "engañosa": "eng", "engañosa a escala nacional": "eng", "sin medir en España": "mat", "contradicha por la literatura; sin medir en España": "eng", "se sostiene con matices": "mat", "se sostiene": "ok"}[v]
+    cl = {"incorrecta": "inc", "engañosa": "eng", "engañosa a escala nacional": "eng", "sin medir en España": "mat", "contradicha por la literatura; sin medir en España": "eng", "se sostiene con matices": "mat", "exagerada": "mat", "se sostiene": "ok"}[v]
     return f'<span class="vd {cl}">{e(v[0].upper() + v[1:])}</span>'
 
 
@@ -641,8 +641,10 @@ DEBATE = [
     ("«Es una burbuja como la de 2007»", "engañosa", "", f"{n(c('V17-B5-CREDITO-PIB'))} %", f"del PIB en crédito para vivienda (máximo: {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010)",
      f"Precio sobre renta un {n(-c('V17-AUD-DP-BUR-PRECIO-RENTA-FRENTE-2007'), 1)} % por debajo de 2007, dudosidad del crédito a vivienda del {n(c('V17-B5-DUDOSIDAD'), 2)} % y la prueba de exuberancia (GSADF, 2007-2026) no detecta aceleración explosiva tras corregir las comparaciones múltiples. "
      "«No hay ningún desequilibrio» también es engañosa: el nivel es alto frente a la renta."),
-    ("«La culpa es de la inmigración»", "engañosa", "", f"{n(CU['e3'])} %", f"de la subida real desde 2022 (según el estudio: {n(CI['e3'][0])} a {n(CI['e3'][1])} %), con la magnitud de la literatura",
-     "La migración sí es el principal motor del aumento de población y de hogares (contabilidad), como lo sería cualquier aumento de población. Lo engañoso es culpar a un grupo: no hay evidencia de que un hogar inmigrante presione más que otro."),
+    # revisión del autor (pág. 14, «parece que un poco sí»): contribuye, pero es una parte menor de la subida; de «engañosa» a «exagerada»
+    ("«La culpa es de la inmigración»", "exagerada", "", f"{n(CU['e3'])} %", f"de la subida real desde 2022 (según el estudio: {n(CI['e3'][0])} a {n(CI['e3'][1])} %), con la magnitud de la literatura",
+     "Algo contribuye, como cualquier aumento de población: es el principal motor de los hogares nuevos. Lo exagerado es hacerla la causa principal "
+     "o culpar a un grupo: no hay evidencia de que un hogar inmigrante presione más que otro."),
     ("«La culpa es de los pisos turísticos»", "engañosa", "", f"{n(c('V17-AUD-DP-TUR-NAC-AUMENTO-2020-2024'), 1)} %", "del parque de alquiler: su aumento en 2020-2024",
      f"En el 10 % de las secciones más expuestas llegan al {n(c('V17-AUD-DP-TUR-SEC-P90'))} % o más del alquiler (2024). En Barcelona, el freno a los anuncios se traduce en un {n(c('V17-AUD-RA-TUR-BCN-TRASLACION'), 1)} % del alquiler medio de la ciudad; por punto de densidad turística, un {n(100 * c('V18-E1-R3'), 1)} % más de alquiler. Efecto local, no nacional."),
     ("«Los fondos controlan el mercado»", "engañosa a escala nacional", "", f"{n(c('V17-AUD-OT-CAT-GT-PARQUE-2026'), 1)} %", "del parque es de titulares con más de diez viviendas",

@@ -46,3 +46,4 @@
 - 2026-12-06 · K35: segunda revisión independiente (4 revisores) y correcciones A-K aprobadas por el autor. Conciliación 42/0; checks y 48 pruebas en verde. Siguiente: visto bueno del autor al antes y después; publicar artifact y PDF.
 
 - K36 (2026-12-06): correcciones L-W de la tercera revisión (equipo rojo) aplicadas; conciliación 46/0, checks y pruebas en verde; PDF de 27 páginas sin desbordes. Siguiente: visto bueno del autor antes de publicar el artifact y el PDF definitivo.
+- K37 (2026-12-06): reestimación con los bloques de V15/V16 abiertos; ninguna clase difundida cambia; E1-R1 y E6-R1 estimados por primera vez (asociación). Siguiente: confirmación del autor de la clase de E1-R4 y de la regla B4 no realizable; réplica I8 con la muestra nueva; publicar solo con su visto bueno.

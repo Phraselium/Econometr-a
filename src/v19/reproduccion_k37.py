@@ -64,6 +64,10 @@ def recuento_2026t1() -> dict:
     d = G.cargar()
     rT, cT = d["rT"], d["cT"]
     cat = [c for c in rT.index if c[:2] in D.CAT]
+    import pandas as pd
+    sys.path.insert(0, str(RAIZ / "src"))
+    import holdout                      # guarda v6 explícita sobre el recuento (Cataluña no tiene provincias v6: no quita ninguna)
+    cat = list(holdout.excluir_sellados_v6(pd.DataFrame({"cod": cat}), "cod", "municipio")["cod"])
     def con(t):
         return sum(1 for c in cat if t in rT.columns and rT.at[c, t] > 0 and c in cT.index and cT.at[c, t] >= 1)
     p = G.panel_a1(d)

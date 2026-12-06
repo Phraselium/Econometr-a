@@ -25,10 +25,13 @@ SALIDAS = RAIZ / "output" / "v18" / "estimacion"
 
 
 # ------------------------------------------------------------------------------------------------ sellado
-def test_filtrar_aplica_sellado_temporal_y_territorial():
+def test_filtrar_aplica_sellado_temporal_y_territorial(monkeypatch):
     man = sellado.cargar()
     sellado_mun = sorted(man["unidades_excluidas"]["municipio"]["v15"]["unidades"])[0]
     df = pd.DataFrame({"territorio_codigo": [sellado_mun, "08019", "08019", "08019"], "periodo": ["2020T1", "2020T1", "2026T1", "2027T1"], "valor": [1.0, 2.0, 3.0, 4.0]})
+    if sellado.v15_v16_abiertos_modelos():                         # V19 K37: bloques abiertos para los modelos por orden del autor
+        assert sellado_mun in set(K.filtrar(df, "territorio_codigo", "municipio", "periodo", "incasol_renta_media", "T").territorio_codigo)
+    monkeypatch.setenv("V19_SIN_CORTE", "1")                      # regla de V18
     out = K.filtrar(df, "territorio_codigo", "municipio", "periodo", "incasol_renta_media", "T")
     assert sellado_mun not in set(out.territorio_codigo)          # unidad sellada de V15
     assert "2027T1" not in set(out.periodo)                        # posterior al tope de la variable (2026T1)

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "V18-E8-R1",
+  "indicador": "Cambio del log del valor tasado provincial a 4 trimestres por punto de variación del tipo general del ITP (Wald-DID de dosis continua)",
+  "valor": 0.014609,
+  "min": 0.000925,
+  "max": 0.030856,
+  "unidad": "log por punto del tipo general",
+  "periodo": "2007T1-2026T2",
+  "cobertura": "30 provincias con valor tasado trimestral de 7 comunidades de régimen común no selladas (sin Cantabria: no hay serie provincial completa), 2007T1-2026T2",
+  "fuentes": [
+   "intervenciones.csv de V16 (tipos generales del ITP, memorias del Ministerio de Hacienda: fuente secundaria, fechas sin contraste con el BOE)",
+   "MIVAU, valor tasado de vivienda libre por provincia",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "ASOCIACIÓN",
+  "nota": "Wald-DID de dosis continua (dCDH, 4 trimestres) por punto de variación del tipo general; p de aleatorización de calendarios entre comunidades 0.0437 (estudentizada, 9.999 permutaciones; tamaño de Monte Carlo 0,0455, banda apta); p tras Holm con la coprincipal V16-Q6-p 0.0874. Signo contrario al de la referencia (Dolls et al., −0,03 por pp): razón -0.49, etiqueta «no coherente». Sin 2012-2013 el signo cambia (-0.0079): el calendario se concentra en la crisis. El cambio de signo sin 2012-2013 es una prueba B4 y fallo decisivo (plan, línea 124): clase ASOCIACIÓN (K7). Además, fechas de la memoria de Hacienda sin contraste con el BOE y sin control de recaudación previa. Lectura: asociación estimada. I8 cumplido: la réplica ciega de E8-R1 coincide (output/v18/replica/e8_r1); clase final tras la ronda 1 del abogado del diablo (K7). Las demás especificaciones de E8 son NO ESTIMABLES y no necesitan réplica."
+ },
+ {
+  "id": "V18-E8-R2",
+  "indicador": "MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas provinciales mensuales (por punto)",
+  "valor": 0.07868,
+  "min": null,
+  "max": null,
+  "unidad": "log por punto (MDE80)",
+  "periodo": "2007-2026",
+  "cobertura": "36 provincias, 235 meses, 8 comunidades",
+  "fuentes": [
+   "intervenciones.csv de V16 (tipos generales del ITP, memorias del Ministerio de Hacienda: fuente secundaria, fechas sin contraste con el BOE)",
+   "MIVAU, valor tasado de vivienda libre por provincia",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE por variación: MDE80 0.0787 por punto mayor que el umbral 0.0600 (Fritzsche y Vandrei: −6 % por pp en el volumen); no se estima. Lo haría estimable: más comunidades con cambios de tipo, más años de calendario o compraventas con menor ruido (Notariado o AEAT por tramo, tareas_autor punto 7)."
+ },
+ {
+  "id": "V18-E8-A2",
+  "indicador": "MDE al 80 % de potencia del efecto del tipo general del ITP sobre las compraventas municipales (por punto)",
+  "valor": 0.152471,
+  "min": null,
+  "max": null,
+  "unidad": "log por punto (MDE80)",
+  "periodo": "2007-2026",
+  "cobertura": "202 municipios grandes, 77 trimestres, 8 comunidades",
+  "fuentes": [
+   "intervenciones.csv de V16 (tipos generales del ITP, memorias del Ministerio de Hacienda: fuente secundaria, fechas sin contraste con el BOE)",
+   "MIVAU, valor tasado de vivienda libre por provincia",
+   "docs/v18/plan_replicacion.md + plan_replicacion_adenda.md (pre-registro interno plan-replicacion-v18)"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE por variación: MDE80 0.1525 por punto mayor que el umbral 0.0600 (Fritzsche y Vandrei: −6 % por pp en el volumen); no se estima. Lo haría estimable: más comunidades con cambios de tipo, más años de calendario o compraventas con menor ruido (Notariado o AEAT por tramo, tareas_autor punto 7)."
+ },
+ {
+  "id": "V18-E8-A1",
+  "indicador": "Primera etapa fiscal: recaudación del ITP por comunidad frente al cambio del tipo",
+  "valor": null,
+  "min": null,
+  "max": null,
+  "unidad": "sin cifra",
+  "periodo": "—",
+  "cobertura": "sin datos",
+  "fuentes": [
+   "docs/v18/tareas_autor.md, punto 7"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE: la recaudación del ITP por comunidad (liquidación de tributos cedidos, Hacienda) no está en el repositorio. Lo haría estimable: descargar esa serie (fuente abierta)."
+ },
+ {
+  "id": "V18-E8-X1",
+  "indicador": "Bunching en los umbrales de los tipos reducidos",
+  "valor": null,
+  "min": null,
+  "max": null,
+  "unidad": "sin cifra",
+  "periodo": "—",
+  "cobertura": "sin datos",
+  "fuentes": [
+   "docs/v18/tareas_autor.md, punto 7"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE: no hay compraventas por tramo de precio (Notariado o AEAT modelo 600; tareas_autor, punto 7)."
+ },
+ {
+  "id": "V18-E8-X2",
+  "indicador": "Tipos reducidos para jóvenes y familias",
+  "valor": null,
+  "min": null,
+  "max": null,
+  "unidad": "sin cifra",
+  "periodo": "—",
+  "cobertura": "sin datos",
+  "fuentes": [
+   "docs/v18/tareas_autor.md, punto 7"
+  ],
+  "capa": "C4",
+  "clasificacion_v18": "NO ESTIMABLE",
+  "nota": "NO ESTIMABLE: faltan el calendario de tipos reducidos (leyes autonómicas) y las compraventas por tramo (tareas_autor, punto 7)."
+ }
+]

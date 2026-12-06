@@ -1,0 +1,306 @@
+{
+ "rama": "v18/estimacion/e10",
+ "pregunta": "¿Se asocia el peso de los grandes tenedores (titulares de más de 10 inmuebles) con el alquiler municipal por m² (nivel 2024 y variación 2019-2024)? Asociación transversal, sin variación exógena (E10-A1)",
+ "capa": "C4",
+ "datos": "SERPAVI municipal (vivienda colectiva), titularidad del Catastro 2024 (cota inferior), ADRH 2023 y población 2024 vía src/v18/sellado.filtrar; municipios no sellados",
+ "N": {
+  "E10-A1": 1817,
+  "E10-A1-d": 1607,
+  "E10-A1-v1": 1817,
+  "E10-A1-v2": 1816,
+  "E10-A1-v3": 1817,
+  "E10-A1-v4": 534,
+  "E10-A1-vF": 1698,
+  "E10-A1-d-v1": 1607,
+  "E10-A1-d-v2": 1606,
+  "E10-A1-d-v3": 1607,
+  "E10-A1-d-v4": 533,
+  "E10-A1-d-vF": 1488
+ },
+ "metodo": "MCO con efectos de provincia; error agrupado por provincia con WCR de Webb (9.999); Conley a 10 km; Moran de los residuos; BY en variantes; MDE como diagnóstico",
+ "estimacion": {
+  "E10-A1": {
+   "coef": 0.0117,
+   "ic95_t": [
+    0.0023,
+    0.0211
+   ],
+   "p_webb": 0.0137,
+   "q_BY": 0.0408
+  },
+  "E10-A1-d": {
+   "coef": 0.0017,
+   "ic95_t": [
+    -0.0026,
+    0.006
+   ],
+   "p_webb": 0.4702,
+   "q_BY": 1.0
+  },
+  "E10-A1-v1": {
+   "coef": 0.0272,
+   "ic95_t": [
+    0.0173,
+    0.0371
+   ],
+   "p_webb": 0.0,
+   "q_BY": 0.0
+  },
+  "E10-A1-v2": {
+   "coef": 0.0117,
+   "ic95_t": [
+    0.0023,
+    0.0211
+   ],
+   "p_webb": 0.0143,
+   "q_BY": 0.0408
+  },
+  "E10-A1-v3": {
+   "coef": 0.0212,
+   "ic95_t": [
+    0.0126,
+    0.0297
+   ],
+   "p_webb": 0.0,
+   "q_BY": 0.0
+  },
+  "E10-A1-v4": {
+   "coef": -0.0014,
+   "ic95_t": [
+    -0.0157,
+    0.013
+   ],
+   "p_webb": 0.8584,
+   "q_BY": 1.0
+  },
+  "E10-A1-vF": {
+   "coef": 0.0128,
+   "ic95_t": [
+    0.0034,
+    0.0222
+   ],
+   "p_webb": 0.0061,
+   "q_BY": null
+  },
+  "E10-A1-d-v1": {
+   "coef": 0.0048,
+   "ic95_t": [
+    0.0018,
+    0.0077
+   ],
+   "p_webb": 0.0067,
+   "q_BY": 0.0765
+  },
+  "E10-A1-d-v2": {
+   "coef": 0.0017,
+   "ic95_t": [
+    -0.0026,
+    0.0061
+   ],
+   "p_webb": 0.4722,
+   "q_BY": 1.0
+  },
+  "E10-A1-d-v3": {
+   "coef": 0.0007,
+   "ic95_t": [
+    -0.0031,
+    0.0045
+   ],
+   "p_webb": 0.7226,
+   "q_BY": 1.0
+  },
+  "E10-A1-d-v4": {
+   "coef": 0.0009,
+   "ic95_t": [
+    -0.0023,
+    0.0041
+   ],
+   "p_webb": 0.599,
+   "q_BY": 1.0
+  },
+  "E10-A1-d-vF": {
+   "coef": 0.0018,
+   "ic95_t": [
+    -0.0027,
+    0.0063
+   ],
+   "p_webb": 0.4722,
+   "q_BY": null
+  }
+ },
+ "ic95": {
+  "E10-A1": [
+   0.0023,
+   0.0211
+  ],
+  "E10-A1-d": [
+   -0.0026,
+   0.006
+  ],
+  "E10-A1-v1": [
+   0.0173,
+   0.0371
+  ],
+  "E10-A1-v2": [
+   0.0023,
+   0.0211
+  ],
+  "E10-A1-v3": [
+   0.0126,
+   0.0297
+  ],
+  "E10-A1-v4": [
+   -0.0157,
+   0.013
+  ],
+  "E10-A1-vF": [
+   0.0034,
+   0.0222
+  ],
+  "E10-A1-d-v1": [
+   0.0018,
+   0.0077
+  ],
+  "E10-A1-d-v2": [
+   -0.0026,
+   0.0061
+  ],
+  "E10-A1-d-v3": [
+   -0.0031,
+   0.0045
+  ],
+  "E10-A1-d-v4": [
+   -0.0023,
+   0.0041
+  ],
+  "E10-A1-d-vF": [
+   -0.0027,
+   0.0063
+  ]
+ },
+ "p_ajustado": {
+  "metodo": "fuera de la familia de Holm (tope ASOCIACIÓN, adenda 1.7); BY (10 %) en las variantes de cada resultado",
+  "valores": {
+   "E10-A1": 0.0408,
+   "E10-A1-v1": 0.0,
+   "E10-A1-v2": 0.0408,
+   "E10-A1-v3": 0.0,
+   "E10-A1-v4": 1.0,
+   "E10-A1-d": 1.0,
+   "E10-A1-d-v1": 0.0765,
+   "E10-A1-d-v2": 1.0,
+   "E10-A1-d-v3": 1.0,
+   "E10-A1-d-v4": 1.0
+  }
+ },
+ "nivel_evidencia": "EXPLORATORIO",
+ "clasificacion_v18": "ASOCIACIÓN",
+ "clasificacion_v18_por_especificacion": {
+  "E10-X1": "NO ESTIMABLE",
+  "E10-A1": "ASOCIACIÓN",
+  "E10-A1-d": "ASOCIACIÓN",
+  "E10-A1-v1": "no se clasifica",
+  "E10-A1-v2": "no se clasifica",
+  "E10-A1-v3": "no se clasifica",
+  "E10-A1-v4": "no se clasifica",
+  "E10-A1-vF": "no se clasifica",
+  "E10-A1-d-v1": "no se clasifica",
+  "E10-A1-d-v2": "no se clasifica",
+  "E10-A1-d-v3": "no se clasifica",
+  "E10-A1-d-v4": "no se clasifica",
+  "E10-A1-d-vF": "no se clasifica"
+ },
+ "diagnosticos": {
+  "I5_mismo_signo_variantes": {
+   "": 0.75,
+   "-d": 1.0
+  },
+  "mde": {
+   "E10-A1": {
+    "mde": 0.0157,
+    "sd_regresor": 2.2612
+   },
+   "E10-A1-d": {
+    "mde": 0.0063,
+    "sd_regresor": 2.213
+   },
+   "E10-A1-v1": {
+    "mde": 0.0204,
+    "sd_regresor": 2.7803
+   },
+   "E10-A1-v2": {
+    "mde": 0.0157,
+    "sd_regresor": 2.2592
+   },
+   "E10-A1-v3": {
+    "mde": 0.0186,
+    "sd_regresor": 2.2612
+   },
+   "E10-A1-v4": {
+    "mde": 0.0205,
+    "sd_regresor": 2.1844
+   },
+   "E10-A1-vF": {
+    "mde": 0.0167,
+    "sd_regresor": 2.1931
+   },
+   "E10-A1-d-v1": {
+    "mde": 0.0056,
+    "sd_regresor": 2.76
+   },
+   "E10-A1-d-v2": {
+    "mde": 0.0064,
+    "sd_regresor": 2.2107
+   },
+   "E10-A1-d-v3": {
+    "mde": 0.0053,
+    "sd_regresor": 2.213
+   },
+   "E10-A1-d-v4": {
+    "mde": 0.0046,
+    "sd_regresor": 2.1622
+   },
+   "E10-A1-d-vF": {
+    "mde": 0.0067,
+    "sd_regresor": 2.1352
+   }
+  },
+  "moran": {
+   "E10-A1": {
+    "I": 0.3201,
+    "p_permutacion": 0.001,
+    "k_vecinos": 8,
+    "esperado_bajo_nulo": -0.0006
+   },
+   "E10-A1-d": {
+    "I": 0.0167,
+    "p_permutacion": 0.147,
+    "k_vecinos": 8,
+    "esperado_bajo_nulo": -0.0006
+   }
+  },
+  "conley_10km": {
+   "E10-A1": {
+    "se_conley": 0.002692004486179645,
+    "t": 4.332681049417372,
+    "vecinos_medios_en_el_corte": 4.7352779306549255,
+    "var_positiva": true
+   },
+   "E10-A1-d": {
+    "se_conley": 0.001407852201570167,
+    "t": 1.2184308172051859,
+    "vecinos_medios_en_el_corte": 4.738021157436217,
+    "var_positiva": true
+   }
+  },
+  "dato_titularidad": "cota inferior: el tramo se cuenta dentro del municipio (la mediana municipal es 0)",
+  "datos_parciales_v17": "V17: titulares de más de 10 viviendas con el 4,2 % del parque (Catastro 2026; V17-AUD-OT-CAT-GT-PARQUE-2026) y entre el 2 y el 12 % del alquiler habitual con supuestos; no se duplica"
+ },
+ "fuera_muestra": null,
+ "notas": [
+  "análisis V18; capa C4; pre-registro interno plan-replicacion-v18",
+  "Tope ASOCIACIÓN: sin variación exógena y con el orden temporal invertido.",
+  "Webb en sección cruzada con efectos de provincia y Moran no tienen Monte Carlo propio: se publican con esa etiqueta.",
+  "Desviaciones y motivos: docs/v18/desviaciones_e4_e7b_e10_e12.md."
+ ]
+}

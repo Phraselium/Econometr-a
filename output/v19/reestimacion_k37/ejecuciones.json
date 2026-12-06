@@ -1,0 +1,72 @@
+[
+ {
+  "script": "e4_e10_e12.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 16,
+  "ultima_linea": "e4_e10_e12: {'e4': 2, 'e11': 2, 'e12': 9, 'e10': 13}"
+ },
+ {
+  "script": "e5_oferta.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 15,
+  "ultima_linea": "informe escrito"
+ },
+ {
+  "script": "e5_oferta.py",
+  "env": {
+   "V19_TERMINADAS_TOTAL": "1"
+  },
+  "exit": 0,
+  "segundos": 13,
+  "ultima_linea": "informe escrito"
+ },
+ {
+  "script": "e3_inmigracion.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 295,
+  "ultima_linea": "informe escrito"
+ },
+ {
+  "script": "e8_itp.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 28,
+  "ultima_linea": "E8 hecho en 26 s"
+ },
+ {
+  "script": "e3_inmigracion.py",
+  "env": {
+   "V19_TERMINADAS_TOTAL": "1"
+  },
+  "exit": 0,
+  "segundos": 263,
+  "ultima_linea": "informe escrito"
+ },
+ {
+  "script": "e6_obra_nueva.py",
+  "env": {},
+  "exit": 1,
+  "segundos": 5,
+  "ultima_linea": "",
+  "error": [
+   "  File \"/usr/local/lib/python3.13/site-packages/pandas/core/reshape/concat.py\", line 808, in _clean_keys_and_objs",
+   "    raise ValueError(\"No objects to concatenate\")",
+   "ValueError: No objects to concatenate"
+  ]
+ },
+ {
+  "script": "e1_turismo.py",
+  "env": {},
+  "exit": 1,
+  "segundos": 9,
+  "ultima_linea": "",
+  "error": [
+   "    self.fp = io.open(file, filemode)",
+   "              ~~~~~~~^^^^^^^^^^^^^^^^",
+   "FileNotFoundError: [Errno 2] No such file or directory: '/home/user/econometr-a/data/manual/v11/bcn_hut_trimestral/2018_2T_hut_comunicacio.csv.zip'"
+  ]
+ }
+]

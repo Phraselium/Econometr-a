@@ -5,6 +5,8 @@ Análisis V18; capa C4; pre-registro interno plan-replicacion-v18. Sin red; SEED
 """
 from __future__ import annotations
 
+import os
+
 import re
 
 import numpy as np
@@ -189,7 +191,24 @@ def iniciadas_anual(provincias: list[str]) -> pd.DataFrame:
 
 
 def terminadas_anual(provincias: list[str]) -> pd.DataFrame:
-    return _anual_mivau("viv_libres_terminadas", "terminadas_anual_tabla", provincias)
+    """Viviendas libres terminadas por año. V19 K37: con V19_TERMINADAS_TOTAL=1 (sensibilidad), libres + protegidas
+    (calificaciones definitivas, MIVAU 31306000), la producción de referencia del informe ejecutivo desde K34."""
+    lib = _anual_mivau("viv_libres_terminadas", "terminadas_anual_tabla", provincias)
+    if os.environ.get("V19_TERMINADAS_TOTAL") != "1":
+        return lib
+    d = pd.read_csv(RAW / "mivau_v2_protegida.csv")
+    d = d[(d.tabla_codigo == 31306000) & (((d.nivel == "provincia") & d.serie.str.startswith("prot_definitiva_anual_provincia"))
+                                           | ((d.nivel == "ccaa") & (d.territorio == "Cantabria")))].copy()
+    d["cod"] = d["territorio"].map(_cod_mivau)
+    d.loc[d.territorio == "Cantabria", "cod"] = "39"
+    d = d[d["cod"].notna() & d["cod"].isin(provincias)].copy()
+    d["periodo"] = d["periodo"].astype(str)
+    d["valor"] = pd.to_numeric(d["valor"], errors="coerce")
+    d = K.filtrar(d[["cod", "periodo", "valor"]], "cod", "provincia", "periodo", "mivau_calificaciones_protegida", "A")
+    pro = d.pivot_table(index="cod", columns="periodo", values="valor", aggfunc="first")
+    pro.columns = [int(c) for c in pro.columns]
+    pro = pro.reindex(index=lib.index, columns=lib.columns)
+    return lib + pro.fillna(0).where(pro.notna() | lib.notna())
 
 
 # ------------------------------------------------------------------------------------------------ base del proyecto

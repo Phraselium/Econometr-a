@@ -16,6 +16,7 @@ entrenamiento (fuga declarada, adenda 1.5): `municipios_con_distritos_sellados()
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -91,8 +92,21 @@ def municipios_con_distritos_sellados(manifiesto: dict | str | Path | None = Non
     return set(cargar(manifiesto)["unidades_excluidas"]["fuga_declarada"]["municipios_con_distritos_sellados"])
 
 
+APERTURA_MODELOS_V15_V16 = RAIZ / "docs" / "v19" / "apertura_modelos_v15_v16.json"   # V19 K37: orden del autor del 2026-12-06
+
+
+def v15_v16_abiertos_modelos() -> bool:
+    """V19 K37: el autor abrió los bloques sellados de V15 y V16 también para los modelos (las preguntas de V16 pendientes de
+    evaluación sellada pasan a C4 definitiva). Con V19_SIN_CORTE=1 se reproduce V18 con los bloques excluidos."""
+    return APERTURA_MODELOS_V15_V16.exists() and os.environ.get("V19_SIN_CORTE") != "1"
+
+
 def mascara_v15_v16(codigo: pd.Series, nivel: str, manifiesto: dict | str | Path | None = None) -> pd.Series:
-    """True si la unidad está en un bloque espacial sellado de V15 o V16 (municipios; distritos; secciones por su distrito)."""
+    """True si la unidad está en un bloque espacial sellado de V15 o V16 (municipios; distritos; secciones por su distrito).
+    Vacía (ninguna unidad fuera) si el autor abrió los bloques para los modelos (K37) y no se pide reproducir V18; un manifiesto
+    pasado explícitamente (pruebas) mantiene la regla original."""
+    if manifiesto is None and v15_v16_abiertos_modelos():
+        return pd.Series(False, index=codigo.index)
     man = cargar(manifiesto)
     c = codigo.astype(str).str.strip()
     if nivel == "municipio":
@@ -119,12 +133,12 @@ def mascara_v15_v16_descriptiva(codigo: pd.Series, nivel: str) -> pd.Series:
     return mascara_v15_v16(codigo, nivel)
 
 
-def _territorio(df: pd.DataFrame, col: str, nivel: str, man: dict) -> pd.DataFrame:
+def _territorio(df: pd.DataFrame, col: str, nivel: str, man: dict, abiertos: bool = False) -> pd.DataFrame:
     if nivel in SIN_TERRITORIO:
         return df
     if nivel in ("ccaa", "provincia", "municipio", "distrito", "seccion"):
         out = holdout.excluir_sellados_v6(df, col, nivel)
-        return out[~mascara_v15_v16(out[col], nivel, man)] if nivel in ANCHO else out
+        return out[~mascara_v15_v16(out[col], nivel, man)] if nivel in ANCHO and not abiertos else out
     if nivel == "partido_judicial":   # PJ-pp-n hereda su provincia (holdout.unidad_sellada_v16)
         v6 = set(man["unidades_excluidas"]["provincia"]["v6"]["unidades"])
         return df[~df[col].astype(str).str[3:5].isin(v6)]
@@ -148,7 +162,7 @@ def filtrar(df: pd.DataFrame, columna_codigo: str, nivel: str, columna_periodo: 
     ed_max = _corte(manifiesto if manifiesto is not None else None).get("edicion_maxima") or e.get("edicion_maxima")
     if "edicion" in out and ed_max:
         out = out[~(pd.to_datetime(out["edicion"], errors="coerce") > pd.Timestamp(ed_max))]
-    return _territorio(out, columna_codigo, nivel, man).copy()
+    return _territorio(out, columna_codigo, nivel, man, abiertos=manifiesto is None and v15_v16_abiertos_modelos()).copy()
 
 
 def desplazamiento(frecuencia: str) -> int:

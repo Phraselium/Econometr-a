@@ -1,0 +1,7 @@
+{
+ "descripcion": "Bloques espaciales sellados de V15 y V16 (municipios, distritos y secciones) abiertos también para los modelos de V18 reestimados en V19. Las preguntas de V16 pendientes de evaluación sellada (grupos A y B) y las de V15 quedan como C4 definitiva: su evaluación sellada no se hará. Las provincias v6 siguen la regla anterior en los modelos.",
+ "utc": "2026-12-06T12:16:07Z",
+ "alcance": "modelos de src/v18/estimacion reestimados por src/v19/reestimacion.py (salidas en output/v19/reestimacion); V19_SIN_CORTE=1 reproduce V18 con los bloques excluidos",
+ "orden_autor": "Respuesta del autor a la pregunta «¿Abro también para los modelos los municipios sellados de V16?»: «V15 y V16» (2026-12-06, 12:15 UTC), tras pedir «Hazlo» a reestimar los modelos afectados por los cambios del día.",
+ "consecuencia": "Las 7 preguntas de V16 pendientes de evaluación sellada pasan a exploratorias (C4) para siempre."
+}

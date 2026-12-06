@@ -55,6 +55,13 @@ def hpi() -> pd.DataFrame:
     return d.pivot_table(index="periodo", columns="codigo", values="valor").sort_index()
 
 
+def licencias() -> pd.Series:
+    """Viviendas en edificación de nueva planta con licencia municipal de obra, España, por año (MIVAU, tabla 10010600)."""
+    x = pd.read_excel(RAIZ / "data" / "raw" / "v5_1" / "t1" / "10010600.XLS", header=None)
+    a = x[x[0].apply(lambda v: str(v).strip().isdigit()) & x[1].isna()]
+    return pd.Series(a[2].astype(float).values, index=a[0].astype(int).values).sort_index()
+
+
 def main() -> int:
     U.HECHOS.clear()
     w = series()
@@ -167,6 +174,23 @@ def main() -> int:
     es = hp.ES.dropna()
     U.hecho("P7-HPI-ES-FRENTE-2007", f"Variación nominal del índice de precios de vivienda de Eurostat (España) de su máximo previo ({es.loc[:'2010T4'].idxmax()}) a {u}",
             100 * (es.loc[u] / es.loc[:"2010T4"].max() - 1), None, None, "% de variación", f"{es.loc[:'2010T4'].idxmax()}-{u}", "España", fu_h, "hecho", "sin rango", "p7")
+
+    # K38 (pregunta del autor, «expande la mano de obra y las licencias»): licencias de nueva planta e iniciadas libres, nacionales
+    lic = licencias()
+    anual["licencias_nueva_planta"] = lic.reindex(anual.index)
+    anual.round(4).to_csv(OUT / "p7_series_anuales.csv")
+    FU_L = ["MIVAU, licencias municipales de obra: n.º de viviendas según tipo de obra, edificación de nueva planta (Boletín Online, tabla 10010600)"]
+    FU_I = ["MIVAU, viviendas libres iniciadas (Boletín Online, tabla 32100500)"]
+    u_l = int(lic.index.max())
+    U.hecho(f"P7-LICENCIAS-{u_l}", f"Viviendas en edificación de nueva planta con licencia municipal de obra, {u_l}", lic.loc[u_l], lic.loc[2021:2022].mean(), lic.max(),
+            "viviendas", str(u_l), "España", FU_L, "hecho", "referencias", "p7", f"min: media 2021-2022; max: máximo de la serie ({int(lic.idxmax())})")
+    ini = anual.visados.dropna()
+    U.hecho("P7-INICIADAS-LIBRES-MEDIA-2024-2025", "Viviendas libres iniciadas, media anual 2024-2025", ini.loc[2024:2025].mean(), None, ini.max(), "viviendas/año", "2024-2025",
+            "España", FU_I, "hecho", "referencias", "p7", f"max: máximo de la serie ({int(ini.idxmax())}); la base llama «visados» a esta serie")
+    rt = (lic.loc[2015:u_l] / ini.loc[2015:u_l]).dropna()
+    U.hecho("P7-LICENCIAS-POR-INICIADA-2015-2024", f"Viviendas con licencia de nueva planta por vivienda libre iniciada, 2015-{u_l} (mínimo y máximo anual)", rt.median(), rt.min(), rt.max(),
+            "cociente", f"2015-{u_l}", "España", FU_L + FU_I, "hecho", "referencias", "p7",
+            f"valor: mediana; min {int(rt.idxmin())}, max {int(rt.idxmax())}; las licencias incluyen la vivienda protegida y la cobertura municipal de la estadística varía")
 
     nuevos = list(U.HECHOS)
     h = [x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8")) if not x["id"].startswith("V19-P7-")]

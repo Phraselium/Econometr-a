@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2455,
+ "n": 2458,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -57843,6 +57843,30 @@
    ]
   },
   {
+   "id": "V19-P7-INICIADAS-LIBRES-MEDIA-2024-2025",
+   "enunciado": "Viviendas libres iniciadas, media anual 2024-2025",
+   "cifra": 117023.5,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2024-2025",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, viviendas libres iniciadas (Boletín Online, tabla 32100500)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "117.024 viviendas/año",
+   "min_max": [
+    null,
+    664923.0,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P7-IPC-ALQ-2021-2024",
    "enunciado": "Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024",
    "cifra": 5.6934,
@@ -57983,6 +58007,54 @@
    "min_max": [
     null,
     null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-LICENCIAS-2024",
+   "enunciado": "Viviendas en edificación de nueva planta con licencia municipal de obra, 2024",
+   "cifra": 179718.0,
+   "rango": null,
+   "unidad": "viviendas",
+   "periodo": "2024",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, licencias municipales de obra: n.º de viviendas según tipo de obra, edificación de nueva planta (Boletín Online, tabla 10010600)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "179.718 viviendas",
+   "min_max": [
+    81041.5,
+    737186.0,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-LICENCIAS-POR-INICIADA-2015-2024",
+   "enunciado": "Viviendas con licencia de nueva planta por vivienda libre iniciada, 2015-2024 (mínimo y máximo anual)",
+   "cifra": 1.024,
+   "rango": null,
+   "unidad": "cociente",
+   "periodo": "2015-2024",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, licencias municipales de obra: n.º de viviendas según tipo de obra, edificación de nueva planta (Boletín Online, tabla 10010600); MIVAU, viviendas libres iniciadas (Boletín Online, tabla 32100500)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "1,02 cociente",
+   "min_max": [
+    0.8072,
+    1.6015,
     "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
    ]
   },

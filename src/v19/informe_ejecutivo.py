@@ -71,6 +71,8 @@ REFS = [
         ("ine_vut", "INE. Medición del número de viviendas turísticas (estadística experimental; tabla 39365).", "https://www.ine.es/jaxiT3/Tabla.htm?t=39365"),
         ("mivau_vt", "MIVAU. Valor tasado medio de la vivienda libre, total y de hasta cinco años (Boletín Online, tablas 35101000 y 35103500).", "https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35101000.xls"),
         ("mivau_fo", "MIVAU. Viviendas libres terminadas: certificados de fin de obra (Boletín Online, tabla 32101000).", "https://apps.fomento.gob.es/BoletinOnline2/sedal/32101000.XLS"),
+        ("mivau_ini", "MIVAU. Viviendas libres iniciadas (Boletín Online, tabla 32100500).", "https://apps.fomento.gob.es/BoletinOnline2/sedal/32100500.XLS"),
+        ("mivau_lic", "MIVAU. Licencias municipales de obra: número de viviendas según tipo de obra (Boletín Online, tabla 10010600).", "https://apps.fomento.gob.es/BoletinOnline2/sedal/10010600.XLS"),
         ("mivau_prot", "MIVAU. Vivienda protegida: calificaciones definitivas, planes estatales y autonómicos (Boletín Online, tabla 31306000).", "https://apps.fomento.gob.es/BoletinOnline2/sedal/31306000.XLS"),
         ("mivau_tx", "MIVAU. Transacciones inmobiliarias de vivienda según residencia del comprador: extranjeros residentes y no residentes (Boletín Online, tabla 1.6).", "https://apps.fomento.gob.es/BoletinOnline2/sedal/340101d0.XLS"),
         ("mivau_suelo", "MIVAU. Precio medio del metro cuadrado de suelo urbano por comunidades autónomas y provincias (Boletín Online, tabla 36400500).", "https://apps.fomento.gob.es/BoletinOnline2/sedal/36400500.XLS"),
@@ -214,7 +216,7 @@ CORTO = {
     "jms2023": "Jofre-Monseny et al. (2023)", "khol2024": "Kholodilin (2024)", "kang2010": "Kangasharju (2010)", "gg2017": "Glaeser y Gyourko (2017)",
     "mgm2023": "Monràs y García-Montalvo (2023)", "amr2023": "Asquith, Mast y Reed (2023)", "pg2026": "Pérez García (2026)", "imf_wp26": "Nguyen et al. (FMI, 2026)",
     "fedea_str": "Hidalgo y Velázquez (Fedea, 2026)", "eu_k32": "Eurostat, regiones NUTS 2", "ine_em": "INE, Estadísticas de Migraciones",
-    "serpavi": "MIVAU, SERPAVI", "ine_padron": "INE, Padrón Continuo", "ine_adrh": "INE, Atlas de Distribución de Renta de los Hogares", "eu_migr": "Eurostat, Censo 2001 e inmigración por nacionalidad", "incasol": "Incasòl, fianzas", "bcn_hut": "Ajuntament de Barcelona, registro HUT", "sj2023": "San Juan (Banco de España, 2023)",
+    "serpavi": "MIVAU, SERPAVI", "mivau_ini": "MIVAU, viviendas libres iniciadas", "mivau_lic": "MIVAU, licencias municipales de obra", "ine_padron": "INE, Padrón Continuo", "ine_adrh": "INE, Atlas de Distribución de Renta de los Hogares", "eu_migr": "Eurostat, Censo 2001 e inmigración por nacionalidad", "incasol": "Incasòl, fianzas", "bcn_hut": "Ajuntament de Barcelona, registro HUT", "sj2023": "San Juan (Banco de España, 2023)",
     "cs2021": "Callaway y Sant'Anna (2021)", "sab2021": "Sun y Abraham (2021)", "cgbs2024": "Callaway, Goodman-Bacon y Sant'Anna (2024)", "dcdh2026": "de Chaisemartin y D'Haultfœuille (2026)", "rr2023": "Rambachan y Roth (2023)",
     "gpss2020": "Goldsmith-Pinkham, Sorkin y Swift (2020)", "bhj2022": "Borusyak, Hull y Jaravel (2022)", "mop2013": "Montiel Olea y Pflueger (2013)", "mw2018": "MacKinnon y Webb (2018)", "conley1999": "Conley (1999)",
     "bgr2010": "Bańbura, Giannone y Reichlin (2010)", "jk2020": "Jarociński y Karadi (2020)", "pss2001": "Pesaran, Shin y Smith (2001)", "chap2015": "Chapelle (2015)", "drp2017": "De la Roca y Puga (2017)", "bde_ief26": "Banco de España, IEF otoño 2026", "dp26": "Defensor del Pueblo (2026)", "mivau_suelo": "MIVAU, precio del suelo urbano", "ine_imm": "INE, índices de la mano de obra de la construcción", "bde_cr": "Banco de España, crédito a construcción e inmobiliarias", "eu_cc": "Eurostat, costes de construcción", "ce": "Constitución, Ley de Bases del Régimen Local y Ley 22/2009", "repo": "anexo y repositorio del estudio", "docfinal": "documento técnico del estudio",
@@ -1008,6 +1010,45 @@ pagina("6", SEC["6"],
        F(["mivau_fo", "mivau_prot", "ine_proh", "ine_epa", "bde_cr", "mivau_siu", "cnmc"],
          "V19-P7-TERMINADAS-MEDIA-*, V19-P1-PROD-CIERRE-2041*, V19-P1-HOGARES-*, B1-H3, V19-P1-EMPLEO-INCREMENTO-2041, V17-D3-OCUPADOS-CONSTRUCCION, CA-CR-saldo-caida, V19-P5-SIU-*, L3-DEF-2125, V17-AUD-OT-OFERTA-DEFICIT-SOBRE-PARQUE",
          f"Necesaria tras el cierre: hogares nuevos proyectados por el INE en 2036-2040 ({mil(c('V19-P1-HOGARES-2036-2040') / 5)} al año) más la reposición del parque ({mil(c('B1-H3') / 10)} al año, cota inferior; línea discontinua: 0,15 % de las {mill(PARQUE_F, 1)} millones de viviendas familiares del Censo 2021); no incluye vivienda secundaria. Suelo necesario: producción media de 2026-2040 por 15 años. Subida de 2028 a 2031: supuesto del informe; producida desde 2026, bastaría una media de {mil(MED_V)} al año. Calibraciones con supuestos, no previsiones."), "factible")
+
+# revisión del autor («expande la parte de la mano de obra y licencias»): de la licencia a la vivienda terminada, y quién la construye
+LIC_U = c("V19-P7-LICENCIAS-2024")
+INI_M = c("V19-P7-INICIADAS-LIBRES-MEDIA-2024-2025")
+OCU, OCU07 = 1000 * c("V17-D3-OCUPADOS-CONSTRUCCION"), 1000 * c("V17-D3-OCUPADOS-CONSTRUCCION", "max")
+SER_L = {"lic": ("Viviendas con licencia de nueva planta", "#7FB8E0", "licencias_nueva_planta"), "ini": ("Viviendas libres iniciadas", "#0096D6", "visados"),
+         "ter": ("Viviendas terminadas (libres y protegidas)", "#0B2545", "terminadas")}
+WL, HL, XL0, YL0, TOPL = 1000, 250, 56, 14, 800000
+_al = A7.loc[2000:2025]
+xl = lambda a_: XL0 + (WL - XL0 - 40) * (a_ - 2000) / 25
+yl = lambda v: YL0 + (HL - YL0) * (1 - v / TOPL)
+sl = [f'<svg class="facsvg" viewBox="0 0 {WL} {HL + 26}" role="img" aria-label="Viviendas con licencia, iniciadas y terminadas, 2000-2025">']
+for v in range(0, TOPL + 1, 200000):
+    sl.append(f'<line x1="{XL0}" x2="{WL - 40}" y1="{yl(v):.1f}" y2="{yl(v):.1f}" stroke="#D5DAE0" stroke-width="1"/><text x="{XL0 - 6}" y="{yl(v) + 4:.1f}" text-anchor="end" font-size="12" fill="#5B6573">{mil(v)}</text>')
+for a_ in range(2000, 2026, 5):
+    sl.append(f'<text x="{xl(a_):.1f}" y="{HL + 18}" text-anchor="middle" font-size="12" fill="#5B6573">{a_}</text>')
+for k, (et, col, var) in SER_L.items():
+    ser = _al[var].dropna()
+    pts = " ".join(f"{xl(a_):.1f},{yl(v):.1f}" for a_, v in ser.items())
+    sl.append(f'<polyline points="{pts}" fill="none" stroke="{col}" stroke-width="{3 if k == "ter" else 2.5}"' + (' stroke-dasharray="6 4"' if k == "lic" else "") + "/>")
+    for a_, v in ser.items():
+        sl.append(f'<circle cx="{xl(a_):.1f}" cy="{yl(v):.1f}" r="7" fill="transparent"><title>{et}, {a_}: {mil(v)}</title></circle>')
+    a_u = int(ser.index.max())
+    sl.append(f'<text x="{xl(a_u) + 6:.1f}" y="{yl(ser.loc[a_u]) + (-6 if k == "lic" else 14 if k == "ter" else 4):.1f}" font-size="12.5" fill="#1B2430">{mil(ser.loc[a_u])}</text>')
+sl.append("</svg>")
+LEYL = '<div class="facl">' + "".join(f'<span><i style="background:{col}"></i>{e(et)}</span>' for et, col, _ in SER_L.values()) + "</div>"
+LSVG = f'<h4>Viviendas al año en cada fase: licencia, inicio de obra y fin de obra, 2000-2025</h4>{LEYL}' + "".join(sl)
+pagina("6", SEC["6"],
+       f"Producir más depende de licencias y mano de obra: hoy se inician unas {mil(INI_M)} viviendas libres al año, el {n(100 * INI_M / c('V19-P7-INICIADAS-LIBRES-MEDIA-2024-2025', 'max'))} % que en 2006; la obra dura unos {n(c('B2-H5'), 1)} años y la construcción tiene {mill(OCU07 - OCU, 1)} millones de ocupados menos que en 2007",
+       ancho(LSVG,
+             [f"<b>Licencias e inicios:</b> en 2024 se concedió licencia para {mil(LIC_U)} viviendas de nueva planta, más del doble que en 2021-2022 ({mil(c('V19-P7-LICENCIAS-2024', 'min'))}); se iniciaron {mil(INI_M)} libres al año en 2024-2025. De la licencia al fin de obra pasan años: entre el inicio y el final, {n(c('B2-H5'), 1)} de media, con unas {mil(c('B1-H7'))} viviendas en obra. Lo que se termine hasta 2028 ya está, en su mayor parte, iniciado.",
+              f"<b>Mano de obra:</b> la construcción ocupa a {mill(OCU, 2)} millones de personas, frente a {mill(OCU07, 2)} en 2007. Producir lo necesario de media hasta 2041 exige unos {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041'))} ocupados más (de {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041', 'min'))} a {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041', 'max'))}, según los ocupados por vivienda). El coste real de la mano de obra está un {n(100 * (c('V17-D3-COSTE-MANO-OBRA-REAL') - 1), 1)} % por encima del de 2007 (máximo, +{n(100 * (c('V17-D3-COSTE-MANO-OBRA-REAL', 'max') - 1), 1)} %).",
+              f"<b>Lo que no se sabe todavía:</b> no hay estadística oficial del plazo de concesión de licencias; la de licencias cambia de cobertura (de {n(c('V19-P7-LICENCIAS-POR-INICIADA-2015-2024', 'min'), 1)} a {n(c('V19-P7-LICENCIAS-POR-INICIADA-2015-2024', 'max'), 1)} licencias por vivienda iniciada desde 2015), y falta medir la edad, el origen y las vacantes de los ocupados del sector. Por eso el informe no cuantifica cuánto adelantaría el cierre agilizar licencias."],
+             ""),
+       F(["mivau_lic", "mivau_ini", "mivau_fo", "mivau_prot", "ine_epa", "ine_imm"],
+         "V19-P7-LICENCIAS-2024, V19-P7-INICIADAS-LIBRES-MEDIA-2024-2025, V19-P7-LICENCIAS-POR-INICIADA-2015-2024, B2-H5, B1-H7, V17-D3-OCUPADOS-CONSTRUCCION, V19-P1-EMPLEO-INCREMENTO-2041, V17-D3-COSTE-MANO-OBRA-REAL",
+         "Licencias: viviendas en edificación de nueva planta, libres y protegidas, según las licencias que comunican los ayuntamientos. Iniciadas: viviendas libres. "
+         "Duración de la obra: retardo medio entre iniciadas y terminadas (ventanas de 2008-2025 a 2022-2025). Ocupados por vivienda terminada: de 2,1 a 6,6 según el año de referencia (2007, 2015-2019 o 2025), con cuota residencial supuesta. "
+         "Coste de la mano de obra: índice nacional del INE deflactado con el deflactor del PIB."), "manoobra")
 
 
 FL = pd.read_csv(MAPAS / "flujos_exterior.csv")

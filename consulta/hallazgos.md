@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 204; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2422.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 207; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2425.
 
 ## Versión v4
 
@@ -2378,12 +2378,15 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P7-HPI-EA20-DESDE-2015` | Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: zona del euro (20) | 58,81 % de variación | C4 | 2015-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-HPI-ES-DESDE-2015` | Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: España | 100,6 % de variación | C4 | 2015-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-HPI-ES-FRENTE-2007` | Variación nominal del índice de precios de vivienda de Eurostat (España) de su máximo previo (2007T3) a 2026T2 | 32,94 % de variación | C4 | 2007T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-INICIADAS-LIBRES-MEDIA-2024-2025` | Viviendas libres iniciadas, media anual 2024-2025 | 117.024 viviendas/año | C4 | 2024-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPC-ALQ-2021-2024` | Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024 | 5,69 % | C4 | 2021-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPV-2015-2025` | Variación nominal del Índice de Precios de Vivienda del INE (general), media anual de 2015 a media anual de 2025 | 79,9 % | C4 | 2015-2025 (media anual) | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPV-REAL-2022T3-2026T2` | Variación real del IPV del INE (deflactor del PIB), 2022T3-2026T2 | 20,31 % | C4 | 2022T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPV-REAL-FRENTE-PICO` | Variación del IPV del INE en términos reales (deflactor del PIB) de su máximo (2007T3) a 2026T2 | -2,56 % | C4 | 2007T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPVA-EXISTENTES-2021-2024` | Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos en vigor, 2021-2024 (España) | 7,49 % | C4 | 2021-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-IPVA-NUEVOS-2021-2024` | Variación del Índice de Precios de Vivienda en Alquiler del INE, contratos nuevos, 2021-2024 (España) | 19,3 % | C4 | 2021-2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-LICENCIAS-2024` | Viviendas en edificación de nueva planta con licencia municipal de obra, 2024 | 179.718 viviendas | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-LICENCIAS-POR-INICIADA-2015-2024` | Viviendas con licencia de nueva planta por vivienda libre iniciada, 2015-2024 (mínimo y máximo anual) | 1,02 cociente | C4 | 2015-2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025` | Viviendas libres terminadas, media anual 2021-2025 (sensibilidad) | 82.380 viviendas/año | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-MEDIA-2005-2007` | Viviendas terminadas, libres y protegidas, media anual 2005-2007 | 632.431 viviendas/año | C4 | 2005-2007 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-TERMINADAS-MEDIA-2021-2025` | Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos) | 93.645 viviendas/año | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |

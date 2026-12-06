@@ -31,7 +31,7 @@ K31 = RAIZ / "output" / "v19" / "reestimacion"
 EST = RAIZ / "output" / "v18" / "estimacion"
 MODULOS = {   # script -> carpetas de salida
     "e1_turismo.py": ["e1"],          # en el PC del autor: registro HUT de Barcelona (data/manual/v11) no versionado
-    "e2_topes.py": ["e2"],            # en el PC del autor: Incasòl no redistribuible
+    "e2_topes.py+e2_robustez.py": ["e2"],   # en el PC del autor: Incasòl no redistribuible; la robustez B6 va después de e2_topes
     "e3_inmigracion.py": ["e3"],
     "e4_e10_e12.py": ["e4", "e10", "e11", "e12"],
     "e5_oferta.py": ["e5"],
@@ -46,7 +46,10 @@ def ejecutar(script: str, carpetas: list[str], destino: Path, extra_env: dict | 
     t0 = time.time()
     env = {k: v for k, v in os.environ.items() if k not in ("V19_SIN_CORTE", "V19_TERMINADAS_TOTAL")}
     env.update(extra_env or {})
-    r = subprocess.run([sys.executable, str(RAIZ / "src" / "v18" / "estimacion" / script)], cwd=RAIZ, env=env, capture_output=True, text=True)
+    for parte in script.split("+"):    # varios scripts encadenados sobre la misma salida (p. ej. E2 y su robustez B6)
+        r = subprocess.run([sys.executable, str(RAIZ / "src" / "v18" / "estimacion" / parte)], cwd=RAIZ, env=env, capture_output=True, text=True)
+        if r.returncode != 0:
+            break
     info = {"script": script, "env": extra_env or {}, "exit": r.returncode, "segundos": round(time.time() - t0),
             "ultima_linea": (r.stdout.strip().splitlines() or [""])[-1]}
     for c in carpetas:
@@ -98,7 +101,7 @@ def main() -> int:
     ej_path = SAL / "ejecuciones.json"
     ejec = json.loads(ej_path.read_text(encoding="utf-8")) if ej_path.exists() else []
     for s, cs in MODULOS.items():
-        if pedir and s not in pedir:
+        if pedir and not set(s.split("+")) & set(pedir) and s not in pedir:
             continue
         ejec = [x for x in ejec if not (x["script"] == s and not x["env"])] + [ejecutar(s, cs, SAL)]
         print(ejec[-1], flush=True)

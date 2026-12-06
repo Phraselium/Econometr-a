@@ -50,10 +50,40 @@ def main() -> int:
                      f"({base.get('periodo')}) se conserva como resultado de V18. Clasificación: {base.get('clasificacion_v18')} → {h['clasificacion_v18']}. "
                      + str(k31.get("nota", "")))
         nuevos.append(h)
-    h = [x for x in lista(OUT / "hechos.json") if not x["id"].startswith(PREF)]
-    (OUT / "hechos.json").write_text(json.dumps(h + nuevos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"reestimacion_hechos: {len(nuevos)} cifras {PREF}*")
+    k37 = k37_hechos(v18)
+    h = [x for x in lista(OUT / "hechos.json") if not x["id"].startswith((PREF, PREF37))]
+    (OUT / "hechos.json").write_text(json.dumps(h + nuevos + k37, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"reestimacion_hechos: {len(nuevos)} cifras {PREF}*, {len(k37)} cifras {PREF37}*")
     return 0
+
+
+PREF37 = "V19-K37-"
+SAL37 = OUT / "reestimacion_k37"
+
+
+def k37_hechos(v18: dict) -> list[dict]:
+    """V19 K37: cifras de los modelos reestimados con los bloques de V15/V16 abiertos (docs/v19/apertura_modelos_v15_v16.json) que
+    cambian frente a lo vigente (K31 si existe; si no, V18). Las V18-* y V19-K31-* se conservan. La pasada de sensibilidad con las
+    terminadas libres + protegidas no genera cifras (no cambia ninguna: sus especificaciones heredan NO ESTIMABLE)."""
+    ruta = SAL37 / "comparacion.csv"
+    if not ruta.exists():
+        return []
+    cmp_ = pd.read_csv(ruta)
+    cmp_ = cmp_[(cmp_.pasada == "municipios V15/V16 abiertos") & cmp_.cambia.astype(bool) & cmp_.valor_k37.notna()]
+    out = []
+    for r in cmp_.itertuples():
+        h = dict(next(x for x in lista(SAL37 / r.modulo / "hechos.json") if x["id"] == r.id))
+        base = v18.get(r.id, {})
+        h["id"] = PREF37 + r.id.removeprefix("V18-")
+        h["indicador"] = h["indicador"] + " · reestimada con los municipios de V15/V16 (V19 K37)"
+        h["capa"] = "C4"
+        h["tipo_rango"] = base.get("tipo_rango", h.get("tipo_rango", "sin rango"))
+        h["fecha_dato"] = "2026-12-06"
+        h["ficha"] = "output/v19/reestimacion_k37/comparacion.csv"
+        h["nota"] = (f"a posteriori (V19 K37, orden del autor del 2026-12-06): misma especificación que {r.id} con los bloques sellados de V15 y V16 "
+                     f"abiertos. Referencia ({r.referencia}) = {fmt(r.valor_ref)}; clase {r.clase_ref} → {r.clase_k37}. " + str(h.get("nota", "")))
+        out.append(h)
+    return out
 
 
 if __name__ == "__main__":

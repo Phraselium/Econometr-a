@@ -195,15 +195,16 @@ def mapa_provincias(t: pd.DataFrame) -> None:
     reserv = set(holdout.provincias_selladas_v6()) - set(holdout.provincias_abiertas_v6())
     s = t.set_index("cod_prov")
     a0, a1, e1 = t.attrs["a0"], t.attrs["a1"], t.attrs["e1"]
-    m_pob = S.coropletas(g, "cod_prov", s.pob_crec_pct, [0, 4, 8, 12], S.SECUENCIAL, ["Decrece", "0 a +4 %", "+4 a +8 %", "+8 a +12 %", "Más de +12 %"],
+    DECRECE = (set(s.index[s.d_pob <= 0]), "Población decreciente", "puntos")   # revisión del autor (pág. 10): la misma categoría en los dos mapas
+    m_pob = S.coropletas(g, "cod_prov", s.pob_crec_pct, [4, 8, 12], S.SECUENCIAL[1:], ["0 a +4 %", "+4 a +8 %", "+8 a +12 %", "Más de +12 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la población, {a0}-{a1}",
-                         nota_gris="Excluida de este análisis")
+                         nota_gris="Excluida de este análisis", aparte=DECRECE)
     m_viv = S.coropletas(g, "cod_prov", s.viv_por_100_hab_nuevos, [20, 35, 50, 100], S.DIVERGENTE,
                          ["Menos de 20", "20 a 35", "35 a 50 (referencia: unas 40)", "50 a 100", "Más de 100"], nombres,
                          fmt=lambda v: f"{v:.0f} viviendas".replace(".", ","), ancho=470, alto_max=420, reservadas=reserv,
                          titulo_leyenda=f"Viviendas libres terminadas por cada 100 habitantes nuevos, {a0}-{int(a1) - 1}",
                          nota_gris="Excluida de este análisis", nota_nan="Sin dato",
-                         aparte=(set(s.index[s.d_pob <= 0]), "Población decreciente (sin habitantes nuevos)", "puntos"))   # revisión del autor (pág. 10): aparte de «sin dato»
+                         aparte=DECRECE)   # revisión del autor (pág. 10): aparte de «sin dato»
     guardar("espana_poblacion_viviendas", t, f'<div class="maps2">{m_pob}{m_viv}</div>')
     m_emp = S.coropletas(g, "cod_prov", s.empleo_crec_pct, [10, 20, 30, 40], S.SECUENCIAL, ["Menos de +10 %", "+10 a +20 %", "+20 a +30 %", "+30 a +40 %", "Más de +40 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la ocupación (EPA), {a0}-{e1}",

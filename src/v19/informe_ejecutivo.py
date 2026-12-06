@@ -130,6 +130,9 @@ REFS = [
         ("sj2013", "Caldera Sánchez, A. y Johansson, Å. (2013). The price responsiveness of housing supply in OECD countries. Journal of Housing Economics 22(3), 231-249. Q2.", "https://doi.org/10.1016/j.jhe.2013.05.002"),
         ("psy2015", "Phillips, P. C. B., Shi, S. y Yu, J. (2015). Testing for Multiple Bubbles: Historical Episodes of Exuberance and Collapse in the S&P 500. International Economic Review 56(4), 1043-1078. Q1 (aproximación SJR 2025).", "https://doi.org/10.1111/iere.12132"),
         ("go2013", "González, L. y Ortega, F. (2013). Immigration and Housing Booms: Evidence from Spain. Journal of Regional Science 53(1), 37-59. Q1.", "https://doi.org/10.1111/jors.12010"),
+        ("sa2015", "Sá, F. (2015). Immigration and House Prices in the UK. Economic Journal 125(587), 1393-1424. Cuartil no verificado.", "https://doi.org/10.1111/ecoj.12158"),
+        ("acc2014", "Accetturo, Manaresi, Mocetti y Olivieri (2014). Don't stand so close to me: the urban impact of immigration. Regional Science and Urban Economics 45, 45-56. Cuartil no verificado.", "https://doi.org/10.1016/j.regsciurbeco.2014.01.001"),
+        ("tm2023", "Torres-Téllez y Montero-Soler (2023). El impacto de la inmigración sobre el precio de la vivienda española en el siglo XXI. Ciudad y Territorio, Estudios Territoriales 55(215), 47-60. Cuartil no verificado.", "https://doi.org/10.37230/CyTET.2023.215.3"),
         ("saiz2007", "Saiz, A. (2007). Immigration and housing rents in American cities. Journal of Urban Economics 61(2), 345-371. Q1.", "https://doi.org/10.1016/j.jue.2006.07.004"),
         ("glo2020", "Garcia-López, M.-À., Jofre-Monseny, J., Martínez-Mazza, R. y Segú, M. (2020). Do short-term rental platforms affect housing markets? Evidence from Airbnb in Barcelona. Journal of Urban Economics 119. Q1.",
          "https://doi.org/10.1016/j.jue.2020.103278"),
@@ -175,7 +178,7 @@ CORTO = {
     "bde_do": "Khametshin et al. (Banco de España, 2024)", "ecb_bsi": "BCE, BSI", "imf": "FMI (2026)", "oecd_bbb": "OCDE, Brick by Brick (2023)",
     "oecd_ahd": "OCDE, Affordable Housing Database", "ec": "Comisión Europea, Semestre Europeo", "ec_plan": "Comisión Europea (2025) y JRC (2026)", "cnmc": "CNMC (2026)",
     "miteco_pa": "MITECO (2018)", "gg2018": "Glaeser y Gyourko (2018)", "saiz2010": "Saiz (2010)", "hm2019": "Hsieh y Moretti (2019)", "mense": "Mense (2025)",
-    "hv2016": "Hilber y Vermeulen (2016)", "sj2013": "Caldera Sánchez y Johansson (2013)", "go2013": "González y Ortega (2013)", "saiz2007": "Saiz (2007)",
+    "hv2016": "Hilber y Vermeulen (2016)", "sj2013": "Caldera Sánchez y Johansson (2013)", "go2013": "González y Ortega (2013)", "saiz2007": "Saiz (2007)", "sa2015": "Sá (2015)", "acc2014": "Accetturo et al. (2014)", "tm2023": "Torres-Téllez y Montero-Soler (2023)",
     "glo2020": "Garcia-López et al. (2020)", "br2018": "Badarinza y Ramadorai (2018)", "dmq2019": "Diamond, McQuade y Qian (2019)",
     "jms2023": "Jofre-Monseny et al. (2023)", "khol2024": "Kholodilin (2024)", "kang2010": "Kangasharju (2010)", "gg2017": "Glaeser y Gyourko (2017)",
     "mgm2023": "Monràs y García-Montalvo (2023)", "amr2023": "Asquith, Mast y Reed (2023)", "pg2026": "Pérez García (2026)", "imf_wp26": "Nguyen et al. (FMI, 2026)",
@@ -469,7 +472,10 @@ refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"></div><
 ejes = "".join(f'<div class="gl" style="bottom:{100 * v / TOPE_C:.2f}%"><span>{mil(v)}</span></div>' for v in (100000, 200000, 300000, 400000, 500000, 600000, 700000))
 pico_ = an.terminadas.idxmax()
 g = (f'<div class="cols">{ejes}{refs}{cols}'
-     f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / TOPE_C:.2f}%">{mil(an.terminadas.max())}</div>'
+     f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / TOPE_C:.2f}%">Máximo, {pico_}: {mil(an.terminadas.max())}</div>'
+     f'<div class="leyc" style="left:{I0_ + 3:.2f}%"><p><i class="sw"></i><b>Barras: viviendas terminadas cada año</b> (libres y protegidas)</p>'
+     f'<p class="def"><span>Déficit acumulado hasta 2025</span><b>{mil(c("V19-P7-DEFICIT-2021-2025", "min"))} a {mil(c("V19-P7-DEFICIT-2021-2025", "max"))}</b>'
+     f'<span>viviendas que faltan por los años en que se terminaron menos viviendas que hogares nuevos (cota con supuestos)</span></p></div>'
      '</div>')                                               # sin rótulo de 2025 sobre la última barra: lo tapaba el hueco (la cifra está en la nota 1)
 pagina("2", SEC["2"],
        "Se forman más de dos hogares y medio por cada vivienda terminada: la producción es menos de una sexta parte de la de 2005-2007",
@@ -556,23 +562,22 @@ BIG = ('<div class="bigb">'
            ("c3", CU["e7"], "Tipos de interés (solo la bajada desde 2024)"),
            ("c2", CU["ne"], "Sin reparto fiable: oferta, renta, crédito más allá de los tipos, expectativas")])
        + "</div>"
-       + f'<p class="cmpx"><b>Por qué la inmigración va de {n(CI["e3"][0])} a +{n(CI["e3"][1])} %:</b> los {len(E3_)} estudios que miden cuánto cambia el precio cuando llegan inmigrantes no coinciden ni en el signo. '
-         f'En {E3_POS_PAISES} el precio sube (de +{n(E3_POS.min(), 1)} a +{n(E3_POS.max(), 1)} % por cada 1 % más de población); en {E3_NEG_PAISES} baja ({n(E3_NEG.max(), 1)} %), porque parte de los residentes se marcha a otras zonas. '
-         f'Con esa dispersión, el efecto plausible en España va de restar un {n(-CI["e3"][0])} % de la subida a explicar un {n(CI["e3"][1])} % (intervalo de predicción del metaanálisis), con el {n(CU["e3"])} % como estimación central: es desacuerdo entre estudios, no un intervalo de confianza.</p>')
+       + f'<p class="cmpx"><b>Por qué la inmigración va de {n(CI["e3"][0])} % a +{n(CI["e3"][1])} %:</b> los estudios publicados no coinciden ni en el signo (abajo, 1 y 2). Con el más bajo, la inmigración restaría un {n(-CI["e3"][0])} % a la subida; con el más alto, explicaría el {n(CI["e3"][1])} %. El {n(CU["e3"])} % es la estimación central: es desacuerdo entre estudios, no un intervalo de confianza.</p>')
 CANDS = [("Oferta escasa", f"Se terminan {mil(TER_2125)} viviendas al año frente a {mil(HOG_ANUAL)} hogares nuevos (2021-2025); sin elasticidad válida para España", "Hecho; sin magnitud en el precio"),
          ("Crédito, más allá de los tipos", f"El crédito para vivienda está en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, lejos del máximo del {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010", "Hecho; sin magnitud en el precio"),
          ("Empleo y renta", f"A corto plazo, un 1 % más de renta va con un {n(c('V18-F1-R1'), 2)} % más de precio", "Asociación débil"),
          ("Expectativas", "No hay datos públicos para medirlas; encajan con una subida común a todo el país", "No medido")]
-CAND = ('<table class="cand"><thead><tr><th>Candidatos para el resto</th><th>Qué indican los datos</th><th>Fuerza</th></tr></thead><tbody>'
-        + "".join(f"<tr><td><b>{e(a_)}</b></td><td>{e(b_)}</td><td>{e(c_)}</td></tr>" for a_, b_, c_ in CANDS) + "</tbody></table>")
+CAND = ('<table class="cand cand2"><thead><tr><th>Candidatos para el 69 % restante</th><th>Qué indican los datos (fuerza de la evidencia)</th></tr></thead><tbody>'
+        + "".join(f"<tr><td><b>{e(a_)}</b></td><td>{e(b_)} <span class=\"fz\">({e(c_[0].lower() + c_[1:])})</span></td></tr>" for a_, b_, c_ in CANDS) + "</tbody></table>")
 pagina("2", SEC["2"],
        f"Del +{n(SUB, 1)} % real desde 2022, la literatura asocia un {n(CU['e3'])} % a la inmigración; la parte de los tipos depende de la ventana (de {n(c('V19-P7-TIPOS-PARTE-VENTANA-COMPLETA'))} % a +{n(CU['e7'])} %) y el resto no tiene un reparto fiable",
        ancho(f'<h4>Parte de la subida real del precio de la vivienda (2022T3-2026T2, +{n(SUB, 1)} %) asociada a cada factor con las magnitudes de la literatura</h4>{BIG}{CAND}',
-             [f"<b>Una sola contabilidad.</b> Las partes se miden sobre la variación logarítmica ({n(f22[1], 1)} puntos log), la que se puede sumar.",
+             [f"<b>Cuándo sube el precio.</b> Los inmigrantes que llegan forman hogares y demandan vivienda. Si esa demanda se suma a la de los residentes en un mercado con poca oferta, el precio sube: en {E3_POS_PAISES}, de +{n(E3_POS.min(), 1)} a +{n(E3_POS.max(), 1)} % por cada 1 % más de población.",
+              f"<b>Cuándo no.</b> Si parte de los residentes se va a otras zonas: en {E3_NEG_PAISES} ({n(E3_NEG.max(), 1)} %) se marcharon sobre todo los de renta alta (Sá, 2015); dentro de una ciudad sube el conjunto y bajan los barrios con más llegadas (Accetturo et al., 2014). En España el signo cambió con el ciclo y entre regiones (Torres-Téllez y Montero-Soler, 2023).",
               f"<b>Lo que sí se sabe.</b> Entre el {n(c('V17-D3-VARIANZA-COMUN-VALOR-TASADO'))} % y el {n(c('V17-D3-VARIANZA-COMUN-IPV-CCAA'))} % de la variación anual del precio es común a todo el país (cuota de la varianza de las variaciones anuales): los factores locales (turísticos, grandes tenedores) difícilmente explican por sí solos la subida nacional."],
              ""),
-       F(["go2013", "saiz2007", "mivau_vt", "ine_cnt", "ine_ipv"], "V18-C5-*-00-NOEXPL-P, V18-C5I-*-00-E3-P, V18-C5I-*-00-E7-P, V18-C5I-2022T3-2026T2-00-E9-P, V19-P7-TIPOS-PARTE-VENTANA-COMPLETA, V19-P7-IPV-REAL-2022T3-2026T2, V18-AUX-JE-NOEXPL-*-P, V17-B5-CREDITO-PIB, V19-P7-CREDITO-PIB-PICO, V18-F1-R1, V17-D3-VARIANZA-COMUN-*",
-         f"Contabilidad con elasticidades publicadas, no una atribución causal. Inmigración: {n(f22[2], 1)} puntos log ({n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'min'), 1)} a {n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'max'), 1)}); "
+       F(["go2013", "saiz2007", "sa2015", "acc2014", "tm2023", "mivau_vt", "ine_cnt", "ine_ipv"], "V18-C5-*-00-NOEXPL-P, V18-C5I-*-00-E3-P, V18-C5I-*-00-E7-P, V18-C5I-2022T3-2026T2-00-E9-P, V19-P7-TIPOS-PARTE-VENTANA-COMPLETA, V19-P7-IPV-REAL-2022T3-2026T2, V18-AUX-JE-NOEXPL-*-P, V17-B5-CREDITO-PIB, V19-P7-CREDITO-PIB-PICO, V18-F1-R1, V17-D3-VARIANZA-COMUN-*",
+         f"Contabilidad con elasticidades publicadas, no una atribución causal; las partes se miden sobre la variación logarítmica ({n(f22[1], 1)} puntos log), la que se puede sumar. Inmigración: {n(f22[2], 1)} puntos log ({n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'min'), 1)} a {n(c('V18-C5I-2022T3-2026T2-00-E3-P', 'max'), 1)}); "
          f"tipos: {n(f22[3], 1)} ({n(c('V18-C5I-2022T3-2026T2-00-E7-P', 'min'), 1)} a {n(c('V18-C5I-2022T3-2026T2-00-E7-P', 'max'), 1)}); sin reparto: {n(f22[4], 1)}. Precio: valor tasado deflactado con el deflactor del PIB. "
          f"La ventana empieza en 2022T3, fijada antes de estimar; con inicio en 2021T4 no está calculada (pendiente). La parte de los tipos solo recoge la bajada del tipo hipotecario de los ocho últimos trimestres de la ventana; con la subida anterior incluida sería negativa. La de la inmigración usa la variación de la población extranjera de 2022-2024, último dato provincial; no incluye 2025. Tipos: de {n(CI['e7'][0])} a {n(CI['e7'][1])} % con solo la bajada desde 2024 y {n(c('V19-P7-TIPOS-PARTE-VENTANA-COMPLETA'))} % con la subida de 2022-2023. Con el IPV del INE la subida real es del +{n(c('V19-P7-IPV-REAL-2022T3-2026T2'), 1)} % y las partes son menores. El modelo macroeconómico del anexo usa otro método y no se suma a esta contabilidad. Componente común: bootstrap de provincias."))
 
@@ -642,9 +647,9 @@ DEBATE = [
      f"Precio sobre renta un {n(-c('V17-AUD-DP-BUR-PRECIO-RENTA-FRENTE-2007'), 1)} % por debajo de 2007, dudosidad del crédito a vivienda del {n(c('V17-B5-DUDOSIDAD'), 2)} % y la prueba de exuberancia (GSADF, 2007-2026) no detecta aceleración explosiva tras corregir las comparaciones múltiples. "
      "«No hay ningún desequilibrio» también es engañosa: el nivel es alto frente a la renta."),
     # revisión del autor (pág. 14, «parece que un poco sí»): contribuye, pero es una parte menor de la subida; de «engañosa» a «exagerada»
-    ("«La culpa es de la inmigración»", "exagerada", "", f"{n(CU['e3'])} %", f"de la subida real desde 2022 (según el estudio: {n(CI['e3'][0])} a {n(CI['e3'][1])} %), con la magnitud de la literatura",
-     "Algo contribuye, como cualquier aumento de población: es el principal motor de los hogares nuevos. Lo exagerado es hacerla la causa principal "
-     "o culpar a un grupo: no hay evidencia de que un hogar inmigrante presione más que otro."),
+    ("«La culpa es de la inmigración»", "exagerada", "", f"{n(CU['e3'])} %", f"de la subida real desde 2022, estimación central (de {n(CI['e3'][0])} a {n(CI['e3'][1])} % según el estudio)",
+     "Es el principal motor del aumento de población, de hogares y de la demanda. Sube el precio donde los recién llegados se suman a residentes que se quedan "
+     "y la oferta no responde; no, donde parte de los residentes se va (pág. 9). Lo exagerado es hacerla la causa principal."),
     ("«La culpa es de los pisos turísticos»", "engañosa", "", f"{n(c('V17-AUD-DP-TUR-NAC-AUMENTO-2020-2024'), 1)} %", "del parque de alquiler: su aumento en 2020-2024",
      f"En el 10 % de las secciones más expuestas llegan al {n(c('V17-AUD-DP-TUR-SEC-P90'))} % o más del alquiler (2024). En Barcelona, el freno a los anuncios se traduce en un {n(c('V17-AUD-RA-TUR-BCN-TRASLACION'), 1)} % del alquiler medio de la ciudad; por punto de densidad turística, un {n(100 * c('V18-E1-R3'), 1)} % más de alquiler. Efecto local, no nacional."),
     ("«Los fondos controlan el mercado»", "engañosa a escala nacional", "", f"{n(c('V17-AUD-OT-CAT-GT-PARQUE-2026'), 1)} %", "del parque es de titulares con más de diez viviendas",
@@ -863,7 +868,7 @@ for fac, dis, k, pv, cl, nota, li in DIS:
     g_ = forest(k)
     est = fmt_est(k)
     pt = "—" if pv is None else ("&lt; 0,001" if pv < 0.001 else n(pv, 3))
-    filas_e.append(f'<tr><td><b>{e(fac)}</b></td><td class="fc">{g_}</td><td>{e(LEE[fac])}</td><td>{pt}</td>'
+    filas_e.append(f'<tr><td><b>{e(fac)}</b></td><td class="fc">{g_}</td><td class="fe">{est}</td><td>{e(LEE[fac])}</td><td>{pt}</td>'
                    f'<td><span class="cs {CLASE[cl]}">{e(cl.capitalize())}</span></td><td>{e(li)}</td></tr>')
 # Reestimación con todos los municipios (revisión de diciembre de 2026, exploratoria): la tabla sigue con las estimaciones pre-registradas.
 _K37 = pd.read_csv(RAIZ / "output" / "v19" / "reestimacion_k37" / "comparacion.csv")
@@ -889,7 +894,7 @@ noest = (f'<div class="ne"><h4>Lo que no se puede medir con datos públicos ({le
          f'<div class="neg">{noest}</div></div>')
 pagina("", "Anexo técnico · Lo que mide la econometría",
        f"De {len(DIS)} diseños planificados, {len(DIS) - len(NOEST)} se pudieron estimar; solo los topes al alquiler de Cataluña dan una señal, sugestiva, y en {len(NOEST)} faltan datos públicos",
-       '<table class="fr"><thead><tr><th>Factor</th><th>Estimación e intervalo (cero en el centro)</th><th>Qué dice</th><th>p ajustado</th><th>Clase</th><th>Literatura</th></tr></thead><tbody>'
+       '<table class="fr"><thead><tr><th>Factor</th><th>Estimación e intervalo (cero en el centro)</th><th>Valor [intervalo]</th><th>Qué dice</th><th>p ajustado</th><th>Clase</th><th>Literatura</th></tr></thead><tbody>'
        + "".join(filas_e) + "</tbody></table>" + K37_NOTA + noest,
        F(["repo", "docfinal", "glo2020", "mgm2023", "go2013", "mense"], "V18-E*, V18-F1-R1, V18-B5-E*, V19-K31-E12-A2, V19-K37-E2-R1, V19-K37-E10-A1, V19-K37-E10-A1-d, V19-K37-E6-R1, V19-K37-E1-R1",
          "Clases fijadas antes de estimar: IDENTIFICADO (diseño creíble que supera todas las pruebas), SUGESTIVO (alguna prueba débil no decisiva o un tope del diseño), ASOCIACIÓN (sin identificación o con un fallo decisivo), NO CONCLUYENTE (el diseño supera las pruebas, pero no permite descartar un efecto del tamaño de referencia), "
@@ -1053,7 +1058,7 @@ table.conf td:first-child{font-weight:600;color:var(--nv)}
 .kfig b{display:block;font-size:30px;font-weight:600;color:var(--nv);line-height:1.1}.kfig span{font-size:13.5px;line-height:1.35;color:var(--ink)}
 @media(max-width:900px){.kfig{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cols .gl{position:absolute;left:0;right:0;border-top:1px solid var(--ln);z-index:0}.cols .gl span{position:absolute;left:-4.6em;top:-.7em;font-size:11.5px;color:var(--mut);width:4.2em;text-align:right}
-.cols{margin-left:4.8em;width:calc(100% - 4.8em)!important;box-sizing:border-box}.cols .vl.end{transform:translate(-100%,-120%)}.cols .vl{position:absolute;transform:translate(-50%,-120%);font-size:12.5px;font-weight:600;color:var(--nv);white-space:nowrap;z-index:2}
+.cols{margin-left:4.8em;width:calc(100% - 4.8em)!important;box-sizing:border-box}.cols .vl.end{transform:translate(-100%,-120%)}.fr td.fe{white-space:nowrap;font-variant-numeric:tabular-nums}.fr td.fe small{color:var(--mut)}.cand2 td,.cand2 th{padding-top:3px!important;padding-bottom:3px!important;font-size:12.5px}.cand2 .fz{color:var(--mut)}.cand.cand2 td:last-child{width:auto;color:var(--ink)}.cand.cand2 td:first-child{width:24%}.leyc{position:absolute;right:0;top:2%;z-index:3;font-size:12.5px;color:var(--mut);display:grid;gap:8px}.leyc p{margin:0}.leyc .sw{display:inline-block;width:12px;height:12px;background:var(--nv);margin-right:6px;vertical-align:-1px}.leyc .def{border-left:3px solid var(--nv);padding:2px 0 2px 10px;display:grid}.leyc .def b{font-size:22px;color:var(--ink);line-height:1.2}.cols .vl{position:absolute;transform:translate(-50%,-120%);font-size:12.5px;font-weight:600;color:var(--nv);white-space:nowrap;z-index:2}
 table.cand{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}table.cand th{text-align:left;font-size:12.5px;color:var(--mut);border-bottom:1px solid var(--ink);padding:4px 8px}
 table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:top}table.cand td:first-child{width:22%;color:var(--nv)}table.cand td:last-child{width:17%;color:var(--mut)}
 .pcm{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:center;flex:1 1 auto}.pcmap svg{max-height:128mm!important;width:100%}.dmw .dmb{display:flex;flex-direction:column;justify-content:space-between;height:100%;font-size:14.5px}.dmw .dmr{grid-template-columns:15em minmax(0,1fr) 8em!important;padding:3px 0}.dmw .dmt i.pa,.dmw .dmt i.pb{transform:scale(1.25)}.dmw .dmr:not(.ax) .dmt{align-self:stretch;margin:-3px 0}.dmt i.gv{top:0;bottom:0;width:0;border-left:1px solid #C9D1DB}.pcg{display:grid;gap:12px}

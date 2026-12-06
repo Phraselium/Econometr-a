@@ -367,11 +367,12 @@ IDX = [
     ("3", "donde", "El déficit está donde se crea el empleo", f"{n(c('V19-P5-CUOTA-POB-6AREAS'))} %", f"del aumento de población 2015-2025, en las seis mayores áreas urbanas ({n(c('V19-P5-CUOTA-POB-6AREAS-2020-2025'))} % en 2020-2025)",
      "La aglomeración del empleo es un patrón europeo; la demanda desborda hacia la corona y las provincias limítrofes."),
     ("4", "debate", "Las explicaciones únicas no resisten los datos", "§nok§ de §ndeb§", "afirmaciones del debate público se sostienen sin matices",
-     "Ni el crédito, ni las viviendas turísticas, ni los grandes tenedores, ni la inmigración explican por sí solos la subida nacional."),
+     # revisión del autor (pág. 33, «¿el trabajo sí lo explica?»): qué explica el estudio y qué no
+     f"Ni el crédito, ni las viviendas turísticas, ni los grandes tenedores, ni la inmigración explican por sí solos la subida nacional. El estudio explica el mecanismo (más hogares que viviendas donde se crea el empleo), pero no reparte la subida: con las magnitudes publicadas, un {n(100 * c('V18-C5I-2022T3-2026T2-00-E3-P') / c('V18-C5-2022T3-2026T2-00-NOEXPL-P'))} % se asocia a la inmigración y hasta un {n(100 * c('V18-C5I-2022T3-2026T2-00-E7-P') / c('V18-C5-2022T3-2026T2-00-NOEXPL-P'))} % a la bajada de tipos; el resto, sin reparto fiable."),
     ("5", "funciona", "La solución depende de si el precio cubre el coste", f"{int(N_BANDA['alto'])} de {N_PROV}", "provincias con el precio de la vivienda de hasta 5 años por encima de 1,25 veces el coste de reposición",
      f"Allí, producir más y antes; en {int(N_BANDA['bajo'])}, parque existente, rehabilitación y vivienda protegida. Topes y ayudas no añaden viviendas, y los topes pueden reducir la oferta de alquiler (evidencia mixta en Cataluña)."),
     ("6", "cuando", f"Al ritmo actual la brecha crece; cerrarla en 2041 exige llegar a unas {RMP41} viviendas al año desde 2031", f"{mill(c('V19-P1-BRECHA-2041-RITMO-ACTUAL'), 1)} M", "de viviendas de brecha en 2041 al ritmo actual",
-     f"Son {XRMP41} veces lo actual ({MED41} veces de media en 2026-2040), porque la producción no puede subir antes de 2028. El triple gradual la cierra a 1 de enero de {int(c('V19-P1-CIERRE-X3-RAMPA'))} con los supuestos centrales, pero no en 2041 en {NOC_TXT}."),
+     f"Son {XRMP41} veces lo actual ({MED41} veces de media en 2026-2040), porque la producción no puede subir antes de 2028. El triple gradual la cierra a 1 de enero de {int(c('V19-P1-CIERRE-X3-RAMPA'))} con los supuestos centrales, pero no en 2041 en {NOC_TXT}. Es factible como esfuerzo temporal, no como flujo constante (pág. §pg:factible§)."),
 ]
 idx = "".join(f'<a class="ix" href="#{a_}"><span class="ixn">{k}</span><div><h3>{e(t)}</h3><p class="big">{e(v)}</p><p class="bl2">{e(lb)}</p><p class="bx">{e(x)}</p></div>'
               f'<span class="ixp">pág. §pg:{a_}§</span></a>' for k, a_, t, v, lb, x in IDX)
@@ -852,6 +853,16 @@ SAL = c("CC-C2-salidas-base") / 10
 PRB = [("Calificadas cada año, media 2021-2025", c("CC-C2-nuevas5a"), "c1", mil(c("CC-C2-nuevas5a"))),
        ("Pueden salir del régimen cada año, 2026-2035 (escenario ilustrativo)", SAL, "c4",
         f"{mil(SAL)} (de {mil(c('CC-C2-salidas-bajo') / 10)} a {mil(c('CC-C2-salidas-alto') / 10)})")]
+# revisión del autor (pág. 22, «diseño raro»): balance de entradas y salidas en diez años, a todo el ancho y con el rango del escenario
+ENT10 = 10 * c("CC-C2-nuevas5a")
+SAL10, SLO, SHI = c("CC-C2-salidas-base"), c("CC-C2-salidas-bajo"), c("CC-C2-salidas-alto")
+TOPB = SHI * 1.04
+BAL = ('<div class="bal"><h4>Vivienda protegida en 2026-2035: lo que entra y lo que puede salir del régimen, en diez años</h4>'
+       f'<div class="balr"><span class="balt"><b>{mil(ENT10)}</b> entran: calificadas si se mantiene el ritmo de 2021-2025 ({mil(c("CC-C2-nuevas5a"))} al año)</span>'
+       f'<span class="balb"><i class="en" style="width:{100 * ENT10 / TOPB:.1f}%"></i></span></div>'
+       f'<div class="balr"><span class="balt"><b>{mil(SAL10)}</b> pueden salir: su protección vence (escenario ilustrativo; la línea negra marca el rango, de {mil(SLO)} a {mil(SHI)})</span>'
+       f'<span class="balb"><i class="sa" style="width:{100 * SAL10 / TOPB:.1f}%"></i><em style="left:{100 * SLO / TOPB:.1f}%;width:{100 * (SHI - SLO) / TOPB:.1f}%"></em></span></div>'
+       f'<p class="baln">Balance central: el parque protegido perdería unas <b>{mil(SAL10 - ENT10)}</b> viviendas en diez años si no cambia el ritmo de calificación.</p></div>')
 pagina("5", SEC["5"],
        f"La vivienda protegida se pierde más deprisa de lo que se crea: por cada vivienda que se califica, unas {n(c('CC-C2-ratio'))} pueden salir del régimen en 2026-2035; igualar el parque social de la UE exige {mill(c('V17-AUD-OT-PUB-BRECHA-UE'), 2)} millones de viviendas más",
        '<div class="kfig">'
@@ -860,7 +871,7 @@ pagina("5", SEC["5"],
        f'<div><b>{mill(c("V17-AUD-OT-PUB-BRECHA-UE"), 2)} M</b><span>viviendas sociales de alquiler más para igualar la media de la UE ({n(c("V17-AUD-OT-PUB-UE-MEDIA-SIMPLE"), 1)} % del parque)</span></div>'
        f'<div><b>{n(c("V17-AUD-OT-PUB-ANIOS-1PP"))} años</b><span>para sumar un punto de parque social al ritmo actual, aunque todo lo calificado fuera alquiler social permanente</span></div>'
        '</div>'
-       + ancho(f'<div class="bcomp">{barras(PRB, SAL * 1.15)}</div>',
+       + ancho(BAL,
                ["<b>Por qué se pierde:</b> buena parte de la vivienda protegida lo es por un plazo; cumplido, pasa al mercado libre. Lo que sale en 2026-2035 depende de las calificaciones de los planes de las décadas pasadas, por eso es un escenario y no un recuento.",
                 f"<b>Qué aporta:</b> abarata la vivienda a quien la ocupa. Su efecto en el precio de mercado no está medido en España (pendiente). Con supuestos explícitos, destinar a vivienda pública o asequible una quinta parte de la necesidad anual bajaría el alquiler de mercado un {n(-c('V71-S3-R6-c_vivienda_publica-alquiler-precio10a'), 1)} % a diez años en la comunidad mediana, frente a no hacerlo.",
                 f"<b>Por qué importa:</b> en las {int(N_BANDA['bajo'])} provincias donde la vivienda reciente vale menos de 0,75 veces su coste, la promoción libre no se financia: allí la vivienda protegida, la rehabilitación y el parque existente son la vía (pág. §pg:funciona§)."],
@@ -918,6 +929,26 @@ pagina("6", SEC["6"],
             "Brecha de vivienda a 1 de enero, miles (negativa: superávit contable)"),
        F(["ine_proh", "ine_ecp", "mivau_fo", "mivau_prot", "ine_epa"], "V19-P1-BRECHA-2041-*, V19-P1-CIERRE-X3*, V19-P1-PROD-*, V19-P1-HUECO-HOGARES, V19-P1-X3-RAMPA-FUERA-*, V19-P1-EMPLEO-INCREMENTO-*",
          f"Calibración con supuestos. Producción de partida: {mil(PROD)} viviendas al año (2024-2025, libres y protegidas). El atraso inicial incluye los {mil(c('V19-P1-HUECO-HOGARES'))} hogares formados entre el 1-10-2025 y el 1-1-2026. Combinaciones: hogares del INE ×0,8, ×1 y ×1,2; reposición ×1, ×3 y ×5 (solo al alza); atraso mínimo, central y máximo; recuento sin ponderar, no una probabilidad. Año de cierre: año a cuyo 1 de enero la brecha está cerrada. El texto redondea a decenas de millar; el gráfico muestra miles sin redondear."), "cuando")
+# ---------------- ¿es factible y sostenible? (revisión del autor, pág. 33: «¿es factible llegar? ¿hay suelo? si es un flujo constante, ¿es sostenible?»)
+RMP_V = c("V19-P1-PROD-CIERRE-2041-RAMPA")
+MED_V = c("V19-P1-PROD-CIERRE-2041")
+POST = c("V19-P1-HOGARES-2036-2040") / 5 + c("B1-H3") / 10
+FAC = [("Terminadas al año en 2005-2007", BOOM, "c2", mil(BOOM)),
+       ("Necesarias al año desde 2031 para cerrar la brecha en 2041 (con la rampa)", RMP_V, "c3", mil(RMP_V)),
+       ("Necesarias de media en 2026-2040", MED_V, "c3", mil(MED_V)),
+       ("Necesarias tras el cierre: hogares nuevos de 2036-2040 y reposición", POST, "c2", mil(POST)),
+       ("Terminadas al año hoy (2024-2025)", PROD, "c1", mil(PROD))]
+pagina("6", SEC["6"],
+       f"Es factible pero no como flujo constante: {RMP41} viviendas al año son el {n(100 * RMP_V / BOOM)} % de lo que se terminaba en 2005-2007; exige mano de obra y suelo donde hoy no alcanza, y cerrada la brecha basta con unas {mil(POST)} al año",
+       ancho(f'<div class="bcomp fac"><h4>Viviendas al año: lo que se hizo, lo que hace falta y lo que bastará después</h4>{barras(FAC, BOOM * 1.12)}</div>',
+             [f"<b>Capacidad:</b> ya se hizo: en 2005-2007 se terminaban {mil(BOOM)} al año. Faltan medios: cerrar la brecha exige unos {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041'))} ocupados más en la construcción (de {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041', 'min'))} a {mil(1000 * c('V19-P1-EMPLEO-INCREMENTO-2041', 'max'))}), que tiene {mill(1000 * (c('V17-D3-OCUPADOS-CONSTRUCCION', 'max') - c('V17-D3-OCUPADOS-CONSTRUCCION')), 1)} millones menos que en 2007, y el crédito al promotor es un {n(-c('CA-CR-saldo-caida'))} % menor.",
+              f"<b>Suelo:</b> en el conjunto, sí: el planeamiento prevé {mill(c('V19-P5-SIU-PENDIENTES-ESPANA'), 1)} millones de viviendas pendientes, el doble de las {mill(15 * MED_V, 1)} que hacen falta en 2026-2040. Donde hace falta, no: en {int(c('V19-P5-SIU-AREAS-BAJO-1'))} grandes áreas no llega a una vivienda por hogar nuevo (Barcelona {n(SIU['BARCELONA'], 2)}, Valencia {n(SIU['VALENCIA'], 2)}, Madrid {n(SIU['MADRID'], 2)}), y transformar suelo lleva de 10 a 15 años.",
+              f"<b>Sostenibilidad:</b> la demanda baja de {mill(c('V19-P1-HOGARES-2026-2030'), 2)} millones de hogares nuevos en 2026-2030 a {mill(c('V19-P1-HOGARES-2036-2040'), 2)} en 2036-2040. Un sector dimensionado para {RMP41} al año tendría que reducirse después a menos de la mitad, como en 2008. Lectura de este informe: el esfuerzo debe ser temporal, con capacidad que pueda reducirse sin crisis (industrialización, rehabilitación) y suelo programado por etapas."],
+             ""),
+       F(["mivau_fo", "mivau_prot", "ine_proh", "ine_epa", "bde_cr", "mivau_siu", "cnmc"],
+         "V19-P7-TERMINADAS-MEDIA-*, V19-P1-PROD-CIERRE-2041*, V19-P1-HOGARES-*, B1-H3, V19-P1-EMPLEO-INCREMENTO-2041, V17-D3-OCUPADOS-CONSTRUCCION, CA-CR-saldo-caida, V19-P5-SIU-*",
+         f"Necesaria tras el cierre: hogares nuevos proyectados por el INE en 2036-2040 ({mil(c('V19-P1-HOGARES-2036-2040') / 5)} al año) más la reposición del parque ({mil(c('B1-H3') / 10)} al año, cota inferior); no incluye vivienda secundaria. Suelo necesario: producción media de 2026-2040 por 15 años. Calibraciones con supuestos, no previsiones."), "factible")
+
 
 FL = pd.read_csv(MAPAS / "flujos_exterior.csv")
 obs_ = FL[FL.tipo.str.startswith("observado")]
@@ -1006,10 +1037,11 @@ dfx = ('<div class="dfr"><span>Este informe (rango por supuestos)</span><span cl
        '<div class="dfr"><span>Comisión Europea (2025)</span><span class="dft"><i class="pt o" style="left:' + esc(600_000) + '"></i></span><b>unas 600.000</b></div>'
        '<div class="dfr ax"><span></span><span class="dft"><em style="left:0">0</em><em style="left:50%">500.000</em><em style="left:100%">1.000.000</em></span><b></b></div>')
 pagina("", "Contraste con las instituciones",
-       "Las conclusiones coinciden con las del Banco de España, la Comisión Europea y el FMI cuando miden lo mismo; donde difieren, este informe no publica cifra propia",
+       "Las cifras coinciden con las del Banco de España, la Comisión Europea y el FMI o caen en su rango; difieren por definición, y en la sobrevaloración este informe no publica cifra propia",
        f'<div class="dfx"><h4>Déficit de vivienda acumulado 2021-2025, viviendas</h4>{dfx}</div>'
+       f'<p class="note"><b>Por qué difieren las cifras del déficit:</b> las tres caen en el rango de este informe. La central ({mil(ce_)}) resta las viviendas terminadas y no descuenta las que desaparecen; si se descuentan las bajas estimadas, sube a {mil(c("T1-H10"))}, cerca de la del Banco de España. El rango sale de medir la oferta con las terminadas o con el aumento del Catastro. Las instituciones no publican su cálculo con detalle suficiente para reproducirlo.</p>'
        f'<table class="stack inst"><thead><tr><th>Pregunta</th><th>Este informe</th><th>Instituciones</th><th>Lectura</th></tr></thead><tbody>{tb}</tbody></table>',
-       F(["bde_ia25", "bde_ia23", "ec", "ec_plan", "imf", "cnmc", "bde_nunez"], "V19-P7-DEFICIT-2021-2025, V19-P5-*, V19-P1-*, V10-ATL-A1",
+       F(["bde_ia25", "bde_ia23", "ec", "ec_plan", "imf", "cnmc", "bde_nunez"], "V19-P7-DEFICIT-2021-2025, T1-H10, V19-P5-*, V19-P1-*, V10-ATL-A1",
          "Las cifras de las instituciones se citan como las publican; las del Banco de España de 2024 y de la Comisión de 2025 se tomaron del original o de su resumen, según consta en el anexo de bibliografía del estudio."), "contraste")
 
 # ================================================================== Lo que mide la econometría (V8, V18)
@@ -1071,6 +1103,11 @@ def fmt_est(k):
 
 
 LEE = {"Viviendas turísticas": "Más densidad turística, alquiler algo más alto (Barcelona)", "Topes al alquiler, renta": "Renta de los contratos nuevos un 3,8 % menor", "Topes al alquiler, contratos": "Sin efecto claro en el número de contratos", "Inmigración": "Intervalo demasiado amplio para concluir", "Tipos de interés": f"+100 puntos básicos: precio un {n(-c('V18-E7-R3'), 1)} % menor a dos años con datos hasta 2022; con la muestra hasta 2026, {n(-c('V18-E7-A1'), 1)} % y sin significación", "ITP": "Asociación pequeña y de signo inestable", "Grandes tenedores": "Sin relación clara con el alquiler", "Renta (corto plazo)": "Relación débil a corto plazo"}
+# revisión del autor (pág. 29, «¿son puntos porcentuales?»): cada valor con su unidad; los log × 100 equivalen aproximadamente a %
+UNI = {"Viviendas turísticas": "log del alquiler por punto de densidad turística (×100 ≈ %)", "Topes al alquiler, renta": "log de la renta (×100 ≈ %): −0,038 ≈ −3,8 %",
+       "Topes al alquiler, contratos": "log de los contratos (×100 ≈ %)", "Inmigración": "€/m² por punto de población",
+       "Tipos de interés": "% del precio por +100 pb", "ITP": "log del precio por punto del tipo (×100 ≈ %)",
+       "Grandes tenedores": "% del alquiler por punto de cuota", "Renta (corto plazo)": "% del precio por 1 % de renta"}
 filas_e = []
 for fac, dis, k, pv, cl, nota, li in DIS:
     if not k:
@@ -1078,7 +1115,7 @@ for fac, dis, k, pv, cl, nota, li in DIS:
     g_ = forest(k)
     est = fmt_est(k)
     pt = "—" if pv is None else ("&lt; 0,001" if pv < 0.001 else n(pv, 3))
-    filas_e.append(f'<tr><td><b>{e(fac)}</b></td><td class="fc">{g_}</td><td class="fe">{est}</td><td>{e(LEE[fac])}</td><td>{pt}</td>'
+    filas_e.append(f'<tr><td><b>{e(fac)}</b></td><td class="fc">{g_}</td><td class="fe">{est}</td><td>{e(LEE[fac])}<span class="un">Unidad: {e(UNI[fac])}</span></td><td>{pt}</td>'
                    f'<td><span class="cs {CLASE[cl]}">{e(cl.capitalize())}</span></td><td>{e(li)}</td></tr>')
 # Reestimación con todos los municipios (revisión de diciembre de 2026, exploratoria): la tabla sigue con las estimaciones pre-registradas.
 _K37 = pd.read_csv(RAIZ / "output" / "v19" / "reestimacion_k37" / "comparacion.csv")
@@ -1265,6 +1302,8 @@ table.conf td:first-child{font-weight:600;color:var(--nv)}
 .dmr.men{color:var(--mut)}.dmr.men .pb{background:var(--g2)}.dmr.ax{height:16px}.dmr.ax em{white-space:nowrap;position:absolute;transform:translateX(-50%);font-style:normal;font-size:11px;color:var(--mut)}
 .dmn{font-size:12px;color:var(--mut);margin:6px 0 0}table.med td:nth-child(3){color:var(--nv)}a.cit{color:var(--cyan);text-decoration:none;font-size:.9em;white-space:nowrap}
 .g2b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px}.g2b h4{margin:0 0 10px}td.fe{white-space:nowrap}.pgr{color:var(--mut);white-space:nowrap}table.qa td:first-child{width:24%}table.qa td:nth-child(3){width:7%;color:var(--mut)}table.qa td:nth-child(4){width:7%}table.cor td:first-child{width:21%}table.cor td:nth-child(2){width:17%}table.cor td:nth-child(3){width:15%}table.frn td:first-child{width:17%}table.frn td:nth-child(3){width:24%}table.bjr td:first-child{width:22%}table.bjr td:nth-child(3){width:38%}table.ciu td,table.ciu th{text-align:right}table.ciu td:first-child,table.ciu th:first-child{text-align:left}
+.bal h4{margin:0 0 8px}.balr{margin-bottom:10px}.balt{display:block;font-size:14px;margin-bottom:4px}.balt b{font-size:17px;font-weight:600;margin-right:4px}.balb{position:relative;display:flex;align-items:center;height:28px}.balb i{display:block;height:100%;flex:none}.balb i.en{background:var(--navy)}.balb i.sa{background:#C8553D}.balb b{font-size:18px;font-weight:600;white-space:nowrap}.balb em{position:absolute;top:50%;height:0;border-top:2px solid var(--ink);margin-top:-1px}.balb em::before,.balb em::after{content:'';position:absolute;top:-7px;height:12px;border-left:2px solid var(--ink)}.balb em::before{left:0}.balb em::after{right:0}.baln{font-size:14.5px;margin:4px 0 0;border-left:4px solid #C8553D;padding-left:10px}
+table.fr .un{display:block;font-size:11px;color:var(--mut);line-height:1.2}
 .kfig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:4px 0 22px;border-bottom:2px solid var(--nv);padding-bottom:16px}
 .kfig b{display:block;font-size:30px;font-weight:600;color:var(--nv);line-height:1.1}.kfig span{font-size:13.5px;line-height:1.35;color:var(--ink)}
 @media(max-width:900px){.kfig{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -1504,7 +1543,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 .ex.wide>.fig{flex:1 1 auto;min-height:220px!important}.ex.wide>.cols{flex:1 1 auto;height:auto!important;min-height:220px}
 .ex.wide>.s100{height:auto;flex:1 1 auto;max-height:290px}.ex.wide>.bigb{height:auto;flex:0 0 74px}.ex.wide .bars{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-around}
 .ep td,.ep th{padding-top:14px!important;padding-bottom:14px!important}.ep{font-size:15.5px}.kt{margin-bottom:6px}.mapa svg{max-height:90mm!important}.cols{height:290px!important}table.med{font-size:13.5px}table.med td{padding-top:10px!important;padding-bottom:10px!important}.pg .note{font-size:11px;line-height:1.35}.kfig{grid-template-columns:repeat(4,minmax(0,1fr))!important}.dmr{grid-template-columns:13em minmax(0,1fr) 7em!important}.fu{grid-template-columns:minmax(0,22em) minmax(0,1fr)!important}.rgs{grid-template-columns:repeat(3,minmax(0,1fr))!important}.kt{grid-template-columns:repeat(var(--n),minmax(0,1fr))!important}.neg{grid-template-columns:repeat(3,minmax(0,1fr))!important}.neg div{font-size:10.5px}.kt p{font-size:13.5px}.c2t i{height:5px}.c2l{font-size:11px}.pcm .pcmap svg{max-height:132mm!important}table.inst{font-size:14px}table.inst td{padding-top:8px!important;padding-bottom:8px!important}table.fr td{padding-top:8px!important;padding-bottom:8px!important}table.conf{font-size:13.5px}table.conf td{padding-top:8px!important;padding-bottom:8px!important}}
-.bcomp .bars{gap:5px!important;display:grid!important}.bcomp .bt{height:22px!important}.bcomp .bl,.bcomp .bt b{font-size:13px!important}.bcomp .br{grid-template-columns:minmax(0,20em) minmax(0,1fr)!important}.bcomp .mk{left:calc(20em + 12px)!important;width:calc(100% - 20em - 12px)!important}.g2b .br{grid-template-columns:minmax(0,14em) minmax(0,1fr)!important}.g2b .bt{height:36px!important}.g2b .bars{gap:16px!important}table.med.qa,table.med.cor,table.med.ciu,table.med.frn,table.med.bjr{font-size:12.5px}table.med.qa td,table.med.qa th,table.med.cor td,table.med.ciu td,table.med.frn td,table.med.bjr td{padding-top:5px!important;padding-bottom:5px!important}.refs{line-height:1.22!important}table.med.frn td{padding-top:3px!important;padding-bottom:3px!important}table.frn td:nth-child(3){width:27%}
+.bcomp .bars{gap:5px!important;display:grid!important}.bcomp .bt{height:22px!important}.bcomp .bl,.bcomp .bt b{font-size:13px!important}.bcomp .br{grid-template-columns:minmax(0,20em) minmax(0,1fr)!important}.bcomp .mk{left:calc(20em + 12px)!important;width:calc(100% - 20em - 12px)!important}.g2b .br{grid-template-columns:minmax(0,14em) minmax(0,1fr)!important}.g2b .bt{height:36px!important}.g2b .bars{gap:16px!important}table.med.qa,table.med.cor,table.med.ciu,table.med.frn,table.med.bjr{font-size:12.5px}table.med.qa td,table.med.qa th,table.med.cor td,table.med.ciu td,table.med.frn td,table.med.bjr td{padding-top:5px!important;padding-bottom:5px!important}.refs{line-height:1.22!important}.fac .bt{height:38px!important}.fac .bars{gap:18px!important}.fac .bl,.fac .bt b{font-size:15px!important}.fac .br{grid-template-columns:minmax(0,26em) minmax(0,1fr)!important}table.inst{font-size:12.5px!important}table.stack.inst td{padding-top:4px!important;padding-bottom:4px!important}table.fr td{padding-top:5px!important;padding-bottom:5px!important}table.fr .un{display:block;font-size:10px;color:var(--mut);line-height:1.2;margin-top:2px}table.med.frn td{padding-top:3px!important;padding-bottom:3px!important}table.frn td:nth-child(3){width:27%}
 """
 
 JS = """<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>"""

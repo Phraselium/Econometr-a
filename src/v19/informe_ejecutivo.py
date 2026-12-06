@@ -463,6 +463,8 @@ refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"></div><
         f'<div class="hlab" style="left:{I0_:.2f}%;bottom:{100 * NEC10 / TOPE_C:.2f}%"><b>Línea gris: producción necesaria al año en 2026-2035: {mil(NEC10)}</b><br>'
         f'cubre los hogares que proyecta el INE, la reposición del parque y el déficit acumulado hasta 2025 (cálculo del estudio)</div>'
         f'<div class="hueco" style="left:{I21_:.2f}%;bottom:{100 * TER_2125 / TOPE_C:.2f}%;height:{100 * (HOG_ANUAL - TER_2125) / TOPE_C:.2f}%">'
+        '<svg aria-hidden="true"><defs><pattern id="phueco" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+        '<rect width="3" height="7" fill="#0096D6" fill-opacity=".3"/></pattern></defs><rect width="100%" height="100%" fill="url(#phueco)"/></svg>'   # rayado en SVG, no degradado CSS
         f'<span><b>Hueco 2021-2025: {mil(round(HOG_ANUAL, -3) - round(TER_2125, -3))} al año</b> →<br>hogares nuevos sin vivienda terminada</span></div>')
 ejes = "".join(f'<div class="gl" style="bottom:{100 * v / TOPE_C:.2f}%"><span>{mil(v)}</span></div>' for v in (100000, 200000, 300000, 400000, 500000, 600000, 700000))
 pico_ = an.terminadas.idxmax()
@@ -594,11 +596,12 @@ CAPS = CAPS.assign(dif=CAPS.parte_empleo_creado_pct - CAPS.peso_empleo_2015_pct)
 ESC = 62.0
 cb = ['<div class="dmb"><h4>Región de la capital: peso en el empleo del país en 2015 (○) y parte del empleo creado en 2015-2025 (●)</h4>'
       '<div class="dmr ax"><span></span><span class="dmt">' + "".join(f'<em style="left:{100 * v / ESC:.1f}%">{v} %</em>' for v in (0, 10, 20, 30, 40, 50, 60)) + '</span><span></span></div>']
+REJ = "".join(f'<i class="gv" style="left:{100 * v / ESC:.1f}%"></i>' for v in (0, 10, 20, 30, 40, 50, 60))   # rejilla con líneas, sin degradado (el autor no quiere fondo de color)
 for r in CAPS.itertuples():
     a_, b_ = r.peso_empleo_2015_pct, max(r.parte_empleo_creado_pct, 0)
     lo, hi = sorted((a_, b_))
     cl = " es" if r.pais == "ES" else (" men" if b_ < a_ else "")
-    cb.append(f'<div class="dmr{cl}"><span>{e(NOM_P.get(r.pais, r.nombre))}</span><span class="dmt"><i class="ln" style="left:{100 * lo / ESC:.1f}%;width:{100 * (hi - lo) / ESC:.1f}%"></i>'
+    cb.append(f'<div class="dmr{cl}"><span>{e(NOM_P.get(r.pais, r.nombre))}</span><span class="dmt">{REJ}<i class="ln" style="left:{100 * lo / ESC:.1f}%;width:{100 * (hi - lo) / ESC:.1f}%"></i>'
               f'<i class="pa" style="left:{100 * a_ / ESC:.1f}%"></i><i class="pb" style="left:{100 * b_ / ESC:.1f}%"></i></span>'
               f'<b>{n(a_, 1)} → {n(r.parte_empleo_creado_pct, 1)} %</b></div>')
 cb.append('<p class="dmn">Ordenado por lo que la capital capta por encima de su peso. En gris claro, los países donde capta menos que su peso.</p></div>')
@@ -1051,7 +1054,7 @@ table.conf td:first-child{font-weight:600;color:var(--nv)}
 .cols{margin-left:4.8em;width:calc(100% - 4.8em)!important;box-sizing:border-box}.cols .vl.end{transform:translate(-100%,-120%)}.cols .vl{position:absolute;transform:translate(-50%,-120%);font-size:12.5px;font-weight:600;color:var(--nv);white-space:nowrap;z-index:2}
 table.cand{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}table.cand th{text-align:left;font-size:12.5px;color:var(--mut);border-bottom:1px solid var(--ink);padding:4px 8px}
 table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:top}table.cand td:first-child{width:22%;color:var(--nv)}table.cand td:last-child{width:17%;color:var(--mut)}
-.pcm{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:center;flex:1 1 auto}.pcmap svg{max-height:128mm!important;width:100%}.dmw .dmb{display:flex;flex-direction:column;justify-content:space-between;height:100%;font-size:14.5px}.dmw .dmr{grid-template-columns:15em minmax(0,1fr) 8em!important;padding:3px 0}.dmw .dmt i.pa,.dmw .dmt i.pb{transform:scale(1.25)}.dmw .dmr:not(.ax) .dmt{align-self:stretch;margin:-3px 0;background:repeating-linear-gradient(to right,#C9D1DB 0 1px,transparent 1px calc(100% * 10 / 62))}.pcg{display:grid;gap:12px}
+.pcm{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:center;flex:1 1 auto}.pcmap svg{max-height:128mm!important;width:100%}.dmw .dmb{display:flex;flex-direction:column;justify-content:space-between;height:100%;font-size:14.5px}.dmw .dmr{grid-template-columns:15em minmax(0,1fr) 8em!important;padding:3px 0}.dmw .dmt i.pa,.dmw .dmt i.pb{transform:scale(1.25)}.dmw .dmr:not(.ax) .dmt{align-self:stretch;margin:-3px 0}.dmt i.gv{top:0;bottom:0;width:0;border-left:1px solid #C9D1DB}.pcg{display:grid;gap:12px}
 .pcc{border-left:8px solid var(--g2);background:var(--g3);padding:12px 14px}.pcc.hi{border-color:#2563A6}.pcc.md{border-color:#E3A189}.pcc.lo{border-color:#B5452F}
 .pch{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center}.pch b{font-size:34px;font-weight:600;color:var(--nv);line-height:1}.pch span{font-size:13.5px;font-weight:600;color:var(--nv);line-height:1.3}
 .pcc p{margin:8px 0 0;font-size:14px;line-height:1.4}
@@ -1111,7 +1114,7 @@ table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:t
 .cols{margin-bottom:22px}
 .hl{position:absolute;left:0;right:0;border-top:2px dashed var(--cyan);z-index:1}.hl span{position:absolute;right:0;bottom:2px;font-size:12.5px;background:var(--pg);padding:0 4px;color:var(--ink)}
 .hl.h2{border-color:var(--g1)}.hl.h2 span{bottom:auto;top:2px}
-.hlab{position:absolute;right:0;margin-bottom:3px;font-size:12px;line-height:1.3;color:var(--mut);z-index:3}.hlab b{color:var(--ink)}.hlab b.cy{color:var(--cyan)}.hlab.bajo{transform:translateY(100%);margin-bottom:-4px}.hueco{position:absolute;right:0;z-index:2;border:1.5px solid var(--cyan);border-bottom:0;background:repeating-linear-gradient(135deg,rgba(0,150,214,.28) 0 3px,transparent 3px 7px);display:flex;align-items:center;justify-content:center}.hueco span{position:absolute;right:calc(100% + 6px);white-space:nowrap;font-size:12px;line-height:1.3;text-align:right;color:var(--mut)}.hueco span b{color:var(--ink)}
+.hlab{position:absolute;right:0;margin-bottom:3px;font-size:12px;line-height:1.3;color:var(--mut);z-index:3}.hlab b{color:var(--ink)}.hlab b.cy{color:var(--cyan)}.hlab.bajo{transform:translateY(100%);margin-bottom:-4px}.hueco{position:absolute;right:0;z-index:2;border:1.5px solid var(--cyan);border-bottom:0;display:flex}.hueco>svg{position:absolute;inset:0;width:100%;height:100%}.hueco{display:flex;align-items:center;justify-content:center}.hueco span{position:absolute;right:calc(100% + 6px);white-space:nowrap;font-size:12px;line-height:1.3;text-align:right;color:var(--mut)}.hueco span b{color:var(--ink)}
 .cis{display:grid;gap:14px}.ci,.cia{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:14px}
 .ct{position:relative;height:22px;border-left:1px solid var(--g2);border-right:1px solid var(--g2)}.ct::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed var(--g2)}
 .cib{position:absolute;top:8px;height:6px;background:var(--g2)}.cip{position:absolute;top:4px;width:14px;height:14px;border-radius:50%;background:var(--cyan);transform:translateX(-50%)}

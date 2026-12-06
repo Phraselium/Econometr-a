@@ -472,15 +472,17 @@ refs = (f'<div class="hl" style="bottom:{100 * HOG_ANUAL / TOPE_C:.2f}%"></div><
 ejes = "".join(f'<div class="gl" style="bottom:{100 * v / TOPE_C:.2f}%"><span>{mil(v)}</span></div>' for v in (100000, 200000, 300000, 400000, 500000, 600000, 700000))
 pico_ = an.terminadas.idxmax()
 g = (f'<div class="cols">{ejes}{refs}{cols}'
-     f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / TOPE_C:.2f}%">Máximo, {pico_}: {mil(an.terminadas.max())}</div>'
-     f'<div class="leyc" style="left:{I0_ + 3:.2f}%"><p><i class="sw"></i><b>Barras: viviendas terminadas cada año</b> (libres y protegidas)</p>'
-     f'<p class="def"><span>Déficit acumulado hasta 2025</span><b>{mil(c("V19-P7-DEFICIT-2021-2025", "min"))} a {mil(c("V19-P7-DEFICIT-2021-2025", "max"))}</b>'
-     f'<span>viviendas que faltan por los años en que se terminaron menos viviendas que hogares nuevos (cota con supuestos)</span></p></div>'
+     f'<div class="vl" style="left:{100 * (list(an.index).index(pico_) + .5) / len(an):.2f}%;bottom:{100 * an.terminadas.max() / TOPE_C:.2f}%">'
+     f'Barras: viviendas terminadas cada año · máximo: {mil(an.terminadas.max())} en {pico_}</div>'
+     # revisión del autor (pág. 7): el déficit acumulado se ve en el gráfico, ligado al hueco rayado
+     f'<div class="defc"><b>Déficit acumulado 2021-2025: unas {mil(c("V19-P7-DEFICIT-2021-2025"))} viviendas</b><br>'
+     f'Es el hueco rayado sumado en los cinco años: con las cifras del gráfico, unas {mil(5 * (round(HOG_ANUAL, -3) - round(TER_2125, -3)))}; '
+     f'según cómo se mida la oferta, de {mil(c("V19-P7-DEFICIT-2021-2025", "min"))} a {mil(c("V19-P7-DEFICIT-2021-2025", "max"))} viviendas.</div>'
      '</div>')                                               # sin rótulo de 2025 sobre la última barra: lo tapaba el hueco (la cifra está en la nota 1)
 pagina("2", SEC["2"],
        "Se forman más de dos hogares y medio por cada vivienda terminada: la producción es menos de una sexta parte de la de 2005-2007",
        ancho(g, [f"{mil(TER_2125)} viviendas terminadas al año frente a {mil(HOG_ANUAL)} hogares nuevos al año, medias del mismo periodo (2021-2025). El ritmo de 2024-2025, {mil(PROD)}, es la base de los escenarios.",
-                f"Déficit acumulado hasta 2025: de {mil(c('V19-P7-DEFICIT-2021-2025', 'min'))} a {mil(c('V19-P7-DEFICIT-2021-2025', 'max'))} viviendas; {mill(c('B1-H2'), 1)} millones con la demanda latente de los jóvenes que siguen en el hogar familiar.",
+                f"Si además se cuenta la demanda latente de los jóvenes que siguen en el hogar familiar, el déficit acumulado sube a {mill(c('B1-H2'), 1)} millones de viviendas.",
                 f"La línea gris ({mil(NEC10)}) queda por encima de la azul ({mil(HOG_ANUAL)}) aunque el INE proyecta menos hogares nuevos en 2026-2035 que en 2021-2025: además de esos hogares, cubre la reposición y el déficit acumulado. Es casi el triple de la producción actual."],
             "Barras: viviendas terminadas al año (libres con certificado de fin de obra y protegidas con calificación definitiva), 1995-2025. Línea azul discontinua: hogares nuevos al año, media 2021-2025 (INE, Estadística Continua de Población). Línea gris discontinua (cálculo del estudio): producción anual constante que en 2026-2035 absorbería los hogares nuevos proyectados por el INE y la reposición del parque y cerraría el déficit acumulado a 1-1-2036. Zona rayada: hueco de 2021-2025 entre los hogares nuevos y las viviendas terminadas. Ambas líneas son medias anuales, no series"),
        F(["mivau_fo", "mivau_prot", "ine_ecp", "bde_ia25"], "V19-P7-TERMINADAS-MEDIA-*, V19-P7-TERMINADAS-LIBRES-MEDIA-2021-2025, V19-P8-HOGARES-CAMBIO-2021-2026, V19-P1-PROD-CIERRE-2036, B1-H2, V19-P7-DEFICIT-2021-2025",
@@ -876,10 +878,10 @@ _K37C = _K37[(_K37.pasada == "municipios V15/V16 abiertos") & _K37.cambia_clase.
 assert set(_K37C.id) <= {"V18-E1-R1", "V18-E1-R4", "V18-E6-R1"}, f"K37: cambia de clase algo no previsto en el texto: {sorted(set(_K37C.id))}"
 assert CK.loc["V19-K37-E2-R1", "clasificacion_v18"] == "SUGESTIVO" and CK.loc["V19-K37-E10-A1", "clasificacion_v18"] == "ASOCIACIÓN"
 assert {CK.loc[k, "clasificacion_v18"] for k in ("V19-K37-E6-R1", "V19-K37-E1-R1")} == {"ASOCIACIÓN"}, "K37: revisar la nota (clase de E1-R1 o E6-R1)"
-K37_NOTA = (f'<p class="note"><b>Con todos los municipios</b> (reestimación exploratoria de diciembre de 2026, con los bloques reservados para validación abiertos): '
+K37_NOTA = (f'<p class="note"><b>Con todos los municipios</b> (reestimación exploratoria, diciembre de 2026): '
             f'topes, {n(c("V19-K37-E2-R1"), 3)} ({n(c("V19-K37-E2-R1", "min"), 3)} a {n(c("V19-K37-E2-R1", "max"), 3)}), sigue sugestivo; '
-            f'grandes tenedores, {n(c("V19-K37-E10-A1"), 2)} ({n(c("V19-K37-E10-A1", "min"), 2)} a {n(c("V19-K37-E10-A1", "max"), 2)}), el intervalo ya no cruza el cero, pero sigue siendo una asociación transversal y en la variación 2019-2024 no hay relación; '
-            "la obra nueva en València y las viviendas turísticas con tendencias por barrio pasan a poder estimarse y no muestran relación detectable (asociación). Ninguna pasa a identificar un efecto.</p>")
+            f'grandes tenedores, {n(c("V19-K37-E10-A1"), 2)} ({n(c("V19-K37-E10-A1", "min"), 2)} a {n(c("V19-K37-E10-A1", "max"), 2)}), el intervalo ya no cruza el cero, pero en la variación 2019-2024 no hay relación; '
+            "la obra nueva en València y las viviendas turísticas por barrio pasan a estimarse, sin relación detectable. Ninguna identifica un efecto.</p>")
 CUENTA = {k: sum(1 for x in DIS if x[4] == k) for k in CLASE}
 NOEST = [x for x in DIS if not x[2]]
 LLANO = {"Ayudas a la demanda": "No hay datos públicos de quién recibe las ayudas.",
@@ -1058,7 +1060,7 @@ table.conf td:first-child{font-weight:600;color:var(--nv)}
 .kfig b{display:block;font-size:30px;font-weight:600;color:var(--nv);line-height:1.1}.kfig span{font-size:13.5px;line-height:1.35;color:var(--ink)}
 @media(max-width:900px){.kfig{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cols .gl{position:absolute;left:0;right:0;border-top:1px solid var(--ln);z-index:0}.cols .gl span{position:absolute;left:-4.6em;top:-.7em;font-size:11.5px;color:var(--mut);width:4.2em;text-align:right}
-.cols{margin-left:4.8em;width:calc(100% - 4.8em)!important;box-sizing:border-box}.cols .vl.end{transform:translate(-100%,-120%)}.fr td.fe{white-space:nowrap;font-variant-numeric:tabular-nums}.fr td.fe small{color:var(--mut)}.cand2 td,.cand2 th{padding-top:3px!important;padding-bottom:3px!important;font-size:12.5px}.cand2 .fz{color:var(--mut)}.cand.cand2 td:last-child{width:auto;color:var(--ink)}.cand.cand2 td:first-child{width:24%}.leyc{position:absolute;right:0;top:2%;z-index:3;font-size:12.5px;color:var(--mut);display:grid;gap:8px}.leyc p{margin:0}.leyc .sw{display:inline-block;width:12px;height:12px;background:var(--nv);margin-right:6px;vertical-align:-1px}.leyc .def{border-left:3px solid var(--nv);padding:2px 0 2px 10px;display:grid}.leyc .def b{font-size:22px;color:var(--ink);line-height:1.2}.cols .vl{position:absolute;transform:translate(-50%,-120%);font-size:12.5px;font-weight:600;color:var(--nv);white-space:nowrap;z-index:2}
+.cols{margin-left:4.8em;width:calc(100% - 4.8em)!important;box-sizing:border-box}.cols .vl.end{transform:translate(-100%,-120%)}.fr td,.fr th{padding-top:4px!important;padding-bottom:4px!important}.fr td.fe{white-space:nowrap;font-variant-numeric:tabular-nums}.fr td.fe small{color:var(--mut)}.cand2 td,.cand2 th{padding-top:3px!important;padding-bottom:3px!important;font-size:12.5px}.cand2 .fz{color:var(--mut)}.cand.cand2 td:last-child{width:auto;color:var(--ink)}.cand.cand2 td:first-child{width:24%}.leyc{position:absolute;right:0;top:2%;z-index:3;font-size:12.5px;color:var(--mut);display:grid;gap:8px}.leyc p{margin:0}.leyc .sw{display:inline-block;width:12px;height:12px;background:var(--nv);margin-right:6px;vertical-align:-1px}.leyc .def{border-left:3px solid var(--nv);padding:2px 0 2px 10px;display:grid}.leyc .def b{font-size:22px;color:var(--ink);line-height:1.2}.cols .vl{position:absolute;transform:translate(-50%,-120%);font-size:12.5px;font-weight:600;color:var(--nv);white-space:nowrap;z-index:2}
 table.cand{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}table.cand th{text-align:left;font-size:12.5px;color:var(--mut);border-bottom:1px solid var(--ink);padding:4px 8px}
 table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:top}table.cand td:first-child{width:22%;color:var(--nv)}table.cand td:last-child{width:17%;color:var(--mut)}
 .pcm{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:center;flex:1 1 auto}.pcmap svg{max-height:128mm!important;width:100%}.dmw .dmb{display:flex;flex-direction:column;justify-content:space-between;height:100%;font-size:14.5px}.dmw .dmr{grid-template-columns:15em minmax(0,1fr) 8em!important;padding:3px 0}.dmw .dmt i.pa,.dmw .dmt i.pb{transform:scale(1.25)}.dmw .dmr:not(.ax) .dmt{align-self:stretch;margin:-3px 0}.dmt i.gv{top:0;bottom:0;width:0;border-left:1px solid #C9D1DB}.pcg{display:grid;gap:12px}
@@ -1121,6 +1123,7 @@ table.cand td{padding:5px 8px;border-bottom:1px solid var(--ln);vertical-align:t
 .cols{margin-bottom:22px}
 .hl{position:absolute;left:0;right:0;border-top:2px dashed var(--cyan);z-index:1}.hl span{position:absolute;right:0;bottom:2px;font-size:12.5px;background:var(--pg);padding:0 4px;color:var(--ink)}
 .hl.h2{border-color:var(--g1)}.hl.h2 span{bottom:auto;top:2px}
+.defc{position:absolute;right:0;top:3%;width:41%;z-index:3;background:var(--pg);border-left:4px solid var(--cyan);padding:4px 8px;font-size:12px;line-height:1.35;color:var(--mut)}.defc b{color:var(--ink);font-size:13px}
 .hlab{position:absolute;right:0;margin-bottom:3px;font-size:12px;line-height:1.3;color:var(--mut);z-index:3}.hlab b{color:var(--ink)}.hlab b.cy{color:var(--cyan)}.hlab.bajo{transform:translateY(100%);margin-bottom:-4px}.hueco{position:absolute;right:0;z-index:2;border:1.5px solid var(--cyan);border-bottom:0;display:flex}.hueco>svg{position:absolute;inset:0;width:100%;height:100%}.hueco{display:flex;align-items:center;justify-content:center}.hueco span{position:absolute;right:calc(100% + 6px);white-space:nowrap;font-size:12px;line-height:1.3;text-align:right;color:var(--mut)}.hueco span b{color:var(--ink)}
 .cis{display:grid;gap:14px}.ci,.cia{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:14px}
 .ct{position:relative;height:22px;border-left:1px solid var(--g2);border-right:1px solid var(--g2)}.ct::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed var(--g2)}
@@ -1300,7 +1303,7 @@ const G=__DATOS__;
 const f=v=>{const a=Math.abs(v).toFixed(0).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.');return (v<0?'−':'')+a};
 for(const [id,D] of Object.entries(G)){const s=document.getElementById(id);if(!s)continue;
 const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const narrow=W<520;
-const m={l:narrow?44:54,r:narrow?12:(D.s.length>1?150:20),t:14,b:30};
+const m={l:narrow?44:54,r:narrow?12:(D.s.length>1?(D.s.every(z=>z.at)?70:150):20),t:14,b:30};   // con nombres dentro del gráfico, al final solo la cifra
 const A=D.x,x0=A[0],x1=A[A.length-1];const all=D.s.flatMap(z=>z.v).filter(v=>v!==null);const st=D.y.step;
 const lo=D.y.auto?Math.min(0,Math.floor(Math.min(...all)/st)*st):D.y.min,hi=D.y.auto?Math.ceil(Math.max(...all)/st)*st:D.y.max;
 const X=a=>m.l+(a-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);const suf=D.y.suf||'';
@@ -1313,7 +1316,7 @@ g+=`<path d="${p}" fill="none" stroke="${z.c}" stroke-width="${z.w||3}" ${z.d===
 if(z.at){const ai=A.indexOf(z.at[0]);if(ai>=0&&z.v[ai]!==null){const tx=X(A[ai]),ty=Y(z.v[ai])+z.at[1];g+=`<text x="${tx}" y="${ty}" text-anchor="middle" font-size="14" font-weight="600" fill="${z.c}">${z.k}</text>`}}
 let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;ys.push([Y(z.v[li]),z,z.v[li],X(A[li])])}
 const lab=D.s.length>1;
-if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);let last=-99;for(const [y,z,v,ex] of ys){const yy=Math.max(y,last+34);last=yy;if(ex>W-m.r-30)g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/>`;g+=`<text x="${W-m.r+14}" y="${yy+4}" font-size="13" fill="${z.c==='var(--g2)'?'var(--mut)':z.c}"><tspan font-weight="600">${f(v)}${suf}</tspan><tspan x="${W-m.r+14}" dy="15">${z.k}</tspan></text>`}}
+if(!narrow&&lab){ys.sort((a,b)=>a[0]-b[0]);const hs=ys.map(r=>r[1].at?18:34),p=ys.map(r=>r[0]);for(let k=0;k<40;k++)for(let i=1;i<p.length;i++){const d=p[i-1]+hs[i-1]-p[i];if(d>0){p[i-1]-=d/2;p[i]+=d/2}}ys.forEach(([y,z,v,ex],i)=>{const yy=p[i],lx=W-m.r+14,col=z.c==='var(--g2)'?'var(--mut)':z.c;g+=`<circle cx="${ex}" cy="${y}" r="4" fill="${z.c}"/>`;if(lx-ex<=40&&(Math.abs(yy-y)>2||lx-ex>18))g+=`<line x1="${ex+6}" y1="${y}" x2="${lx-4}" y2="${yy}" stroke="${col}" stroke-width="1"/>`;g+=`<text x="${lx}" y="${yy+4.5}" font-size="13" font-weight="600" fill="${col}">${f(v)}${suf}${z.at?'':`<tspan x="${lx}" dy="15">${z.k}</tspan>`}</text>`})}
 s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`+(narrow&&lab?`<div style="position:absolute;left:0;right:0;top:100%;margin-top:6px;font-size:13px">${D.s.map(z=>{let li=z.v.length-1;while(li>0&&z.v[li]===null)li--;return `<div><span style="display:inline-block;width:14px;height:3px;background:${z.c};vertical-align:middle;margin-right:6px"></span>${z.k}: ${f(z.v[li])}${suf}</div>`}).join('')}</div>`:'');
 s.style.marginBottom=narrow&&lab?(D.s.length*20+14)+'px':'0'};
 new ResizeObserver(draw).observe(s);draw();}

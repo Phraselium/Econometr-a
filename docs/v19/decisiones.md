@@ -239,3 +239,10 @@ y docs/v2/holdout_accesos.md (src/holdout.py: apertura_corte, registrar_apertura
 - Decisión: idea rectora en portada; página 2 «Resumen ejecutivo e índice» con seis respuestas encadenadas (acceso, causa, territorio, debate, solución, horizonte), cada una con su cifra y su página; cada sección abre con su respuesta y las páginas la sostienen. El debate va antes de la solución para descartar explicaciones únicas antes de proponer.
 - Se retiran páginas redundantes (cómo leer, alquiler, crédito, varianza común, barras de seis áreas, mapa de empleo, suelo, dos mundos, escenarios). De 35 a 26 páginas más portada. Ninguna cifra nueva ni cambiada; mismo marco de capas.
 
+### K32 ter (2026-12-06) · Formato de consultoría y anexo técnico legible
+- Páginas de gráfico con texto al lado (4, 7, 18 y 19): gráfico a todo el ancho y conclusiones numeradas debajo.
+- Página 22: solo los 8 diseños estimados en la tabla; los 6 no estimables, aparte y con su motivo en lenguaje llano.
+- Página 23: una idea (ningún modelo supera a la inercia del precio) con tres conclusiones; la tabla de votos pasa al documento técnico.
+- Página 24: embudo con cifras (14 → 8 → 1 → 0; 70 → 2) y tres reglas con ejemplo. Página 25: cada afirmación con su cifra, semáforo de confianza y qué significa para el lector.
+- Sin rutas, nombres de scripts, firma de generación ni versiones internas en el texto visible. Los identificadores de cada cifra pasan a un atributo de datos de la página y a output/v19/informe_ejecutivo/trazabilidad.csv (página, título, cifras), para revisores.
+

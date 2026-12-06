@@ -28,6 +28,7 @@
 
 - 2026-12-06 · K32: informe ejecutivo para lectores no economistas: una idea por página, glosario, épocas comparadas en llano, «de cada 100 hogares nuevos», 7 mapas (Europa, España, Madrid, barrios) y páginas de concentración del empleo, llegada de población y largo plazo. src/v19/mapas.py y svgmapa.py; 36 cifras V19-P9-*; 35 páginas.
 - 2026-12-06 · K32 bis: terminología económica canónica y estructura piramidal en seis secciones con respuesta primero e índice al principio; 26 páginas más portada, sin cifras nuevas.
+- 2026-12-06 · K32 ter: gráficos a todo el ancho con conclusiones numeradas; anexo técnico (págs. 22-25) reescrito; pies sin rutas ni identificadores, que pasan a trazabilidad.csv.
 
 ## Siguiente (tareas del autor o de una sesión con acceso)
 - Comprobar en Crossref el DOI de De la Roca y Puga (2017) (10.1093/restud/rdw031) desde un equipo con acceso.

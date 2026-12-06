@@ -1,0 +1,318 @@
+{
+ "rama": "v18/estimacion/e2",
+ "pregunta": "¿Se asocian la Ley 11/2020 (topes al alquiler en Cataluña) y las zonas tensionadas de 2024 con la renta y el número de contratos nuevos de alquiler?",
+ "capa": "C4",
+ "datos": "Incasòl trimestral 2019T1-2026T1 y anual 2007-2025 por municipio; lista de la Ley 11/2020; sepe, padrón e idescat como controles; sin unidades selladas (v6, V15, V16)",
+ "N": {
+  "E2-R1": 171,
+  "E2-R1c": 241
+ },
+ "metodo": "TWFE con efectos fijos de municipio y trimestre, CR1 y wild cluster bootstrap de Webb por municipio, aleatorización, Conley 10 km, estudio de eventos, Honest DiD (M̄ = 0 informativo), CS para la coprincipal V9-D1b",
+ "estimacion": {
+  "E2-R1": -0.04119444166122523,
+  "E2-R1c": 0.017307729429705827,
+  "E2-P-D1b": -0.05851234734671713,
+  "E2-P-D1b-c": -0.013173362920019055,
+  "todas": {
+   "E2-R1": -0.04119444166122523,
+   "E2-R1-v1": -0.039285723698047025,
+   "E2-R1-v2": -0.041841708252547696,
+   "E2-R1-v3": -0.024092672732956573,
+   "E2-R1-v4": -0.06242637424650334,
+   "E2-R1-v5": -0.04108810105134576,
+   "E2-R1-v6": -0.04065383978088145,
+   "E2-R1-v7": -0.04155375365159281,
+   "E2-R1-v8": -0.033041234301185315,
+   "E2-R1-v9": -0.004507752536707096,
+   "E2-R1-v10": -0.03592447001708586,
+   "E2-R1-v11": -0.04089284534666263,
+   "E2-R1c": 0.017307729429705827,
+   "E2-R1c-v2": 0.013784095372239248,
+   "E2-R1c-v3": -0.005082179485346599,
+   "E2-R1c-v4": 0.019599150631865535,
+   "E2-P-D1b": -0.05851234734671713,
+   "E2-P-D1b-c": -0.013173362920019055
+  }
+ },
+ "ic95": {
+  "E2-R1": [
+   -0.052576823101568526,
+   -0.029810146124126115
+  ],
+  "E2-R1c": [
+   -0.02173767393793443,
+   0.054523852766719415
+  ],
+  "E2-P-D1b": [
+   -0.07420453219299843,
+   -0.04277920529917083
+  ],
+  "E2-P-D1b-c": [
+   -0.07011843981063556,
+   0.04295588476496873
+  ]
+ },
+ "p_ajustado": {
+  "E2-R1": 0.0005679999999999999,
+  "E2-R1c": 1.0,
+  "E2-P-D1b": 0.0005679999999999999,
+  "E2-P-D1b-c": 1.0
+ },
+ "nivel_evidencia": "EXPLORATORIO",
+ "clasificacion_v18": "SUGESTIVO",
+ "clasificaciones": {
+  "E2-R1": "SUGESTIVO",
+  "E2-R1c": "ASOCIACIÓN",
+  "E2-A1": "NO ESTIMABLE",
+  "E2-A2": "NO ESTIMABLE",
+  "E2-A3": "NO ESTIMABLE",
+  "E2-A4": "NO ESTIMABLE",
+  "E2-R2": "NO ESTIMABLE",
+  "E2-R2s": "NO ESTIMABLE",
+  "E2-R2-X1": "NO ESTIMABLE",
+  "E2-A5": "NO ESTIMABLE"
+ },
+ "diagnosticos": {
+  "estimabilidad": [
+   {
+    "id": "E2-R1",
+    "n_tratados": 59,
+    "n_controles": 112,
+    "T": 13,
+    "minimo_datos": "59 tratados y 112 controles (mínimo 30 y 30)",
+    "minimo_ok": true,
+    "mde80": 0.018820736166855923,
+    "sd_placebo": 0.0067292156496203456,
+    "umbral": 0.045,
+    "referencia": "Jofre-Monseny et al. (2023), tabla 2, col. 3: −0,045 (0,006)",
+    "estimable": true,
+    "motivo_no_estimable": ""
+   },
+   {
+    "id": "E2-R1c",
+    "n_tratados": 59,
+    "n_controles": 182,
+    "T": 13,
+    "minimo_datos": "59 tratados y 182 controles (mínimo 30 y 30)",
+    "minimo_ok": true,
+    "mde80": 0.07354826105871208,
+    "sd_placebo": 0.026469570485514907,
+    "umbral": 0.1,
+    "referencia": "sin referencia en la misma unidad (la de JMS, −0,003, es ≈ 0): 2δ",
+    "estimable": true,
+    "motivo_no_estimable": ""
+   },
+   {
+    "id": "E2-A1",
+    "n_tratados": 26,
+    "n_controles": 2,
+    "T": 17,
+    "minimo_datos": "26 tratados y 2 nunca tratados (CS exige controles propios)",
+    "minimo_ok": false,
+    "mde80": NaN,
+    "sd_placebo": NaN,
+    "umbral": 0.0298,
+    "referencia": "Pérez García (2026): −0,0298 (0,0113)",
+    "estimable": false,
+    "motivo_no_estimable": "26 tratados y 2 nunca tratados (CS exige controles propios)"
+   },
+   {
+    "id": "E2-A2",
+    "n_tratados": 11,
+    "n_controles": 9,
+    "T": 40,
+    "minimo_datos": "11 municipios tratados con EMAL no sellados (mínimo 10) y trimestres posteriores por cohorte {'2025T1': np.int64(4), '2025T2': np.int64(3), '2025T3': np.int64(2), '2025T4': np.int64(1), '2026T1': np.int64(0), '2026T2': np.int64(0), '2026T3': np.int64(0)} (mínimo 3)",
+    "minimo_ok": false,
+    "mde80": NaN,
+    "sd_placebo": NaN,
+    "umbral": 0.0298,
+    "referencia": "Pérez García (2026)",
+    "estimable": false,
+    "motivo_no_estimable": "11 municipios tratados con EMAL no sellados (mínimo 10) y trimestres posteriores por cohorte {'2025T1': np.int64(4), '2025T2': np.int64(3), '2025T3': np.int64(2), '2025T4': np.int64(1), '2026T1': np.int64(0), '2026T2': np.int64(0), '2026T3': np.int64(0)} (mínimo 3)"
+   },
+   {
+    "id": "E2-A3",
+    "n_tratados": 49,
+    "n_controles": 2,
+    "T": 7,
+    "minimo_datos": "49 tratados y 2 controles en la serie municipal de MIVAU",
+    "minimo_ok": false,
+    "mde80": NaN,
+    "sd_placebo": NaN,
+    "umbral": 0.1,
+    "referencia": "sin referencia: 2δ",
+    "estimable": false,
+    "motivo_no_estimable": "49 tratados y 2 controles en la serie municipal de MIVAU"
+   },
+   {
+    "id": "E2-A4",
+    "n_tratados": 102,
+    "n_controles": 21,
+    "T": 13,
+    "minimo_datos": "102 cerca (< 10 km) y 21 lejos (> 25 km)",
+    "minimo_ok": true,
+    "mde80": 0.032542353810733754,
+    "sd_placebo": 0.011533518124207463,
+    "umbral": 0.027,
+    "referencia": "Jofre-Monseny et al. (2023), vecinos directos, p. 18: −0,027",
+    "estimable": false,
+    "motivo_no_estimable": "MDE80 = 0.0325 > umbral 0.0270"
+   }
+  ],
+  "E2-R1": {
+   "pretendencias_p": 0.23688228227332966,
+   "pendiente_detectable_80": 0.00873160785319973,
+   "sesgo_implicado_post": 0.056755451045798246,
+   "placebo_fecha_2017_anual": {
+    "coef": 0.01212586722985616,
+    "p": 0.07319648655894415,
+    "mismo_signo": false,
+    "n_tr": 60,
+    "n_co": 197
+   },
+   "placebo_resultado": "población de 65+ por municipio y año: sin dato; renta IRPF: sin municipios catalanes",
+   "reversion": {
+    "coef_post": -0.04057451215721487,
+    "coef_reversion": -0.006335291128585343,
+    "se_reversion": 0.006914670069509875,
+    "p_reversion": 0.3608857595412909,
+    "n_tr": 59,
+    "n_co": 108,
+    "persiste": false
+   },
+   "honest": [
+    {
+     "Mbar": 0.0,
+     "ic95": [
+      -0.049225225047738116,
+      -0.011119730099322529
+     ],
+     "excluye_cero": true,
+     "G": 171,
+     "k": 9,
+     "rango_V": 9,
+     "lectura": "apto (Monte Carlo)"
+    },
+    {
+     "Mbar": 0.5,
+     "ic95": [
+      -0.07432517130101958,
+      0.03166829835059837
+     ],
+     "excluye_cero": false,
+     "G": 171,
+     "k": 9,
+     "rango_V": 9,
+     "lectura": "válido pero conservador: informativo, no criterio"
+    },
+    {
+     "Mbar": 1.0,
+     "ic95": [
+      -0.12247703517727412,
+      0.08113019966476029
+     ],
+     "excluye_cero": false,
+     "G": 171,
+     "k": 9,
+     "rango_V": 9,
+     "lectura": "válido pero conservador: informativo, no criterio"
+    }
+   ],
+   "honest_anual_v8": [
+    {
+     "Mbar": 0.0,
+     "ic95": [
+      -0.04833583486286554,
+      -0.01721098685321691
+     ],
+     "excluye_cero": true,
+     "G": 254,
+     "k": 6,
+     "rango_V": 6
+    },
+    {
+     "Mbar": 0.5,
+     "ic95": [
+      -0.05957388767612741,
+      -0.005721885742129032
+     ],
+     "excluye_cero": true,
+     "G": 254,
+     "k": 6,
+     "rango_V": 6
+    },
+    {
+     "Mbar": 1.0,
+     "ic95": [
+      -0.07535651445413014,
+      0.01023124824156438
+     ],
+     "excluye_cero": false,
+     "G": 254,
+     "k": 6,
+     "rango_V": 6
+    }
+   ],
+   "moran_residuos": {
+    "I": 0.024348655093651396,
+    "E_I": -0.0058823529411764705,
+    "p_unilateral": 0.234,
+    "p_bilateral": 0.499,
+    "n": 171,
+    "k": 5
+   },
+   "razon_con_referencia": 0.9154320369161163,
+   "mde80": 0.018820736166855923,
+   "inferencia": {
+    "p_webb": 0.0001,
+    "p_webb_conglomerado_espacial": 0.0005,
+    "p_aleatorizacion": 0.0001,
+    "p_aleatorizacion_conglomerado": 0.0001,
+    "se_conley_10km": 0.0060160681582314395,
+    "p_driscoll_kraay_no_fiable": 2.018900253503101e-05
+   },
+   "clasificacion_razones": [
+    "potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|",
+    "placebo de fecha p = 0.073",
+    "placebo de resultado sin dato en el repositorio",
+    "IC95 de alguna robustez no solapa con el principal",
+    "tope SUGESTIVO por corrección de un fallo conocido de V9-D1b: grupo de control y ventana (adenda 1.6; Honest M̄ de ruptura 0,5)"
+   ]
+  },
+  "E2-R1c": {
+   "pretendencias_p": 0.3314089005205957,
+   "placebo_fecha_2017_anual": {
+    "coef": -0.06913154142433793,
+    "p": 0.0008350879453240043,
+    "mismo_signo": false,
+    "n_tr": 60,
+    "n_co": 212
+   },
+   "reversion": {
+    "coef_post": 0.018618928453195027,
+    "coef_reversion": 0.0660621270300117,
+    "se_reversion": 0.022142671589696947,
+    "p_reversion": 0.0031531691668045636,
+    "n_tr": 59,
+    "n_co": 175,
+    "persiste": true
+   },
+   "mde80": 0.07354826105871208,
+   "clasificacion_razones": [
+    "potencia de Roth: el sesgo implicado por la pendiente detectable supera la mitad de |referencia|",
+    "placebo de fecha p = 0.001",
+    "placebo de resultado sin dato en el repositorio",
+    "mismo signo en 67% de las variantes enumeradas (< 80 %)",
+    "la diferencia persiste tras la STC 37/2022 (coeficiente +0.0661, p = 0.003): tope de la adenda, AD-E2-R1 (línea 581)",
+    "el placebo de fecha (adopción falsa en 2017) es significativo (coeficiente -0.0691, p = 0.0008): el diseño no es creíble para este resultado (K7)"
+   ]
+  }
+ },
+ "fuera_muestra": {
+  "modelo": null,
+  "rmse": null,
+  "dm_vs_ar4": null,
+  "nota": "no aplica: diseño de evaluación (diferencias en diferencias), no predictivo; la evaluación sellada diferida de la adenda 1.11 no incluye a E2-R1 (episodio histórico)"
+ },
+ "notas": "Análisis V18; capa C4; pre-registro interno plan-replicacion-v18. I8: la réplica ciega de E2-R1 coincide (output/v18/replica/e2_r1); E2-R1c no tiene réplica ciega y su clase es provisional hasta I8. Ninguna estimación IDENTIFICADO: sin contradicción con lo publicado (parada G no activada)."
+}

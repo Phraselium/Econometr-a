@@ -46,27 +46,29 @@
   "ultima_linea": "informe escrito"
  },
  {
-  "script": "e6_obra_nueva.py",
-  "env": {},
-  "exit": 1,
-  "segundos": 5,
-  "ultima_linea": "",
-  "error": [
-   "  File \"/usr/local/lib/python3.13/site-packages/pandas/core/reshape/concat.py\", line 808, in _clean_keys_and_objs",
-   "    raise ValueError(\"No objects to concatenate\")",
-   "ValueError: No objects to concatenate"
-  ]
- },
- {
   "script": "e1_turismo.py",
   "env": {},
   "exit": 1,
-  "segundos": 9,
-  "ultima_linea": "",
+  "segundos": 136,
+  "ultima_linea": "[  132s] primera etapa sin resultado: F R2 0.02",
   "error": [
-   "    self.fp = io.open(file, filemode)",
-   "              ~~~~~~~^^^^^^^^^^^^^^^^",
-   "FileNotFoundError: [Errno 2] No such file or directory: '/home/user/econometr-a/data/manual/v11/bcn_hut_trimestral/2018_2T_hut_comunicacio.csv.zip'"
+   "  File \"C:\\Users\\Usuario\\econometr-a\\src\\v18\\estimacion\\e1_resultados.py\", line 56, in estimar_todo",
+   "    raise NotImplementedError(\"E1-R1, R2 o A1 estimable: su estimación existe en e1_estim (r1, r2, a1) pero e1_resultados no la orquesta todavía\")",
+   "NotImplementedError: E1-R1, R2 o A1 estimable: su estimación existe en e1_estim (r1, r2, a1) pero e1_resultados no la orquesta todavía"
   ]
+ },
+ {
+  "script": "e2_topes.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 76,
+  "ultima_linea": "E2 hecho en 72 s"
+ },
+ {
+  "script": "e6_obra_nueva.py",
+  "env": {},
+  "exit": 0,
+  "segundos": 41,
+  "ultima_linea": "[   37s] salidas escritas en C:\\Users\\Usuario\\econometr-a\\output\\v18\\estimacion\\e6"
  }
 ]

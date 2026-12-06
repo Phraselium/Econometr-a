@@ -1,0 +1,87 @@
+fase,modelo_id,formula,muestra_ini,muestra_fin,n,r2_adj,aic,bic,rmse_oos,coef_interes,p_interes,notas
+v18-E2-prereg,E2-R1,ln renta_mt = β·Reg_m·Post_t + θ·Reg_m·1[t=2020T3] + α_m + γ_t + ε (Post = 2020T4-2022T1; base 2019T4),2019T1,2022T1,171,,,,,,,principal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-R1c,ln (contratos/pob)_mt = β·Reg_m·Post_t + θ·Reg_m·1[t=2020T3] + α_m + γ_t + ε (Post = 2020T4-2022T1; base 2019T4),2019T1,2022T1,241,,,,,,,principal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-A1,"CS, cohortes 2024T2 y 2024T4, nunca tratados",2022T1,2026T1,28,,,,,,,principal (provisional); registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-A2,SDID/CS País Vasco,2016T1,2025T4,20,,,,,,,principal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-A3,TWFE anual 2016-2022,2016,2022,51,,,,,,,principal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-A4,TWFE cerca (< 10 km) frente a lejos (> 25 km),2019T1,2022T1,123,,,,,,,principal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-P-D1b,"V9-D1b: CS nunca tratados, 2019T1-2022T1",2019T1,2022T1,0,,,,,,,coprincipal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-P-D1b-c,V9-D1b (contratos): CS nunca tratados,2019T1,2022T1,0,,,,,,,coprincipal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-P-H1,"V15-H1: SDID, cohortes 2024",2022T2,2026T1,0,,,,,,,coprincipal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-P-H2,"V15-H2: SDID, cohortes 2024",2022T2,2026T1,0,,,,,,,coprincipal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-P-D1c,"V9-D1c: CS aún no tratados, EMAL",2016T1,2025T4,0,,,,,,,coprincipal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-P-Q1c,"V16-Q1c: CS provincial, zonas de 2024",2019T1,2026T2,0,,,,,,,coprincipal; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-R2,-,,,0,,,,,,,NO ESTIMABLE (adenda R-2); registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-R2s,-,,,0,,,,,,,NO ESTIMABLE (adenda R-2); registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-R2-X1,-,,,0,,,,,,,NO ESTIMABLE (adenda R-2); registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-A5,-,,,0,,,,,,,NO ESTIMABLE; registrada antes de estimar (estimabilidad calculada sin coeficientes)
+v18-E2-prereg,E2-R1-v1,variante [V] sin 2020T1-2020T3,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v2,variante [U] con Barcelona ciudad,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v3,variante [C] controles por covariables (vecino más cercano),,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v4,variante [C] controles a más de 10 km,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v5,variante [C] sin paro registrado (sin covariables),,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v6,variante [C] densidad HUT 2019 × posterior,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v7,variante [E] anticipación desde 2019T2,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v8,variante [V] anual 2014-2021 con Honest DiD,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v9,variante [M] SERPAVI municipal anual 2016-2021,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v10,variante [P] ponderada por contratos de 2019,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1-v11,variante [U] sin el 1 % de municipios con más contratos,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1c-v1,variante [M] contratos por hogar inquilino,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1c-v2,variante [E] PPML,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1c-v3,variante [V] sin 2020T1-2020T3,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-R1c-v4,variante [U] con Barcelona,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A1-v1,variante [E] efectos fijos de dos vías,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A1-v2,variante [E] emparejamiento por puntuación de propensión,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A1-v3,variante [E] SDID,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A1-v4,variante [U] sin Barcelona,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A1-v5,variante [V] 2023T1-2026T1,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A2-v1,variante [M] €/m²,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A2-v2,variante [U] sin Bilbao,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A3-v1,variante [M] valor tasado,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A3-v2,variante [U] sin Barcelona,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A3-v3,variante [V] trimestral 2019-2022,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A4-v1,variante [C] vecinos directos,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-prereg,E2-A4-v2,variante [C] 10-25 km frente a > 25 km,,,0,,,,,,,variante enumerada (adenda anexo A)
+v18-E2-no-estimada,E2-R2,PPML por tramo,,,0,,,,,,,NO ESTIMABLE
+v18-E2-no-estimada,E2-R2s,proporción por tramo,,,0,,,,,,,NO ESTIMABLE
+v18-E2-no-estimada,E2-R2-X1,precio en exceso,,,0,,,,,,,NO ESTIMABLE
+v18-E2-no-estimada,E2-A5,alquiler de temporada,,,0,,,,,,,NO ESTIMABLE
+v18-E2-no-estimada,E2-A1,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (mínimo de datos)
+v18-E2-no-estimada,E2-A1-v1,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A1-v2,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A1-v3,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A1-v4,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A1-v5,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A2,log renta mensual EMAL,,,0,,,,,,,NO ESTIMABLE (mínimo de datos)
+v18-E2-no-estimada,E2-A2-v1,log renta mensual EMAL,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A2-v2,log renta mensual EMAL,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A3,log compraventas por 1.000 habitantes,,,0,,,,,,,NO ESTIMABLE (mínimo de datos)
+v18-E2-no-estimada,E2-A3-v1,log compraventas por 1.000 habitantes,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A3-v2,log compraventas por 1.000 habitantes,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A3-v3,log compraventas por 1.000 habitantes,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A4,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE por variación (MDE)
+v18-E2-no-estimada,E2-A4-v1,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-A4-v2,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-P-H1,log renta media de contratos nuevos,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-P-H2,log(1 + contratos),,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-P-D1c,log renta EMAL,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-no-estimada,E2-P-Q1c,log compraventas provinciales,,,0,,,,,,,NO ESTIMABLE (hereda la principal)
+v18-E2-estimada,E2-R1,log renta media de contratos nuevos,,,2223,,,,,-0.04119444166122523,0.0001,principal; clase SUGESTIVO
+v18-E2-estimada,E2-R1-v1,log renta media de contratos nuevos,,,1710,,,,,-0.039285723698047025,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v2,log renta media de contratos nuevos,,,2236,,,,,-0.041841708252547696,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v3,log renta media de contratos nuevos,,,910,,,,,-0.024092672732956573,0.001,variante; clase 
+v18-E2-estimada,E2-R1-v4,log renta media de contratos nuevos,,,1794,,,,,-0.06242637424650334,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v5,log renta media de contratos nuevos,,,2223,,,,,-0.04108810105134576,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v6,log renta media de contratos nuevos,,,2223,,,,,-0.04065383978088145,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v7,log renta media de contratos nuevos,,,2223,,,,,-0.04155375365159281,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v8,log renta media de contratos nuevos,,,1778,,,,,-0.033041234301185315,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v9,log renta media de contratos nuevos,,,1190,,,,,-0.004507752536707096,0.355,variante; clase 
+v18-E2-estimada,E2-R1-v10,log renta media de contratos nuevos,,,2223,,,,,-0.03592447001708586,0.0005,variante; clase 
+v18-E2-estimada,E2-R1-v11,log renta media de contratos nuevos,,,2197,,,,,-0.04089284534666263,0.0005,variante; clase 
+v18-E2-estimada,E2-R1c,log contratos por 1.000 habitantes,,,3133,,,,,0.017307729429705827,0.366,principal; clase ASOCIACIÓN
+v18-E2-estimada,E2-R1c-v1,log contratos por 1.000 habitantes,,,0,,,,,,,variante; clase 
+v18-E2-estimada,E2-R1c-v2,log contratos por 1.000 habitantes,,,3133,,,,,0.013784095372239248,,variante; clase 
+v18-E2-estimada,E2-R1c-v3,log contratos por 1.000 habitantes,,,2410,,,,,-0.005082179485346599,0.813,variante; clase 
+v18-E2-estimada,E2-R1c-v4,log contratos por 1.000 habitantes,,,3146,,,,,0.019599150631865535,0.3195,variante; clase 
+v18-E2-estimada,E2-P-D1b,log renta media de contratos nuevos,,,3133,,,,,-0.05851234734671713,0.0001,coprincipal; clase no se clasifica
+v18-E2-estimada,E2-P-D1b-c,log contratos nuevos,,,5408,,,,,-0.013173362920019055,0.6556,coprincipal; clase no se clasifica

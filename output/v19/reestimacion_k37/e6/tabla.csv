@@ -1,0 +1,16 @@
+id,rol,estado,resultado,tratadas,controles,G,mde80,umbral,clase,nota
+E6-R1,principal,estimable,ln SERPAVI (VC) de secciones contiguas a edificios de >= 20 viviendas terminados en 2015-2018,66.0,144.0,73.0,0.040780330117884435,0.062,NO ESTIMABLE,MDE80 con R = 10.000: 0.0407 (sensibilidad; la decisión previa es la de R = 2.000)
+E6-R1-v1,variante,no estimada (principal NO ESTIMABLE),[M] SERPAVI de vivienda unifamiliar,4.0,8.0,,,,NO ESTIMABLE,recuento de pilas (tratadas/controles): 2015: 4/3; 2016: 0/3; 2017: 0/1; 2018: 0/1
+E6-R1-v2,variante,no estimada (principal NO ESTIMABLE),[E] fecha de evento = terminación − 2,65.0,75.0,,,,NO ESTIMABLE,recuento de pilas (tratadas/controles): 2015: 5/55; 2016: 8/20; 2017: 20/0; 2018: 32/0
+E6-R1-v3,variante,no estimada (principal NO ESTIMABLE),[U] sin València ciudad,39.0,123.0,,,,NO ESTIMABLE,recuento de pilas (tratadas/controles): 2015: 22/48; 2016: 12/38; 2017: 0/25; 2018: 5/12
+E6-R1-v4,variante,no estimada (principal NO ESTIMABLE),[U] con la sección propia,74.0,347.0,,,,NO ESTIMABLE,recuento de pilas (tratadas/controles): 2015: 29/159; 2016: 28/104; 2017: 7/62; 2018: 10/22
+E6-R1-v5,variante,no estimada (principal NO ESTIMABLE),[C] cerca frente a lejos (contiguas de segundo orden),66.0,157.0,,,,NO ESTIMABLE,recuento de pilas (tratadas/controles): 2015: 27/64; 2016: 26/57; 2017: 5/7; 2018: 8/29
+E6-R1-v6,variante,no estimada (principal NO ESTIMABLE),[U] umbral de 10 viviendas,37.0,217.0,,,,NO ESTIMABLE,recuento de pilas (tratadas/controles): 2015: 14/100; 2016: 15/68; 2017: 7/37; 2018: 1/12
+E6-A1,principal,NO ESTIMABLE por datos: 6 secciones tratadas con edificios de >= 50 viviendas y anillo de 250 m (mínimo 30),E6-R1 con umbral de 50 viviendas y anillo de 250 m,6.0,76.0,,,,NO ESTIMABLE,recuento de pilas (tratadas/controles): 2015: 5/31; 2016: 0/21; 2017: 0/17; 2018: 1/7
+E6-A2,NO ESTIMABLE,"NO ESTIMABLE (datos): E6-R1 en el resto de España requiere la descarga masiva del Catastro (tareas_autor, punto 1)",E6-R1 en el resto de España,,,,,,NO ESTIMABLE,
+E6-R2,principal,"NO ESTIMABLE (X1): la API de AEMET OpenData exige una clave personal (alta con correo electrónico del autor); la consulta sin clave, hecha el 2026-10-20 desde esta sesión, devuelve una respuesta vacía. Sin la lluvia de AEMET, E6-R2 es NO ESTIMABLE (plan 1.6, X1); no se sustituye por otra fuente (ERA5, Open-Meteo) sin orden expresa del autor","ln alquiler provincial (IPVA) por unidad terminada en el 4T, instrumentada con la lluvia de julio a septiembre",,,,,,NO ESTIMABLE,"datos disponibles: terminadas trimestrales provinciales 2008T1-2026T2, IPVA provincial 2011-2024"
+E6-R2-v1,variante,no estimada (E6-R2 NO ESTIMABLE),[U] sin 2019 ni 2024 en València (DANA),,,,,,NO ESTIMABLE,
+E6-R2-v2,variante,no estimada (E6-R2 NO ESTIMABLE),[M] IPC de alquiler trimestral,,,,,,NO ESTIMABLE,
+E6-R2-v3,variante,no estimada (E6-R2 NO ESTIMABLE),[U] sin Barcelona,,,,,,NO ESTIMABLE,
+E6-R2-v4,variante,no estimada (E6-R2 NO ESTIMABLE),[M] lluvia de agosto-septiembre,,,,,,NO ESTIMABLE,
+E6-A3,principal,NO ESTIMABLE (X1): sin la lluvia de AEMET,E6-R2 con el IPC de alquiler 2002-2025,,,,,,NO ESTIMABLE,

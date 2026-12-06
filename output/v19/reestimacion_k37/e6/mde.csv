@@ -1,0 +1,2 @@
+id,tratadas,controles,minimo_datos,cumple_minimo,G,mde80,mde80_nominal,mde80_corregido_tamano,mde80_R10000,umbral,tamano_nominal_cr1,sigma_residual_previo,R,estimable
+E6-R1,66,144,≥ 30 tratadas y ≥ 30 de control,True,73,0.040780330117884435,0.039891989489889895,0.040780330117884435,0.0407375420998399,0.062,0.0585,0.053124746457743406,2000,True

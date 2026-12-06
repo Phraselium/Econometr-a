@@ -246,3 +246,8 @@ y docs/v2/holdout_accesos.md (src/holdout.py: apertura_corte, registrar_apertura
 - Página 24: embudo con cifras (14 → 8 → 1 → 0; 70 → 2) y tres reglas con ejemplo. Página 25: cada afirmación con su cifra, semáforo de confianza y qué significa para el lector.
 - Sin rutas, nombres de scripts, firma de generación ni versiones internas en el texto visible. Los identificadores de cada cifra pasan a un atributo de datos de la página y a output/v19/informe_ejecutivo/trazabilidad.csv (página, título, cifras), para revisores.
 
+### K32 quater (2026-12-06) · Comentarios del autor sobre el PDF (págs. 6-27)
+- Etiquetas de mapas con halo dibujado aparte (sin paint-order) y muestra rayada en SVG: se leen en cualquier visor de PDF.
+- Títulos a todo el ancho en todas las páginas. Pág. 7: líneas rotuladas (demanda frente a producción necesaria). Pág. 8: barra de 100 a todo el ancho. Pág. 9: barra única de 2022-2026 y qué se sabe del resto (contribuciones del SVAR con bandas, probabilidad del factor mayor, componente común). Pág. 10: la población sigue al empleo (cuota de afiliados). Pág. 11: gráfico de pesas ordenado por diferencia. Pág. 12: «Madrid no cabe en Madrid». Pág. 13: qué factores locales y por qué importan. Pág. 16: fuentes por fila y «evaluación en España» (pendiente por falta de datos, no ineficacia). Pág. 20: cifras clave arriba. Pág. 27: sin los tres bloques.
+- Pág. 14: el autor eligió ordenar por menciones en prensa (GDELT, recuento desde su PC); pendiente.
+

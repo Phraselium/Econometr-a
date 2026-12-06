@@ -111,11 +111,16 @@ def coropletas(g: gpd.GeoDataFrame, id_col: str, valores: pd.Series, cortes: lis
         partes.append(f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{x1 - x0:.1f}" height="{y1 - y0:.1f}" fill="none" stroke="#9AA6B4" stroke-width=".8"/>')
     for x, y, t in rotulos or []:
         px, py = f(x, y)
-        partes.append(f'<text x="{px:.1f}" y="{py:.1f}" class="mrot">{html.escape(t)}</text>')
+        # halo y texto por separado (sin paint-order, que algunos visores de PDF no respetan)
+        partes.append(f'<text x="{px:.1f}" y="{py:.1f}" class="mrot mh">{html.escape(t)}</text>'
+                      f'<text x="{px:.1f}" y="{py:.1f}" class="mrot">{html.escape(t)}</text>')
     partes.append("</svg>")
     ley = "".join(f'<span><i style="background:{c}"></i>{html.escape(e)}</span>' for c, e in zip(colores, etiquetas))
     if nota_nan is not None:
         ley += f'<span><i style="background:{SIN_DATO};outline:1px solid #D5DAE0"></i>{html.escape(nota_nan)}</span>'
-    ley += f'<span><i class="rs"></i>{html.escape(nota_gris)}</span>'
+    # muestra rayada como SVG (los degradados CSS se ven mal en algunos visores de PDF)
+    rs = (f'<svg class="rs" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect width="14" height="14" fill="{GRIS}"/>'
+          + "".join(f'<line x1="{k}" y1="14" x2="{k + 14}" y2="0" stroke="#fff" stroke-width="1.6"/>' for k in range(-14, 14, 4)) + "</svg>")
+    ley += f'<span>{rs}{html.escape(nota_gris)}</span>'
     tl = f"<b>{html.escape(titulo_leyenda)}</b>" if titulo_leyenda else ""
     return f'<figure class="mapa">{"".join(partes)}<figcaption class="mley">{tl}{ley}</figcaption></figure>'

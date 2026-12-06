@@ -110,10 +110,22 @@ def main() -> int:
             "hecho", "sin rango", "p7", f"hogares {hog:,.0f}; terminadas {ter:,.0f}; sin reposición ni vivienda secundaria".replace(",", "."))
     U.hecho("P7-TERMINADAS-MEDIA-2021-2025", "Viviendas terminadas, libres y protegidas, media anual 2021-2025 (misma ventana que los hogares nuevos)", ter / 5, None, None, "viviendas/año", "2021-2025",
             "España", FU_T, "hecho", "sin rango", "p7", "K33: ventana común con V19-P8-HOGARES-CAMBIO-2021-2026; K34: libres + protegidas")
+    # K35 (2.ª revisión, I): rango del déficit 2021-2025 sin la variante «MIVAU sin protegida», descartada al contar las protegidas como oferta
+    da = pd.read_csv(RAIZ / "output/v6_2/L3/deficit_alternativas.csv")
+    da = da[(da.periodo == "2021-2025") & (da.tipo_bajas == "ninguna") & (da.terminadas_fuente != "MIVAU_sin_protegida")].deficit
+    U.hecho("P7-DEFICIT-2021-2025", "Déficit acumulado 2021-2025 sin bajas (variantes con la oferta libre + protegida o del Catastro)", (da.min() + da.max()) / 2, da.min(), da.max(),
+            "viviendas", "2021-2025", "España", ["INE, EPA y ECP (hogares)", "MIVAU, terminadas libres y protegidas", "Catastro"], "hecho", "rango", "p7",
+            f"K35: {len(da)} variantes de L3-DEF-2125 sin «MIVAU sin protegida»; valor = punto medio, como L3-DEF-2125")
     cp = w.credito_pib.dropna()
     U.hecho("P7-CREDITO-PIB-PICO", f"Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo ({cp.idxmax()})", cp.max(), None, None,
             "% del PIB", cp.idxmax(), "España", ["BCE, BSI (saldo de crédito a hogares para vivienda)", "INE, CNT (PIB nominal)"], "hecho", "sin rango", "p7",
             f"último dato ({cp.index[-1]}): {cp.iloc[-1]:.1f} %; el Banco de España publica su propia serie (V17-B5-CREDITO-PIB)".replace(".", ","))
+    iv = w.ipv.dropna()
+    iv = iv.groupby(iv.index.str[:4]).agg(["mean", "count"])
+    iv = iv[iv["count"] == 4]["mean"]
+    U.hecho("P7-IPV-2015-2025", "Variación nominal del Índice de Precios de Vivienda del INE (general), media anual de 2015 a media anual de 2025", 100 * (iv.loc["2025"] / iv.loc["2015"] - 1),
+            None, None, "%", "2015-2025 (media anual)", "España", ["INE, Índice de Precios de Vivienda (IPV)"], "hecho", "sin rango", "p7",
+            "K35 (2.ª revisión, K): misma ventana que A23-P2; incluye vivienda nueva y usada")
     ia = a.groupby("anio").ipc_alquiler.mean()
     U.hecho("P7-IPC-ALQ-2021-2024", "Variación del IPC de alquiler de vivienda (todos los contratos), media anual de 2021 a media anual de 2024",
             100 * (ia.loc[2024] / ia.loc[2021] - 1), None, None, "%", "2021-2024", "España", ["INE, IPC, subclase alquiler de vivienda (serie IPC290887)"],

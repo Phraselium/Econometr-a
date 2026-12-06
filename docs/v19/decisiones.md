@@ -293,3 +293,15 @@ Orden del autor: corregir diez incoherencias sin cambiar la tesis ni rehacer el 
 - Mensajes que cambian (antes → después): «casi triplicar» → «más que duplicar» (×2,3 cierra en 2041); triple gradual «deja unas 190.000» → «cierra hacia 2039, no antes de 2041 en el 41 % de las combinaciones»; «tres hogares por vivienda» → «más de dos y medio»; «séptima parte» → «sexta parte» de 2005-2007; seis áreas = Madrid, Barcelona, Valencia, Sevilla, Málaga y Bilbao (34 % de las viviendas nuevas); el suelo apenas cubre los hogares nuevos en Madrid, Barcelona y Valencia (Alicante pasa a 1,20).
 - Fuentes: 62 numeradas, todas citadas; altas mivau_prot, ine_ipva, ine_ipc, gva, notariado, registradores, Phillips, Shi y Yu (2015, DOI comprobado en Crossref); bajas sin cita.
 - conciliacion.py: 39 magnitudes, 0 discrepancias. Sin ERRATA (nada compartido aún).
+
+## K35 (2026-12-06) · Segunda revisión independiente: correcciones A-K aprobadas por el autor
+- Cuatro revisores a ciegas sobre 3f535a5 (escenarios, producción, territorio, texto). Todas las cifras de la tesis se reproducían; el autor aprobó las propuestas A-K («Aplicar todas»).
+- A · Tesis: «más que duplicar» → «producir de media ×2,3; con la subida gradual, unas 265.000 al año desde 2031» (V19-P1-PROD-CIERRE-2041-RAMPA, -2036-RAMPA).
+- B · Atraso coherente con Q (libres + protegidas): central − P/2 y máximo − P, P = protegidas 2021-2025 (56.323). Brecha 2041 al ritmo actual 1,96 M → 1,93 M.
+- C · Una sola convención: año a cuyo 1 de enero la brecha está cerrada (calendario devuelve t+1). Triple gradual 2040 (2039-2041); triple desde 2026, 2036.
+- D · «41 %» = 11 de 27 combinaciones sin ponderar; sensibilidad a la rejilla en V19-P1-CIERRE-X3-RAMPA-NO-CIERRA-RANGO (p1_rejilla_sensibilidad.csv).
+- E · Suelo: «no cubre en Barcelona ni en Valencia; en Madrid, justo en 1».
+- F · Seis áreas: se retira «allí se terminan menos viviendas por habitante nuevo que en el resto» (en 2020-2025 no se sostiene: 27 frente a 27); cifras P5-*-2020-2025.
+- G · Empleo provincial con las 52 provincias (mapas lee la EPA del bruto: la capa de la base no tenía 2025 en las diez provincias abiertas en K33). H · Ocupados a 10 años recalculados (V19-P1-EMPLEO-INCREMENTO-10A). I · Déficit 2021-2025 sin la variante «sin protegida» (V19-P7-DEFICIT-2021-2025). J · Cuotas de la pág. de la solución rotuladas «de la necesidad acumulada». K · IPV del INE 2015-2025 (V19-P7-IPV-2015-2025).
+- Errores corregidos: tabla de confianza y documento final con el mensaje antiguo («quedan unas 0»); mapa de viviendas por habitante con las uniprovinciales (serie CCAA del MIVAU) y nota «sin dato»; redondeo +28,5 %.
+- Pendiente (no aprobado en A-K): vacías + triple «en diez años» frente a cálculo de golpe; «una sexta parte» (×6,5) frente a «menos de una sexta parte»; selección por resultado en «las cinco provincias que más empleo crean». Sin ERRATA (nada compartido).

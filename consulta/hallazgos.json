@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2392,
+ "n": 2402,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -54629,10 +54629,10 @@
   {
    "id": "V19-P1-BRECHA-2041-RITMO-ACTUAL",
    "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 1 veces lo actual desde 2026 (0 = cerrada antes)",
-   "cifra": 1960000.0,
+   "cifra": 1930000.0,
    "rango": [
     1770000.0,
-    2220000.0
+    2160000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54646,20 +54646,20 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "1.960.000 viviendas (1.770.000 a 2.220.000)",
+   "cifra_texto": "1.930.000 viviendas (1.770.000 a 2.160.000)",
    "min_max": [
     1770000.0,
-    2220000.0,
+    2160000.0,
     "rango"
    ]
   },
   {
    "id": "V19-P1-BRECHA-2041-X2",
    "enunciado": "Brecha de vivienda que quedaría a 1-1-2041 (España) produciendo 2 veces lo actual desde 2026 (0 = cerrada antes)",
-   "cifra": 500000.0,
+   "cifra": 470000.0,
    "rango": [
     310000.0,
-    760000.0
+    700000.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54673,10 +54673,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "500.000 viviendas (310.000 a 760.000)",
+   "cifra_texto": "470.000 viviendas (310.000 a 700.000)",
    "min_max": [
     310000.0,
-    760000.0,
+    700000.0,
     "rango"
    ]
   },
@@ -54686,7 +54686,7 @@
    "cifra": 0.0,
    "rango": [
     0.0,
-    30000.0
+    0.0
    ],
    "unidad": "viviendas",
    "periodo": "2026-2041",
@@ -54700,10 +54700,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "0 viviendas (0 a 30.000)",
+   "cifra_texto": "0 viviendas",
    "min_max": [
     0.0,
-    30000.0,
+    0.0,
     "rango"
    ]
   },
@@ -54737,9 +54737,9 @@
   {
    "id": "V19-P1-CIERRE-X2-5-VACIAS",
    "enunciado": "Año de cierre produciendo 2.5 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
-   "cifra": 2033.0,
+   "cifra": 2034.0,
    "rango": null,
-   "unidad": "año natural",
+   "unidad": "año (a 1 de enero)",
    "periodo": "2026-2041",
    "ambito": "España (52 provincias)",
    "mercado": "no aplica",
@@ -54751,7 +54751,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.033 año natural",
+   "cifra_texto": "2.034 año",
    "min_max": [
     null,
     null,
@@ -54760,13 +54760,13 @@
   },
   {
    "id": "V19-P1-CIERRE-X3",
-   "enunciado": "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual desde 2026",
+   "enunciado": "Año a cuyo 1 de enero estaría cerrada la brecha de vivienda (España) produciendo tres veces lo actual desde 2026",
    "cifra": 2036.0,
    "rango": [
-    2034.0,
-    2037.0
+    2035.0,
+    2038.0
    ],
-   "unidad": "año natural",
+   "unidad": "año (a 1 de enero)",
    "periodo": "2026-2041",
    "ambito": "España (52 provincias)",
    "mercado": "no aplica",
@@ -54778,10 +54778,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.036 año natural (2.034 a 2.037)",
+   "cifra_texto": "2.036 año (2.035 a 2.038)",
    "min_max": [
-    2034.0,
-    2037.0,
+    2035.0,
+    2038.0,
     "rango"
    ]
   },
@@ -54811,13 +54811,13 @@
   },
   {
    "id": "V19-P1-CIERRE-X3-RAMPA",
-   "enunciado": "Año en que se cerraría la brecha de vivienda (España) con el triple gradual (la actual hasta 2027, subida lineal hasta 2031)",
-   "cifra": 2039.0,
+   "enunciado": "Año a cuyo 1 de enero estaría cerrada la brecha de vivienda (España) con el triple gradual (la actual hasta 2027, subida lineal hasta 2031)",
+   "cifra": 2040.0,
    "rango": [
-    2038.0,
-    2040.0
+    2039.0,
+    2041.0
    ],
-   "unidad": "año natural",
+   "unidad": "año (a 1 de enero)",
    "periodo": "2026-2041",
    "ambito": "España (52 provincias)",
    "mercado": "no aplica",
@@ -54829,10 +54829,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.039 año natural (2.038 a 2.040)",
+   "cifra_texto": "2.040 año (2.039 a 2.041)",
    "min_max": [
-    2038.0,
-    2040.0,
+    2039.0,
+    2041.0,
     "rango"
    ]
   },
@@ -54861,11 +54861,38 @@
    ]
   },
   {
+   "id": "V19-P1-CIERRE-X3-RAMPA-NO-CIERRA-RANGO",
+   "enunciado": "Parte de las combinaciones sin cierre a 1-1-2041 con el triple gradual, según cómo se construye la rejilla",
+   "cifra": 40.7407,
+   "rango": [
+    29.6296,
+    44.4444
+   ],
+   "unidad": "%",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "40,74 % (29,63 a 44,44)",
+   "min_max": [
+    29.6296,
+    44.4444,
+    "rango"
+   ]
+  },
+  {
    "id": "V19-P1-CIERRE-X3-VACIAS",
    "enunciado": "Año de cierre produciendo 3 veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
-   "cifra": 2030.0,
+   "cifra": 2031.0,
    "rango": null,
-   "unidad": "año natural",
+   "unidad": "año (a 1 de enero)",
    "periodo": "2026-2041",
    "ambito": "España (52 provincias)",
    "mercado": "no aplica",
@@ -54877,11 +54904,38 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.030 año natural",
+   "cifra_texto": "2.031 año",
    "min_max": [
     null,
     null,
     "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-EMPLEO-INCREMENTO-10A",
+   "enunciado": "Cálculo con supuestos: ocupados adicionales en construcción para producir lo que cierra la brecha central en 10 años (2026-2035)",
+   "cifra": 540.6576,
+   "rango": [
+    216.6937,
+    1119.2905
+   ],
+   "unidad": "miles de ocupados",
+   "periodo": "2026-2035",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025); INE, EPA (rama F)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "540,7 miles de ocupados (216,7 a 1.119)",
+   "min_max": [
+    216.6937,
+    1119.2905,
+    "rango"
    ]
   },
   {
@@ -55013,7 +55067,7 @@
   {
    "id": "V19-P1-NECESIDAD-ACUM-2041",
    "enunciado": "Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041",
-   "cifra": 3420000.0,
+   "cifra": 3390000.0,
    "rango": null,
    "unidad": "viviendas",
    "periodo": "2026-2040",
@@ -55027,7 +55081,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "3.420.000 viviendas",
+   "cifra_texto": "3.390.000 viviendas",
    "min_max": [
     null,
     null,
@@ -55061,7 +55115,7 @@
   {
    "id": "V19-P1-PROD-CIERRE-2031",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1 de enero de 2031",
-   "cifra": 438306.63,
+   "cifra": 432674.33,
    "rango": null,
    "unidad": "viviendas/año",
    "periodo": "2026-2030",
@@ -55075,7 +55129,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "438.307 viviendas/año",
+   "cifra_texto": "432.674 viviendas/año",
    "min_max": [
     null,
     null,
@@ -55085,7 +55139,7 @@
   {
    "id": "V19-P1-PROD-CIERRE-2036",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1 de enero de 2036",
-   "cifra": 292261.75,
+   "cifra": 289445.6,
    "rango": null,
    "unidad": "viviendas/año",
    "periodo": "2026-2035",
@@ -55099,7 +55153,31 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "292.262 viviendas/año",
+   "cifra_texto": "289.446 viviendas/año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-PROD-CIERRE-2036-RAMPA",
+   "enunciado": "Producción anual desde 2031 que cerraría la brecha central a 1 de enero de 2036 con la rampa (la actual hasta 2027, subida lineal hasta 2031)",
+   "cifra": 392900.5385,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2031-2035",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "392.901 viviendas/año",
    "min_max": [
     null,
     null,
@@ -55109,7 +55187,7 @@
   {
    "id": "V19-P1-PROD-CIERRE-2041",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1 de enero de 2041",
-   "cifra": 228055.4567,
+   "cifra": 226178.0233,
    "rango": null,
    "unidad": "viviendas/año",
    "periodo": "2026-2040",
@@ -55123,7 +55201,31 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "228.055 viviendas/año",
+   "cifra_texto": "226.178 viviendas/año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P1-PROD-CIERRE-2041-RAMPA",
+   "enunciado": "Producción anual desde 2031 que cerraría la brecha central a 1 de enero de 2041 con la rampa (la actual hasta 2027, subida lineal hasta 2031)",
+   "cifra": 265397.2043,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2031-2040",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE Proyección de Hogares 2026-2041 (tabla 54562); v5.1 T3 (atraso y reposición); V17 D3 (producción 2024-2025)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "265.397 viviendas/año",
    "min_max": [
     null,
     null,
@@ -55677,6 +55779,30 @@
    ]
   },
   {
+   "id": "V19-P5-CUOTA-POB-6AREAS-2020-2025",
+   "enunciado": "Cuota de las seis mayores áreas urbanas en el aumento de la población, 2020-2025",
+   "cifra": 42.0344,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2020-2025",
+   "ambito": "España; seis áreas urbanas",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "42,03 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P5-CUOTA-SOLARES-6AREAS",
    "enunciado": "Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro (2026)",
    "cifra": 6.753,
@@ -55718,6 +55844,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "33,81 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-CUOTA-VIV-6AREAS-2020-2025",
+   "enunciado": "Cuota de las seis mayores áreas urbanas en el aumento de las viviendas del Catastro (territorio común), 2020-2025",
+   "cifra": 42.0956,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2020-2025",
+   "ambito": "España (territorio común); seis áreas urbanas",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "42,1 %",
    "min_max": [
     null,
     null,
@@ -56115,6 +56265,30 @@
    ]
   },
   {
+   "id": "V19-P5-VIV-POR-100-HAB-6AREAS-2020-2025",
+   "enunciado": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, 2020-2025",
+   "cifra": 26.7738,
+   "rango": null,
+   "unidad": "viviendas por 100 habitantes",
+   "periodo": "2020-2025",
+   "ambito": "seis áreas urbanas",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "26,77 viviendas por 100 habitantes",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P5-VIV-POR-100-HAB-RESTO",
    "enunciado": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2015-2025",
    "cifra": 52.0518,
@@ -56132,6 +56306,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "52,05 viviendas por 100 habitantes",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P5-VIV-POR-100-HAB-RESTO-2020-2025",
+   "enunciado": "Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, 2020-2025",
+   "cifra": 27.1422,
+   "rango": null,
+   "unidad": "viviendas por 100 habitantes",
+   "periodo": "2020-2025",
+   "ambito": "resto del territorio analizado",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE padrón (cifras oficiales); Seguridad Social, afiliados por municipio; Catastro, estadística de bienes urbanos; MIVAU, Atlas Digital de las Áreas Urbanas 2026 (grandes áreas urbanas, GAU)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "27,14 viviendas por 100 habitantes",
    "min_max": [
     null,
     null,
@@ -56261,9 +56459,9 @@
   {
    "id": "V19-P6-CIERRE-X3-SALDO-BAJO",
    "enunciado": "Año de cierre de la brecha central produciendo tres veces lo actual desde 2026 con el saldo migratorio bajo del INE",
-   "cifra": 2034.0,
+   "cifra": 2035.0,
    "rango": null,
-   "unidad": "año natural",
+   "unidad": "año (a 1 de enero)",
    "periodo": "2026-2041",
    "ambito": "España",
    "mercado": "no aplica",
@@ -56275,7 +56473,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "2.034 año natural",
+   "cifra_texto": "2.035 año",
    "min_max": [
     null,
     null,
@@ -56312,10 +56510,10 @@
   {
    "id": "V19-P6-PROD-CIERRE-2041-MIGR",
    "enunciado": "Producción anual constante que cerraría la brecha central a 1-1-2041 según el escenario de población del INE",
-   "cifra": 228055.4567,
+   "cifra": 226178.0233,
    "rango": [
-    177761.6293,
-    278574.4731
+    175884.196,
+    276697.0397
    ],
    "unidad": "viviendas/año",
    "periodo": "2026-2040",
@@ -56329,10 +56527,10 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "228.055 viviendas/año (177.762 a 278.574)",
+   "cifra_texto": "226.178 viviendas/año (175.884 a 276.697)",
    "min_max": [
-    177761.6293,
-    278574.4731,
+    175884.196,
+    276697.0397,
     "rango"
    ]
   },
@@ -56457,6 +56655,33 @@
    ]
   },
   {
+   "id": "V19-P7-DEFICIT-2021-2025",
+   "enunciado": "Déficit acumulado 2021-2025 sin bajas (variantes con la oferta libre + protegida o del Catastro)",
+   "cifra": 677616.5,
+   "rango": [
+    523606.0,
+    831627.0
+   ],
+   "unidad": "viviendas",
+   "periodo": "2021-2025",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, EPA y ECP (hogares); MIVAU, terminadas libres y protegidas; Catastro",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "677.616 viviendas (523.606 a 831.627)",
+   "min_max": [
+    523606.0,
+    831627.0,
+    "rango"
+   ]
+  },
+  {
    "id": "V19-P7-HOGARES-POR-VIVIENDA-2021-2025",
    "enunciado": "Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025)",
    "cifra": 2.6117,
@@ -56570,6 +56795,30 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "5,69 %",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P7-IPV-2015-2025",
+   "enunciado": "Variación nominal del Índice de Precios de Vivienda del INE (general), media anual de 2015 a media anual de 2025",
+   "cifra": 79.9047,
+   "rango": null,
+   "unidad": "%",
+   "periodo": "2015-2025 (media anual)",
+   "ambito": "España",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, Índice de Precios de Vivienda (IPV)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "79,9 %",
    "min_max": [
     null,
     null,
@@ -57611,11 +57860,11 @@
   {
    "id": "V19-P9-PROV-EMPLEO-FUERA-TOP5",
    "enunciado": "Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean",
-   "cifra": 42.7896,
+   "cifra": 52.3899,
    "rango": null,
    "unidad": "% del empleo creado",
    "periodo": "2015-2025",
-   "ambito": "42 provincias no selladas",
+   "ambito": "52 provincias no selladas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -57625,7 +57874,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "42,79 % del empleo creado",
+   "cifra_texto": "52,39 % del empleo creado",
    "min_max": [
     null,
     null,
@@ -57779,11 +58028,11 @@
   {
    "id": "V19-P9-PROV-TOP5-PESO-EMPLEO-2015",
    "enunciado": "Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025",
-   "cifra": 49.5981,
+   "cifra": 40.8819,
    "rango": null,
    "unidad": "% del empleo",
    "periodo": "2015",
-   "ambito": "42 provincias no selladas",
+   "ambito": "52 provincias no selladas",
    "mercado": "no aplica",
    "capa": "C4",
    "metodo": "ver ficha de origen",
@@ -57793,7 +58042,7 @@
    "estado": "vigente",
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
-   "cifra_texto": "49,6 % del empleo",
+   "cifra_texto": "40,88 % del empleo",
    "min_max": [
     null,
     null,

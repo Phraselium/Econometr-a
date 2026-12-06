@@ -119,10 +119,37 @@ def europa() -> dict:
 
 
 # ------------------------------------------------------------------------------------------------ España por provincias
+UNIPROV = {"07": "Balears (Illes)", "26": "Rioja (La)", "28": "Madrid (Comunidad de)", "30": "Murcia (Región de)",
+           "31": "Navarra (Comunidad Foral de)", "33": "Asturias (Principado de )", "39": "Cantabria", "51": "Ceuta", "52": "Melilla"}
+
+
+def completar_uniprovinciales(ter: pd.DataFrame) -> pd.DataFrame:
+    """K35: el MIVAU publica el fin de obra de las comunidades uniprovinciales en el nivel CCAA, que es la serie provincial.
+    Solo rellena años completos (12 meses) que faltan; no toca los que ya tiene la base."""
+    d = pd.read_csv(RAIZ / "data/raw/mivau_fin_obra.csv", dtype={"valor": float})
+    d = d[d.nivel.isin(["ccaa", "ciudad_autonoma"]) & d.territorio.isin(UNIPROV.values())].copy()
+    d["anio"] = d.periodo.str[:4]
+    g = d.groupby(["territorio", "anio"]).valor.agg(["sum", "count"])
+    g = g[g["count"] == 12]["sum"].unstack()
+    ter = ter.copy()
+    for cod, nom in UNIPROV.items():
+        if nom not in g.index:
+            continue
+        for a in g.columns:
+            if a not in ter.columns:
+                continue
+            if cod not in ter.index or pd.isna(ter.loc[cod, a]):
+                ter.loc[cod, a] = g.loc[nom, a]
+    return ter
+
+
 def provincias() -> pd.DataFrame:
     pob = ancho(base("pob_total", "provincia", "A"))
-    epa = ancho(base("ocupados_epa", "provincia", "A"))
+    # K35: ocupados desde el bruto de la EPA (las 52 provincias; la capa de la base no tiene 2025 en las diez provincias abiertas el 6-12-2026)
+    epa, _ = U.epa_anual()
+    epa.columns = epa.columns.astype(str)
     ter = ancho(base("terminadas", "provincia", "A"))
+    ter = completar_uniprovinciales(ter)
     pib = ancho(base("pib_miles_eur", "provincia", "A"))
     sal = ancho(base("v12_pob_saldo_interior", "provincia", "A"))
     a0, a1 = "2015", str(min(AN_MAX, int(pob.columns.max())))
@@ -163,8 +190,8 @@ def mapa_provincias(t: pd.DataFrame) -> None:
     m_viv = S.coropletas(g, "cod_prov", s.viv_por_100_hab_nuevos, [20, 35, 50, 100], S.DIVERGENTE,
                          ["Menos de 20", "20 a 35", "35 a 50 (referencia: unas 40)", "50 a 100", "Más de 100"], nombres,
                          fmt=lambda v: f"{v:.0f} viviendas".replace(".", ","), ancho=470, alto_max=420, reservadas=reserv,
-                         titulo_leyenda=f"Viviendas terminadas por cada 100 habitantes nuevos, {a0}-{int(a1) - 1}",
-                         nota_gris="Excluida de este análisis", nota_nan="Población decreciente (no aplica)")
+                         titulo_leyenda=f"Viviendas libres terminadas por cada 100 habitantes nuevos, {a0}-{int(a1) - 1}",
+                         nota_gris="Excluida de este análisis", nota_nan="Sin dato o población decreciente")
     guardar("espana_poblacion_viviendas", t, f'<div class="maps2">{m_pob}{m_viv}</div>')
     m_emp = S.coropletas(g, "cod_prov", s.empleo_crec_pct, [10, 20, 30, 40], S.SECUENCIAL, ["Menos de +10 %", "+10 a +20 %", "+20 a +30 %", "+30 a +40 %", "Más de +40 %"],
                          nombres, fmt=pct, ancho=470, alto_max=420, reservadas=reserv, titulo_leyenda=f"Crecimiento de la ocupación (EPA), {a0}-{e1}",

@@ -114,6 +114,7 @@ def test_capacidad_siu_rango():
     assert s["min"] < s["valor"] < s["max"]
     b = h["V19-P5-SIU-AREAS-BAJO-1"]
     assert b["min"] <= b["valor"] <= b["max"]
-    assert sum(k.startswith("V19-P5-") and not k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 10
+    # K35: cuatro cifras más con el subperiodo 2020-2025 (cuotas y viviendas por habitante nuevo)
+    assert sum(k.startswith("V19-P5-") and not k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 14
     # K33: una cifra por cada una de las diez mayores áreas, además del total y del agregado de las seis
     assert sum(k.startswith("V19-P5-SIU-PENDIENTES-") for k in h) == 12

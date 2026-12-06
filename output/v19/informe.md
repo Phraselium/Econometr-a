@@ -11,9 +11,9 @@ Análisis a posteriori, contable y descriptivo, hecho después de ver los datos 
 |---|---|---|---|---|---|---|
 | 1,0 veces la actual | 97.315 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | después de 2041 |
 | 1,5 veces la actual | 145.972 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | después de 2041 |
-| 2,0 veces la actual | 194.630 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | 2038 |
-| 2,5 veces la actual | 243.288 | 2039 | después de 2041 | 2038 | después de 2041 | 2033 |
-| 3,0 veces la actual | 291.945 | 2036 | 2039 | 2034 | 2037 | 2030 |
+| 2,0 veces la actual | 194.630 | después de 2041 | después de 2041 | después de 2041 | después de 2041 | 2039 |
+| 2,5 veces la actual | 243.288 | 2040 | después de 2041 | 2039 | 2041 | 2034 |
+| 3,0 veces la actual | 291.945 | 2036 | 2040 | 2035 | 2038 | 2031 |
 
 Rampa: la producción actual hasta 2027 (lo terminado en esos años ya está visado o en obra) y subida lineal hasta el objetivo en 2031.
 
@@ -23,28 +23,28 @@ Niveles absolutos (la base de producción difiere entre fuentes: 83.700 al año 
 |---|---|---|
 | 150.000 | después de 2041 | después de 2041 |
 | 200.000 | después de 2041 | después de 2041 |
-| 250.000 | 2038 | después de 2041 |
-| 300.000 | 2035 | 2039 |
+| 250.000 | 2039 | después de 2041 |
+| 300.000 | 2036 | 2040 |
 
-Rejilla de incertidumbre, triple constante (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2033 y después de 2041; 1 combinaciones no cierran antes de 2041.
+Rejilla de incertidumbre, triple constante (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2034 y después de 2041; 1 combinaciones no cierran antes de 2041.
 
-Rejilla de incertidumbre, triple rampa (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2036 y después de 2041; 11 combinaciones no cierran antes de 2041.
+Rejilla de incertidumbre, triple rampa (27 combinaciones de hogares x 0,8-1,2, reposición x 1-5 y atraso mínimo a máximo): cierre entre 2037 y después de 2041; 11 combinaciones no cierran antes de 2041.
 
 Hogares nuevos proyectados por el INE: 1.024.156 en 2026-2030, 696.381 en 2031-2035 y 463.511 en 2036-2040. Reposición anual (v5.1, central): 6.941. Producción actual (2024-2025, libres + protegidas): 97.315. El margen entre la producción actual y los hogares nuevos más la reposición en 2040 es de 14.194 viviendas: el año en que el flujo cae por debajo de la producción actual queda indeterminado.
-Producción anual constante que cierra la brecha central: a 1-1-2031, 438.307; a 1-1-2036, 292.262; a 1-1-2041, 228.055.
+Producción anual constante que cierra la brecha central: a 1-1-2031, 432.674; a 1-1-2036, 289.446; a 1-1-2041, 226.178.
 
 **Criterio de precio.** Se compara el valor tasado medio de 2024 con el coste mínimo de producción de Glaeser y Gyourko (2018): (construcción + suelo) x 1,17, con el suelo en el 20 % de la suma. Construcción por contrata de 1.100 a 1.645 €/m² (central 1.375; juicio experto). Bandas del original: por debajo de 0,75, claramente por debajo del coste; de 0,75 a 1,25, el precio no es distinto del coste; por encima de 1,25, el precio supera el coste. El valor tasado medio mezcla obra nueva y usada y pueblos con capitales: es una aproximación al precio de la obra nueva.
 
 | Provincia | Atraso central | Producción/año 2021-2025 | Hogares nuevos 2026-2030 | Cierre al ritmo actual | Cierre x2 | Valor tasado (€/m²) | Precio/coste mínimo (central) | Situación |
 |---|---|---|---|---|---|---|---|---|
-| Madrid | 159.032 | 19.262 | 187.269 | después de 2041 | 2040 | 3.240 | 1,61 | por encima del coste (1,25-2) |
+| Madrid | 159.032 | 19.262 | 187.269 | después de 2041 | 2041 | 3.240 | 1,61 | por encima del coste (1,25-2) |
 | Barcelona | 132.749 | 9.665 | 113.931 | después de 2041 | después de 2041 | 2.693 | 1,34 | por encima del coste (1,25-2) |
 | Valencia/València | 85.623 | 3.772 | 70.667 | después de 2041 | después de 2041 | 1.504 | 0,75 | claramente por debajo del coste (< 0,75) |
 | Alicante/Alacant | 68.166 | 4.815 | 71.262 | después de 2041 | después de 2041 | 1.596 | 0,79 | en torno al coste (0,75-1,25) |
 | Murcia | 46.842 | 2.412 | 50.373 | después de 2041 | después de 2041 | 1.107 | 0,55 | claramente por debajo del coste (< 0,75) |
-| Málaga | 38.388 | 5.878 | 53.082 | después de 2041 | 2038 | 2.423 | 1,20 | en torno al coste (0,75-1,25) |
+| Málaga | 38.388 | 5.878 | 53.082 | después de 2041 | 2039 | 2.423 | 1,20 | en torno al coste (0,75-1,25) |
 | Tarragona | 33.278 | 1.038 | 31.390 | después de 2041 | después de 2041 | 1.490 | 0,74 | claramente por debajo del coste (< 0,75) |
-| Sevilla | 31.267 | 4.829 | 24.570 | después de 2041 | 2032 | 1.562 | 0,78 | en torno al coste (0,75-1,25) |
+| Sevilla | 31.267 | 4.829 | 24.570 | después de 2041 | 2033 | 1.562 | 0,78 | en torno al coste (0,75-1,25) |
 | Palmas, Las | 27.257 | 1.545 | 25.902 | después de 2041 | después de 2041 | 1.858 | 0,92 | en torno al coste (0,75-1,25) |
 | Balears, Illes | 26.460 | 2.923 | 32.325 | después de 2041 | después de 2041 | 3.167 | 1,57 | por encima del coste (1,25-2) |
 | Granada | 25.352 | 1.597 | 21.825 | después de 2041 | después de 2041 | 1.335 | 0,66 | claramente por debajo del coste (< 0,75) |
@@ -56,39 +56,39 @@ Producción anual constante que cierra la brecha central: a 1-1-2031, 438.307; a
 | Castellón/Castelló | 22.854 | 703 | 19.985 | después de 2041 | después de 2041 | 1.169 | 0,58 | claramente por debajo del coste (< 0,75) |
 | Girona | 22.807 | 1.482 | 24.716 | después de 2041 | después de 2041 | 1.837 | 0,91 | en torno al coste (0,75-1,25) |
 | Coruña, A | 22.140 | 1.233 | 13.624 | después de 2041 | después de 2041 | 1.420 | 0,71 | claramente por debajo del coste (< 0,75) |
-| Bizkaia | 18.002 | 2.118 | 13.808 | después de 2041 | 2035 | 2.527 | 1,26 | por encima del coste (1,25-2) |
+| Bizkaia | 18.002 | 2.118 | 13.808 | después de 2041 | 2036 | 2.527 | 1,26 | por encima del coste (1,25-2) |
 | Pontevedra | 13.356 | 1.033 | 9.966 | después de 2041 | después de 2041 | 1.487 | 0,74 | claramente por debajo del coste (< 0,75) |
-| Córdoba | 11.348 | 1.140 | 7.059 | después de 2041 | 2036 | 1.135 | 0,56 | claramente por debajo del coste (< 0,75) |
+| Córdoba | 11.348 | 1.140 | 7.059 | después de 2041 | 2037 | 1.135 | 0,56 | claramente por debajo del coste (< 0,75) |
 | Lleida | 11.186 | 557 | 9.359 | después de 2041 | después de 2041 | 1.124 | 0,56 | claramente por debajo del coste (< 0,75) |
 | Badajoz | 11.035 | 651 | 5.778 | después de 2041 | después de 2041 | 925 | 0,46 | claramente por debajo del coste (< 0,75) |
-| Asturias | 11.025 | 1.847 | 8.135 | 2040 | 2031 | 1.418 | 0,71 | claramente por debajo del coste (< 0,75) |
+| Asturias | 11.025 | 1.847 | 8.135 | 2041 | 2032 | 1.418 | 0,71 | claramente por debajo del coste (< 0,75) |
 | Huelva | 10.921 | 779 | 10.816 | después de 2041 | después de 2041 | 1.274 | 0,63 | claramente por debajo del coste (< 0,75) |
-| Navarra | 10.050 | 2.281 | 15.381 | después de 2041 | 2032 | 1.655 | 0,82 | en torno al coste (0,75-1,25) |
+| Navarra | 10.050 | 2.281 | 15.381 | después de 2041 | 2033 | 1.655 | 0,82 | en torno al coste (0,75-1,25) |
 | Cantabria | 9.444 | 980 | 9.275 | después de 2041 | después de 2041 | 1.655 | 0,82 | en torno al coste (0,75-1,25) |
-| Jaén | 9.311 | 599 | 3.319 | después de 2041 | 2039 | 807 | 0,40 | claramente por debajo del coste (< 0,75) |
-| Valladolid | 8.649 | 1.254 | 7.014 | después de 2041 | 2033 | 1.337 | 0,66 | claramente por debajo del coste (< 0,75) |
-| Gipuzkoa | 7.988 | 1.544 | 9.328 | después de 2041 | 2032 | 2.960 | 1,47 | por encima del coste (1,25-2) |
-| Ciudad Real | 7.642 | 859 | 5.600 | después de 2041 | 2036 | 722 | 0,36 | claramente por debajo del coste (< 0,75) |
-| Guadalajara | 7.208 | 1.049 | 9.217 | después de 2041 | 2039 | 1.359 | 0,68 | claramente por debajo del coste (< 0,75) |
-| Albacete | 6.446 | 740 | 5.706 | después de 2041 | 2038 | 1.011 | 0,50 | claramente por debajo del coste (< 0,75) |
-| Araba/Álava | 6.364 | 749 | 7.091 | después de 2041 | 2040 | 2.133 | 1,06 | en torno al coste (0,75-1,25) |
-| León | 5.847 | 429 | 2.006 | después de 2041 | 2036 | 902 | 0,45 | claramente por debajo del coste (< 0,75) |
-| Burgos | 5.821 | 849 | 5.478 | después de 2041 | 2034 | 1.198 | 0,60 | claramente por debajo del coste (< 0,75) |
-| Salamanca | 5.815 | 394 | 2.848 | después de 2041 | 2039 | 1.218 | 0,61 | claramente por debajo del coste (< 0,75) |
-| Rioja, La | 5.341 | 816 | 7.189 | después de 2041 | 2039 | 1.232 | 0,61 | claramente por debajo del coste (< 0,75) |
+| Jaén | 9.311 | 599 | 3.319 | después de 2041 | 2040 | 807 | 0,40 | claramente por debajo del coste (< 0,75) |
+| Valladolid | 8.649 | 1.254 | 7.014 | después de 2041 | 2034 | 1.337 | 0,66 | claramente por debajo del coste (< 0,75) |
+| Gipuzkoa | 7.988 | 1.544 | 9.328 | después de 2041 | 2033 | 2.960 | 1,47 | por encima del coste (1,25-2) |
+| Ciudad Real | 7.642 | 859 | 5.600 | después de 2041 | 2037 | 722 | 0,36 | claramente por debajo del coste (< 0,75) |
+| Guadalajara | 7.208 | 1.049 | 9.217 | después de 2041 | 2040 | 1.359 | 0,68 | claramente por debajo del coste (< 0,75) |
+| Albacete | 6.446 | 740 | 5.706 | después de 2041 | 2039 | 1.011 | 0,50 | claramente por debajo del coste (< 0,75) |
+| Araba/Álava | 6.364 | 749 | 7.091 | después de 2041 | 2041 | 2.133 | 1,06 | en torno al coste (0,75-1,25) |
+| León | 5.847 | 429 | 2.006 | después de 2041 | 2037 | 902 | 0,45 | claramente por debajo del coste (< 0,75) |
+| Burgos | 5.821 | 849 | 5.478 | después de 2041 | 2035 | 1.198 | 0,60 | claramente por debajo del coste (< 0,75) |
+| Salamanca | 5.815 | 394 | 2.848 | después de 2041 | 2040 | 1.218 | 0,61 | claramente por debajo del coste (< 0,75) |
+| Rioja, La | 5.341 | 816 | 7.189 | después de 2041 | 2040 | 1.232 | 0,61 | claramente por debajo del coste (< 0,75) |
 | Lugo | 5.258 | 218 | 2.216 | después de 2041 | después de 2041 | 978 | 0,49 | claramente por debajo del coste (< 0,75) |
 | Ourense | 4.574 | 212 | 3.340 | después de 2041 | después de 2041 | 955 | 0,47 | claramente por debajo del coste (< 0,75) |
 | Huesca | 4.227 | 471 | 4.132 | después de 2041 | después de 2041 | 1.233 | 0,61 | claramente por debajo del coste (< 0,75) |
 | Cuenca | 3.249 | 323 | 3.006 | después de 2041 | después de 2041 | 789 | 0,39 | claramente por debajo del coste (< 0,75) |
 | Segovia | 3.218 | 327 | 2.768 | después de 2041 | después de 2041 | 1.165 | 0,58 | claramente por debajo del coste (< 0,75) |
-| Cáceres | 2.656 | 945 | 1.905 | 2031 | 2027 | 862 | 0,43 | claramente por debajo del coste (< 0,75) |
-| Ávila | 2.237 | 256 | 1.485 | después de 2041 | 2035 | 939 | 0,47 | claramente por debajo del coste (< 0,75) |
+| Cáceres | 2.656 | 945 | 1.905 | 2032 | 2028 | 862 | 0,43 | claramente por debajo del coste (< 0,75) |
+| Ávila | 2.237 | 256 | 1.485 | después de 2041 | 2036 | 939 | 0,47 | claramente por debajo del coste (< 0,75) |
 | Ceuta | 1.676 | 48 | 866 | después de 2041 | después de 2041 | — | — | sin dato |
 | Melilla | 1.670 | 149 | 1.406 | después de 2041 | después de 2041 | — | — | sin dato |
-| Teruel | 1.662 | 296 | 1.685 | después de 2041 | 2032 | 864 | 0,43 | claramente por debajo del coste (< 0,75) |
-| Palencia | 1.428 | 252 | -355 | 2030 | 2028 | 946 | 0,47 | claramente por debajo del coste (< 0,75) |
-| Zamora | 1.395 | 152 | -116 | 2034 | 2030 | 826 | 0,41 | claramente por debajo del coste (< 0,75) |
-| Soria | 517 | 457 | 1.259 | 2028 | 2026 | 962 | 0,48 | claramente por debajo del coste (< 0,75) |
+| Teruel | 1.662 | 296 | 1.685 | después de 2041 | 2033 | 864 | 0,43 | claramente por debajo del coste (< 0,75) |
+| Palencia | 1.428 | 252 | -355 | 2031 | 2029 | 946 | 0,47 | claramente por debajo del coste (< 0,75) |
+| Zamora | 1.395 | 152 | -116 | 2035 | 2031 | 826 | 0,41 | claramente por debajo del coste (< 0,75) |
+| Soria | 517 | 457 | 1.259 | 2029 | 2027 | 962 | 0,48 | claramente por debajo del coste (< 0,75) |
 
 Municipios de más de 25.000 habitantes con dato (provincias analizadas, cruzados por código INE; 0 fuera por estar en bloques sellados de V15 o V16 y 21 sin código): 255. claramente por debajo del coste (< 0,75): 120; en torno al coste (0,75-1,25): 100; por encima del coste (1,25-2): 31; muy por encima del coste (> 2): 4. Detalle en p1_umbral_municipal.csv.
 Parte del atraso provincial en provincias por debajo de 0,75: 41,4 %; en provincias por encima de 1,25: 32,0 %.
@@ -129,7 +129,7 @@ Lectura: la proyección no fecha el fin del desequilibrio territorial. Depende d
 <a id="p4"></a>
 ## P4. ¿Se agota el suelo?
 
-Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: 3.420.832.
+Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041: 3.392.670.
 Solares (parcelas urbanas vacantes) en las provincias analizadas de territorio común: 4,1 % entre 2012 y 2026. Solares por cada mil hogares nuevos proyectados en 2026-2040: mediana provincial 2.168 (percentiles 10 y 90: 545 y 19.011). Un solar es una parcela, no un número de viviendas.
 Precio del suelo urbano frente al valor tasado (2014-2016 a 2022-2024): el suelo subió más que la vivienda en 26 de 40 provincias analizadas con dato. Es la señal económica de escasez de suelo (la parte del suelo en el precio crece), con una estadística de suelo ruidosa.
 
@@ -191,26 +191,26 @@ Hogares de cada escenario: los del escenario central del INE multiplicados por l
 
 | Fuente | Escenario | Forma | Hogares nuevos 2026-2040 | Cierre con el triple | Brecha 2041 con el triple | Brecha 2041 al ritmo actual | Producción que cierra en 2041 |
 |---|---|---|---|---|---|---|---|
-| INE 2026-2075 | Central | constante | 2.184.048 | 2036 | 0 | 1.960.000 | 228.055 |
-| INE 2026-2075 | Central | rampa | 2.184.048 | 2039 | 0 | 1.960.000 | 228.055 |
-| INE 2026-2075 | Saldo migratorio nulo | constante | -699.609 | 2029 | 0 | 0 | 35.812 |
-| INE 2026-2075 | Saldo migratorio nulo | rampa | -699.609 | 2031 | 0 | 0 | 35.812 |
-| INE 2026-2075 | Saldo migratorio bajo | constante | 1.671.890 | 2034 | 0 | 1.450.000 | 193.912 |
-| INE 2026-2075 | Saldo migratorio bajo | rampa | 1.671.890 | 2037 | 0 | 1.450.000 | 193.912 |
-| INE 2026-2075 | Saldo migratorio alto | constante | 2.696.352 | 2037 | 0 | 2.470.000 | 262.209 |
-| INE 2026-2075 | Saldo migratorio alto | rampa | 2.696.352 | después de 2041 | 240.000 | 2.470.000 | 262.209 |
-| INE 2026-2075 | Fecundidad y saldo migratorio bajos | constante | 1.429.641 | 2034 | 0 | 1.210.000 | 177.762 |
-| INE 2026-2075 | Fecundidad y saldo migratorio bajos | rampa | 1.429.641 | 2037 | 0 | 1.210.000 | 177.762 |
-| INE 2026-2075 | Fecundidad y saldo migratorio altos | constante | 2.941.833 | 2039 | 0 | 2.720.000 | 278.574 |
-| INE 2026-2075 | Fecundidad y saldo migratorio altos | rampa | 2.941.833 | después de 2041 | 480.000 | 2.720.000 | 278.574 |
-| EUROPOP2023 | BSL | constante | 2.184.048 | 2036 | 0 | 1.960.000 | 228.055 |
-| EUROPOP2023 | BSL | rampa | 2.184.048 | 2039 | 0 | 1.960.000 | 228.055 |
-| EUROPOP2023 | NMIGR | constante | 333.985 | 2031 | 0 | 110.000 | 104.718 |
-| EUROPOP2023 | NMIGR | rampa | 333.985 | 2034 | 0 | 110.000 | 104.718 |
-| EUROPOP2023 | LMIGR | constante | 1.338.322 | 2033 | 0 | 1.120.000 | 171.674 |
-| EUROPOP2023 | LMIGR | rampa | 1.338.322 | 2036 | 0 | 1.120.000 | 171.674 |
-| EUROPOP2023 | HMIGR | constante | 3.038.532 | 2040 | 0 | 2.820.000 | 285.021 |
-| EUROPOP2023 | HMIGR | rampa | 3.038.532 | después de 2041 | 580.000 | 2.820.000 | 285.021 |
+| INE 2026-2075 | Central | constante | 2.184.048 | 2036 | 0 | 1.930.000 | 226.178 |
+| INE 2026-2075 | Central | rampa | 2.184.048 | 2040 | 0 | 1.930.000 | 226.178 |
+| INE 2026-2075 | Saldo migratorio nulo | constante | -699.609 | 2030 | 0 | 0 | 33.934 |
+| INE 2026-2075 | Saldo migratorio nulo | rampa | -699.609 | 2032 | 0 | 0 | 33.934 |
+| INE 2026-2075 | Saldo migratorio bajo | constante | 1.671.890 | 2035 | 0 | 1.420.000 | 192.034 |
+| INE 2026-2075 | Saldo migratorio bajo | rampa | 1.671.890 | 2038 | 0 | 1.420.000 | 192.034 |
+| INE 2026-2075 | Saldo migratorio alto | constante | 2.696.352 | 2038 | 0 | 2.450.000 | 260.332 |
+| INE 2026-2075 | Saldo migratorio alto | rampa | 2.696.352 | después de 2041 | 210.000 | 2.450.000 | 260.332 |
+| INE 2026-2075 | Fecundidad y saldo migratorio bajos | constante | 1.429.641 | 2035 | 0 | 1.180.000 | 175.884 |
+| INE 2026-2075 | Fecundidad y saldo migratorio bajos | rampa | 1.429.641 | 2038 | 0 | 1.180.000 | 175.884 |
+| INE 2026-2075 | Fecundidad y saldo migratorio altos | constante | 2.941.833 | 2039 | 0 | 2.690.000 | 276.697 |
+| INE 2026-2075 | Fecundidad y saldo migratorio altos | rampa | 2.941.833 | después de 2041 | 450.000 | 2.690.000 | 276.697 |
+| EUROPOP2023 | BSL | constante | 2.184.048 | 2036 | 0 | 1.930.000 | 226.178 |
+| EUROPOP2023 | BSL | rampa | 2.184.048 | 2040 | 0 | 1.930.000 | 226.178 |
+| EUROPOP2023 | NMIGR | constante | 333.985 | 2032 | 0 | 80.000 | 102.840 |
+| EUROPOP2023 | NMIGR | rampa | 333.985 | 2035 | 0 | 80.000 | 102.840 |
+| EUROPOP2023 | LMIGR | constante | 1.338.322 | 2034 | 0 | 1.090.000 | 169.796 |
+| EUROPOP2023 | LMIGR | rampa | 1.338.322 | 2037 | 0 | 1.090.000 | 169.796 |
+| EUROPOP2023 | HMIGR | constante | 3.038.532 | 2041 | 0 | 2.790.000 | 283.144 |
+| EUROPOP2023 | HMIGR | rampa | 3.038.532 | después de 2041 | 550.000 | 2.790.000 | 283.144 |
 
 Lectura: el año en que construir deja de ser la solución depende sobre todo del saldo migratorio. Con saldo bajo, el triple cierra la brecha antes de 2041; con saldo alto, no.
 
@@ -304,8 +304,8 @@ Descriptivo (C4), sin estimación. Mapas de Europa (países y regiones NUTS 2), 
 - V19-P9-PROV-GUADALAJARA-SALDO-INTERIOR: Saldo de la migración entre provincias por 1.000 habitantes, Guadalajara, 2015-2023: 37.6644 por 1.000 habitantes de 2015.
 - V19-P9-PROV-TOLEDO-POB: Crecimiento de la población, provincia de Toledo, 2015-2024: 7.0336 %.
 - V19-P9-PROV-TOLEDO-SALDO-INTERIOR: Saldo de la migración entre provincias por 1.000 habitantes, Toledo, 2015-2023: 25.8437 por 1.000 habitantes de 2015.
-- V19-P9-PROV-EMPLEO-FUERA-TOP5: Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean: 42.7896 % del empleo creado.
-- V19-P9-PROV-TOP5-PESO-EMPLEO-2015: Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025: 49.5981 % del empleo.
+- V19-P9-PROV-EMPLEO-FUERA-TOP5: Parte del empleo creado 2015-2025 fuera de las cinco provincias que más crean: 52.3899 % del empleo creado.
+- V19-P9-PROV-TOP5-PESO-EMPLEO-2015: Peso en el empleo de 2015 de las cinco provincias que más empleo crean 2015-2025: 40.8819 % del empleo.
 - V19-P9-MAD-POB-CAPITAL: Crecimiento de la población 2015-2025: Madrid (municipio): 11.6085 %.
 - V19-P9-MAD-POB-RESTO-PROVINCIA: Crecimiento de la población 2015-2025: resto de la provincia de Madrid: 10.1759 %.
 - V19-P9-MAD-POB-GUADALAJARA-TOLEDO: Crecimiento de la población 2015-2025: provincias de Guadalajara y Toledo: 9.4132 %.

@@ -41,6 +41,7 @@ OUT = RAIZ / "output" / "v19"
 V19RAW = RAIZ / "data" / "raw" / "v19"
 UMBRAL_NUCLEO, RADIO_KM = 100_000, 25.0
 A0, A1 = 2015, 2025                       # padrón y Catastro: 1-1-2015 a 1-1-2025 (tope obra_nueva_neta_catastro = 2025)
+AM = 2020                                  # K35 (2.ª revisión, F): subperiodo 2020-2025, sin las altas del Catastro de 2014-2017
 E0, E1 = "2015-12", "2024-12"             # afiliación: diciembre (antes de 2021 solo hay diciembre); tope anual 2025
 FUERA = "Fuera de las grandes áreas urbanas"
 DENSIDAD = {"baja": 0.75, "alta": 1.5}   # escenarios de capacidad neta: ejecución parcial del suelo previsto y densificación (K21)
@@ -63,10 +64,10 @@ def municipios() -> pd.DataFrame:
 def padron() -> pd.DataFrame:
     p = pd.read_csv(RAIZ / "data/raw/v16/tension_social/padron_cifras_oficiales/ine_cifras_oficiales_padron_municipio_29005.csv.gz",
                     sep=";", dtype=str)
-    p = p[(p.Sexo == "Total") & p.Periodo.isin([str(A0), str(A1)])].copy()
+    p = p[(p.Sexo == "Total") & p.Periodo.isin([str(A0), str(AM), str(A1)])].copy()
     p["cod_mun"] = p.Municipios.str[:5]
     p["v"] = pd.to_numeric(p.Total.str.replace(".", "", regex=False), errors="coerce")
-    return p.pivot_table(index="cod_mun", columns="Periodo", values="v").rename(columns={str(A0): "pob_0", str(A1): "pob_1"})
+    return p.pivot_table(index="cod_mun", columns="Periodo", values="v").rename(columns={str(A0): "pob_0", str(AM): "pob_m", str(A1): "pob_1"})
 
 
 def afiliacion() -> pd.DataFrame:
@@ -79,8 +80,8 @@ def afiliacion() -> pd.DataFrame:
 
 def catastro() -> pd.DataFrame:
     c = pd.read_csv(RAIZ / "data/raw/catastro_urbana_municipios.csv.gz", dtype={"codigo": str})
-    c = c[c.serie.str.startswith("catastro_uu_res_") & c.periodo.isin([A0, A1])]
-    v = c.pivot_table(index="codigo", columns="periodo", values="valor").rename(columns={A0: "viv_0", A1: "viv_1"})
+    c = c[c.serie.str.startswith("catastro_uu_res_") & c.periodo.isin([A0, AM, A1])]
+    v = c.pivot_table(index="codigo", columns="periodo", values="valor").rename(columns={A0: "viv_0", AM: "viv_m", A1: "viv_1"})
     v.index = v.index.str.zfill(5)
     s = pd.read_csv(RAIZ / "data/raw/v4/catastro_solares_municipios.csv.gz", dtype={"cod_mun": str})
     tope = int(sellado.tope("catastro_solares", "municipio", "A"))
@@ -181,22 +182,24 @@ def main() -> int:
     if res is not None:
         m = m.join(res)
     m["nucleo_excluido"] = m.excluido & (m.pob_1 >= UMBRAL_NUCLEO)
-    sumas = ["pob_0", "pob_1", "emp_0", "emp_1", "viv_0", "viv_1", "solares", "hog_nuevos_2026_2040"] + \
+    sumas = ["pob_0", "pob_m", "pob_1", "emp_0", "emp_1", "viv_0", "viv_m", "viv_1", "solares", "hog_nuevos_2026_2040"] + \
         (["viviendas_previstas", "viviendas_pendientes"] if siu is not None else [])
     usable = m[~m.excluido]
     a = usable.groupby("area")[sumas].sum(min_count=1)
     a["municipios"] = usable.groupby("area").size()
     a["pct_pob_excluida"] = 100 * m[m.excluido].groupby("area").pob_1.sum().reindex(a.index).fillna(0) / m.groupby("area").pob_1.sum().reindex(a.index)
     foral = usable.cod_prov.isin(["01", "20", "31", "48"])   # el Catastro de territorio común no cubre País Vasco ni Navarra
-    for c in ("viv_0", "viv_1", "solares"):
+    for c in ("viv_0", "viv_m", "viv_1", "solares"):
         a[c] = usable[~foral].groupby("area")[c].sum(min_count=1).reindex(a.index)
     pct_foral = usable[foral].groupby("area").pob_1.sum().reindex(a.index).fillna(0) / usable.groupby("area").pob_1.sum().reindex(a.index)
-    a.loc[pct_foral > 0.5, ["viv_0", "viv_1", "solares"]] = np.nan   # áreas mayoritariamente forales: sin dato de Catastro
+    a.loc[pct_foral > 0.5, ["viv_0", "viv_m", "viv_1", "solares"]] = np.nan   # áreas mayoritariamente forales: sin dato de Catastro
     a["incompleta"] = a.index.isin(m[m.excluido].area.unique())
     a = a[~a.index.isin(m[m.nucleo_excluido].area.unique()) | (a.index == FUERA)]   # área con un núcleo sellado: fuera entera
     a["d_pob"] = a.pob_1 - a.pob_0
     a["d_emp"] = a.emp_1 - a.emp_0
     a["d_viv"] = a.viv_1 - a.viv_0
+    a["d_pob_m"] = a.pob_1 - a.pob_m
+    a["d_viv_m"] = a.viv_1 - a.viv_m
     a["viv_por_100_hab_nuevos"] = 100 * a.d_viv / a.d_pob.where(a.d_pob > 0)
     a["emp_por_viv_nueva"] = a.d_emp / a.d_viv.where(a.d_viv > 0)
     a["solares_por_hogar_nuevo"] = a.solares / a.hog_nuevos_2026_2040.where(a.hog_nuevos_2026_2040 > 0)
@@ -240,8 +243,8 @@ def main() -> int:
     viv_r = 100 * com(resto).d_viv.sum() / com(resto).d_pob.sum()
     fu = ["INE padrón (cifras oficiales)", "Seguridad Social, afiliados por municipio", "Catastro, estadística de bienes urbanos", fuente_area]
     excl = 100 * m[m.excluido].pob_1.sum() / m.pob_1.sum()
-    nota = (f"áreas: {fuente_area}; seis mayores por población: {', '.join(grandes.index)}; cuotas sobre el territorio analizado, que excluye las "
-            f"provincias selladas v6 salvo Madrid y los municipios de bloques sellados de V15 y V16 ({excl:.0f} % de la población de 2025)".replace(".", ",", 1)
+    nota = (f"áreas: {fuente_area}; seis mayores por población: {', '.join(grandes.index)}; cuotas sobre el territorio analizado: todas las provincias "
+            f"y municipios tras las aperturas del 5 y el 6-12-2026 (población excluida: {excl:.0f} % de la de 2025)".replace(".", ",", 1)
             .replace(",", ",", 0))
     U.HECHOS.clear()
     U.hecho("P5-CUOTA-POB-6AREAS", f"Cuota de las seis mayores áreas urbanas analizadas en el aumento de la población del territorio analizado, {A0}-{A1}",
@@ -256,6 +259,17 @@ def main() -> int:
             nota + f"; en el resto del territorio analizado: {viv_r:.0f}".replace(".", ","))
     U.hecho("P5-VIV-POR-100-HAB-RESTO", f"Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, {A0}-{A1}",
             viv_r, None, None, "viviendas por 100 habitantes", f"{A0}-{A1}", "resto del territorio analizado", fu, "hecho", "sin rango", "p5", nota)
+    # K35 (2.ª revisión, F): las mismas comparaciones en 2020-2025
+    viv_gm = 100 * com(grandes).d_viv_m.sum() / com(grandes).d_pob_m.sum()
+    viv_rm = 100 * com(resto).d_viv_m.sum() / com(resto).d_pob_m.sum()
+    U.hecho(f"P5-CUOTA-POB-6AREAS-{AM}-{A1}", f"Cuota de las seis mayores áreas urbanas en el aumento de la población, {AM}-{A1}", cuota("d_pob_m"), None, None, "%", f"{AM}-{A1}",
+            "España; seis áreas urbanas", fu, "hecho", "sin rango", "p5", nota)
+    U.hecho(f"P5-CUOTA-VIV-6AREAS-{AM}-{A1}", f"Cuota de las seis mayores áreas urbanas en el aumento de las viviendas del Catastro (territorio común), {AM}-{A1}", cuota("d_viv_m"), None, None, "%",
+            f"{AM}-{A1}", "España (territorio común); seis áreas urbanas", fu, "hecho", "sin rango", "p5", nota)
+    U.hecho(f"P5-VIV-POR-100-HAB-6AREAS-{AM}-{A1}", f"Viviendas nuevas (Catastro) por cada 100 habitantes nuevos en las seis mayores áreas urbanas, {AM}-{A1}", viv_gm, None, None,
+            "viviendas por 100 habitantes", f"{AM}-{A1}", "seis áreas urbanas", fu, "hecho", "sin rango", "p5", nota)
+    U.hecho(f"P5-VIV-POR-100-HAB-RESTO-{AM}-{A1}", f"Viviendas nuevas (Catastro) por cada 100 habitantes nuevos fuera de las seis mayores áreas urbanas, {AM}-{A1}", viv_rm, None, None,
+            "viviendas por 100 habitantes", f"{AM}-{A1}", "resto del territorio analizado", fu, "hecho", "sin rango", "p5", nota)
     U.hecho("P5-CUOTA-SOLARES-6AREAS", f"Cuota de las seis mayores áreas urbanas analizadas en los solares del Catastro ({int(sellado.tope('catastro_solares', 'municipio', 'A'))})",
             100 * grandes.solares.sum() / a.solares.sum(), None, None, "%", str(sellado.tope("catastro_solares", "municipio", "A")), "territorio común analizado", fu, "hecho", "sin rango", "p5",
             nota + "; un solar es una parcela, no una capacidad en viviendas")

@@ -52,6 +52,7 @@ ESCENARIOS = {"ritmo_actual": 1.0, "x1_5": 1.5, "x2": 2.0, "x2_5": 2.5, "x3": 3.
 _PR = pd.read_csv(RAIZ / "data/raw/mivau_v2_protegida.csv")
 _PR = _PR[_PR.serie == "prot_definitiva_anual_nacional"].set_index("periodo").valor
 PROTEGIDAS_2024_2025 = float(_PR.loc[["2024", "2025"]].mean())   # K34: calificaciones definitivas de vivienda protegida (MIVAU, tabla 31306000)
+PROTEGIDAS_2021_2025 = float(_PR.loc[[str(y) for y in range(2021, 2026)]].sum())   # K35: 56.323, lo que separa el déficit «sin» del «con» protegida en v5.1
 _EH = pd.read_csv(RAIZ / "data/raw/ine_hogares_60131.csv")
 _EH = _EH[_EH.nombre == "Total Nacional. Total. Hogares en viviendas familiares. Número."].set_index("periodo").valor
 HUECO_HOGARES = float(_EH.loc["2026T1"] - _EH.loc["2025T4"])   # K34: hogares formados entre 1-10-2025 y 1-1-2026 (ECP)
@@ -203,14 +204,15 @@ def valor_tasado(p: pd.DataFrame, anios: tuple[int, ...] = (ANIO_PRECIO,)) -> tu
 # =============================================================================== P1 · calendario del cierre
 def calendario(G0: float, dH: pd.Series, reposicion_anual: float, produccion) -> tuple[int | None, pd.Series]:
     """Brecha de stock G_t = G_{t-1} + ΔH_t + R − Q_t. `produccion` es un número (constante) o una serie por año.
-    Devuelve el primer año con G_t ≤ 0 (None si no se cierra en el horizonte)."""
+    Devuelve el año a cuyo 1 de enero la brecha está cerrada (K35, una sola convención: el flujo del año t deja el stock a 1-1-(t+1));
+    None si no está cerrada a 1-1-2041."""
     g, tray = G0, {}
     for anio, dh in dH.items():
         q = produccion.loc[anio] if isinstance(produccion, pd.Series) else produccion
         g = g + dh + reposicion_anual - q
         tray[anio] = g
         if g <= 0:
-            return anio, pd.Series(tray)
+            return anio + 1, pd.Series(tray)
     return None, pd.Series(tray)
 
 
@@ -240,6 +242,10 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
     q_actual = q_libres + PROTEGIDAS_2024_2025   # K34: libres + protegidas, la misma oferta que descuenta el atraso de v5.1
     # K34: el atraso de v5.1 mide los hogares hasta 2025T4 (1-10-2025) y la proyección del INE empieza el 1-1-2026; se suma el trimestre intermedio (ECP)
     A = {s: float(nn.loc[nn.componente == "A", s].iloc[0]) + HUECO_HOGARES for s in ("min", "central", "max")}
+    # K35 (2.ª revisión, B): v5.1 toma el déficit «con protegida» en el mínimo, la media de «con» y «sin» en el central y «sin» en el máximo.
+    # Como Q ya cuenta las protegidas como oferta, el atraso coherente las descuenta enteras en los tres: central − P/2, máximo − P.
+    A["central"] -= PROTEGIDAS_2021_2025 / 2
+    A["max"] -= PROTEGIDAS_2021_2025
     R = float(nn.loc[nn.componente == "R", "central"].iloc[0]) / 10.0
     M = float(nn.loc[nn.componente == "M", "central"].iloc[0])   # vacías movilizables en zonas con presión (v5.1, central)
     filas_nac = []
@@ -287,11 +293,29 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
                     rej.append({"f_hogares": fh, "f_reposicion": fr, "atraso": s, "forma": forma, "anio_cierre": anio})
     rej = pd.DataFrame(rej)
     rej.to_csv(OUT / "p1_rejilla_incertidumbre.csv", index=False)
+    # K35 (2.ª revisión, D): sensibilidad del recuento a cómo se construye la rejilla (triple gradual)
+    alt = {}
+    for nombre_r, frs, ats in (("principal", F_REPOSICION, ("min", "central", "max")), ("reposicion_0_1_2", (0.0, 1.0, 2.0), ("min", "central", "max")),
+                               ("reposicion_1_2_3", (1.0, 2.0, 3.0), ("min", "central", "max")), ("solo_atraso_central", F_REPOSICION, ("central",))):
+        res = [calendario(A[s_], dHn * fh, R * fr, rampa(q_actual, q_actual * 3, dHn.index))[0] for fh in F_HOGARES for fr in frs for s_ in ats]
+        alt[nombre_r] = (sum(r_ is None for r_ in res), len(res))
+    pd.DataFrame([{"rejilla": k, "sin_cierre": v[0], "combinaciones": v[1], "pct": 100 * v[0] / v[1]} for k, v in alt.items()]).to_csv(
+        OUT / "p1_rejilla_sensibilidad.csv", index=False)
     # Producción constante que cerraría el atraso central a 2031, 2036 y 2041
     prod_cierre = {}
     for meta in (2030, 2035, 2040):
         anios = [a for a in dHn.index if a <= meta]
         prod_cierre[meta + 1] = (A["central"] + dHn.loc[anios].sum() + R * len(anios)) / len(anios)
+    # K35 (2.ª revisión, A): objetivo de la rampa (nivel desde RAMPA_FIN) que cierra la brecha central a 1 de enero de 2036 y de 2041
+    prod_cierre_rampa = {}
+    for meta in (2035, 2040):
+        anios = [a for a in dHn.index if a <= meta]
+        lo, hi = q_actual, q_actual * 10
+        for _ in range(80):
+            mid = (lo + hi) / 2
+            g = A["central"] + dHn.loc[anios].sum() + R * len(anios) - rampa(q_actual, mid, anios).sum()
+            lo, hi = (lo, mid) if g <= 0 else (mid, hi)
+        prod_cierre_rampa[meta + 1] = hi
     quinq = {f"{a}-{a + 4}": float(dHn.loc[a:a + 4].sum()) for a in (2026, 2031, 2036)}
     margen_flujo = float(q_actual - (dHn.iloc[-1] + R))   # margen del último año: indeterminado si es pequeño (K11)
     # Provincias
@@ -319,7 +343,7 @@ def p1(p: pd.DataFrame, proy: pd.DataFrame, nac_h: pd.Series, vt: pd.Series, vt_
     con = t[t.q_central.notna() & (t.atraso_central > 0)]
     cuota_atraso_bajo = 100 * con.loc[con.q_central < BANDA_BAJA, "atraso_central"].sum() / con.atraso_central.sum()
     cuota_atraso_sobre = 100 * con.loc[con.q_central > UMBRAL_GG, "atraso_central"].sum() / con.atraso_central.sum()
-    return {"nac": nac, "absol": absol, "rej": rej, "prod_cierre": prod_cierre, "quinq": quinq, "R": R, "q_actual": q_actual, "A": A,
+    return {"nac": nac, "absol": absol, "rej": rej, "alt": alt, "prod_cierre": prod_cierre, "prod_cierre_rampa": prod_cierre_rampa, "quinq": quinq, "R": R, "q_actual": q_actual, "A": A,
             "dHn": dHn, "margen_flujo": margen_flujo, "prov": t, "vt_nac": vt_nac, "cuota_atraso_bajo": cuota_atraso_bajo,
             "cuota_atraso_sobre": cuota_atraso_sobre}
 
@@ -503,14 +527,14 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
     rej = r1["rej"]
     x = cons[cons.escenario == "x3"].set_index("atraso")
     g = rej[rej.forma == "constante"].anio_cierre
-    hecho("P1-CIERRE-X3", "Año en que se cerraría la brecha de vivienda (España) produciendo tres veces lo actual desde 2026", x.loc["central", "anio_cierre"],
-          x.loc["min", "anio_cierre"], x.loc["max", "anio_cierre"], "año natural", "2026-2041", "España (52 provincias)", fu_p,
+    hecho("P1-CIERRE-X3", "Año a cuyo 1 de enero estaría cerrada la brecha de vivienda (España) produciendo tres veces lo actual desde 2026", x.loc["central", "anio_cierre"],
+          x.loc["min", "anio_cierre"], x.loc["max", "anio_cierre"], "año (a 1 de enero)", "2026-2041", "España (52 provincias)", fu_p,
           "juicio experto (calibración)", "rango", "p1", f"min-max: atraso mínimo y máximo de v5.1; en la rejilla de incertidumbre ({len(g)} combinaciones), "
           f"cierre desde {int(g.min())} y {int(g.isna().sum())} sin cierre antes de 2041")
     rp = nac[(nac.forma == "rampa") & (nac.escenario == "x3")].set_index("atraso")
     gr = rej[rej.forma == "rampa"].anio_cierre
-    hecho("P1-CIERRE-X3-RAMPA", f"Año en que se cerraría la brecha de vivienda (España) con el triple gradual (la actual hasta {RAMPA_INICIO}, subida lineal hasta {RAMPA_FIN})",
-          rp.loc["central", "anio_cierre"], rp.loc["min", "anio_cierre"], rp.loc["max", "anio_cierre"], "año natural", "2026-2041", "España (52 provincias)", fu_p,
+    hecho("P1-CIERRE-X3-RAMPA", f"Año a cuyo 1 de enero estaría cerrada la brecha de vivienda (España) con el triple gradual (la actual hasta {RAMPA_INICIO}, subida lineal hasta {RAMPA_FIN})",
+          rp.loc["central", "anio_cierre"], rp.loc["min", "anio_cierre"], rp.loc["max", "anio_cierre"], "año (a 1 de enero)", "2026-2041", "España (52 provincias)", fu_p,
           "juicio experto (calibración)", "rango", "p1", f"K34; min-max: atraso mínimo y máximo de v5.1 (vacío si no cierra); en la rejilla ({len(gr)} combinaciones), {int(gr.isna().sum())} sin cierre antes de 2041")
     hecho("P1-BRECHA-2041-X3-RAMPA", f"Brecha de vivienda que quedaría a 1-1-2041 (España) si la producción sube al triple con una rampa (la actual hasta {RAMPA_INICIO}, subida lineal hasta {RAMPA_FIN}; 0 = cerrada antes)",
           r4(rp.loc["central", "brecha_2041"]), r4(rp.loc["min", "brecha_2041"]), r4(rp.loc["max", "brecha_2041"]), "viviendas", "2026-2041", "España (52 provincias)", fu_p,
@@ -520,10 +544,14 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
         hecho(f"P1-CIERRE-X3{sufijo}-NO-CIERRA", f"Combinaciones de la rejilla de incertidumbre en las que el triple {texto} no cierra la brecha antes de 2041",
               100 * g.isna().sum() / len(g), None, None, "%", "2026-2041", "España (52 provincias)", fu_p, "juicio experto (calibración)", "sin rango", "p1",
               f"{len(g)} combinaciones: hogares del INE x 0,8-1,2; reposición x 1-5; atraso mínimo, central y máximo")
+    pal = {k: 100 * v[0] / v[1] for k, v in r1["alt"].items()}
+    hecho("P1-CIERRE-X3-RAMPA-NO-CIERRA-RANGO", "Parte de las combinaciones sin cierre a 1-1-2041 con el triple gradual, según cómo se construye la rejilla",
+          pal["principal"], min(pal.values()), max(pal.values()), "%", "2026-2041", "España", fu_p, "juicio experto (calibración)", "rango", "p1",
+          "K35: recuento sin ponderar, no una probabilidad; " + "; ".join(f"{k}: {v[0]} de {v[1]}" for k, v in r1["alt"].items()))
     for esc in ("x2_5", "x3"):
         y = cons[(cons.escenario == esc) & (cons.atraso == "central_menos_vacias")].iloc[0]
         hecho(f"P1-CIERRE-{esc.upper().replace('_', '-')}-VACIAS", f"Año de cierre produciendo {ESCENARIOS[esc]:g} veces lo actual desde 2026 si además se movilizan las vacías en zonas con presión (v5.1, central)",
-              y.anio_cierre, None, None, "año natural", "2026-2041", "España (52 provincias)", fu_p + ["v5.1 T3 (vacías movilizables M)"], "juicio experto (calibración)", "sin rango", "p1")
+              y.anio_cierre, None, None, "año (a 1 de enero)", "2026-2041", "España (52 provincias)", fu_p + ["v5.1 T3 (vacías movilizables M)"], "juicio experto (calibración)", "sin rango", "p1")
     hecho("P1-HOGARES-2026-2030", "Hogares nuevos proyectados por el INE, 2026-2030", r1["quinq"]["2026-2030"], None, None, "hogares", "2026-2030", "España",
           ["INE Proyección de Hogares 2026-2041 (tabla 54562)"], "OF", "sin rango", "p1")
     hecho("P1-HOGARES-2036-2040", "Hogares nuevos proyectados por el INE, 2036-2040", r1["quinq"]["2036-2040"], None, None, "hogares", "2036-2040", "España",
@@ -531,6 +559,29 @@ def construir_hechos(r1: dict, r2: dict, r4_: dict) -> None:
     for meta, q in r1["prod_cierre"].items():
         hecho(f"P1-PROD-CIERRE-{meta}", f"Producción anual constante que cerraría la brecha central a 1 de enero de {meta}", q, None, None, "viviendas/año",
               f"2026-{meta - 1}", "España", fu_p, "juicio experto (calibración)", "sin rango", "p1")
+    for meta, q in r1["prod_cierre_rampa"].items():
+        hecho(f"P1-PROD-CIERRE-{meta}-RAMPA", f"Producción anual desde {RAMPA_FIN} que cerraría la brecha central a 1 de enero de {meta} con la rampa (la actual hasta {RAMPA_INICIO}, subida lineal hasta {RAMPA_FIN})",
+              q, None, None, "viviendas/año", f"{RAMPA_FIN}-{meta - 1}", "España", fu_p, "juicio experto (calibración)", "sin rango", "p1",
+              f"K35; múltiplo de la producción actual: {q / r1['q_actual']:.2f}".replace(".", ","))
+    # K35 (2.ª revisión, H): ocupados adicionales en construcción para la producción que cierra la brecha a 10 años, con la base libres + protegidas.
+    # Mismo método que V17-AUD-OT-EMPLEO-INCREMENTO-RANGO-10A (src/v17/f3_oferta_titularidad.py, empleo): Δ = (necesaria − actual) × L × (1 − industrialización),
+    # L = ocupados de la rama F por vivienda terminada × cuota supuesta en edificación residencial nueva (2007: 45-65 %; 2015-2019 y 2025: 15-30 %).
+    cap = pd.read_csv(RAIZ / "output/v17/d3/capacidad_construccion_boom_actual.csv").set_index("anio")
+    prot = _PR.copy()
+    prot.index = prot.index.astype(int)
+    T = cap.terminadas + prot.reindex(cap.index).fillna(0)
+    F = cap.ocupados_construccion_miles * 1000
+    refs = {"2007": (F[2007] / T[2007], (0.45, 0.65)), "2015-2019": (F.loc[2015:2019].mean() / T.loc[2015:2019].mean(), (0.15, 0.30)),
+            "2025": (F[2025] / T[2025], (0.15, 0.30))}
+    Ls = [f * c_ for f, cs in refs.values() for c_ in cs]
+    nec10, q0 = r1["prod_cierre"][2036], r1["q_actual"]
+    cen = [(nec10 - q0) * L_ / 1000 for L_ in Ls]
+    todo = [(nec10 - q0) * L_ * (1 - g_) / 1000 for L_ in Ls for g_ in (0.0, 0.2, 0.4)]
+    hecho("P1-EMPLEO-INCREMENTO-10A", "Cálculo con supuestos: ocupados adicionales en construcción para producir lo que cierra la brecha central en 10 años (2026-2035)",
+          float(np.median(cen)), float(min(todo)), float(max(todo)), "miles de ocupados", "2026-2035", "España", fu_p + ["INE, EPA (rama F)"],
+          "juicio experto (calibración)", "rango", "p1",
+          "K35: método de V17-AUD-OT-EMPLEO-INCREMENTO-RANGO-10A con la necesidad V19-P1-PROD-CIERRE-2036 y la producción libres + protegidas; "
+          "valor = mediana sin industrialización; rango con tres referencias de productividad, cuota residencial supuesta (sin fuente verificada) e industrialización 0-40 %")
     hecho("P1-NECESIDAD-ACUM-2041", "Viviendas que habría que terminar en 2026-2040 para cerrar la brecha central a 1-1-2041", r4(r1["prod_cierre"][2041] * 15), None, None,
           "viviendas", "2026-2040", "España", fu_p, "juicio experto (calibración)", "sin rango", "p4")
     t = r1["prov"]
@@ -628,7 +679,7 @@ def hechos_p6(r6: dict) -> None:
           "hogares", "2026-2040", "España", fu[:2], "juicio experto (calibración)", "rango", "p6",
           f"{met}; con saldo migratorio nulo: {fmt(r4(ine.loc['Saldo migratorio nulo', 'hogares_nuevos_2026_2040']))}; redondeada a decenas de millar")
     hecho("P6-CIERRE-X3-SALDO-BAJO", "Año de cierre de la brecha central produciendo tres veces lo actual desde 2026 con el saldo migratorio bajo del INE",
-          ine.loc["Saldo migratorio bajo", "anio_cierre_x3"], None, None, "año natural", "2026-2041", "España", fu, "juicio experto (calibración)", "sin rango", "p6",
+          ine.loc["Saldo migratorio bajo", "anio_cierre_x3"], None, None, "año (a 1 de enero)", "2026-2041", "España", fu, "juicio experto (calibración)", "sin rango", "p6",
           f"{met}; con la rampa: {anio(rp.loc['Saldo migratorio bajo', 'anio_cierre_x3'])}")
     hecho("P6-BRECHA-2041-X3-SALDO-ALTO", "Brecha que quedaría a 1-1-2041 produciendo tres veces lo actual desde 2026 con el saldo migratorio alto del INE (0 = cerrada antes)",
           r4(ine.loc["Saldo migratorio alto", "brecha_2041_x3"]), None, None, "viviendas", "2026-2041", "España", fu, "juicio experto (calibración)", "sin rango", "p6",

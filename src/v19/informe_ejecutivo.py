@@ -540,13 +540,24 @@ SUB = pct_real(f22[1])                                # subida real 2022T3-2026T
 CU = {k: 100 * v / f22[1] for k, v in (("e3", f22[2]), ("e7", f22[3]), ("ne", f22[4]))}   # parte de la subida (log) asociada a cada bloque
 CI = {"e3": [100 * c("V18-C5I-2022T3-2026T2-00-E3-P", m_) / f22[1] for m_ in ("min", "max")],
       "e7": [100 * c("V18-C5I-2022T3-2026T2-00-E7-P", m_) / f22[1] for m_ in ("min", "max")]}
+# revisión del autor (pág. 9, «¿cómo puede ir de -20 a 42?»): los estudios del metaanálisis de la inmigración (B5, factor E3) y su signo
+E3_ = pd.read_csv(RAIZ / "output" / "v18" / "f5" / "magnitudes_estudios.csv").query("factor == 'E3' and entra_en_B5 == 'sí'")
+_PAIS = {"España": "España", "EE. UU.": "Estados Unidos", "Alemania": "Alemania", "Reino Unido": "Inglaterra y Gales"}
+def _paises(t):
+    p = list(dict.fromkeys(_PAIS.get(x, x) for x in t.pais))
+    return ", ".join(p[:-1]) + " y " + p[-1] if len(p) > 1 else p[0]
+E3_POS, E3_NEG = E3_[E3_.valor > 0].valor, E3_[E3_.valor < 0].valor
+E3_POS_PAISES, E3_NEG_PAISES = _paises(E3_[E3_.valor > 0]), _paises(E3_[E3_.valor < 0])
 BIG = ('<div class="bigb">'
        + "".join(f'<div class="bgs {k}" style="flex:{v} 1 0"><b>{n(v)} %</b><span>{t}</span></div>' for k, v, t in [
            ("c1", CU["e3"], "Inmigración"),
            ("c3", CU["e7"], "Tipos de interés (solo la bajada desde 2024)"),
            ("c2", CU["ne"], "Sin reparto fiable: oferta, renta, crédito más allá de los tipos, expectativas")])
        + "</div>"
-       + f'<p class="cmpx"><b>Por qué los rangos son tan amplios:</b> los efectos publicados de la inmigración van de negativos a positivos: con el más bajo restaría un {n(-CI["e3"][0])} % a la subida y con el más alto explicaría el {n(CI["e3"][1])} %. Es el desacuerdo de la literatura, no un intervalo de confianza; el {n(CU["e3"])} % es la estimación central. Tipos, de {n(CI["e7"][0])} a {n(CI["e7"][1])} % con solo la bajada desde 2024 y {n(c("V19-P7-TIPOS-PARTE-VENTANA-COMPLETA"))} % con la subida de 2022-2023. Con el IPV del INE la subida real es del +{n(c("V19-P7-IPV-REAL-2022T3-2026T2"), 1)} % y las partes son menores.</p>')
+       + f'<p class="cmpx"><b>Por qué la inmigración va de {n(CI["e3"][0])} a +{n(CI["e3"][1])} %:</b> los {len(E3_)} estudios que miden cuánto cambia el precio cuando llegan inmigrantes no coinciden ni en el signo. '
+         f'En {E3_POS_PAISES} el precio sube (de +{n(E3_POS.min(), 1)} a +{n(E3_POS.max(), 1)} % por cada 1 % más de población); en {E3_NEG_PAISES} baja ({n(E3_NEG.max(), 1)} %), porque parte de los residentes se marcha a otras zonas. '
+         f'Con esa dispersión, el efecto plausible en España va de restar un {n(-CI["e3"][0])} % de la subida a explicar un {n(CI["e3"][1])} % (intervalo de predicción del metaanálisis); el {n(CU["e3"])} % es la estimación central. '
+         f'Es sobre todo desacuerdo entre estudios, no un intervalo de confianza. Tipos, de {n(CI["e7"][0])} a {n(CI["e7"][1])} % con solo la bajada desde 2024 y {n(c("V19-P7-TIPOS-PARTE-VENTANA-COMPLETA"))} % con la subida de 2022-2023. Con el IPV del INE la subida real es del +{n(c("V19-P7-IPV-REAL-2022T3-2026T2"), 1)} % y las partes son menores.</p>')
 CANDS = [("Oferta escasa", f"Se terminan {mil(TER_2125)} viviendas al año frente a {mil(HOG_ANUAL)} hogares nuevos (2021-2025); sin elasticidad válida para España", "Hecho; sin magnitud en el precio"),
          ("Crédito, más allá de los tipos", f"El crédito para vivienda está en el {n(c('V17-B5-CREDITO-PIB'))} % del PIB, lejos del máximo del {n(c('V19-P7-CREDITO-PIB-PICO'))} % en 2010", "Hecho; sin magnitud en el precio"),
          ("Empleo y renta", f"A corto plazo, un 1 % más de renta va con un {n(c('V18-F1-R1'), 2)} % más de precio", "Asociación débil"),

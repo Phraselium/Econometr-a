@@ -104,7 +104,7 @@ def k37_hechos(v18: dict) -> list[dict]:
 SUGESTIVO_PERMITIDO_K37 = {"V19-K37-E2-R1"}
 # Decisiones del autor sobre clases con dos lecturas (K8 bis: la más prudente salvo orden distinta).
 CLASE_DECIDIDA_K37 = {
-    "V18-E1-R4": ("ASOCIACIÓN", "Clase por K8 bis (la lectura más prudente): el IC90 cabe en ±0,05 (efecto nulo acotado), pero aparecen dos pruebas débiles nuevas (Roth y signo de las variantes)"),
+    "V18-E1-R4": ("ASOCIACIÓN", "Clase por K8 bis (la lectura más prudente): el IC90 cabe en ±0,05 (efecto nulo acotado), pero aparecen dos pruebas débiles nuevas (Roth y signo de las variantes); confirmada por el autor el 2026-12-06"),
 }
 
 

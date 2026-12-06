@@ -98,7 +98,7 @@ def europa() -> dict:
     pg = S.preparar(paises_geo, "EPSG:3035", 3000)
     fg = S.preparar(fondo, "EPSG:3035", 3000)
     sp = t.set_index("pais")
-    rot = [(3_160_000, 1_930_000, "España")]
+    rot = None                                  # sin nombres de países (revisión del autor, pág. 6)
     m1 = S.coropletas(pg, "id", sp.precio_real_desde_2015_pct, [0, 15, 30, 45], S.SECUENCIAL[:1] + S.SECUENCIAL[1:],
                       ["Baja o igual", "+0 a +15 %", "+15 a +30 %", "+30 a +45 %", "Más de +45 %"], pd.Series(nombres), fmt=pct, ancho=470, alto_max=470,
                       fondo=fg, marco=marco, rotulos=rot, titulo_leyenda=f"Precio real de la vivienda (deflactado por el IPCA), 2015-{ult}", nota_gris="Sin dato")

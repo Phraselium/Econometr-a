@@ -1,0 +1,83 @@
+{
+ "fecha": "2026-12-07",
+ "criterio_i8": "diferencia relativa < 5 % del coeficiente K37 Y diferencia absoluta menor que un error típico (el menor de los dos)",
+ "ejecucion": "worktree temporal en HEAD 7730899a, sin V19_SIN_CORTE (sellado.v15_v16_abiertos_modelos() = True, muestra K37); src/v18/replica/e1_r4.py y e2_r1.py con el venv; comparar.py no se ejecutó",
+ "fuente_k37": "output/v19/hechos.json (valor) y output/v19/reestimacion_k37/e1|e2/tabla.csv (se)",
+ "filas": [
+  {
+   "id": "V19-K37-E1-R4",
+   "coef_k37": 0.0015197483513050786,
+   "se_k37": 0.0055439749645672136,
+   "coef_replica": 0.0011471294455336562,
+   "se_replica": 0.005367945166742075,
+   "dif_abs": 0.000373,
+   "dif_rel": 0.2452,
+   "cumple_rel_5pct": false,
+   "cumple_abs_menor_1se": true,
+   "cumple_i8": false,
+   "muestra": {
+    "k37": {
+     "secciones_radio": 25,
+     "secciones_anillo": 70,
+     "n_unidades": 95,
+     "periodos": "2011-2019 (9 años)",
+     "n_obs": 855,
+     "clusters": 7
+    },
+    "replica": {
+     "secciones_radio": 24,
+     "secciones_anillo": 71,
+     "n_unidades": 95,
+     "periodos": "2011-2019 (9 años)",
+     "n_obs": 855,
+     "clusters": 7
+    }
+   },
+   "edicion_incasol": "no aplica (SERPAVI)",
+   "nota": "Diferencia relativa grande porque el coeficiente es casi cero (0,0015 frente a 0,0011); la diferencia absoluta (0,0004) es 0,07 errores típicos y ambos IC incluyen el cero y caben en ±0,05 (TOST de la réplica: equivalencia). Una sección cambia de grupo (radio 24/anillo 71 en la réplica frente a 25/70 en K37): la réplica asigna por su propia geometría. No cumple I8 con el criterio literal; cumple el de la diferencia absoluta."
+  },
+  {
+   "id": "V19-K37-E2-R1",
+   "coef_k37": -0.041194,
+   "se_k37": 0.005973,
+   "coef_replica": -0.040652051145793094,
+   "se_replica": 0.00574854456145522,
+   "dif_abs": 0.000542,
+   "dif_rel": 0.0132,
+   "cumple_rel_5pct": true,
+   "cumple_abs_menor_1se": true,
+   "cumple_i8": true,
+   "muestra": {
+    "k37": {
+     "regulados": 59,
+     "controles": 112,
+     "n_unidades": 171,
+     "periodos": "2019T1-2022T1 (13 trimestres)",
+     "n_obs": 2223
+    },
+    "replica": {
+     "regulados": 59,
+     "controles": 111,
+     "n_unidades": 170,
+     "periodos": "2019T1-2022T1 (13 trimestres)",
+     "n_obs": 2210
+    }
+   },
+   "edicion_incasol": "Socrata qww9-bvhh, rowsUpdatedAt 1793610041, descarga 2026-12-06, sha256 d2562dc890fb0f7c1b9d3733ccb7921c0830ed5f11873f4126e5bdfabeee26e5 (la misma que K37, output/v19/reestimacion_k37/reproduccion/incasol.json)",
+   "nota": "Un control menos en la réplica (111 frente a 112; 13 observaciones). Cumple I8."
+  },
+  {
+   "id": "V19-K37-E6-R1",
+   "coef_k37": 0.009727,
+   "se_k37": null,
+   "coef_replica": null,
+   "se_replica": null,
+   "dif_rel": null,
+   "cumple_i8": null,
+   "muestra": null,
+   "edicion_incasol": null,
+   "nota": "sin réplica (no hay réplica ciega de E6-R1); su clase sigue provisional hasta I8"
+  }
+ ],
+ "notas": "Los scripts de réplica no escriben informe.md (el de output/v18/replica es el de V18 y no se copió); se copian solo los resultado.json de esta ejecución. Sin datos crudos."
+}

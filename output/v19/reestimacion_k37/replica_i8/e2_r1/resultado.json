@@ -1,0 +1,89 @@
+{
+  "rama": "replica_ciega_v18",
+  "pregunta": "E2-R1: efecto de la Ley 11/2020 sobre ln renta media de contratos nuevos (Incasòl)",
+  "capa": "C4",
+  "rotulo": "réplica ciega V18; capa C4",
+  "datos": "Incasòl municipio-trimestre 2019T1-2022T1 (renta, contratos; sellado.filtrar); paro SEPE mensual->trimestral",
+  "n_tratados": 59,
+  "n_controles": 111,
+  "minimo_30_30": true,
+  "N": 2210,
+  "metodo": "DiD TWFE (efectos municipio y trimestre), cluster municipio; Webb WCR/WCU 9.999; SEED 20261010",
+  "estimacion": -0.040652051145793094,
+  "ic95": [
+    -0.05214102559164493,
+    -0.029313363563571455
+  ],
+  "ic95_cr1": [
+    -0.05191919848624533,
+    -0.02938490380534086
+  ],
+  "se_cr1_municipio": 0.00574854456145522,
+  "p_webb": 0.0,
+  "p_ajustado": null,
+  "nivel_evidencia": "EXPLORATORIO",
+  "clasificacion_v18": "no se clasifica (réplica ciega)",
+  "diagnosticos": {
+    "principal": {
+      "beta": -0.040652051145793094,
+      "se_cr1_municipio": 0.00574854456145522,
+      "ic95_cr1": [
+        -0.05191919848624533,
+        -0.02938490380534086
+      ],
+      "p_webb_wcr": 0.0,
+      "ic95_webb_wcu": [
+        -0.05214102559164493,
+        -0.029313363563571455
+      ],
+      "theta_anticipacion": 0.013673360832314609,
+      "se_theta": 0.009631106937479528,
+      "n_municipios": 170,
+      "N": 2210
+    },
+    "sin_covariables_v5": {
+      "beta": -0.04053888418768494,
+      "se_cr1_municipio": 0.005799332691934378,
+      "ic95_cr1": [
+        -0.05190557626387632,
+        -0.02917219211149356
+      ],
+      "p_webb_wcr": 0.0,
+      "ic95_webb_wcu": [
+        -0.05205267386239406,
+        -0.029113500393231427
+      ],
+      "theta_anticipacion": 0.013835449040038975,
+      "se_theta": 0.00964872414221976,
+      "n_municipios": 170,
+      "N": 2210
+    },
+    "sin_2020T1_T3_v1": {
+      "beta": -0.03890925490931673,
+      "se_cr1_municipio": 0.006239041441541626,
+      "ic95_cr1": [
+        -0.051137776134738314,
+        -0.026680733683895144
+      ],
+      "p_webb_wcr": 0.0,
+      "ic95_webb_wcu": [
+        -0.05138857457159674,
+        -0.026461657703444337
+      ],
+      "theta_anticipacion": null,
+      "se_theta": null,
+      "n_municipios": 170,
+      "N": 1700
+    },
+    "crecimiento_control_mediana": 0.0534872560675288,
+    "comarca": "no disponible en el repositorio: cluster por municipio en lugar de comarca (adenda, 42 comarcas)",
+    "erte": "no disponible: omitido",
+    "barcelona": "excluida (principal de la adenda)"
+  },
+  "fuera_muestra": {
+    "modelo": null,
+    "rmse": null,
+    "dm_vs_ar4": null
+  },
+  "notas": "Episodio histórico: nunca C3. Los parcialmente tratados y las entradas/salidas del régimen no se pueden identificar con el fichero: declarado."
+}

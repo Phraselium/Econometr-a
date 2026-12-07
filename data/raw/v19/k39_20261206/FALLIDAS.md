@@ -55,3 +55,12 @@ Descargado desde el PC del autor (red doméstica), no desde la nube. Aquí solo 
   - 08 tipos: `vivienda ("tipos de interés" OR euríbor OR hipotecas)`
   - 09 precio: `("precio de la vivienda" OR "precios de la vivienda" OR "precio del alquiler")`
 - **Para reintentarlo.** Hay que usar otra IP o esperar horas sin peticiones, y lanzar una consulta cada ≥ 60 s. Otra opción es el conjunto «Web NGrams» de GDELT, que el propio aviso de la API recomienda para usos intensivos. No probé fuentes alternativas.
+
+### 7 bis. Reintento del 2026-12-07 — FALLIDO (no hay ficheros)
+
+- **Script:** `src/v19/gdelt_prensa.py`, con las diez consultas y los parámetros de arriba sin cambios (`sourcecountry:spain sourcelang:spanish`, `mode=timelinevolraw`, `format=json`, `startdatetime=20260908000000`, `enddatetime=20261206000000`). Lo lancé desde el PC del autor entre las 06:55 y las 09:42 UTC, con un mínimo de 65 s entre peticiones. Cuando la respuesta era un 429 o venía vacía, esperaba 5 minutos y lo intentaba otra vez, hasta 3 reintentos por consulta.
+- **Resultado:** 40 peticiones (4 por consulta). 37 dieron HTTP 429: un cuerpo de 444 bytes con el aviso «Please limit requests to one every 5 seconds…». Las otras 3 dieron HTTP 200 con `{}` vacío (consultas 00, 04 y 09). Ninguna consulta devolvió una serie, así que no hay ficheros, `_manifest.csv` ni `_resumen.csv`; no se creó `data/raw/v19/gdelt_20261207/`.
+- **Alternativas probadas una vez:**
+  - *Web NGrams 3.0*: `https://data.gdeltproject.org/gdeltv3/webng/20261206120000.webngrams.json.gz` da 404.
+  - *GKG 2.0*: es una descarga pública directa (`https://data.gdeltproject.org/gdeltv2/lastupdate.txt` → `<AAAAMMDDhhmmss>.gkg.csv.zip`, unos 2,8 MB cada 15 minutos; para los 89 días, unos 8.500 ficheros y unos 24 GB). No trae el texto de los artículos, solo temas, lugares y URL, así que las diez consultas no se pueden reproducir con él. No lo descargué.
+- **Conclusión:** desde esta IP la API DOC responde con un 429 casi siempre, aunque haya más de 5 minutos entre peticiones, y no devuelve datos. No lo reintento más. Para tener el recuento haría falta otra red, o una consulta de mayor volumen autorizada por GDELT (el aviso remite a su contacto), o BigQuery (`gdelt-bq`), que exige cuenta.

@@ -15,6 +15,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+ALCANCE_TERRITORIAL = "nacional"  # recuento de noticias de prensa, sin datos por provincia ni municipio
+
 RAIZ = Path(__file__).resolve().parents[2]
 DESTINO = RAIZ / "data" / "raw" / "v19" / "gdelt_20261207"
 BASE = "https://api.gdeltproject.org/api/v2/doc/doc"

@@ -8,7 +8,7 @@ Generado por `make publicacion` (src/v7_1/publicacion.py). Ningún fichero de es
 | capas.md | docs/v7_1/capas.md | `15e70c6bc6553acd487a3f2ad0708ea80b7d9fc7c40061559b22f43b59b39fea` |
 | decisiones_v12.md | docs/v12/decisiones.md | `d3ae3b10840f348d5536811aad44013e84e343bf71fb4e403271f0679003dedb` |
 | decisiones_v16.md | docs/v16/decisiones.md | `e3d9d88d0c25a034922104d8e9aedbfbc874958a7ad4eeb5a5ea04addefe8fba` |
-| decisiones_v19.md | docs/v19/decisiones.md | `5404edc734fd3eb6cec6fa9131de103c3b190e1703fda57163ba77d85b19ff90` |
+| decisiones_v19.md | docs/v19/decisiones.md | `cc5f61c8dcf828de756b9beb9658adc6bad0bbf5a66ad68fb4cb254b479afdcc` |
 | desviaciones_preregistros.md | docs/preregistros_desviaciones.md | `0a65ae7a892583f52fc4847c0342dc3541cf0a8ad4b094e465a8f69b075dfb03` |
 | desviaciones_v16.md | docs/v16/desviaciones.md | `beaabc1f6a9ce44a5fca8c94975577bbd52e8c279067f3ff10a843cf04239af9` |
 | desviaciones_v8.md | docs/v8/desviaciones.md | `13521b27d87cb37965209e51de5d90dc270fb2732cb967d793ce2c31996ac9ec` |

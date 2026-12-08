@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 230; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2448.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 233; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2451.
 
 ## Versión v4
 
@@ -2330,7 +2330,7 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P10-DESPL-40MIN-OTRAS-AREAS` | Personas que dedican 40 minutos o más al día a desplazarse, municipio central de otras siete grandes áreas (mediana; min y max) | 47,35 % de quienes se desplazan | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-PARQUE-1961-1980` | Viviendas familiares en edificios construidos en 1961-1980 (Censo 2021) | 7.938.844 viviendas | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-PARQUE-ANTES-1961` | Viviendas familiares en edificios construidos antes de 1961 (Censo 2021) | 5.104.633 viviendas | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
-| `V19-P10-PEV-COSTE-VIVIENDA` | Coste de construcción de una vivienda de 90 m² construidos, sin suelo | 123.750 euros (99.000 a 148.050) | C4 | 2025T3-2026T2 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-PEV-COSTE-VIVIENDA` | Coste de construcción de una vivienda de 90 m² construidos, sin suelo | 123.750 euros (99.000 a 148.050) | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-PEV-VIVIENDAS-ANIO` | Viviendas al año que pagaría la parte de construcción y adquisición del Plan Estatal 2026-2030 si cubriera el coste completo de c… | 4.525 viviendas/año (3.783 a 5.657) | C4 | 2026-2030 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-REPOSICION-POTENCIAL` | Viviendas al año que cumplen 80-100 años de vida en 2026-2040 (todas las familiares) | 86.073 viviendas/año (52.776 a 119.370) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-REPOSICION-POTENCIAL-PRINCIPALES` | Viviendas principales al año que cumplen 80-100 años de vida en 2026-2040 | 57.159 viviendas/año (30.731 a 83.587) | C4 | 2026-2040 | [hechos.json](../output/v19/hechos.json) |
@@ -2338,6 +2338,8 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P10-SEGUNDA-RESIDENCIA-HOGARES` | Hogares residentes con segunda residencia (ECEPOV 2021) | 2.916.000 hogares | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-SEGUNDA-RESIDENCIA-OTRA-CCAA` | Segundas residencias de hogares residentes situadas en otra comunidad autónoma, % | 34,39 % de los hogares con segunda… | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-SEGUNDA-RESIDENCIA-SOBRE-NO-PRINCIPALES` | Segundas residencias de hogares residentes sobre las viviendas no principales del Censo 2021 | 36,06 % | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-SIU-MAS-SOLARES-PALMA` | Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Pa… | 0,699 cociente | C4 | SIU 2026; Catastro; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P10-SIU-PENDIENTES-PALMA` | Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Palma de Mallorca | 0,357 cociente | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-HOGARES-TOP5-DEFICIT` | Cuota de los hogares nuevos proyectados en las cinco provincias analizadas con más déficit | 48,16 % | C4 | 2026-2030 (min = 2036-2040; max = obser… | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-TOP5-CREC-2002-2007` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2002-2007 | 41,56 % | C4 | 2002-2007 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P2-CUOTA-TOP5-CREC-2014-2019` | Cuota del aumento del empleo nacional que corresponde a las cinco provincias analizadas con más empleo, 2014-2019 | 43,65 % | C4 | 2014-2019 | [hechos.json](../output/v19/hechos.json) |
@@ -2395,6 +2397,7 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA` | Provincias analizadas con valor tasado de la vivienda libre de hasta 5 años (2024) por encima de 1,25 veces el coste mínimo con s… | 6 provincias | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-CREDITO-PIB-PICO` | Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo (2010T2) | 61,82 % del PIB | C4 | 2010T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-DEFICIT-2021-2025` | Déficit acumulado 2021-2025 sin bajas (variantes con la oferta libre + protegida o del Catastro) | 677.616 viviendas (523.606 a 831.627) | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P7-DEFICIT-ECP-2021-2025` | Déficit 2021-2025 sin bajas con los hogares de la ECP revisada (1-1-2021 a 1-1-2026) y las terminadas libres y protegidas | 754.613 viviendas | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-HOGARES-POR-VIVIENDA-2021-2025` | Hogares nuevos (ECP, 1-1-2021 a 1-1-2026) por vivienda terminada (2021-2025) | 2,61 hogares por vivienda | C4 | 2021-2025 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-HPI-EA20-DESDE-2015` | Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: zona del euro (20) | 58,81 % de variación | C4 | 2015-2026T2 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P7-HPI-ES-DESDE-2015` | Variación nominal del índice de precios de vivienda de Eurostat, media de 2015 a 2026T2: España | 100,6 % de variación | C4 | 2015-2026T2 | [hechos.json](../output/v19/hechos.json) |

@@ -123,6 +123,10 @@ def main() -> int:
     U.hecho("P7-DEFICIT-2021-2025", "Déficit acumulado 2021-2025 sin bajas (variantes con la oferta libre + protegida o del Catastro)", (da.min() + da.max()) / 2, da.min(), da.max(),
             "viviendas", "2021-2025", "España", ["INE, EPA y ECP (hogares)", "MIVAU, terminadas libres y protegidas", "Catastro"], "hecho", "rango", "p7",
             f"K35: {len(da)} variantes de L3-DEF-2125 sin «MIVAU sin protegida»; valor = punto medio, como L3-DEF-2125")
+    # revisión del v15 (n.º 2): el hueco del gráfico con la ECP hasta el 1-1-2026, para no calcularlo en el informe
+    U.hecho("P7-DEFICIT-ECP-2021-2025", "Déficit 2021-2025 sin bajas con los hogares de la ECP revisada (1-1-2021 a 1-1-2026) y las terminadas libres y protegidas", hog - ter, None, None,
+            "viviendas", "2021-2025", "España", ["INE, Encuesta Continua de Población (hogares, tabla 60131)", "MIVAU, terminadas libres y protegidas"], "hecho", "sin rango", "p7",
+            "Incluye el trimestre 2025T4 (V19-P1-HUECO-HOGARES); T1-H10 y B2-H2 llegan al 1-10-2025")
     cp = w.credito_pib.dropna()
     U.hecho("P7-CREDITO-PIB-PICO", f"Saldo del crédito para vivienda sobre el PIB de cuatro trimestres: máximo ({cp.idxmax()})", cp.max(), None, None,
             "% del PIB", cp.idxmax(), "España", ["BCE, BSI (saldo de crédito a hogares para vivienda)", "INE, CNT (PIB nominal)"], "hecho", "sin rango", "p7",

@@ -239,12 +239,25 @@ def segunda_y_coste(parque_total: float) -> None:
     del parque_total
 
 
+def suelo_palma() -> None:
+    """Revisión del v15 (n.º 14): Palma, el caso extremo del suelo, con su id (antes se leía de p5_areas.csv en el informe)."""
+    g = pd.read_csv(OUT / "p5_areas.csv").set_index("area").loc["Área de Palma De Mallorca"]
+    fu = ["MIVAU, Sistema de Información Urbana (suelo en desarrollo)", "INE, proyección de hogares", "Catastro (solares)"]
+    U.hecho("P10-SIU-PENDIENTES-PALMA", "Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Palma de Mallorca",
+            g.siu_pendientes_sobre_hogares, None, None, "cociente", "SIU 2026; 2026-2040", "Área de Palma de Mallorca", fu, "juicio experto (calibración)", "sin rango", "p10",
+            "Mismo cálculo que V19-P5-SIU-PENDIENTES-*; sin el atraso acumulado")
+    U.hecho("P10-SIU-MAS-SOLARES-PALMA", "Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Palma de Mallorca",
+            g.siu_pendientes_sobre_hogares + g.solares_por_hogar_nuevo, None, None, "cociente", "SIU 2026; Catastro; 2026-2040", "Área de Palma de Mallorca", fu,
+            "juicio experto (calibración)", "sin rango", "p10", "Mismo cálculo que V19-P5-SIU-MAS-SOLARES-*")
+
+
 def main() -> int:
     U.HECHOS.clear()
     t = mano_obra()
     a = antiguedad()
     r = desplazamientos()
     segunda_y_coste(a["total"])
+    suelo_palma()
     nuevos = list(U.HECHOS)
     h = [x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8")) if not x["id"].startswith("V19-P10-")]
     (OUT / "hechos.json").write_text(json.dumps(h + nuevos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

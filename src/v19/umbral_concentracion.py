@@ -789,8 +789,8 @@ def informe(r1: dict, r2: dict, r4_: dict, r6: dict) -> None:
     E = ANIO_EPA
     L = ["# V19 · Cuándo deja de ser construir la solución, concentración territorial y límite del suelo (a posteriori, C4)", "",
          "Análisis a posteriori, contable y descriptivo, hecho después de ver los datos del proyecto. Capa C4. No estima efectos ni usa lenguaje causal. "
-         "Provincias analizadas: las no selladas en v6 más Madrid, abierta por orden del autor (V19.2; docs/v19/aperturas_v6.json). Las otras diez "
-         "selladas no se leen por debajo del nivel nacional (holdout.excluir_sellados_v6_salvo_abiertas). "
+         "Provincias analizadas: las 52. Madrid se abrió por orden del autor el 5-12-2026 (V19.2) y las otras diez provincias reservadas en v6, "
+         "el 6-12-2026 (docs/v19/aperturas_v6.json; holdout.excluir_sellados_v6_salvo_abiertas): la validación sellada v6 queda gastada. "
          f"Revisión V19.1 tras el panel crítico (docs/v19/critica/sintesis.md): EPA y valor tasado hasta {ANIO_PRECIO} (topes de sellado de V18); "
          "municipios de bloques sellados de V15 y V16 fuera.", "",
          '<a id="p1"></a>', "## P1. ¿Cuándo dejaría de ser construir la solución?", "",
@@ -883,7 +883,7 @@ def informe(r1: dict, r2: dict, r4_: dict, r6: dict) -> None:
                  f"{fmt(r.var_suelo_pct, 1)} | {fmt(r.var_valor_tasado_pct, 1)} |")
     L += [""] + informe_p6(r6)
     L += ["## Límites", "",
-          f"- Diez provincias selladas no se leen; las cifras provinciales cubren {len(r1['prov'])} provincias ({int(r1['prov'].q_central.notna().sum())} con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.",
+          f"- Todas las provincias selladas en v6 están abiertas (docs/v19/aperturas_v6.json); las cifras provinciales cubren {len(r1['prov'])} provincias ({int(r1['prov'].q_central.notna().sum())} con dato de precio), Madrid incluida. Los totales nacionales incluyen todas.",
           "- La proyección del INE no reacciona a los precios ni a la vivienda disponible; su caída de hogares nuevos depende sobre todo del supuesto migratorio.",
           "- El coste mínimo es una calibración (juicio experto) con fuentes sectoriales; el valor tasado mezcla obra nueva y usada (P6 lo repite con la vivienda de hasta 5 años).",
           "- Nada de este informe es una estimación de un efecto. Capa C4."]

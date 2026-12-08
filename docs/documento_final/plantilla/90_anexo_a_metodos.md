@@ -71,6 +71,8 @@ El modelo de precio de largo plazo con corrección del error, el de alquiler y e
 
 ### A.8 Evaluación sellada diferida
 
+*Nota (2026-12-05):* la evaluación que describe este apartado ya no se hará. El autor abrió el corte temporal el 5-12-2026 y las hipótesis reservadas de V18 y V15 quedaron cerradas sin evaluar (C4 definitiva; docs/v19/apertura_corte.json); la de V15 y V16 se cerró al abrir sus bloques (V19, K37). Lo que sigue describe el diseño previsto.
+
 La vía a la capa C3 es una evaluación sellada diferida (evaluate_v18) con datos posteriores al tope de entrenamiento, una sola evaluación por hipótesis y un criterio de superación fijado en la adenda 1.11. No se ejecuta dentro de V18, requiere orden expresa del autor y no puede abrirse antes de 2027. Los episodios históricos (Ley 11/2020, el auge anterior a 2010, Barcelona 2011-2019, las cohortes de obra de 2015 a 2018 y los cambios del ITP) no pueden llegar a C3 con la definición actual de capas.
 
 ### A.9 Multiplicidad y registro
@@ -108,6 +110,8 @@ Muestras concretas de las estimaciones principales:
 - E7-R3 (BVAR de tipos): {{V18-E7-R3:cobertura}}.
 
 ### A.11 Unidades selladas que se excluyen
+
+*Nota (2026-12-06):* estas exclusiones valen para las estimaciones V18 publicadas. Todas las provincias selladas en v6 están abiertas desde el 6-12-2026 (docs/v19/aperturas_v6.json) y los bloques de V15 y V16 desde la misma fecha (V19, K34 y K37); la reestimación exploratoria de diciembre (parte V.2) los incluye.
 
 - **v6.** Se excluyen de toda estimación las comunidades y provincias de la muestra sellada de v6 (Aragón, Asturias, Illes Balears, Canarias, Madrid, Región de Murcia, Navarra y La Rioja, con sus provincias y todos sus municipios, distritos y secciones). Quedan fuera, entre otras, las ciudades de Madrid, Palma, Zaragoza y Murcia.
 - **V15 y V16.** Se excluyen los municipios, distritos y secciones de los bloques espaciales sellados de V15 y V16. En Barcelona, València, Sevilla y Málaga eso aparta una parte de los distritos: la muestra de Barcelona pierde Gràcia, Sant Andreu y Nou Barris. El total municipal de una ciudad con distritos sellados es una fuga declarada y no se usa en las principales (adenda 1.5).

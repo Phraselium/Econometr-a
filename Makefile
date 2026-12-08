@@ -114,6 +114,7 @@ v19:
 	$(PY) src/v19/reestimacion_hechos.py
 	$(PY) src/v19/mapas.py
 	$(PY) src/v19/k39_oferta.py
+	V19_SIN_CORTE=1 $(PY) src/v19/k40_sensibilidades.py
 	$(PY) src/v5/cifras_clave.py
 	$(PY) src/documento_final/documento_final.py
 	$(PY) src/v19/informe_ejecutivo.py

@@ -4802,5 +4802,105 @@
   "ficha": "output/v19/informe.md#p10",
   "tipo_rango": "sin rango",
   "nota": "a posteriori (V19); Mismo cálculo que V19-P5-SIU-MAS-SOLARES-*"
+ },
+ {
+  "id": "V19-P11-TITULAR-NO-CIERRA",
+  "indicador": "Combinaciones de supuestos en que la cifra de titular (subida gradual hasta la producción que cierra en 2041) no cierra la brecha a 1-1-2041",
+  "valor": 66.6667,
+  "min": 51.8519,
+  "max": 66.6667,
+  "unidad": "% de la rejilla",
+  "periodo": "2026-2041",
+  "cobertura": "España",
+  "fuentes": [
+   "INE, proyección de hogares",
+   "cálculo del estudio"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); misma rejilla que V19-P1-CIERRE-X3-RAMPA-NO-CIERRA (hogares ×0,8/1/1,2; reposición ×1/3/5; atraso mín./central/máx.); recuento sin ponderar, no una probabilidad; min y max: según cómo se construye la rejilla"
+ },
+ {
+  "id": "V19-P11-VISADOS-2024-2025",
+  "indicador": "Viviendas con visado de dirección de obra nueva, media anual 2024-2025",
+  "valor": 117023.5,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2024-2025",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU, visados de dirección de obra nueva (Colegios de Aparejadores)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "hecho",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); incluye libres y protegidas; no todo visado acaba en vivienda terminada"
+ },
+ {
+  "id": "V19-P11-CIERRE-X3-RAMPA-VISADOS",
+  "indicador": "Año a cuyo 1 de enero la brecha central está cerrada con el triple gradual si en 2026-2027 se termina lo visado en 2024-2025",
+  "valor": 2040.0,
+  "min": null,
+  "max": null,
+  "unidad": "año (a 1 de enero)",
+  "periodo": "2026-2041",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU (visados)",
+   "INE (hogares)",
+   "cálculo del estudio"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); cota optimista: supone que todo lo visado se termina en dos años; frente a V19-P1-CIERRE-X3-RAMPA"
+ },
+ {
+  "id": "V19-P11-PROD-CIERRE-2041-RAMPA-VISADOS",
+  "indicador": "Producción anual desde 2031 que cierra la brecha central a 1-1-2041 si en 2026-2027 se termina lo visado en 2024-2025",
+  "valor": 259398.9652,
+  "min": null,
+  "max": null,
+  "unidad": "viviendas/año",
+  "periodo": "2031-2040",
+  "cobertura": "España",
+  "fuentes": [
+   "MIVAU (visados)",
+   "INE (hogares)",
+   "cálculo del estudio"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); frente a V19-P1-PROD-CIERRE-2041-RAMPA"
+ },
+ {
+  "id": "V19-P11-COSTE-TITULAR-ANUAL",
+  "indicador": "Coste anual de construcción (sin suelo ni urbanización) de la producción de titular desde 2031",
+  "valor": 32842.904,
+  "min": 26274.3232,
+  "max": 39292.0561,
+  "unidad": "millones de euros/año",
+  "periodo": "2031-2040",
+  "cobertura": "España",
+  "fuentes": [
+   "cálculo del estudio con V19-P1-PROD-CIERRE-2041-RAMPA y V19-P10-PEV-COSTE-VIVIENDA"
+  ],
+  "capa": "C4",
+  "lectura_v17": "calibracion",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); euros de 2024 (coste por contrata de 90 m²); escala, no previsión; lo pagan sobre todo los compradores y promotores, no el presupuesto público"
  }
 ]

@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2484,
+ "n": 2489,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -56903,6 +56903,132 @@
    "tipo": "cifra",
    "fecha_dato": "2026-07-01",
    "cifra_texto": "0,357 cociente",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P11-CIERRE-X3-RAMPA-VISADOS",
+   "enunciado": "Año a cuyo 1 de enero la brecha central está cerrada con el triple gradual si en 2026-2027 se termina lo visado en 2024-2025",
+   "cifra": 2040.0,
+   "rango": null,
+   "unidad": "año (a 1 de enero)",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU (visados); INE (hogares); cálculo del estudio",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.040 año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P11-COSTE-TITULAR-ANUAL",
+   "enunciado": "Coste anual de construcción (sin suelo ni urbanización) de la producción de titular desde 2031",
+   "cifra": 32842.904,
+   "rango": [
+    26274.3232,
+    39292.0561
+   ],
+   "unidad": "millones de euros/año",
+   "periodo": "2031-2040",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "cálculo del estudio con V19-P1-PROD-CIERRE-2041-RAMPA y V19-P10-PEV-COSTE-VIVIENDA",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "32.843 millones de euros/año (26.274 a 39.292)",
+   "min_max": [
+    26274.3232,
+    39292.0561,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P11-PROD-CIERRE-2041-RAMPA-VISADOS",
+   "enunciado": "Producción anual desde 2031 que cierra la brecha central a 1-1-2041 si en 2026-2027 se termina lo visado en 2024-2025",
+   "cifra": 259398.9652,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2031-2040",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU (visados); INE (hogares); cálculo del estudio",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "259.399 viviendas/año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
+   "id": "V19-P11-TITULAR-NO-CIERRA",
+   "enunciado": "Combinaciones de supuestos en que la cifra de titular (subida gradual hasta la producción que cierra en 2041) no cierra la brecha a 1-1-2041",
+   "cifra": 66.6667,
+   "rango": [
+    51.8519,
+    66.6667
+   ],
+   "unidad": "% de la rejilla",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE, proyección de hogares; cálculo del estudio",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "66,67 % de la rejilla (51,85 a 66,67)",
+   "min_max": [
+    51.8519,
+    66.6667,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P11-VISADOS-2024-2025",
+   "enunciado": "Viviendas con visado de dirección de obra nueva, media anual 2024-2025",
+   "cifra": 117023.5,
+   "rango": null,
+   "unidad": "viviendas/año",
+   "periodo": "2024-2025",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU, visados de dirección de obra nueva (Colegios de Aparejadores)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "117.024 viviendas/año",
    "min_max": [
     null,
     null,

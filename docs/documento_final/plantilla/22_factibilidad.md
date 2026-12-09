@@ -1,4 +1,6 @@
-## Parte IV. Factibilidad de construir
+## Parte IV. Factibilidad de construir (antecedente de V17)
+
+*Esta parte conserva el cálculo de V17 tal como se publicó. El cálculo vigente, con el atraso completo y el perfil anual del INE, está en la parte IV bis; la tabla «Necesidad anual: qué supone cada cifra» (parte IV bis, apartado 1) concilia las dos.*
 
 Análisis a posteriori de V17, capa C4, contable y con supuestos explícitos; no es una predicción. Es el antecedente de la parte IV bis (V19), que usa la producción libre y protegida, el atraso completo y el perfil anual del INE; las cifras de necesidad vigentes son las de la parte IV bis.
 

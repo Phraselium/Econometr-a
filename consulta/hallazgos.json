@@ -15,7 +15,7 @@
   "C3s",
   "C4"
  ],
- "n": 2489,
+ "n": 2495,
  "hallazgos": [
   {
    "id": "compradores_extranjeros",
@@ -56910,6 +56910,84 @@
    ]
   },
   {
+   "id": "V19-P11-BANDA-ALTO-SENS",
+   "enunciado": "Provincias con el cociente precio/coste por encima de 1,25 según el coste de construcción (1.100-1.645 €/m²) y la cuota del suelo (15-30 %)",
+   "cifra": 6.0,
+   "rango": [
+    2.0,
+    16.0
+   ],
+   "unidad": "provincias",
+   "periodo": "2024",
+   "ambito": "45 provincias con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; UVE, IVE y APCE (costes); Glaeser y Gyourko (2018)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "6 provincias (2 a 16)",
+   "min_max": [
+    2.0,
+    16.0,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P11-BANDA-BAJO-SENS",
+   "enunciado": "Provincias con el cociente precio/coste por debajo de 0,75 según el coste de construcción (1.100-1.645 €/m²) y la cuota del suelo (15-30 %)",
+   "cifra": 19.0,
+   "rango": [
+    4.0,
+    35.0
+   ],
+   "unidad": "provincias",
+   "periodo": "2024",
+   "ambito": "45 provincias con dato",
+   "mercado": "compra",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024; UVE, IVE y APCE (costes); Glaeser y Gyourko (2018)",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "19 provincias (4 a 35)",
+   "min_max": [
+    4.0,
+    35.0,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P11-CIERRE-X3-RAMPA-SIN-EMANCIPACION",
+   "enunciado": "Año de cierre del triple gradual si se quita del atraso la emancipación retrasada (cota del posible doble cómputo con la jefatura del INE)",
+   "cifra": 2038.0,
+   "rango": null,
+   "unidad": "año (a 1 de enero)",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE (hogares); MIVAU (terminadas); cálculo del estudio",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.038 año",
+   "min_max": [
+    null,
+    null,
+    "min y max según el tipo_rango y la nota de la cifra V19 (rango por supuestos, referencias históricas o ninguno)"
+   ]
+  },
+  {
    "id": "V19-P11-CIERRE-X3-RAMPA-VISADOS",
    "enunciado": "Año a cuyo 1 de enero la brecha central está cerrada con el triple gradual si en 2026-2027 se termina lo visado en 2024-2025",
    "cifra": 2040.0,
@@ -56957,6 +57035,87 @@
    "min_max": [
     26274.3232,
     39292.0561,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P11-OAT-ATRASO",
+   "enunciado": "Año de cierre del triple gradual según atraso mínimo a máximo (uno a uno)",
+   "cifra": 2040.0,
+   "rango": [
+    2039.0,
+    2041.0
+   ],
+   "unidad": "año (a 1 de enero)",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE (hogares); MIVAU (terminadas); cálculo del estudio",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.040 año (2.039 a 2.041)",
+   "min_max": [
+    2039.0,
+    2041.0,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P11-OAT-HOGARES",
+   "enunciado": "Año de cierre del triple gradual según hogares del INE ×0,8 a ×1,2 (uno a uno)",
+   "cifra": 2040.0,
+   "rango": [
+    2038.0,
+    2042.0
+   ],
+   "unidad": "año (a 1 de enero)",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE (hogares); MIVAU (terminadas); cálculo del estudio",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.040 año (2.038 a 2.042)",
+   "min_max": [
+    2038.0,
+    2042.0,
+    "rango"
+   ]
+  },
+  {
+   "id": "V19-P11-OAT-REPOSICION",
+   "enunciado": "Año de cierre del triple gradual según reposición ×1 a ×5 (uno a uno)",
+   "cifra": 2040.0,
+   "rango": [
+    2040.0,
+    2042.0
+   ],
+   "unidad": "año (a 1 de enero)",
+   "periodo": "2026-2041",
+   "ambito": "España",
+   "mercado": "no aplica",
+   "capa": "C4",
+   "metodo": "ver ficha de origen",
+   "fuente": "INE (hogares); MIVAU (terminadas); cálculo del estudio",
+   "ruta": "output/v19/hechos.json",
+   "version": "v19",
+   "estado": "vigente",
+   "tipo": "cifra",
+   "fecha_dato": "2026-07-01",
+   "cifra_texto": "2.040 año (2.040 a 2.042)",
+   "min_max": [
+    2040.0,
+    2042.0,
     "rango"
    ]
   },

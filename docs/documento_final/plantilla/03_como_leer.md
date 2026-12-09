@@ -19,6 +19,8 @@
 | v5.1 (T1), con bajas estimadas | ECP | MIVAU, con protegida | estimadas | {{T1-H10:num}} |
 | v5.1, componente del atraso (suma provincial) | proyección y Censo | MIVAU y Catastro | estimadas | {{E-B1-A1:num}} |
 
+**Precios reales.** Las cifras en términos reales de este documento y del informe ejecutivo se expresan en euros de 2025, deflactadas con el deflactor del PIB del INE; los índices de la base del proyecto usan 2020 = 100. Las cifras históricas de V8 se publicaron deflactadas con el IPC (2015 = 100) y se conservan así, rotuladas; no se recalculan para no cambiar cifras ya publicadas.
+
 **Juicio experto.** Lo es la columna «mejor estimación» del resumen ejecutivo, la confianza de cada factor y la contabilidad con magnitudes de la literatura de la parte V. Se rotula así cada vez y no es una estimación propia. La regla del proyecto no cambia: sin un diseño que supere las pruebas no hay lenguaje causal, también en el juicio experto.
 
 **Cifras.** Toda cifra sale de output/v5/cifras_clave.csv con su id (en publicacion/cifras_clave.csv, con fuente, periodo, fecha del dato y capa). El generador redondea al presentar; los valores completos están en la tabla. Los puntos porcentuales de la contabilidad (pp) son cien veces la variación del logaritmo del precio o del alquiler real.

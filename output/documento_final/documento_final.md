@@ -9,6 +9,8 @@ Generado por src/documento_final/documento_final.py (`make documento_final`); no
 
 ## Resumen ejecutivo
 
+**Respuesta.** España no vive un auge del crédito como el de 2005-2007 (parte VI); tiene un déficit de viviendas concentrado donde se crea el empleo (partes I, III y IV bis). Cerrar la brecha a 1 de enero de 2041 exige llegar a 265.397 viviendas al año desde 2031, unas 2,7 veces la producción actual (calibración, C4): con los supuestos centrales cierra justo en 2041, pero no en el 66,7 % de las combinaciones de supuestos. Los instrumentos difieren según el precio de la vivienda reciente cubra o no su coste (parte IV bis). Ninguna estimación propia mide un efecto (C3): lo que sigue son asociaciones, cotas y calibraciones.
+
 **Pregunta.** ¿Qué factores se asocian con la subida del precio de compra y del alquiler en España, con qué magnitud y con qué confianza? El proyecto ha medido los hechos, ha estimado modelos y diseños (V8, V9, V15, V16), ha auditado la divulgación y las medidas (V17) y ha reproducido y replicado la literatura (V18). Ninguna estimación propia alcanza la clase IDENTIFICADO ni la capa C3, de modo que todo lo que sigue se lee como asociación, no como efecto. La columna «mejor estimación» es juicio experto que combina la literatura con nuestras réplicas, y se rotula así; las calibraciones con parámetros de otros países también lo son. Siglas: C1 a C4, capas del proyecto (C1 hecho, C2 cota, C3 efecto con un diseño que supera las pruebas, C4 exploratorio); NO APTA, herramienta que no supera el Monte Carlo; pp, cien veces la variación del logaritmo.
 
 | Factor | Qué sabemos | Mejor estimación (juicio experto: literatura y réplicas propias) | Confianza (escala del Banco de España) | Qué falta |
@@ -76,6 +78,8 @@ No published figure changes its layer; population and household counts change va
 | v5 (B2), de partida | ECP | MIVAU | bajas 0 | 700.934 |
 | v5.1 (T1), con bajas estimadas | ECP | MIVAU, con protegida | estimadas | 735.254 |
 | v5.1, componente del atraso (suma provincial) | proyección y Censo | MIVAU y Catastro | estimadas | 788.154 |
+
+**Precios reales.** Las cifras en términos reales de este documento y del informe ejecutivo se expresan en euros de 2025, deflactadas con el deflactor del PIB del INE; los índices de la base del proyecto usan 2020 = 100. Las cifras históricas de V8 se publicaron deflactadas con el IPC (2015 = 100) y se conservan así, rotuladas; no se recalculan para no cambiar cifras ya publicadas.
 
 **Juicio experto.** Lo es la columna «mejor estimación» del resumen ejecutivo, la confianza de cada factor y la contabilidad con magnitudes de la literatura de la parte V. Se rotula así cada vez y no es una estimación propia. La regla del proyecto no cambia: sin un diseño que supere las pruebas no hay lenguaje causal, también en el juicio experto.
 
@@ -150,7 +154,9 @@ Análisis a posteriori de V17, capa C4, contable y descriptivo. La pregunta es q
 **Límites.** No hay esfuerzo provincial propio en los datos locales. La cuota depende de la serie, del número de periodos y de los territorios no sellados. Nada de esta sección es una estimación de un efecto.
 
 
-## Parte IV. Factibilidad de construir
+## Parte IV. Factibilidad de construir (antecedente de V17)
+
+*Esta parte conserva el cálculo de V17 tal como se publicó. El cálculo vigente, con el atraso completo y el perfil anual del INE, está en la parte IV bis; la tabla «Necesidad anual: qué supone cada cifra» (parte IV bis, apartado 1) concilia las dos.*
 
 Análisis a posteriori de V17, capa C4, contable y con supuestos explícitos; no es una predicción. Es el antecedente de la parte IV bis (V19), que usa la producción libre y protegida, el atraso completo y el perfil anual del INE; las cifras de necesidad vigentes son las de la parte IV bis.
 
@@ -187,6 +193,22 @@ La primera versión de esta parte pasó por un panel crítico de catorce perspec
 - Si además se movilizan a lo largo de diez años (2026-2035) las viviendas vacías en zonas con presión que estima v5.1 (valor central), la brecha está cerrada a 1 de enero de 2036 con el triple gradual (frente a 2040) y de 2033 con el triple desde 2026 (frente a 2036): ayudan, no sustituyen a la producción. Movilizarlas todas de golpe en 2026 es una cota extrema: cierre a 1 de enero de 2031 con el triple y de 2034 con 2,5 veces la producción actual, ambos desde 2026.
 - Por provincias, 47 de las 52 provincias no cubren con su producción de 2021-2025 ni siquiera los hogares nuevos de 2026-2030 más la reposición; 47 no cierran su atraso antes de 2041 al ritmo actual y 28 tampoco con el doble.
 - Las cifras de producción necesaria de las partes III, IV y IV bis no coinciden porque parten de supuestos distintos. Esta parte usa el atraso completo de v5.1 (incluida la emancipación retrasada) y el perfil anual del INE, que concentra los hogares nuevos al principio. La parte IV (V17) usa un atraso menor y reparte los hogares por igual en quince años. La parte III añade la vacancia friccional, las vacías movilizables y la cartera en obra.
+
+- **Incertidumbre de la cifra de titular (revisión de diciembre de 2026).** Con los supuestos centrales, 265.397 al año desde 2031 cierra la brecha justo a 1-1-2041, por construcción; en la misma rejilla de 27 combinaciones no la cierra en el 66,7 % (de 51,9 a 66,7 % según cómo se construye la rejilla). El triple gradual da un año de margen y no cierra en 2041 en el 40,7 %.
+- **Qué supuesto mueve más el año de cierre** (triple gradual; uno a uno, el resto en el central; 2042 = no cierra en 2041): los hogares del INE entre ×0,8 y ×1,2 lo llevan de 2038 a 2042; la reposición entre ×1 y ×5, de 2040 a 2042; el atraso mínimo a máximo, de 2039 a 2041. Mandan la formación de hogares y la reposición, no el atraso. La calibración no tiene retroalimentación de precios: si la jefatura implícita en la proyección del INE ya recoge parte de la emancipación retrasada, el atraso estaría contado dos veces; quitando entera la emancipación retrasada, el cierre se adelanta a 2038 (cota del posible doble cómputo).
+- **Lo ya visado.** Si en 2026-2027 se termina lo visado en 2024-2025 (117.024 al año) en lugar de la producción actual, el triple gradual sigue cerrando en 2040 y bastarían 259.399 al año desde 2031 (cota optimista: no todo visado acaba en vivienda).
+- **Escala del coste.** Construir 265.397 viviendas al año, solo la obra y sin suelo, son unos 32.843 millones de euros al año (de 26.274 a 39.292), frente a los 560 millones anuales de la línea de construcción y compra del Plan Estatal 2026-2030 (el 40 % de 7.000 millones en cinco años). Lo pagan sobre todo compradores y promotores, no el presupuesto público; es una escala, no una previsión.
+
+**Necesidad anual: qué supone cada cifra.** Una sola fila es el mensaje vigente; las demás se publicaron con otros supuestos y se conservan para que el lector pueda conciliarlas.
+
+| Cifra | Viviendas al año | Periodo | Atraso de partida | Hogares | Qué más incluye | Uso |
+|---|---|---|---|---|---|---|
+| Cierre a 1-1-2041 con subida gradual | 265.397 desde 2031 | 2026-2040 | completo (déficit provincial con bajas y emancipación retrasada) | perfil anual del INE 2026-2041 | reposición; producción actual en 2026-2027 | **mensaje vigente** |
+| La misma necesidad repartida por igual | 226.178 | 2026-2040 | completo | perfil anual del INE | reposición | equivalencia |
+| Cierre a 1-1-2036 | 289.446 | 2026-2035 | completo | perfil anual del INE | reposición | sensibilidad (cerrar en diez años) |
+| Cierre a 1-1-2041 por escenario de población | 226.178 (175.884 a 276.697) | 2026-2040 | completo | escenarios del INE 2026-2075 | reposición | sensibilidad (migración) |
+| Necesidad de v5.1 | 210.424 (99.388 a 292.083) | 2026-2035 | completo | proyección del INE anterior | reposición y vacancia friccional, menos vacías movilizables y obra en curso | histórico publicado (parte III) |
+| Escenario contable de V17 a diez años | 223.045 (204.828 a 241.262) | diez años | menor (déficit inicial de V17) | reparto lineal | reposición | histórico publicado (parte IV) |
 
 Lectura: cerrar la brecha de stock es una condición necesaria para que construir deje de ser la palanca principal, no la regla de parada. La identidad contable no dice qué pasa con los precios. La formación de hogares responde al precio (la emancipación retrasada es esa respuesta) y parte del parque lo ocupan segundas residencias, uso turístico y compradores no residentes, que no son hogares. La proyección del INE prolonga tendencias y su caída de hogares nuevos depende sobre todo del supuesto migratorio.
 
@@ -389,6 +411,19 @@ Son las filas de los grupos «Regulación y ayudas» y «Oferta y titularidad» 
 | Ayudas generales a la demanda | — | Sin respaldo como vía principal | E4 sin estimación propia; la literatura estima que una parte de la ayuda se traslada a la renta (anexo B.4) |
 | Datos | — | Publicar los microdatos de perceptores de ayudas y los calendarios de recargos a las vacías | Sin ellos, E4 y E11 no son estimables (parte IX) |
 
+**Zonas tensionadas de la Ley 12/2023 (estimación propia de V9, C4).** En los municipios catalanes declarados tensionados, la diferencia en la renta media de los contratos nuevos frente a los no declarados fue de −5,8 % (IC95 de −8,5 a −3,2) y en el número de contratos, de −6,2 % (de −13,2 a 0,71: el intervalo incluye el cero). Las tendencias previas no son paralelas (p = 0,0004 en el contraste conjunto de la renta): es una asociación, no un efecto. El efecto de los topes sobre la oferta de alquiler sigue en disputa.
+
+**Quién decide, cuándo se nota y quién paga (juicio experto, C4).** Tabla cualitativa; el coste solo se da cuando hay una cifra reproducible, y en otro caso se marca como pendiente. Los plazos son lectura del documento, no estimaciones.
+
+| Medida | Quién decide | Cuándo se nota | Coste público | Quién lo paga y a quién llega |
+|---|---|---|---|---|
+| Construir más sobre suelo urbanizado y dar licencias antes | Ayuntamientos (licencias) y comunidades (urbanismo) | Desde 2028: lo de 2026-2027 ya está visado o en obra | Pendiente: sin coste por vivienda verificado. La escala de la obra de la cifra de titular es de 32.843 millones de euros al año, sobre todo privada | Compradores y promotores; llega a los hogares nuevos de las zonas con presión |
+| Movilizar viviendas vacías | Ayuntamientos (recargo del IBI) y comunidades | 1 a 3 años | Pendiente: sin coste por vivienda verificado | Propietarios de vacías (recargo); llega a inquilinos de zonas con presión |
+| Vivienda pública o asequible | Comunidades, ayuntamientos y Estado (plan estatal) | Rápido si se compra o rehabilita; años si se construye | Construir, unos 123.750 euros por vivienda sin suelo | Presupuesto público; llega a los adjudicatarios, según las reglas de acceso |
+| Devolver viviendas turísticas al uso residencial | Ayuntamientos y comunidades | 1 a 2 años | Sin coste fiscal directo verificable | Propietarios de viviendas turísticas; llega a residentes de las secciones más expuestas |
+| Ayudas a la demanda (bono, avales) | Estado y comunidades | Inmediato | 378,2 millones de euros al año por comunidad (mediana) | Presupuesto público; llega a los perceptores, y una parte se traslada al precio o a la renta (anexo B.4) |
+| Rebajar el ITP o el IVA de la compra | Comunidades (ITP) y Estado (IVA) | Inmediato | 93,3 millones de euros al año por comunidad (mediana) | Presupuesto público; llega a los compradores, sin evidencia española de su traslación al precio |
+
 
 ## Parte VIII. Discurso público: tabla auditada
 
@@ -430,6 +465,9 @@ Son las afirmaciones del grupo «Demanda y precios» de la tabla final de V17. L
 - **Réplica ciega.** Solo E2-R1, E8-R1 y E1-R4 tienen réplica ciega; las clases de las demás estimaciones con cifra son provisionales (anexo A.3).
 - **Modelos de conjunto.** F1 no predice mejor que el AR(4) fuera de muestra, y los coeficientes de corto plazo de los paneles con PMG no se publican porque suponen una cointegración que no se encuentra (anexo B.11).
 - **Fechas del ITP.** Proceden de memorias de Hacienda y no están contrastadas con el BOE.
+- **Sin muestra de reserva.** Tras abrir todas las unidades selladas y el corte temporal, el proyecto no tiene ninguna muestra sin ver. Toda afirmación predictiva (F1 frente al AR(4), anexo B.11) y toda especificación nueva son a posteriori; una capa superior exigiría datos posteriores a 2026T3 reservados antes de mirarlos.
+- **Criterio de precio frente a coste.** Usa un coste de construcción único para todo el país, una cuota del suelo fija y un margen fijo, de modo que el cociente provincial ordena las provincias casi como su valor tasado. El reparto es sensible: con un coste de 1.100 a 1.645 €/m² y una cuota del suelo del 15 al 30 %, las provincias por encima de 1,25 van de 2 a 16 (6 en el central) y las de por debajo de 0,75, de 4 a 35 (19). Falta un coste por provincia de fuente primaria y la cuota del suelo observada; el valor tasado no es el precio de transacción.
+- **Concentración del empleo.** La curva de Gibrat y el índice de disimilitud se calculan con la EPA provincial sin bootstrap con su diseño (los microdatos de la EPA no están en el repositorio) ni referencia de ruido; las cuotas de las seis áreas usan las áreas urbanas del Ministerio (AUDES) y no se han repetido con las áreas funcionales de la OCDE ni con las del Banco de España.
 
 ### IX.2 Qué falta por factor y qué dato lo resolvería
 

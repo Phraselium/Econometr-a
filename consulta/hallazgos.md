@@ -4,7 +4,7 @@
 
 Un registro por hallazgo de las versiones vigentes (v5-V8, con v4 donde sigue en cifras_clave): cifras de `output/v5/cifras_clave.csv`, fichas del verificador, conclusiones del historial e hipótesis retiradas. Las superadas y retiradas están al final y **no se citan**. La versión legible por máquina es [hallazgos.json](hallazgos.json). Las capas se leen según [metodologia/capas.md](../metodologia/capas.md): causalidad solo en C3 y C3s.
 
-Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 238; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2456.
+Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.3: 8; v7: 33; v7.1: 69; v7.2: 8; V8: 368; v10: 28; v12: 60; v15: 32; v16: 192; v17: 162; v18: 512; v19: 244; v9: 69; v1: 8; v2: 7; v3: 3. Total vigentes: 2462.
 
 ## Versión v4
 
@@ -2340,8 +2340,14 @@ Vigentes por versión: v4: 7; v5: 415; v5.1: 39; v6: 146; v6.1: 48; v6.2: 4; v6.
 | `V19-P10-SEGUNDA-RESIDENCIA-SOBRE-NO-PRINCIPALES` | Segundas residencias de hogares residentes sobre las viviendas no principales del Censo 2021 | 36,06 % | C4 | 2021 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-SIU-MAS-SOLARES-PALMA` | Viviendas pendientes en el SIU más solares del Catastro (una vivienda por solar) por hogar nuevo proyectado 2026-2040, Área de Pa… | 0,699 cociente | C4 | SIU 2026; Catastro; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P10-SIU-PENDIENTES-PALMA` | Viviendas previstas pendientes en el suelo en desarrollo (SIU) por hogar nuevo proyectado 2026-2040, Área de Palma de Mallorca | 0,357 cociente | C4 | SIU 2026; 2026-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P11-BANDA-ALTO-SENS` | Provincias con el cociente precio/coste por encima de 1,25 según el coste de construcción (1.100-1.645 €/m²) y la cuota del suelo… | 6 provincias (2 a 16) | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P11-BANDA-BAJO-SENS` | Provincias con el cociente precio/coste por debajo de 0,75 según el coste de construcción (1.100-1.645 €/m²) y la cuota del suelo… | 19 provincias (4 a 35) | C4 | 2024 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P11-CIERRE-X3-RAMPA-SIN-EMANCIPACION` | Año de cierre del triple gradual si se quita del atraso la emancipación retrasada (cota del posible doble cómputo con la jefatura… | 2.038 año | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P11-CIERRE-X3-RAMPA-VISADOS` | Año a cuyo 1 de enero la brecha central está cerrada con el triple gradual si en 2026-2027 se termina lo visado en 2024-2025 | 2.040 año | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P11-COSTE-TITULAR-ANUAL` | Coste anual de construcción (sin suelo ni urbanización) de la producción de titular desde 2031 | 32.843 millones de euros/año (26.274 a 39.292) | C4 | 2031-2040 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P11-OAT-ATRASO` | Año de cierre del triple gradual según atraso mínimo a máximo (uno a uno) | 2.040 año (2.039 a 2.041) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P11-OAT-HOGARES` | Año de cierre del triple gradual según hogares del INE ×0,8 a ×1,2 (uno a uno) | 2.040 año (2.038 a 2.042) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
+| `V19-P11-OAT-REPOSICION` | Año de cierre del triple gradual según reposición ×1 a ×5 (uno a uno) | 2.040 año (2.040 a 2.042) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P11-PROD-CIERRE-2041-RAMPA-VISADOS` | Producción anual desde 2031 que cierra la brecha central a 1-1-2041 si en 2026-2027 se termina lo visado en 2024-2025 | 259.399 viviendas/año | C4 | 2031-2040 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P11-TITULAR-NO-CIERRA` | Combinaciones de supuestos en que la cifra de titular (subida gradual hasta la producción que cierra en 2041) no cierra la brecha… | 66,67 % de la rejilla (51,85 a 66,67) | C4 | 2026-2041 | [hechos.json](../output/v19/hechos.json) |
 | `V19-P11-VISADOS-2024-2025` | Viviendas con visado de dirección de obra nueva, media anual 2024-2025 | 117.024 viviendas/año | C4 | 2024-2025 | [hechos.json](../output/v19/hechos.json) |

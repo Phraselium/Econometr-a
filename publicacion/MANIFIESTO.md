@@ -28,11 +28,11 @@ Generado por `make publicacion` (src/v7_1/publicacion.py). Ningún fichero de es
 | atlas_regional/guia_lectura.md | output/v7_1/atlas/guia_lectura.md | `5c9b4b7374468d5d4598fc35c1e62742a23a85047163c2c703970fddd969c872` |
 | atlas_regional/tablas_regionales.xlsx | output/v7_1/atlas/tablas_regionales.xlsx | `566261bdf785de32fa6cf61b545bf0948eec59301aa82e463d1c7b76ab41de34` |
 | atlas_v12.md | output/v12/atlas_v12.md | `ee7f40631a403531230053edeb8c5a3710d511068ad58b746004e75f53f24ec8` |
-| cifras_clave.csv | output/v5/cifras_clave.csv | `2b69809a9a08d24f00ea9604c434266c83a12a6f1bb565baaf053e6525397282` |
+| cifras_clave.csv | output/v5/cifras_clave.csv | `72937c159fd622d34e6ec64f6e618c30237dc57b384ee1fa912f9d4b08b3c914` |
 | cifras_no_publicadas_1_0.csv | proyecto.json (terceros_1_0) y docs/v14/cifras_terceros.csv | `01c846704182f19e7b3297045a0a692fddd10a26920e43a758dd8640a986cd87` |
 | cotas_v9.md | output/v9/f4/cotas.md | `896fa98d33b01c934c5e7543d3453d01120d628c3512cbb3056c2c087aed0940` |
-| documento_final/documento_final.md | output/documento_final/documento_final.md | `3283c2a13f2a5111d1d3491dd3e2148d65b7bb504affdcea80ff6b2036763d37` |
-| documento_final/resumen_ejecutivo.md | output/documento_final/resumen_ejecutivo.md | `044310a149abb619fbe1f80b97c8b104c72c0e61b56357273a4f60f49d79cdd4` |
+| documento_final/documento_final.md | output/documento_final/documento_final.md | `46b917c97b8481ef48606e728438cfbceb88acbc325bd193541ec98d8e690b74` |
+| documento_final/resumen_ejecutivo.md | output/documento_final/resumen_ejecutivo.md | `de70ddd7c8fb1ab18fcab795bdbd2f794098addccdf327a140f742957003f80a` |
 | documento_v18/documento_v18.md | output/v18/documento/documento_v18.md | `4d95855872324a4459d73886fbaacc6bc82ac4bbfa793b5fd6e609876678d738` |
 | documento_v18/tablas_v18.xlsx | output/v18/documento/tablas_v18.xlsx | `298798588db08b9b857e1536f6de14eb77ea9a7d3e03562cdffe25514bfdd04f` |
 | dosis_coste.csv | output/v7_1/S1/dosis_coste.csv | `6e7c2b8fa8ada5992399be00de87309a274ccc607a7aba04c88f3f0590c6f822` |

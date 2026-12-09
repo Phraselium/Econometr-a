@@ -11,6 +11,8 @@ Generado por src/documento_final/documento_final.py (`make documento_final`); no
 
 ## Resumen ejecutivo
 
+**Respuesta.** España no vive un auge del crédito como el de 2005-2007 (parte VI); tiene un déficit de viviendas concentrado donde se crea el empleo (partes I, III y IV bis). Cerrar la brecha a 1 de enero de 2041 exige llegar a 265.397 viviendas al año desde 2031, unas 2,7 veces la producción actual (calibración, C4): con los supuestos centrales cierra justo en 2041, pero no en el 66,7 % de las combinaciones de supuestos. Los instrumentos difieren según el precio de la vivienda reciente cubra o no su coste (parte IV bis). Ninguna estimación propia mide un efecto (C3): lo que sigue son asociaciones, cotas y calibraciones.
+
 **Pregunta.** ¿Qué factores se asocian con la subida del precio de compra y del alquiler en España, con qué magnitud y con qué confianza? El proyecto ha medido los hechos, ha estimado modelos y diseños (V8, V9, V15, V16), ha auditado la divulgación y las medidas (V17) y ha reproducido y replicado la literatura (V18). Ninguna estimación propia alcanza la clase IDENTIFICADO ni la capa C3, de modo que todo lo que sigue se lee como asociación, no como efecto. La columna «mejor estimación» es juicio experto que combina la literatura con nuestras réplicas, y se rotula así; las calibraciones con parámetros de otros países también lo son. Siglas: C1 a C4, capas del proyecto (C1 hecho, C2 cota, C3 efecto con un diseño que supera las pruebas, C4 exploratorio); NO APTA, herramienta que no supera el Monte Carlo; pp, cien veces la variación del logaritmo.
 
 | Factor | Qué sabemos | Mejor estimación (juicio experto: literatura y réplicas propias) | Confianza (escala del Banco de España) | Qué falta |

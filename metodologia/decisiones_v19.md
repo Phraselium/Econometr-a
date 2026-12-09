@@ -348,3 +348,4 @@ Orden del autor: corregir diez incoherencias sin cambiar la tesis ni rehacer el 
 
 ## 2026-12-07 · v15 (revisión del v13, cambios de mensaje)
 - Borja eligió «Aplicar todos». Una sola cifra de titular (265.000/año desde 2031, 2,7 veces); 226.000 y 289.000 solo como equivalencias rotuladas. Glosario déficit/atraso/brecha. Recomendaciones sobre instrumentos, condicionadas a la banda precio/coste. Tipos «19 % (12-27 %)». Palma (0,36) en el mensaje del suelo; Madrid «justo en 1,00». Plan estatal con su alcance real. Shapley = diferencias entre provincias.
+- 2026-12-08 · El autor aprobó los 7 cambios de mensaje de la ronda 5 («Aplicar todos»). «Con tipos altos bajarán los precios» pasa a «exagerada». Detalle en docs/v19/v17_antes_despues.md.

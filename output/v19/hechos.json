@@ -4902,5 +4902,131 @@
   "ficha": "output/v19/informe.md#p11",
   "tipo_rango": "rango",
   "nota": "a posteriori (V19); euros de 2024 (coste por contrata de 90 m²); escala, no previsión; lo pagan sobre todo los compradores y promotores, no el presupuesto público"
+ },
+ {
+  "id": "V19-P11-OAT-HOGARES",
+  "indicador": "Año de cierre del triple gradual según hogares del INE ×0,8 a ×1,2 (uno a uno)",
+  "valor": 2040.0,
+  "min": 2038.0,
+  "max": 2042.0,
+  "unidad": "año (a 1 de enero)",
+  "periodo": "2026-2041",
+  "cobertura": "España",
+  "fuentes": [
+   "INE (hogares)",
+   "MIVAU (terminadas)",
+   "cálculo del estudio"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); triple gradual; uno a uno, el resto de supuestos en el central; 2042 = no cierra en 2041"
+ },
+ {
+  "id": "V19-P11-OAT-REPOSICION",
+  "indicador": "Año de cierre del triple gradual según reposición ×1 a ×5 (uno a uno)",
+  "valor": 2040.0,
+  "min": 2040.0,
+  "max": 2042.0,
+  "unidad": "año (a 1 de enero)",
+  "periodo": "2026-2041",
+  "cobertura": "España",
+  "fuentes": [
+   "INE (hogares)",
+   "MIVAU (terminadas)",
+   "cálculo del estudio"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); triple gradual; uno a uno, el resto de supuestos en el central; 2042 = no cierra en 2041"
+ },
+ {
+  "id": "V19-P11-OAT-ATRASO",
+  "indicador": "Año de cierre del triple gradual según atraso mínimo a máximo (uno a uno)",
+  "valor": 2040.0,
+  "min": 2039.0,
+  "max": 2041.0,
+  "unidad": "año (a 1 de enero)",
+  "periodo": "2026-2041",
+  "cobertura": "España",
+  "fuentes": [
+   "INE (hogares)",
+   "MIVAU (terminadas)",
+   "cálculo del estudio"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); triple gradual; uno a uno, el resto de supuestos en el central; 2042 = no cierra en 2041"
+ },
+ {
+  "id": "V19-P11-CIERRE-X3-RAMPA-SIN-EMANCIPACION",
+  "indicador": "Año de cierre del triple gradual si se quita del atraso la emancipación retrasada (cota del posible doble cómputo con la jefatura del INE)",
+  "valor": 2038.0,
+  "min": null,
+  "max": null,
+  "unidad": "año (a 1 de enero)",
+  "periodo": "2026-2041",
+  "cobertura": "España",
+  "fuentes": [
+   "INE (hogares)",
+   "MIVAU (terminadas)",
+   "cálculo del estudio"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "sin rango",
+  "nota": "a posteriori (V19); atraso central menos E-B1-A2; frente a V19-P1-CIERRE-X3-RAMPA"
+ },
+ {
+  "id": "V19-P11-BANDA-ALTO-SENS",
+  "indicador": "Provincias con el cociente precio/coste por encima de 1,25 según el coste de construcción (1.100-1.645 €/m²) y la cuota del suelo (15-30 %)",
+  "valor": 6.0,
+  "min": 2.0,
+  "max": 16.0,
+  "unidad": "provincias",
+  "periodo": "2024",
+  "cobertura": "45 provincias con dato",
+  "fuentes": [
+   "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024",
+   "UVE, IVE y APCE (costes)",
+   "Glaeser y Gyourko (2018)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); coste único nacional; sin costes por provincia (no hay fuente primaria); tabla en p11_bandas_sensibilidad.csv"
+ },
+ {
+  "id": "V19-P11-BANDA-BAJO-SENS",
+  "indicador": "Provincias con el cociente precio/coste por debajo de 0,75 según el coste de construcción (1.100-1.645 €/m²) y la cuota del suelo (15-30 %)",
+  "valor": 19.0,
+  "min": 4.0,
+  "max": 35.0,
+  "unidad": "provincias",
+  "periodo": "2024",
+  "cobertura": "45 provincias con dato",
+  "fuentes": [
+   "MIVAU valor tasado de la vivienda libre de hasta 5 años 2024",
+   "UVE, IVE y APCE (costes)",
+   "Glaeser y Gyourko (2018)"
+  ],
+  "capa": "C4",
+  "lectura_v17": "juicio experto (calibración)",
+  "fecha_dato": "2026-07-01",
+  "ficha": "output/v19/informe.md#p11",
+  "tipo_rango": "rango",
+  "nota": "a posteriori (V19); coste único nacional; sin costes por provincia (no hay fuente primaria); tabla en p11_bandas_sensibilidad.csv"
  }
 ]

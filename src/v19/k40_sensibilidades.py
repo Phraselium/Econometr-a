@@ -5,6 +5,10 @@ V19-P1-PROD-CIERRE-2041-RAMPA y V19-P1-CIERRE-X3-RAMPA-NO-CIERRA antes de escrib
   E4  · rejilla de incertidumbre (la misma del triple gradual) con la cifra de titular: subida gradual hasta la producción que cierra en 2041;
   E10 · producción de 2026-2027 igual a los visados de dirección de obra nueva de 2024-2025 (lo ya visado), en vez de la producción actual;
   E20 · coste anual de construcción (sin suelo) de producir la cifra de titular, con el coste por vivienda de V19-P10-PEV-COSTE-VIVIENDA.
+K41 (2026-12-09, decisiones delegadas por el autor: «Decide tú y sigue»), peticiones de árbitro de la ronda 5:
+  R1 · sensibilidad del reparto de provincias por banda precio/coste al coste de construcción (1.100-1.645 €/m²) y a la cuota del suelo (15-30 %);
+  R2 · qué supuesto mueve más el año de cierre del triple gradual (uno a uno, el resto en el central) y escenario sin la emancipación retrasada
+       (comprobación de doble cómputo con la jefatura implícita en la proyección del INE).
 Ejecutar con V19_SIN_CORTE=1, como umbral_concentracion.py. Añade V19-P11-* a output/v19/hechos.json. Sin red; determinista.
 """
 from __future__ import annotations
@@ -99,6 +103,41 @@ def main() -> int:
             obj * cv.valor / 1e6, obj * cv["min"] / 1e6, obj * cv["max"] / 1e6, "millones de euros/año", "2031-2040", "España",
             ["cálculo del estudio con V19-P1-PROD-CIERRE-2041-RAMPA y V19-P10-PEV-COSTE-VIVIENDA"], "calibracion", "rango", "p11",
             "euros de 2024 (coste por contrata de 90 m²); escala, no previsión; lo pagan sobre todo los compradores y promotores, no el presupuesto público")
+    # R2: uno a uno, el resto en el central (año a cuyo 1 de enero está cerrada; 2042 = no cierra en 2041)
+    def anio(A0, fh=1.0, fr=1.0, a2=0.0):
+        r = U.calendario(A0 - a2, dHn * fh, R * fr, U.rampa(q, 3 * q, dHn.index))[0]
+        return 2042 if r is None else int(r)
+    central = anio(A["central"])
+    assert central == int(ck.loc["V19-P1-CIERRE-X3-RAMPA", "valor"]), central
+    fu_r2 = ["INE (hogares)", "MIVAU (terminadas)", "cálculo del estudio"]
+    nota_r2 = "triple gradual; uno a uno, el resto de supuestos en el central; 2042 = no cierra en 2041"
+    oat = {"HOGARES": [anio(A["central"], fh=f) for f in U.F_HOGARES], "REPOSICION": [anio(A["central"], fr=f) for f in U.F_REPOSICION],
+           "ATRASO": [anio(A[s_]) for s_ in ("min", "central", "max")]}
+    etiq = {"HOGARES": "hogares del INE ×0,8 a ×1,2", "REPOSICION": "reposición ×1 a ×5", "ATRASO": "atraso mínimo a máximo"}
+    for k, v in oat.items():
+        U.hecho(f"P11-OAT-{k}", f"Año de cierre del triple gradual según {etiq[k]} (uno a uno)", central, min(v), max(v), "año (a 1 de enero)", "2026-2041", "España",
+                fu_r2, "juicio experto (calibración)", "rango", "p11", nota_r2)
+    a2 = float(ck.loc["E-B1-A2", "valor"])
+    U.hecho("P11-CIERRE-X3-RAMPA-SIN-EMANCIPACION", "Año de cierre del triple gradual si se quita del atraso la emancipación retrasada (cota del posible doble cómputo con la jefatura del INE)",
+            anio(A["central"], a2=a2), None, None, "año (a 1 de enero)", "2026-2041", "España", fu_r2, "juicio experto (calibración)", "sin rango", "p11",
+            "atraso central menos E-B1-A2; frente a V19-P1-CIERRE-X3-RAMPA")
+    # R1: reparto por banda según el coste y la cuota del suelo (cociente = valor tasado de hasta 5 años / coste mínimo con suelo)
+    t = pd.read_csv(OUT / "p1_umbral_provincial.csv")
+    qb = t.q_central_obra_nueva.dropna()
+    filas = []
+    for coste in (1100.0, 1375.0, 1645.0):
+        for suelo in (0.15, 0.20, 0.25, 0.30):
+            qq = qb * (U.COSTE_EJECUCION["central"] / coste) * ((1 - suelo) / (1 - 0.20))
+            filas.append({"coste": coste, "suelo": suelo, "alto": int((qq > U.UMBRAL_GG).sum()), "bajo": int((qq < U.BANDA_BAJA).sum())})
+    sens = pd.DataFrame(filas)
+    sens.to_csv(OUT / "p11_bandas_sensibilidad.csv", index=False)
+    cen = sens[(sens.coste == 1375.0) & (sens.suelo == 0.20)].iloc[0]
+    assert int(cen.alto) == int(ck.loc["V19-P6-PROV-Q-SOBRE-GG-OBRA-NUEVA", "valor"]) and int(cen.bajo) == int(ck.loc["V19-P6-PROV-Q-BAJO-075-OBRA-NUEVA", "valor"])
+    fu_r1 = ["MIVAU valor tasado de la vivienda libre de hasta 5 años 2024", "UVE, IVE y APCE (costes)", "Glaeser y Gyourko (2018)"]
+    for b, txt in (("alto", "por encima de 1,25"), ("bajo", "por debajo de 0,75")):
+        U.hecho(f"P11-BANDA-{b.upper()}-SENS", f"Provincias con el cociente precio/coste {txt} según el coste de construcción (1.100-1.645 €/m²) y la cuota del suelo (15-30 %)",
+                int(cen[b]), int(sens[b].min()), int(sens[b].max()), "provincias", "2024", f"{len(qb)} provincias con dato", fu_r1, "juicio experto (calibración)", "rango", "p11",
+                "coste único nacional; sin costes por provincia (no hay fuente primaria); tabla en p11_bandas_sensibilidad.csv")
     nuevos = list(U.HECHOS)
     h = [x for x in json.loads((OUT / "hechos.json").read_text(encoding="utf-8")) if not x["id"].startswith("V19-P11-")]
     (OUT / "hechos.json").write_text(json.dumps(h + nuevos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

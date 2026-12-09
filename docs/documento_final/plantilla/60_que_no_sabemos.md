@@ -14,6 +14,9 @@
 - **Réplica ciega.** Solo E2-R1, E8-R1 y E1-R4 tienen réplica ciega; las clases de las demás estimaciones con cifra son provisionales (anexo A.3).
 - **Modelos de conjunto.** F1 no predice mejor que el AR(4) fuera de muestra, y los coeficientes de corto plazo de los paneles con PMG no se publican porque suponen una cointegración que no se encuentra (anexo B.11).
 - **Fechas del ITP.** Proceden de memorias de Hacienda y no están contrastadas con el BOE.
+- **Sin muestra de reserva.** Tras abrir todas las unidades selladas y el corte temporal, el proyecto no tiene ninguna muestra sin ver. Toda afirmación predictiva (F1 frente al AR(4), anexo B.11) y toda especificación nueva son a posteriori; una capa superior exigiría datos posteriores a 2026T3 reservados antes de mirarlos.
+- **Criterio de precio frente a coste.** Usa un coste de construcción único para todo el país, una cuota del suelo fija y un margen fijo, de modo que el cociente provincial ordena las provincias casi como su valor tasado. El reparto es sensible: con un coste de 1.100 a 1.645 €/m² y una cuota del suelo del 15 al 30 %, las provincias por encima de 1,25 van de {{V19-P11-BANDA-ALTO-SENS:min_num}} a {{V19-P11-BANDA-ALTO-SENS:max_num}} ({{V19-P11-BANDA-ALTO-SENS:num}} en el central) y las de por debajo de 0,75, de {{V19-P11-BANDA-BAJO-SENS:min_num}} a {{V19-P11-BANDA-BAJO-SENS:max_num}} ({{V19-P11-BANDA-BAJO-SENS:num}}). Falta un coste por provincia de fuente primaria y la cuota del suelo observada; el valor tasado no es el precio de transacción.
+- **Concentración del empleo.** La curva de Gibrat y el índice de disimilitud se calculan con la EPA provincial sin bootstrap con su diseño (los microdatos de la EPA no están en el repositorio) ni referencia de ruido; las cuotas de las seis áreas usan las áreas urbanas del Ministerio (AUDES) y no se han repetido con las áreas funcionales de la OCDE ni con las del Banco de España.
 
 ### IX.2 Qué falta por factor y qué dato lo resolvería
 
